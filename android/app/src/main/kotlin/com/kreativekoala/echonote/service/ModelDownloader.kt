@@ -10,6 +10,7 @@ import com.kreativekoala.echonote.modeldl.DownloadFile
 import com.kreativekoala.echonote.modeldl.ExtractSpec
 import com.kreativekoala.echonote.modeldl.ModelDownloadException
 import com.kreativekoala.echonote.modeldl.ResumableDownloader
+import com.kreativekoala.echonote.modeldl.SingleFlight
 import java.io.File
 
 /**
@@ -171,7 +172,10 @@ object ModelDownloader {
      * for everything still missing is checked before the first byte. [onProgress] gets 0..1 across all files. Throws
      * [ModelDownloadException] on failure and [com.kreativekoala.echonote.modeldl.DownloadCancelledException] when cancelled.
      */
-    fun ensure(dir: File, files: List<ModelFile>, env: DownloadEnvironment = DownloadEnvironment(), onProgress: (Float) -> Unit) {
+    fun ensure(dir: File, files: List<ModelFile>, env: DownloadEnvironment = DownloadEnvironment(), onProgress: (Float) -> Unit) =
+        SingleFlight.run(dir.canonicalPath, env.isCancelled) { ensureLocked(dir, files, env, onProgress) }
+
+    private fun ensureLocked(dir: File, files: List<ModelFile>, env: DownloadEnvironment, onProgress: (Float) -> Unit) {
         dir.mkdirs()
         val downloader = ResumableDownloader(env)
         ResumableDownloader.sweepStaleParts(dir, env.nowMs())
@@ -194,8 +198,11 @@ object ModelDownloader {
      * [archive], verifies each, and deletes the archive. Progress is 0..0.9 for the download, the rest extraction.
      * Free space is checked for the archive plus its extracted files up front.
      */
-    fun ensureArchive(dir: File, archive: ArchiveModel, env: DownloadEnvironment = DownloadEnvironment(), onProgress: (Float) -> Unit) {
-        if (isReady(dir, archive.files)) return
+    fun ensureArchive(dir: File, archive: ArchiveModel, env: DownloadEnvironment = DownloadEnvironment(), onProgress: (Float) -> Unit) =
+        SingleFlight.run(dir.canonicalPath, env.isCancelled) { ensureArchiveLocked(dir, archive, env, onProgress) }
+
+    private fun ensureArchiveLocked(dir: File, archive: ArchiveModel, env: DownloadEnvironment, onProgress: (Float) -> Unit) {
+        if (isReady(dir, archive.files)) return // installed by a caller we waited for
         dir.mkdirs()
         val tmpName = "download.tar.bz2"
         val spec = DownloadFile(listOf(archive.url), tmpName, archive.sizeBytes, archive.sha256)
@@ -225,6 +232,15 @@ object ModelDownloader {
      * Free space is checked for the download first and, once the zip's contents are known, for the unpacked files.
      */
     fun ensureZip(dir: File, zipFile: File, zip: DownloadFile, env: DownloadEnvironment = DownloadEnvironment(), onProgress: (Float) -> Unit) {
+        val hadModel = dir.list()?.isNotEmpty() == true
+        SingleFlight.run(dir.canonicalPath, env.isCancelled) {
+            // The caller only asks when there is no usable folder; if one appeared while we waited, another caller installed it.
+            if (!hadModel && dir.list()?.isNotEmpty() == true) return@run
+            ensureZipLocked(dir, zipFile, zip, env, onProgress)
+        }
+    }
+
+    private fun ensureZipLocked(dir: File, zipFile: File, zip: DownloadFile, env: DownloadEnvironment, onProgress: (Float) -> Unit) {
         val downloader = ResumableDownloader(env)
         val work = zipFile.parentFile ?: throw ModelDownloadException(DownloadErrorCode.STORAGE_ERROR)
         work.mkdirs()

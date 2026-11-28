@@ -190,6 +190,7 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
                     env.checkCancelled()
                     val n = try { input.read(buffer) } catch (e: IOException) { throw Transient(progressed, e) }
                     if (n < 0) break
+                    env.checkCancelled() // a cancel that arrived while read() was blocked must not write one more chunk
                     try { out.write(buffer, 0, n) } catch (e: IOException) { throw storageError(e, file.sizeBytes - base - progressed) }
                     progressed += n
                     onBytes(base + progressed)

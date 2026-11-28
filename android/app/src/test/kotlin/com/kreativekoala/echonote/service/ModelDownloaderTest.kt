@@ -225,6 +225,56 @@ class ModelDownloaderTest {
         assertEquals(0, parent.list()!!.size)
     }
 
+    // --- single flight: the player and the editor can both start a transcription ---
+
+    private fun twoCallers(block: () -> Unit) {
+        val errors = java.util.concurrent.CopyOnWriteArrayList<Throwable>()
+        val threads = List(2) { Thread { try { block() } catch (t: Throwable) { errors += t } } }
+        threads.forEach { it.start() }; threads.forEach { it.join(30_000) }
+        assertEquals("a second caller must not fail because of the first", emptyList<Throwable>(), errors.toList())
+    }
+
+    private fun slow(bytes: okio.Buffer) = okhttp3.mockwebserver.MockResponse().setBody(bytes).setBodyDelay(500, java.util.concurrent.TimeUnit.MILLISECONDS)
+
+    @Test fun twoCallersForTheSameFileModelFetchItOnce() {
+        val dir = tmp.newFolder(); server.data = model
+        server.queue { slow(server.body()) }
+        val spec = ModelFile(server.url(), "model.onnx", model.size.toLong(), sha256(model))
+        twoCallers { ModelDownloader.ensure(dir, listOf(spec), env()) {} }
+        assertEquals(1, server.seen.size)
+        assertArrayEquals(model, File(dir, "model.onnx").readBytes())
+    }
+
+    @Test fun twoCallersForTheSameArchiveModelFetchAndUnpackItOnceAndNeitherDeletesTheOthersArchive() {
+        val dir = tmp.newFolder(); server.data = tarBz2("pkg/model.int8.onnx" to model, "pkg/tokens.txt" to tokens)
+        server.queue { slow(server.body()) }
+        val specs = listOf(ModelFile("", "model.onnx", model.size.toLong(), sha256(model), archiveName = "model.int8.onnx"), ModelFile("", "tokens.txt", tokens.size.toLong(), sha256(tokens)))
+        twoCallers { ModelDownloader.ensureArchive(dir, archiveFor(server.data, specs), env()) {} }
+        assertEquals(1, server.seen.size)
+        assertEquals(listOf("model.onnx", "tokens.txt"), dir.list()!!.sorted())
+    }
+
+    @Test fun twoCallersForTheSameZipModelFetchItOnce() {
+        val work = tmp.newFolder(); val dir = File(tmp.newFolder(), "vosk-model-en")
+        server.data = zipBytes("top/am/final.mdl" to model)
+        server.queue { slow(server.body()) }
+        val zip = DownloadFile(listOf(server.url()), "m.zip", server.data.size.toLong(), sha256(server.data))
+        twoCallers { ModelDownloader.ensureZip(dir, File(work, "m.zip"), zip, env()) {} }
+        assertEquals(1, server.seen.size)
+        assertArrayEquals(model, File(dir, "am/final.mdl").readBytes())
+    }
+
+    @Test fun differentModelsDoNotWaitForEachOther() {
+        val a = tmp.newFolder(); val b = tmp.newFolder(); server.data = model
+        server.queue { slow(server.body()) }
+        val started = System.nanoTime()
+        val t = Thread { ModelDownloader.ensure(a, listOf(ModelFile(server.url("/a"), "m.onnx", model.size.toLong(), sha256(model))), env()) {} }
+        t.start(); Thread.sleep(100)
+        ModelDownloader.ensure(b, listOf(ModelFile(server.url("/b"), "m.onnx", model.size.toLong(), sha256(model))), env()) {}
+        assertTrue("b finished while a was still waiting for its slow body", System.nanoTime() - started < 450_000_000L)
+        t.join(10_000)
+    }
+
     // --- reporting ---
 
     @Test fun everyFailureCodeMapsToAFixedReasonAndItsMessageSurvivesTheSanitizer() {

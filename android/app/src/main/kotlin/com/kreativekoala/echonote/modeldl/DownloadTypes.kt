@@ -138,3 +138,20 @@ class DownloadResult(
     val urlIndex: Int,
     val attempts: Int
 )
+
+/**
+ * One download of a given model at a time, process-wide. Two callers (the player and the editor both start transcriptions)
+ * would otherwise append to the same `.part` and delete each other's staging folders and archives. The second caller waits
+ * for the first, then finds the model installed. [key] is the model's folder.
+ */
+object SingleFlight {
+    private val locks = java.util.concurrent.ConcurrentHashMap<String, java.util.concurrent.locks.ReentrantLock>()
+
+    fun <T> run(key: String, isCancelled: () -> Boolean = { false }, block: () -> T): T {
+        val lock = locks.computeIfAbsent(key) { java.util.concurrent.locks.ReentrantLock() }
+        while (!lock.tryLock(200, java.util.concurrent.TimeUnit.MILLISECONDS)) {
+            if (isCancelled()) throw DownloadCancelledException()
+        }
+        try { return block() } finally { lock.unlock() }
+    }
+}
