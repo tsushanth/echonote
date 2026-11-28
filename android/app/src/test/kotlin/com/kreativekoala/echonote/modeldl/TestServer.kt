@@ -25,6 +25,9 @@ class ObjectServer(var data: ByteArray, var etag: String? = "\"v1\"") : AutoClos
     val script = ConcurrentLinkedQueue<(RecordedRequest) -> MockResponse?>()
     var honorRange = true
 
+    /** Like Hugging Face and GitHub: a Range is answered with 206 even when If-Range names another version. */
+    var ignoreIfRange = false
+
     init {
         server.dispatcher = object : Dispatcher() {
             override fun dispatch(request: RecordedRequest): MockResponse {
@@ -50,7 +53,7 @@ class ObjectServer(var data: ByteArray, var etag: String? = "\"v1\"") : AutoClos
     private fun normal(r: RecordedRequest): MockResponse {
         val from = r.getHeader("Range")?.let { Regex("bytes=(\\d+)-").matchEntire(it)?.groupValues?.get(1)?.toInt() }
         val ifRange = r.getHeader("If-Range")
-        if (from != null && honorRange && (ifRange == null || ifRange == etag)) {
+        if (from != null && honorRange && (ifRange == null || ifRange == etag || ignoreIfRange)) {
             if (from >= data.size) return MockResponse().setResponseCode(416).setHeader("Content-Range", "bytes */${data.size}")
             return MockResponse().setResponseCode(206).setHeader("Content-Range", "bytes $from-${data.size - 1}/${data.size}")
                 .also { m -> etag?.let { m.setHeader("ETag", it) } }.setBody(body(from))

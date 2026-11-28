@@ -17,7 +17,9 @@ import java.security.MessageDigest
  *
  * - Bytes go to `<fileName>.part`, next to a small `.part.meta` file with the URL, the size and the server's validator
  *   (strong ETag, else Last-Modified). A later run continues from the end of the `.part` with `Range: bytes=N-` and
- *   `If-Range: <validator>`, so an object that changed on the server restarts cleanly instead of being spliced.
+ *   `If-Range: <validator>`. Real hosts (Hugging Face, GitHub) ignore If-Range, so a 206 whose own validator differs from the
+ *   stored one is also treated as "another version": the part is dropped and the download restarts from byte 0. The pinned
+ *   hash at the end remains the last line of defence (and the only one when a host sends no validator).
  * - 206 is appended after its Content-Range is checked; 200 (Range ignored, or object changed) restarts from byte 0;
  *   416 restarts (the object is shorter than what we hold); a complete `.part` skips the network and goes to verification.
  * - Transient failures (I/O errors, timeouts, 408, 429, 5xx, a body that ends early) retry with backoff and jitter;
@@ -141,6 +143,15 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
                         deletePart(dir, file)
                         // Without a Range request there is no valid 206; with one, a bad Content-Range is retried from scratch.
                         if (existing == 0L) throw ModelDownloadException(DownloadErrorCode.BAD_RESPONSE)
+                        throw Transient(0, null, retryNow = true)
+                    }
+                    // Hugging Face and GitHub ignore If-Range and answer 206 even when the object changed, so the server's
+                    // answer is not trusted: when both sides have a validator of the same kind and they differ, the part
+                    // belongs to another version of the file. Drop it and start over rather than splice two versions.
+                    val stored = Meta.read(meta)?.validator.orEmpty()
+                    val current = validatorOf(conn)
+                    if (validatorsDiffer(stored, current)) {
+                        deletePart(dir, file)
                         throw Transient(0, null, retryNow = true)
                     }
                     append = true
@@ -276,6 +287,13 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
             } catch (e: IOException) {
                 throw ModelDownloadException(DownloadErrorCode.STORAGE_ERROR, cause = e)
             }
+        }
+
+        /** True only when both are present and of the same kind (a quoted ETag, or a Last-Modified date) and unequal. */
+        internal fun validatorsDiffer(stored: String, current: String): Boolean {
+            if (stored.isEmpty() || current.isEmpty()) return false
+            if (stored.startsWith("\"") != current.startsWith("\"")) return false
+            return stored != current
         }
 
         private fun validatorOf(conn: HttpURLConnection): String {

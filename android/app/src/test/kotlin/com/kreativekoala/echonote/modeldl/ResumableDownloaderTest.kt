@@ -114,6 +114,35 @@ class ResumableDownloaderTest {
         assertArrayEquals(newData, target().readBytes())
     }
 
+    @Test fun aHostThatIgnoresIfRangeAndServesAChangedObjectIsStillNotSpliced() {
+        // Hugging Face and GitHub answer 206 whatever If-Range says. No pinned hash here, so only the validator can tell.
+        val newData = sampleBytes(data.size, seed = 2)
+        server.data = newData; server.etag = "\"v2\""; server.ignoreIfRange = true
+        leaveKilledDownload(250_000, validator = "\"v1\"", content = data)
+        ResumableDownloader(env()).download(file(sha = null), dir)
+        assertEquals(2, server.seen.size)
+        assertNotNull(server.seen[0].getHeader("Range"))
+        assertNull(server.seen[1].getHeader("Range"))
+        assertArrayEquals(newData, target().readBytes())
+    }
+
+    @Test fun aHostThatIgnoresIfRangeButServesTheSameObjectStillResumes() {
+        server.ignoreIfRange = true
+        leaveKilledDownload(250_000)
+        ResumableDownloader(env()).download(file(sha = null), dir)
+        assertEquals(1, server.seen.size)
+        assertArrayEquals(data, target().readBytes())
+    }
+
+    @Test fun validatorsOfDifferentKindsOrMissingOnesAreNeverCalledDifferent() {
+        assertFalse(ResumableDownloader.validatorsDiffer("", "\"v2\""))
+        assertFalse(ResumableDownloader.validatorsDiffer("\"v1\"", ""))
+        assertFalse(ResumableDownloader.validatorsDiffer("\"v1\"", "Sat, 01 Jan 2022 00:00:00 GMT"))
+        assertFalse(ResumableDownloader.validatorsDiffer("\"v1\"", "\"v1\""))
+        assertTrue(ResumableDownloader.validatorsDiffer("\"v1\"", "\"v2\""))
+        assertTrue(ResumableDownloader.validatorsDiffer("Sat, 01 Jan 2022 00:00:00 GMT", "Sun, 02 Jan 2022 00:00:00 GMT"))
+    }
+
     @Test fun http416MeansWhatWeHoldIsNotAPrefixSoItRestartsInsteadOfFailingForever() {
         leaveKilledDownload(250_000)
         server.queue { MockResponse().setResponseCode(416).setHeader("Content-Range", "bytes */1000") }
