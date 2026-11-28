@@ -1,0 +1,1 @@
+Fixes a crash that stopped transcription on Android 8 and 9
