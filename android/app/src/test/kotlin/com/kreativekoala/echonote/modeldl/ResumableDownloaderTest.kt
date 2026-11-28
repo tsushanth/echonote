@@ -407,16 +407,20 @@ class ResumableDownloaderTest {
         assertEquals(listOf(1000L, 1000L, 1000L), sleeps.take(3))
     }
 
-    @Test fun ifTheNetworkNeverComesBackItEndsAsOfflineNotAsAnEndlessWait() {
+    @Test fun aWrongOfflineAnswerNeverBlocksADownloadForLongerThanItsBudgetAndThenFailsOpen() {
+        repeat(3) { server.queue { MockResponse().setResponseCode(503) } }
+        val policy = RetryPolicy(offlineWaitMs = 5_000, random = { 0.5 })
+        // isOnline stays false forever (a broken probe): the download must still go ahead after the budget and succeed
+        ResumableDownloader(env(retry = policy, isOnline = { false })).download(file(), dir)
+        assertEquals(4, server.seen.size)
+        assertEquals("one shared budget of five 1 s waits, not five per failure", 5, sleeps.count { it == 1_000L })
+        assertArrayEquals(data, target().readBytes())
+    }
+
+    @Test fun aProbeThatThrowsCountsAsOnlineAndDelaysNothing() {
         server.queue { MockResponse().setResponseCode(503) }
-        var now = 0L
-        val clockSleeper = Sleeper { ms, _ -> now += ms }
-        val e = failure {
-            ResumableDownloader(DownloadEnvironment(retry = RetryPolicy(offlineWaitMs = 5_000), sleeper = clockSleeper, isOnline = { false }, nowMs = { now }, cleartextAllowed = { true }))
-                .download(file(), dir)
-        }
-        assertEquals(DownloadErrorCode.OFFLINE, e.code)
-        assertEquals(1, server.seen.size)
+        ResumableDownloader(env(isOnline = { throw SecurityException("no permission") })).download(file(), dir)
+        assertEquals(listOf(750L), sleeps) // only the normal backoff, no offline polling
     }
 
     @Test fun anUnreachableHostEndsAsOfflineAfterTheRetriesAndKeepsTheCause() {

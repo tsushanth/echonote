@@ -59,7 +59,7 @@ class TranscriptionService @Inject constructor(
 
     fun cancelDownload() { downloadCancelRequested = true }
 
-    internal fun newDownloadEnvironment(): DownloadEnvironment = DownloadEnvironment(isCancelled = { downloadCancelRequested })
+    internal fun newDownloadEnvironment(): DownloadEnvironment = DownloadEnvironment(isCancelled = { downloadCancelRequested }, isOnline = { ConnectivityProbe.isOnline(context) })
 
     private val _isTranscribing = MutableStateFlow(false)
     val isTranscribing: StateFlow<Boolean> = _isTranscribing

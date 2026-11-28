@@ -65,6 +65,7 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
         var cleanRestartUsed = false
         var firstExisting = -1L
         var lastCause: Throwable? = null
+        var offlineWaitedMs = 0L // one budget per URL, so a wrong "offline" answer can delay a download by at most offlineWaitMs
         while (true) {
             env.checkCancelled()
             if (attempts >= policy.maxAttempts) throw exhausted(lastCause)
@@ -93,7 +94,7 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
                 if (t.progressed > 0) noProgress = 0 else noProgress++
                 if (t.retryNow) continue
                 if (noProgress >= policy.maxAttemptsWithoutProgress) throw exhausted(lastCause)
-                waitForNetwork()
+                offlineWaitedMs += waitForNetwork(policy.offlineWaitMs - offlineWaitedMs)
                 env.sleeper.sleep(policy.delayMs(maxOf(0, noProgress - 1), t.serverHintMs), env.isCancelled)
             }
         }
@@ -232,14 +233,22 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
         throw ModelDownloadException(DownloadErrorCode.BAD_RESPONSE) // redirect loop
     }
 
-    private fun waitForNetwork() {
-        val deadline = env.nowMs() + env.retry.offlineWaitMs
-        while (!env.isOnline()) {
+    /**
+     * While [DownloadEnvironment.isOnline] says there is no network, waits (one second at a time, at most [budgetMs]) instead of
+     * spending retry attempts. Fails open: when the budget is used up, or the check itself throws, the download carries on
+     * and the next attempt succeeds or fails on its own merits. Returns how long it waited.
+     */
+    private fun waitForNetwork(budgetMs: Long): Long {
+        var waited = 0L
+        while (waited < budgetMs && !online()) {
             env.checkCancelled()
-            if (env.nowMs() >= deadline) throw ModelDownloadException(DownloadErrorCode.OFFLINE)
             env.sleeper.sleep(1_000, env.isCancelled)
+            waited += 1_000
         }
+        return waited
     }
+
+    private fun online(): Boolean = try { env.isOnline() } catch (_: Exception) { true }
 
     private fun exhausted(cause: Throwable?): ModelDownloadException {
         val code = when (cause) {
