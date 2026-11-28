@@ -24,4 +24,4 @@ Built from main with `bundleRelease`; 234 unit tests pass. `lintDebug` reports 4
 
 - Verified before this release (Android 9 emulator, debug build): before the fix, a 9 s recording crashed at `TranscriptionService.findSoftwareDecoder`; after, no crash, and an imported 6 s speech file transcribed correctly.
 - NOT verified: Android 8 on an emulator or a physical device, Accurate engines on Android 8 and 9, the Play-signed build on any device. No Robolectric test of the wiring (the unit test covers the API-level predicate; lint `NewApi` is the guard that `isSoftwareOnly` stays behind it).
-- Rollback: halt the rollout; 1.15.1 (50) stays completed in production. A halted 20% rollout cannot be re-raised for 51 without a new upload.
+- Rollback: halt the rollout; 1.15.1 (50) stays completed in production.
