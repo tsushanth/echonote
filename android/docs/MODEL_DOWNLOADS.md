@@ -70,3 +70,14 @@ marked `unverified`) is not used by any current model; it exists, and is tested,
 Risk of pinning: if a host silently replaces a file under the same name (as happened to the Starling archive), new installs of
 that model fail the integrity check until the pin is updated. That is the intended trade (a native parser never sees unknown
 bytes) and is now visible in failure reports as `model.verify`.
+
+## Pin drift monitor
+
+`node tools/check-model-pins.mjs [--verbose]` (Node 18+, network, HEAD requests only, nothing downloaded) compares all 36 pins
+(8 archives, 7 single files, 21 Vosk zips; read from `tools/asr-bench/pins/*.json`, the same files `SherpaModelPins.kt` is generated
+from) with what the hosts serve: size, the Hugging Face LFS sha256 (`x-linked-etag`) where published, and `Last-Modified` later than the day the
+pin was taken. Exit 0 = nothing drifted, 1 = at least one pin no longer matches (new installs of that model would fail the integrity
+check until the pin is updated), 2 = a host could not be reached. Run on 2026-11-28 it reports 36 ok; with the old Starling size in the
+pin file it reports `DRIFT ... size 259067783 but pinned 258999581`. It is not scheduled anywhere; where to run it (a cron, a CI job, by
+hand before each release) is the owner's decision. To refresh a pin: `tools/asr-bench/lang_pins.py NAME` (archives) or
+`lang_vosk_pins.py` (Vosk), then `lang_pins_kt.py`, edit `Recording.kt` for a Vosk change, and `SherpaPinsDriftTest` confirms the Kotlin agrees.
