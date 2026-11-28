@@ -8,7 +8,10 @@ import android.media.MediaCodec
 import android.media.MediaCodecList
 import android.media.MediaExtractor
 import android.media.MediaFormat
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.withContext
@@ -21,15 +24,14 @@ import com.kreativekoala.echonote.diagnostics.FailureReporter
 import com.kreativekoala.echonote.diagnostics.ReportFlow
 import com.kreativekoala.echonote.diagnostics.ReportReason
 import com.kreativekoala.echonote.diagnostics.TranscriptionFailure
+import com.kreativekoala.echonote.modeldl.DownloadEnvironment
+import com.kreativekoala.echonote.modeldl.DownloadFile
+import com.kreativekoala.echonote.modeldl.ModelDownloadException
 import org.vosk.Model
 import org.vosk.Recognizer
 import java.io.File
-import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
-import java.util.zip.ZipInputStream
 import javax.inject.Inject
 import kotlinx.coroutines.flow.first
 import org.json.JSONObject
@@ -175,91 +177,26 @@ class TranscriptionService @Inject constructor(
         _progress.value = 0.05f
 
         val pack = language.vosk ?: return@withContext null
-        val modelUrl = pack.url
         val tempZip = File(context.cacheDir, "vosk-model-${language.name.lowercase()}.zip")
         val dir = modelDir(language)
         var stage = "download" // for the failure report
+        val job = currentCoroutineContext()[Job]
 
         try {
-            // Download
-            val url = URL(modelUrl)
-            val connection = url.openConnection() as HttpURLConnection
-            connection.connectTimeout = 30_000
-            connection.readTimeout = 60_000
-            connection.connect()
-
-            if (connection.responseCode != HttpURLConnection.HTTP_OK) {
-                FailureReporter.failure(
-                    ReportFlow.MODEL_DOWNLOAD, reason = ReportReason.HTTP_STATUS,
-                    context = mapOf("model" to language.modelDirName, "status" to connection.responseCode.toString())
-                )
-                return@withContext null
-            }
-
-            val totalBytes = connection.contentLength.toLong()
-            var downloadedBytes = 0L
-
-            connection.inputStream.use { input ->
-                FileOutputStream(tempZip).use { output ->
-                    val buffer = ByteArray(8192)
-                    var bytesRead: Int
-                    while (input.read(buffer).also { bytesRead = it } != -1) {
-                        output.write(buffer, 0, bytesRead)
-                        downloadedBytes += bytesRead
-                        if (totalBytes > 0) {
-                            val downloadProgress = downloadedBytes.toFloat() / totalBytes
-                            _progress.value = 0.05f + downloadProgress * 0.2f
-                            _statusMessage.value = context.getString(R.string.status_downloading_model_pct, (downloadProgress * 100).toInt())
-                        }
-                    }
+            // Resumable, retried, free-space-checked and hash-verified download; the zip is unpacked into a staging
+            // folder and moved into place only when complete, so the model folder is never half there.
+            ModelDownloader.ensureZip(
+                dir, tempZip, DownloadFile(listOf(pack.url), pack.zipName, pack.sizeBytes, pack.sha256),
+                DownloadEnvironment(isCancelled = { job?.isActive == false })
+            ) { fraction ->
+                _progress.value = 0.05f + fraction * 0.23f
+                if (fraction < 0.8f) {
+                    _statusMessage.value = context.getString(R.string.status_downloading_model_pct, (fraction / 0.8f * 100).toInt())
+                } else if (stage == "download") {
+                    stage = "extract"
+                    _statusMessage.value = context.getString(R.string.status_extracting_model)
                 }
             }
-
-            // Languages added after the first ten are pinned: a truncated or swapped zip is never unpacked or loaded.
-            if (pack.sha256 != null && !ModelDownloader.matches(tempZip, pack.sizeBytes, pack.sha256)) {
-                FailureReporter.failure(
-                    ReportFlow.MODEL_VERIFY, reason = ModelDownloader.integrityReason(tempZip.length(), pack.sizeBytes),
-                    context = mapOf("model" to language.modelDirName)
-                )
-                tempZip.delete()
-                return@withContext null
-            }
-
-            // Extract
-            _statusMessage.value = context.getString(R.string.status_extracting_model)
-            _progress.value = 0.25f
-            stage = "extract"
-
-            dir.mkdirs()
-            ZipInputStream(tempZip.inputStream()).use { zip ->
-                var entry = zip.nextEntry
-                while (entry != null) {
-                    // Strip the top-level directory from zip paths
-                    val name = entry.name
-                    val strippedName = if (name.contains("/")) {
-                        name.substringAfter("/")
-                    } else {
-                        name
-                    }
-
-                    if (strippedName.isNotEmpty()) {
-                        val outFile = File(dir, strippedName)
-                        if (entry.isDirectory) {
-                            outFile.mkdirs()
-                        } else {
-                            outFile.parentFile?.mkdirs()
-                            FileOutputStream(outFile).use { fos ->
-                                zip.copyTo(fos)
-                            }
-                        }
-                    }
-                    zip.closeEntry()
-                    entry = zip.nextEntry
-                }
-            }
-
-            // Clean up zip
-            tempZip.delete()
 
             // Load model
             _statusMessage.value = context.getString(R.string.status_loading_model)
@@ -268,13 +205,17 @@ class TranscriptionService @Inject constructor(
             val model = Model(dir.absolutePath)
             modelCache[language] = model
             model
+        } catch (e: CancellationException) {
+            throw e // the user left the screen; the partial download is kept and continues next time
+        } catch (e: ModelDownloadException) {
+            ModelDownloader.reportFailure(e, language.modelDirName, null)
+            null
         } catch (e: Exception) {
             FailureReporter.failure(
                 if (stage == "load") ReportFlow.MODEL_LOAD else ReportFlow.MODEL_DOWNLOAD, e, ReportReason.EXCEPTION,
                 mapOf("model" to language.modelDirName, "stage" to stage)
             )
-            tempZip.delete()
-            dir.deleteRecursively()
+            if (stage == "load") dir.deleteRecursively()
             null
         }
     }
@@ -314,20 +255,27 @@ class TranscriptionService @Inject constructor(
         File(context.filesDir, SherpaModels.LEGACY_WHISPER_BASE_DIR).takeIf { it.exists() }?.deleteRecursively()
 
         var fetching = dirName // which model a download failure is about
+        val job = currentCoroutineContext()[Job]
+        val env = DownloadEnvironment(isCancelled = { job?.isActive == false })
         try {
             if (!ModelDownloader.isReady(modelDir, files)) {
                 _statusMessage.value = context.getString(R.string.status_downloading_engine_model, language.displayName, engine.downloadMb)
                 if (layout.archive != null) {
-                    ModelDownloader.ensureArchive(modelDir, layout.archive) { _progress.value = 0.02f + it * 0.2f }
+                    ModelDownloader.ensureArchive(modelDir, layout.archive, env) { _progress.value = 0.02f + it * 0.2f }
                 } else {
-                    ModelDownloader.ensure(modelDir, files) { _progress.value = 0.02f + it * 0.2f }
+                    ModelDownloader.ensure(modelDir, files, env) { _progress.value = 0.02f + it * 0.2f }
                 }
+            } else {
+                // Installed before end-to-end hashing: check it once in the background and record the result (never deletes).
+                ModelIntegrityAudit.scheduleOnce(File(context.filesDir, "model-integrity.properties"), modelDir, dirName, files)
             }
             if (wantSpeakers && !ModelDownloader.isReady(diarizationDir, SherpaModels.DIARIZATION)) {
                 _statusMessage.value = context.getString(R.string.status_downloading_speaker_model, 46)
                 fetching = SherpaModels.DIARIZATION_DIR
-                ModelDownloader.ensure(diarizationDir, SherpaModels.DIARIZATION) { _progress.value = 0.22f + it * 0.03f }
+                ModelDownloader.ensure(diarizationDir, SherpaModels.DIARIZATION, env) { _progress.value = 0.22f + it * 0.03f }
             }
+        } catch (e: CancellationException) {
+            throw e // the user left the screen; the partial download is kept and continues next time
         } catch (e: Exception) {
             ModelDownloader.reportFailure(e, fetching, engine)
             return TranscriptionResult.Error(context.getString(R.string.err_accurate_download, e.message ?: context.getString(R.string.err_unknown)))

@@ -3,13 +3,14 @@ package com.kreativekoala.echonote.service
 import com.kreativekoala.echonote.diagnostics.FailureReporter
 import com.kreativekoala.echonote.diagnostics.ReportFlow
 import com.kreativekoala.echonote.diagnostics.ReportReason
-import org.apache.commons.compress.archivers.tar.TarArchiveInputStream
-import org.apache.commons.compress.compressors.bzip2.BZip2CompressorInputStream
-import java.io.BufferedInputStream
+import com.kreativekoala.echonote.modeldl.ArchiveExtractor
+import com.kreativekoala.echonote.modeldl.DownloadEnvironment
+import com.kreativekoala.echonote.modeldl.DownloadErrorCode
+import com.kreativekoala.echonote.modeldl.DownloadFile
+import com.kreativekoala.echonote.modeldl.ExtractSpec
+import com.kreativekoala.echonote.modeldl.ModelDownloadException
+import com.kreativekoala.echonote.modeldl.ResumableDownloader
 import java.io.File
-import java.net.HttpURLConnection
-import java.net.URL
-import java.security.MessageDigest
 
 /**
  * One downloadable model file, pinned by size and SHA-256 because native code parses it. [fileName] is the name it is
@@ -105,12 +106,10 @@ object SherpaModels {
     )
 }
 
-/** The model host answered with something other than 200. */
-class ModelHttpException(val status: Int) : IllegalStateException("Download failed (HTTP $status)")
-
-/** Downloaded or extracted bytes are not the pinned model. [reason] says how, for failure reports. */
-class ModelIntegrityException(message: String, val reason: ReportReason) : IllegalStateException(message)
-
+/**
+ * App glue around [ResumableDownloader] (which does the HTTP, resume, retry, hash and unpack work and knows nothing about
+ * this app): file layout, progress, and failure reports.
+ */
 object ModelDownloader {
     /** Why a file that failed its size and SHA-256 check is wrong. */
     fun integrityReason(actualBytes: Long, expectedBytes: Long): ReportReason = when {
@@ -119,46 +118,71 @@ object ModelDownloader {
         else -> ReportReason.CHECKSUM_MISMATCH
     }
 
-    /** Reports a failed [ensure] or [ensureArchive]: a bad file is "model.verify", everything else "model.download". */
-    fun reportFailure(error: Throwable, modelDirName: String, engine: AsrEngine) {
-        val context = mutableMapOf("model" to modelDirName, "engine" to engine.name)
-        if (error is ModelHttpException) context["status"] = error.status.toString()
-        when (error) {
-            is ModelIntegrityException -> FailureReporter.failure(ReportFlow.MODEL_VERIFY, error, error.reason, context)
-            is ModelHttpException -> FailureReporter.failure(ReportFlow.MODEL_DOWNLOAD, error, ReportReason.HTTP_STATUS, context)
-            else -> FailureReporter.failure(ReportFlow.MODEL_DOWNLOAD, error, ReportReason.EXCEPTION, context)
+    /** The fixed report reason for a download failure, and whether it is a verification failure rather than a download one. */
+    internal fun classify(e: ModelDownloadException): Pair<ReportFlow, ReportReason> = when (e.code) {
+        DownloadErrorCode.HTTP_STATUS -> ReportFlow.MODEL_DOWNLOAD to ReportReason.HTTP_STATUS
+        DownloadErrorCode.SIZE_MISMATCH -> ReportFlow.MODEL_VERIFY to
+            (if (e.actualBytes >= 0) integrityReason(e.actualBytes, e.expectedBytes) else ReportReason.CHECKSUM_MISMATCH)
+        DownloadErrorCode.HASH_MISMATCH -> ReportFlow.MODEL_VERIFY to ReportReason.CHECKSUM_MISMATCH
+        DownloadErrorCode.ARCHIVE_ENTRY_SIZE -> ReportFlow.MODEL_VERIFY to ReportReason.ENTRY_SIZE
+        DownloadErrorCode.ARCHIVE_ENTRY_HASH -> ReportFlow.MODEL_VERIFY to
+            (if (e.actualBytes >= 0) integrityReason(e.actualBytes, e.expectedBytes) else ReportReason.CHECKSUM_MISMATCH)
+        DownloadErrorCode.ARCHIVE_ENTRY_MISSING -> ReportFlow.MODEL_VERIFY to ReportReason.MISSING_ENTRY
+        DownloadErrorCode.ARCHIVE_UNREADABLE -> ReportFlow.MODEL_VERIFY to ReportReason.ARCHIVE_UNREADABLE
+        DownloadErrorCode.NO_SPACE -> ReportFlow.MODEL_DOWNLOAD to ReportReason.NO_SPACE
+        DownloadErrorCode.OFFLINE -> ReportFlow.MODEL_DOWNLOAD to ReportReason.OFFLINE
+        DownloadErrorCode.TIMEOUT -> ReportFlow.MODEL_DOWNLOAD to ReportReason.DOWNLOAD_TIMEOUT
+        DownloadErrorCode.BAD_RESPONSE -> ReportFlow.MODEL_DOWNLOAD to ReportReason.BAD_RESPONSE
+        DownloadErrorCode.RETRIES_EXHAUSTED -> ReportFlow.MODEL_DOWNLOAD to ReportReason.RETRIES_EXHAUSTED
+        DownloadErrorCode.STORAGE_ERROR -> ReportFlow.MODEL_DOWNLOAD to ReportReason.STORAGE_ERROR
+    }
+
+    /** Reports a failed [ensure], [ensureArchive] or [ensureZip]: a bad file is "model.verify", everything else "model.download". */
+    fun reportFailure(error: Throwable, modelDirName: String, engine: AsrEngine?) {
+        val context = mutableMapOf("model" to modelDirName)
+        if (engine != null) context["engine"] = engine.name
+        if (error is ModelDownloadException) {
+            error.httpStatus?.let { context["status"] = it.toString() }
+            val (flow, reason) = classify(error)
+            FailureReporter.failure(flow, error, reason, context)
+        } else {
+            FailureReporter.failure(ReportFlow.MODEL_DOWNLOAD, error, ReportReason.EXCEPTION, context)
         }
     }
 
     /** True when [file] has exactly [sizeBytes] bytes and the SHA-256 [sha256]. */
-    fun matches(file: File, sizeBytes: Long, sha256: String): Boolean {
-        if (!file.exists() || file.length() != sizeBytes) return false
-        val digest = MessageDigest.getInstance("SHA-256")
-        file.inputStream().use { input ->
-            val buf = ByteArray(64 * 1024)
-            var read = input.read(buf)
-            while (read >= 0) { digest.update(buf, 0, read); read = input.read(buf) }
-        }
-        return digest.digest().joinToString("") { "%02x".format(it) } == sha256
-    }
+    fun matches(file: File, sizeBytes: Long, sha256: String): Boolean =
+        file.exists() && file.length() == sizeBytes && ResumableDownloader.sha256Of(file) == sha256
 
+    /**
+     * Ready means every file is there at its pinned size. Hashes are not re-read on every use (a 375 MB model would
+     * cost seconds each time); [ModelIntegrityAudit] checks existing installs once, in the background, and only records.
+     */
     fun isReady(dir: File, files: List<ModelFile>): Boolean =
         files.all { File(dir, it.fileName).let { f -> f.exists() && f.length() == it.sizeBytes } }
 
+    private fun toDownload(file: ModelFile) = DownloadFile(listOf(file.url), file.fileName, file.sizeBytes, file.sha256)
+
+    private fun partBytes(dir: File, file: DownloadFile): Long = ResumableDownloader.partOf(dir, file).takeIf { it.exists() }?.length() ?: 0L
+
     /**
-     * Downloads any missing file into [dir], checking size and SHA-256 before it is moved into
-     * place, so a truncated or tampered download is never loaded. [onProgress] gets 0..1 across
-     * all files. Throws on any failure.
+     * Downloads any missing file into [dir], resuming an interrupted download and retrying dropped connections, checking
+     * size and SHA-256 before a file is moved into place, so a truncated or tampered download is never loaded. Free space
+     * for everything still missing is checked before the first byte. [onProgress] gets 0..1 across all files. Throws
+     * [ModelDownloadException] on failure and [com.kreativekoala.echonote.modeldl.DownloadCancelledException] when cancelled.
      */
-    fun ensure(dir: File, files: List<ModelFile>, onProgress: (Float) -> Unit) {
+    fun ensure(dir: File, files: List<ModelFile>, env: DownloadEnvironment = DownloadEnvironment(), onProgress: (Float) -> Unit) {
         dir.mkdirs()
+        val downloader = ResumableDownloader(env)
+        ResumableDownloader.sweepStaleParts(dir, env.nowMs())
         val total = files.sumOf { it.sizeBytes }.toFloat()
+        val missing = files.filter { !(File(dir, it.fileName).let { f -> f.exists() && f.length() == it.sizeBytes }) }
+        downloader.checkSpace(dir, missing.sumOf { it.sizeBytes - partBytes(dir, toDownload(it)) })
         var done = 0L
         for (file in files) {
-            val target = File(dir, file.fileName)
-            if (!(target.exists() && target.length() == file.sizeBytes)) {
+            if (file in missing) {
                 val base = done
-                downloadVerified(file.url, target, file.sizeBytes, file.sha256) { onProgress((base + it) / total) }
+                downloader.download(toDownload(file), dir) { onProgress((base + it) / total) }
             }
             done += file.sizeBytes
             onProgress(done / total)
@@ -168,98 +192,54 @@ object ModelDownloader {
     /**
      * Downloads a .tar.bz2 (verified against its pinned size and SHA-256), takes out only the files in
      * [archive], verifies each, and deletes the archive. Progress is 0..0.9 for the download, the rest extraction.
+     * Free space is checked for the archive plus its extracted files up front.
      */
-    fun ensureArchive(dir: File, archive: ArchiveModel, onProgress: (Float) -> Unit) {
+    fun ensureArchive(dir: File, archive: ArchiveModel, env: DownloadEnvironment = DownloadEnvironment(), onProgress: (Float) -> Unit) {
         if (isReady(dir, archive.files)) return
         dir.mkdirs()
-        val tmp = File(dir, "download.tar.bz2")
+        val tmpName = "download.tar.bz2"
+        val spec = DownloadFile(listOf(archive.url), tmpName, archive.sizeBytes, archive.sha256)
         try {
-            downloadVerified(archive.url, tmp, archive.sizeBytes, archive.sha256) {
-                onProgress(0.9f * it / archive.sizeBytes)
-            }
-            extractModelFiles(tmp, archive.files, dir)
+            ResumableDownloader.sweepStaleParts(dir, env.nowMs())
+            val extracted = archive.files.sumOf { it.sizeBytes }
+            ResumableDownloader(env).download(spec, dir, extraBytesNeeded = extracted) { onProgress(0.9f * it / archive.sizeBytes) }
+            extractModelFiles(File(dir, tmpName), archive.files, dir)
             onProgress(1f)
         } finally {
-            tmp.delete()
+            File(dir, tmpName).delete() // a failed or finished archive is never kept; a half-downloaded .part is, for resume
         }
     }
 
     /**
      * Extracts from a .tar.bz2 only the entries whose file name matches one of [files] (anything else, and
      * any directory part of an entry name, is ignored), writing each to [destDir] after checking its size and
-     * SHA-256. Throws if a wanted file is missing or fails its check.
+     * SHA-256. Nothing is saved unless all of them pass. Throws [ModelDownloadException] otherwise.
      */
-    fun extractModelFiles(archiveFile: File, files: List<ModelFile>, destDir: File) {
-        val wanted = files.associateBy { it.archiveName ?: it.fileName }
-        val found = mutableSetOf<String>()
-        TarArchiveInputStream(BZip2CompressorInputStream(BufferedInputStream(archiveFile.inputStream()))).use { tar ->
-            while (true) {
-                val entry = tar.nextEntry ?: break
-                if (!entry.isFile) continue
-                val name = entry.name.substringAfterLast('/')
-                val spec = wanted[name] ?: continue
-                if (entry.size != spec.sizeBytes) throw ModelIntegrityException("Archive entry $name has an unexpected size", ReportReason.ENTRY_SIZE)
-                val saveAs = spec.fileName
-                val part = File(destDir, "$saveAs.part")
-                val digest = MessageDigest.getInstance("SHA-256")
-                part.outputStream().use { out ->
-                    val buf = ByteArray(64 * 1024)
-                    var read = tar.read(buf)
-                    while (read >= 0) {
-                        out.write(buf, 0, read); digest.update(buf, 0, read); read = tar.read(buf)
-                    }
-                }
-                val actual = digest.digest().joinToString("") { "%02x".format(it) }
-                if (part.length() != spec.sizeBytes || actual != spec.sha256) {
-                    val reason = integrityReason(part.length(), spec.sizeBytes)
-                    part.delete()
-                    throw ModelIntegrityException("Extracted $name failed its integrity check", reason)
-                }
-                val target = File(destDir, saveAs)
-                target.delete()
-                check(part.renameTo(target)) { "Could not save $saveAs" }
-                found += name
-            }
-        }
-        val missing = wanted.keys - found
-        if (missing.isNotEmpty()) throw ModelIntegrityException("Archive is missing ${missing.joinToString()}", ReportReason.MISSING_ENTRY)
-    }
+    fun extractModelFiles(archiveFile: File, files: List<ModelFile>, destDir: File) =
+        ArchiveExtractor.extractTarBz2(archiveFile, files.map { ExtractSpec(it.fileName, it.sizeBytes, it.sha256, it.archiveName) }, destDir)
 
-    /** Streams [url] to [target] via a .part file, then checks size and SHA-256 before moving it into place. */
-    private fun downloadVerified(url: String, target: File, sizeBytes: Long, sha256: String, onBytes: (Long) -> Unit) {
-        val part = File(target.parentFile, target.name + ".part")
-        val digest = MessageDigest.getInstance("SHA-256")
-        val conn = (URL(url).openConnection() as HttpURLConnection).apply {
-            connectTimeout = 15_000
-            readTimeout = 30_000
-            instanceFollowRedirects = true
-        }
+    /**
+     * Downloads a model zip to [zipFile], then unpacks it into [dir] (the zip's top folder dropped) through a staging
+     * directory, so [dir] exists only when the whole zip was unpacked. [zip] is the pinned size and hash. The zip is
+     * always deleted afterwards unless the download itself was interrupted (then its `.part` waits for the next try).
+     * Free space is checked for the download first and, once the zip's contents are known, for the unpacked files.
+     */
+    fun ensureZip(dir: File, zipFile: File, zip: DownloadFile, env: DownloadEnvironment = DownloadEnvironment(), onProgress: (Float) -> Unit) {
+        val downloader = ResumableDownloader(env)
+        val work = zipFile.parentFile ?: throw ModelDownloadException(DownloadErrorCode.STORAGE_ERROR)
+        work.mkdirs()
+        val spec = DownloadFile(zip.urls, zipFile.name, zip.sizeBytes, zip.sha256)
         try {
-            if (conn.responseCode != 200) throw ModelHttpException(conn.responseCode)
-            conn.inputStream.use { input ->
-                part.outputStream().use { out ->
-                    val buf = ByteArray(64 * 1024)
-                    var read = input.read(buf)
-                    var got = 0L
-                    while (read >= 0) {
-                        out.write(buf, 0, read)
-                        digest.update(buf, 0, read)
-                        got += read
-                        onBytes(got)
-                        read = input.read(buf)
-                    }
-                }
+            ResumableDownloader.sweepStaleParts(work, env.nowMs())
+            // Kaldi zips unpack to roughly 1.5x their size; the exact figure is checked once the zip is on disk.
+            downloader.download(spec, work, extraBytesNeeded = zip.sizeBytes / 2) { onProgress(0.8f * it / zip.sizeBytes) }
+            onProgress(0.8f)
+            ArchiveExtractor.extractZip(zipFile, dir, maxExtractedBytes = zip.sizeBytes * 6 + 64L * 1024 * 1024) { needed ->
+                downloader.checkSpace(dir.absoluteFile.parentFile ?: dir, needed)
             }
+            onProgress(1f)
         } finally {
-            conn.disconnect()
+            zipFile.delete()
         }
-        val actual = digest.digest().joinToString("") { "%02x".format(it) }
-        if (part.length() != sizeBytes || actual != sha256) {
-            val reason = integrityReason(part.length(), sizeBytes)
-            part.delete()
-            throw ModelIntegrityException("Downloaded model failed its integrity check", reason)
-        }
-        target.delete()
-        check(part.renameTo(target)) { "Could not save model file" }
     }
 }
