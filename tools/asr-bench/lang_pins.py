@@ -28,4 +28,12 @@ for name in sys.argv[1:]:
     ok = sums.get(name + ".tar.bz2") == h.hexdigest()
     out[name] = {"url": url, "size": size, "sha256": h.hexdigest(), "matches_release_checksum_txt": ok, "files": files}
     print(name, size, h.hexdigest(), "checksum.txt match:", ok, flush=True)
-json.dump(out, open("out/pins_" + sys.argv[1][:30] + ".json", "w"), indent=1)
+# merge into the tracked pins file (one entry per archive; the old per-invocation out/pins_<30 chars>.json names collided)
+HERE = os.path.dirname(os.path.abspath(__file__)); target = os.path.join(HERE, "pins", "sherpa_pins.json")
+doc = json.load(open(target)) if os.path.exists(target) else {"archives": {}}
+for name, v in out.items():
+    old = doc["archives"].get(name, {})
+    doc["archives"][name] = {"url": v["url"], "size": v["size"], "sha256": v["sha256"], "pinned_at": __import__("datetime").date.today().isoformat(),
+                             "files": {k: list(x) for k, x in v["files"].items()}}
+    if not v["matches_release_checksum_txt"]: print("WARNING: checksum.txt does not match", name, "(it can be stale); the hashes above are what was served")
+json.dump(doc, open(target, "w"), indent=1); open(target, "a").write("\n")
