@@ -10,8 +10,6 @@ import android.media.MediaExtractor
 import android.media.MediaFormat
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
-import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.withContext
@@ -52,6 +50,17 @@ class TranscriptionService @Inject constructor(
         fun canFindSoftwareDecoder(sdkInt: Int = Build.VERSION.SDK_INT): Boolean = sdkInt >= Build.VERSION_CODES.Q
     }
 
+    /**
+     * Model downloads are cancelled only by an explicit request ([cancelDownload]), never because the screen that started
+     * them went away: the previous downloader ran to completion in that case and still does (the partial file is also kept
+     * across process death, and the next transcription resumes it). Nothing in the UI calls [cancelDownload] yet.
+     */
+    @Volatile private var downloadCancelRequested = false
+
+    fun cancelDownload() { downloadCancelRequested = true }
+
+    internal fun newDownloadEnvironment(): DownloadEnvironment = DownloadEnvironment(isCancelled = { downloadCancelRequested })
+
     private val _isTranscribing = MutableStateFlow(false)
     val isTranscribing: StateFlow<Boolean> = _isTranscribing
 
@@ -79,6 +88,7 @@ class TranscriptionService @Inject constructor(
             return@withContext TranscriptionResult.Error(context.getString(R.string.err_file_not_found))
         }
 
+        downloadCancelRequested = false
         _isTranscribing.value = true
         val startedAtMs = android.os.SystemClock.elapsedRealtime()
         _progress.value = 0f
@@ -180,14 +190,13 @@ class TranscriptionService @Inject constructor(
         val tempZip = File(context.cacheDir, "vosk-model-${language.name.lowercase()}.zip")
         val dir = modelDir(language)
         var stage = "download" // for the failure report
-        val job = currentCoroutineContext()[Job]
 
         try {
             // Resumable, retried, free-space-checked and hash-verified download; the zip is unpacked into a staging
             // folder and moved into place only when complete, so the model folder is never half there.
             ModelDownloader.ensureZip(
                 dir, tempZip, DownloadFile(listOf(pack.url), pack.zipName, pack.sizeBytes, pack.sha256),
-                DownloadEnvironment(isCancelled = { job?.isActive == false })
+                newDownloadEnvironment()
             ) { fraction ->
                 _progress.value = 0.05f + fraction * 0.23f
                 if (fraction < 0.8f) {
@@ -206,7 +215,7 @@ class TranscriptionService @Inject constructor(
             modelCache[language] = model
             model
         } catch (e: CancellationException) {
-            throw e // the user left the screen; the partial download is kept and continues next time
+            throw e // the user cancelled the download; the partial file is kept and continues next time
         } catch (e: ModelDownloadException) {
             ModelDownloader.reportFailure(e, language.modelDirName, null)
             null
@@ -255,8 +264,7 @@ class TranscriptionService @Inject constructor(
         File(context.filesDir, SherpaModels.LEGACY_WHISPER_BASE_DIR).takeIf { it.exists() }?.deleteRecursively()
 
         var fetching = dirName // which model a download failure is about
-        val job = currentCoroutineContext()[Job]
-        val env = DownloadEnvironment(isCancelled = { job?.isActive == false })
+        val env = newDownloadEnvironment()
         try {
             if (!ModelDownloader.isReady(modelDir, files)) {
                 _statusMessage.value = context.getString(R.string.status_downloading_engine_model, language.displayName, engine.downloadMb)
@@ -275,7 +283,7 @@ class TranscriptionService @Inject constructor(
                 ModelDownloader.ensure(diarizationDir, SherpaModels.DIARIZATION, env) { _progress.value = 0.22f + it * 0.03f }
             }
         } catch (e: CancellationException) {
-            throw e // the user left the screen; the partial download is kept and continues next time
+            throw e // the user cancelled the download; the partial file is kept and continues next time
         } catch (e: Exception) {
             ModelDownloader.reportFailure(e, fetching, engine)
             return TranscriptionResult.Error(context.getString(R.string.err_accurate_download, e.message ?: context.getString(R.string.err_unknown)))
