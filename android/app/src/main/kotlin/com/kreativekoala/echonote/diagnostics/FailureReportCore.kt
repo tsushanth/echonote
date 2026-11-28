@@ -79,7 +79,7 @@ object FailureSanitizer {
         Regex("Downloaded model failed its integrity check") to null,
         Regex("Downloaded model failed its size check") to null,
         Regex("Not enough free storage \\(about \\d{1,6} MB needed\\)") to null,
-        Regex("No internet connection|The connection timed out|The model server sent an unexpected response") to null,
+        Regex("No internet connection|The connection timed out|The model server sent an unexpected response|The model address is not secure") to null,
         Regex("The download kept failing|The model archive could not be unpacked|Could not save a model file") to null,
         Regex("Archive entry has an unexpected size|Extracted file failed its integrity check|Archive is missing a model file") to null,
         Regex("Extracted \\S+ failed its integrity check") to "Extracted file failed its integrity check",

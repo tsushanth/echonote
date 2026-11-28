@@ -52,7 +52,7 @@ class ModelDownloaderTest {
     @After fun tearDown() { server.close(); FailureReporter.replaceEngineForTest(null) }
 
     private fun env(freeSpace: (File) -> Long = { Long.MAX_VALUE }, isCancelled: () -> Boolean = { false }) =
-        DownloadEnvironment(retry = RetryPolicy(random = { 0.5 }), sleeper = sleeper, freeSpace = freeSpace, isCancelled = isCancelled)
+        DownloadEnvironment(retry = RetryPolicy(random = { 0.5 }), sleeper = sleeper, freeSpace = freeSpace, isCancelled = isCancelled, cleartextAllowed = { true })
 
     private fun tarBz2(vararg entries: Pair<String, ByteArray>): ByteArray {
         val f = tmp.newFile()
@@ -273,6 +273,15 @@ class ModelDownloaderTest {
         ModelDownloader.ensure(b, listOf(ModelFile(server.url("/b"), "m.onnx", model.size.toLong(), sha256(model))), env()) {}
         assertTrue("b finished while a was still waiting for its slow body", System.nanoTime() - started < 450_000_000L)
         t.join(10_000)
+    }
+
+    @Test fun everyModelUrlTheAppDownloadsIsHttps() {
+        val urls = mutableListOf<String>()
+        for (engine in AsrEngine.entries) SherpaModels.forEngine(engine)?.let { l -> urls += l.files.map { it.url }; l.archive?.let { urls += it.url } }
+        urls += SherpaModels.DIARIZATION.map { it.url }
+        urls += com.kreativekoala.echonote.data.model.TranscriptionLanguage.entries.mapNotNull { it.vosk?.url }
+        assertTrue(urls.size > 30)
+        assertEquals(emptyList<String>(), urls.filter { it.isNotEmpty() && !it.startsWith("https://") })
     }
 
     // --- reporting ---

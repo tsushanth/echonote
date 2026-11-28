@@ -42,6 +42,7 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
      */
     fun download(file: DownloadFile, destDir: File, extraBytesNeeded: Long = 0, onBytes: (Long) -> Unit = {}): DownloadResult {
         env.checkCancelled()
+        file.urls.forEach(env::requireSecure) // before anything is created or any host is contacted
         destDir.mkdirs()
         var lastError: ModelDownloadException? = null
         for ((index, url) in file.urls.withIndex()) {
@@ -120,18 +121,8 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
     private fun fetch(file: DownloadFile, url: String, dir: File, existing: Long, onBytes: (Long) -> Unit): Long {
         val part = partOf(dir, file)
         val meta = metaOf(dir, file)
-        val conn: HttpURLConnection = try { env.open(url) } catch (e: IOException) { throw Transient(0, e) }
+        val (conn, status) = connect(url, existing, Meta.read(meta)?.validator.orEmpty())
         try {
-            conn.requestMethod = "GET"
-            conn.connectTimeout = env.connectTimeoutMs
-            conn.readTimeout = env.readTimeoutMs
-            conn.instanceFollowRedirects = true
-            conn.setRequestProperty("Accept-Encoding", "identity") // a compressed body would hide the real length and break Range
-            if (existing > 0) {
-                conn.setRequestProperty("Range", "bytes=$existing-")
-                Meta.read(meta)?.validator?.takeIf { it.isNotEmpty() }?.let { conn.setRequestProperty("If-Range", it) }
-            }
-            val status = try { conn.responseCode } catch (e: IOException) { throw Transient(0, e) }
 
             var append = false
             when {
@@ -213,6 +204,34 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
         }
     }
 
+    /**
+     * Opens [url] and follows redirects by hand (Hugging Face and GitHub both redirect to a CDN), so that every hop must be
+     * https and every hop carries the same Range and If-Range. Returns the final connection with its status already read.
+     */
+    private fun connect(url: String, existing: Long, validator: String): Pair<HttpURLConnection, Int> {
+        var target = url
+        for (hop in 0..MAX_REDIRECTS) {
+            env.requireSecure(target)
+            val conn: HttpURLConnection = try { env.open(target) } catch (e: IOException) { throw Transient(0, e) }
+            conn.requestMethod = "GET"
+            conn.connectTimeout = env.connectTimeoutMs
+            conn.readTimeout = env.readTimeoutMs
+            conn.instanceFollowRedirects = false
+            conn.setRequestProperty("Accept-Encoding", "identity") // a compressed body would hide the real length and break Range
+            if (existing > 0) {
+                conn.setRequestProperty("Range", "bytes=$existing-")
+                if (validator.isNotEmpty()) conn.setRequestProperty("If-Range", validator)
+            }
+            val status = try { conn.responseCode } catch (e: IOException) { conn.disconnect(); throw Transient(0, e) }
+            if (status !in REDIRECTS) return conn to status
+            val location = conn.getHeaderField("Location")
+            conn.disconnect()
+            if (location.isNullOrBlank()) throw ModelDownloadException(DownloadErrorCode.BAD_RESPONSE)
+            target = try { java.net.URL(java.net.URL(target), location).toString() } catch (e: java.net.MalformedURLException) { throw ModelDownloadException(DownloadErrorCode.BAD_RESPONSE, cause = e) }
+        }
+        throw ModelDownloadException(DownloadErrorCode.BAD_RESPONSE) // redirect loop
+    }
+
     private fun waitForNetwork() {
         val deadline = env.nowMs() + env.retry.offlineWaitMs
         while (!env.isOnline()) {
@@ -247,6 +266,8 @@ class ResumableDownloader(private val env: DownloadEnvironment = DownloadEnviron
     }
 
     companion object {
+        private const val MAX_REDIRECTS = 5
+        private val REDIRECTS = setOf(301, 302, 303, 307, 308)
         const val PART_SUFFIX = ".part"
         const val META_SUFFIX = ".meta"
 

@@ -12,6 +12,7 @@ import com.kreativekoala.echonote.diagnostics.ReportReason
 import com.kreativekoala.echonote.diagnostics.TranscriptionFailure
 import com.kreativekoala.echonote.diagnostics.ctx
 import com.kreativekoala.echonote.diagnostics.testEngine
+import com.kreativekoala.echonote.modeldl.DownloadEnvironment
 import com.kreativekoala.echonote.modeldl.DownloadErrorCode
 import com.kreativekoala.echonote.modeldl.ModelDownloadException
 import io.mockk.every
@@ -91,7 +92,7 @@ class FailureCallSitesTest {
 
     private fun downloadError(status: String, body: ByteArray, expected: ByteArray): Throwable = serving(status, body) { url ->
         val file = ModelFile(url, "model.onnx", expected.size.toLong(), sha(expected))
-        runCatching { ModelDownloader.ensure(tmp.newFolder(), listOf(file)) {} }.exceptionOrNull()!!
+        runCatching { ModelDownloader.ensure(tmp.newFolder(), listOf(file), DownloadEnvironment(cleartextAllowed = { true })) {} }.exceptionOrNull()!!
     }
 
     @Test

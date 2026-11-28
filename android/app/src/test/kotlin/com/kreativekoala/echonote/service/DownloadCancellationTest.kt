@@ -36,7 +36,7 @@ class DownloadCancellationTest {
     }
 
     @Test fun anExplicitCancelIsSeenByTheEnvironment() {
-        val s = service(); val env = s.newDownloadEnvironment()
+        val s = service(); val env = s.newDownloadEnvironment().also { it.cleartextAllowed = { true } }
         assertFalse(env.isCancelled())
         s.cancelDownload()
         assertTrue(env.isCancelled())
@@ -49,7 +49,7 @@ class DownloadCancellationTest {
             val dir = tmp.newFolder()
             val s = service()
             val job = launch(Dispatchers.IO) {
-                ModelDownloader.ensure(dir, listOf(ModelFile(server.url(), "model.onnx", model.size.toLong(), sha256(model))), s.newDownloadEnvironment()) {}
+                ModelDownloader.ensure(dir, listOf(ModelFile(server.url(), "model.onnx", model.size.toLong(), sha256(model))), s.newDownloadEnvironment().also { it.cleartextAllowed = { true } }) {}
             }
             kotlinx.coroutines.delay(150)
             job.cancel() // what clearing the ViewModel does
@@ -63,12 +63,12 @@ class DownloadCancellationTest {
         ObjectServer(model).use { server ->
             val dir = tmp.newFolder(); val s = service()
             try {
-                ModelDownloader.ensure(dir, listOf(ModelFile(server.url(), "model.onnx", model.size.toLong(), sha256(model))), s.newDownloadEnvironment()) { s.cancelDownload() }
+                ModelDownloader.ensure(dir, listOf(ModelFile(server.url(), "model.onnx", model.size.toLong(), sha256(model))), s.newDownloadEnvironment().also { it.cleartextAllowed = { true } }) { s.cancelDownload() }
                 fail("expected the download to stop")
             } catch (_: DownloadCancelledException) { }
             assertTrue(File(dir, "model.onnx.part").exists())
             assertFalse(File(dir, "model.onnx").exists())
-            s.newDownloadEnvironment().let { assertTrue("the flag stays set until the next transcription resets it", it.isCancelled()) }
+            s.newDownloadEnvironment().also { it.cleartextAllowed = { true } }.let { assertTrue("the flag stays set until the next transcription resets it", it.isCancelled()) }
         }
     }
 }

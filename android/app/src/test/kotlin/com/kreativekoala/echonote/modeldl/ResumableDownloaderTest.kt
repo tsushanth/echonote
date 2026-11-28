@@ -47,7 +47,7 @@ class ResumableDownloaderTest {
         retry: RetryPolicy = RetryPolicy(random = { 0.5 }),
         isOnline: () -> Boolean = { true },
         nowMs: () -> Long = { System.currentTimeMillis() }
-    ) = DownloadEnvironment(retry = retry, sleeper = sleeper, freeSpace = freeSpace, isCancelled = isCancelled, isOnline = isOnline, nowMs = nowMs)
+    ) = DownloadEnvironment(retry = retry, sleeper = sleeper, freeSpace = freeSpace, isCancelled = isCancelled, isOnline = isOnline, nowMs = nowMs, cleartextAllowed = { it.host == "localhost" || it.host == "127.0.0.1" })
 
     private fun file(sha: String? = sha256(data), size: Int = data.size, urls: Array<String> = arrayOf(server.url())) =
         DownloadFile(urls.toList(), "model.bin", size.toLong(), sha)
@@ -365,7 +365,7 @@ class ResumableDownloaderTest {
         server.queue { MockResponse().setResponseCode(503) }
         val cancelOnSleep = Sleeper { _, _ -> cancelled = true }
         try {
-            ResumableDownloader(DownloadEnvironment(sleeper = cancelOnSleep, isCancelled = { cancelled })).download(file(), dir)
+            ResumableDownloader(DownloadEnvironment(sleeper = cancelOnSleep, isCancelled = { cancelled }, cleartextAllowed = { true })).download(file(), dir)
             fail("expected cancellation")
         } catch (_: DownloadCancelledException) { }
         assertEquals(1, server.seen.size)
@@ -387,7 +387,7 @@ class ResumableDownloaderTest {
         var now = 0L
         val clockSleeper = Sleeper { ms, _ -> now += ms }
         val e = failure {
-            ResumableDownloader(DownloadEnvironment(retry = RetryPolicy(offlineWaitMs = 5_000), sleeper = clockSleeper, isOnline = { false }, nowMs = { now }))
+            ResumableDownloader(DownloadEnvironment(retry = RetryPolicy(offlineWaitMs = 5_000), sleeper = clockSleeper, isOnline = { false }, nowMs = { now }, cleartextAllowed = { true }))
                 .download(file(), dir)
         }
         assertEquals(DownloadErrorCode.OFFLINE, e.code)
@@ -399,6 +399,49 @@ class ResumableDownloaderTest {
         val e = failure { ResumableDownloader(env()).download(DownloadFile(listOf(dead), "model.bin", data.size.toLong(), sha256(data)), dir) }
         assertEquals(DownloadErrorCode.RETRIES_EXHAUSTED, e.code)
         assertNotNull("the original I/O error stays attached so the failure reporter still sees it was a connectivity problem", e.cause)
+    }
+
+    // --- https only ---
+
+    private val httpsOnly = DownloadEnvironment(retry = RetryPolicy(random = { 0.5 }), sleeper = sleeper)
+
+    @Test fun aCleartextModelUrlIsRefusedBeforeAnyRequestOrAnyFile() {
+        val e = failure { ResumableDownloader(httpsOnly).download(file(), dir) }
+        assertEquals(DownloadErrorCode.INSECURE_URL, e.code)
+        assertEquals(0, server.seen.size)
+        assertEquals(0, dir.list()!!.size)
+    }
+
+    @Test fun aCleartextMirrorIsRefusedEvenWhenTheFirstUrlIsFine() {
+        val e = failure { ResumableDownloader(env()).download(file(urls = arrayOf(server.url("/a"), "http://example.invalid/m.bin")).let { f -> DownloadFile(f.urls, f.fileName, f.sizeBytes, f.sha256) }, dir) }
+        // env() allows only localhost over http, so the second URL is the one refused, and nothing was fetched from the first
+        assertEquals(DownloadErrorCode.INSECURE_URL, e.code)
+        assertEquals(0, server.seen.size)
+    }
+
+    @Test fun aRedirectToCleartextOnAnotherHostIsRefusedAndNeverFollowed() {
+        ObjectServer(data).use { elsewhere ->
+            server.queue { MockResponse().setResponseCode(302).setHeader("Location", elsewhere.url("/stolen.bin")) }
+            val allowOnlyTheFirst = DownloadEnvironment(retry = RetryPolicy(random = { 0.5 }), sleeper = sleeper, cleartextAllowed = { it.port == server.url().substringAfter("//").substringAfter(":").substringBefore("/").toInt() })
+            val e = failure { ResumableDownloader(allowOnlyTheFirst).download(file(), dir) }
+            assertEquals(DownloadErrorCode.INSECURE_URL, e.code)
+            assertEquals(0, elsewhere.seen.size)
+        }
+    }
+
+    @Test fun redirectsAreFollowedByHandAndKeepRangeAndIfRangeOnEveryHop() {
+        leaveKilledDownload(250_000)
+        server.queue { MockResponse().setResponseCode(302).setHeader("Location", "/cdn/model.bin") }
+        ResumableDownloader(env()).download(file(), dir)
+        assertEquals(listOf("/model.bin", "/cdn/model.bin"), server.seen.map { it.path })
+        server.seen.forEach { assertEquals("bytes=250000-", it.getHeader("Range")); assertEquals("\"v1\"", it.getHeader("If-Range")) }
+        assertArrayEquals(data, target().readBytes())
+    }
+
+    @Test fun aRedirectLoopEndsAsABadResponse() {
+        repeat(20) { server.queue { MockResponse().setResponseCode(302).setHeader("Location", "/model.bin") } }
+        assertEquals(DownloadErrorCode.BAD_RESPONSE, failure { ResumableDownloader(env()).download(file(), dir) }.code)
+        assertTrue(server.seen.size <= 7)
     }
 
     // --- housekeeping ---

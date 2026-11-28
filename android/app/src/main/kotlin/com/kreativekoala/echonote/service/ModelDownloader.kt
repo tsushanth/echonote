@@ -133,7 +133,7 @@ object ModelDownloader {
         DownloadErrorCode.NO_SPACE -> ReportFlow.MODEL_DOWNLOAD to ReportReason.NO_SPACE
         DownloadErrorCode.OFFLINE -> ReportFlow.MODEL_DOWNLOAD to ReportReason.OFFLINE
         DownloadErrorCode.TIMEOUT -> ReportFlow.MODEL_DOWNLOAD to ReportReason.DOWNLOAD_TIMEOUT
-        DownloadErrorCode.BAD_RESPONSE -> ReportFlow.MODEL_DOWNLOAD to ReportReason.BAD_RESPONSE
+        DownloadErrorCode.BAD_RESPONSE, DownloadErrorCode.INSECURE_URL -> ReportFlow.MODEL_DOWNLOAD to ReportReason.BAD_RESPONSE
         DownloadErrorCode.RETRIES_EXHAUSTED -> ReportFlow.MODEL_DOWNLOAD to ReportReason.RETRIES_EXHAUSTED
         DownloadErrorCode.STORAGE_ERROR -> ReportFlow.MODEL_DOWNLOAD to ReportReason.STORAGE_ERROR
     }

@@ -37,6 +37,7 @@ enum class DownloadErrorCode(val message: String) {
     TIMEOUT("The connection timed out"), // i18n-ok
     HTTP_STATUS("Download failed"), // i18n-ok
     BAD_RESPONSE("The model server sent an unexpected response"), // i18n-ok
+    INSECURE_URL("The model address is not secure"), // i18n-ok
     SIZE_MISMATCH("Downloaded model failed its size check"), // i18n-ok
     HASH_MISMATCH("Downloaded model failed its integrity check"), // i18n-ok
     ARCHIVE_UNREADABLE("The model archive could not be unpacked"), // i18n-ok
@@ -121,9 +122,17 @@ class DownloadEnvironment(
     val open: (String) -> HttpURLConnection = { URL(it).openConnection() as HttpURLConnection },
     val connectTimeoutMs: Int = 15_000,
     val readTimeoutMs: Int = 30_000,
-    val nowMs: () -> Long = { System.currentTimeMillis() }
+    val nowMs: () -> Long = { System.currentTimeMillis() },
+    /** Test hook: which non-https URLs may be opened. Production never allows any, so a cleartext URL or redirect is refused. */
+    internal var cleartextAllowed: (URL) -> Boolean = { false }
 ) {
     fun checkCancelled() { if (isCancelled()) throw DownloadCancelledException() }
+
+    /** Model files are native-parsed data: only https, and a redirect to http is as bad as a plain http URL. */
+    fun requireSecure(url: String) {
+        val parsed = try { URL(url) } catch (e: java.net.MalformedURLException) { throw ModelDownloadException(DownloadErrorCode.INSECURE_URL, cause = e) }
+        if (!parsed.protocol.equals("https", ignoreCase = true) && !cleartextAllowed(parsed)) throw ModelDownloadException(DownloadErrorCode.INSECURE_URL)
+    }
 }
 
 /** What a finished download tells the caller. */
