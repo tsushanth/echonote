@@ -186,6 +186,23 @@ class ResumableDownloaderTest {
         assertNull(server.seen[1].getHeader("Range"))
     }
 
+    @Test fun aContentRangeWithTheWrongTotalMeansAnotherObjectAndRestartsFromZero() {
+        leaveKilledDownload(250_000)
+        server.queue { MockResponse().setResponseCode(206).setHeader("Content-Range", "bytes 250000-599999/999999").setBody(server.body(250_000)) }
+        ResumableDownloader(env()).download(file(), dir)
+        assertEquals("the body would have been accepted by a downloader that ignores the total", 2, server.seen.size)
+        assertNull(server.seen[1].getHeader("Range"))
+        assertArrayEquals(data, target().readBytes())
+    }
+
+    @Test fun aBodyLongerThanTheModelIsASizeFailureNotAHashFailure() {
+        server.queue { MockResponse().setResponseCode(200).setChunkedBody(Buffer().write(data + ByteArray(100)), 8192) } // no Content-Length to catch it early
+        val e = failure { ResumableDownloader(env()).download(file(), dir) }
+        assertEquals(DownloadErrorCode.SIZE_MISMATCH, e.code)
+        assertEquals(data.size + 100L, e.actualBytes); assertEquals(data.size.toLong(), e.expectedBytes)
+        assertNothingLeftBehind()
+    }
+
     @Test fun a206WhenNoRangeWasRequestedIsABadResponse() {
         server.queue { MockResponse().setResponseCode(206).setHeader("Content-Range", "bytes 0-599999/600000").setBody(server.body()) }
         assertEquals(DownloadErrorCode.BAD_RESPONSE, failure { ResumableDownloader(env()).download(file(), dir) }.code)
@@ -333,6 +350,14 @@ class ResumableDownloaderTest {
         assertEquals(DownloadErrorCode.NO_SPACE, e.code)
         val withExtraction = failure { ResumableDownloader(env(freeSpace = { Space.required(data.size.toLong()) })).download(file(), dir, extraBytesNeeded = 1_000_000) }
         assertEquals(DownloadErrorCode.NO_SPACE, withExtraction.code)
+    }
+
+    @Test fun noSpaceIsFinalAndIsNotRetriedOnTheNextMirror() {
+        var checks = 0
+        val e = failure { ResumableDownloader(env(freeSpace = { checks++; 1_000_000 })).download(file(urls = arrayOf(server.url("/a"), server.url("/b"))), dir) }
+        assertEquals(DownloadErrorCode.NO_SPACE, e.code)
+        assertEquals("a second mirror cannot make room", 1, checks)
+        assertEquals(0, server.seen.size)
     }
 
     @Test fun anUnknownFreeSpaceOfZeroDoesNotBlockTheDownload() {

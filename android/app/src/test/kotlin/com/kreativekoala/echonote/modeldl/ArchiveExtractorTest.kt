@@ -101,6 +101,33 @@ class ArchiveExtractorTest {
         assertEquals(0, parent.list()!!.size)
     }
 
+    /** A zip whose central directory claims [claimed] bytes for the first entry while it really holds more: a zip bomb with a lying header. */
+    private fun zipWithLyingSize(real: ByteArray, claimed: Int): File {
+        val f = zip("top/bomb" to real)
+        val bytes = f.readBytes()
+        val central = (0 until bytes.size - 4).first { bytes[it] == 0x50.toByte() && bytes[it + 1] == 0x4b.toByte() && bytes[it + 2] == 0x01.toByte() && bytes[it + 3] == 0x02.toByte() }
+        for (i in 0 until 4) bytes[central + 24 + i] = ((claimed shr (8 * i)) and 0xff).toByte() // uncompressed size
+        f.writeBytes(bytes)
+        return f
+    }
+
+    @Test fun aZipWhoseHeaderUnderstatesItsSizeIsStoppedWhileStreamingAndLeavesNothing() {
+        val parent = tmp.newFolder()
+        val bomb = zipWithLyingSize(ByteArray(2_000_000), claimed = 10) // deflates to a few KB, inflates to 2 MB
+        val c = code { ArchiveExtractor.extractZip(bomb, File(parent, "m"), maxExtractedBytes = 100_000) }
+        assertEquals(DownloadErrorCode.ARCHIVE_ENTRY_SIZE, c)
+        assertEquals("nothing may be left behind, not even the staging folder", 0, parent.list()!!.size)
+    }
+
+    @Test fun theDeclaredSizeIsCheckedBeforeAnythingIsWrittenOrSpaceIsChecked() {
+        val parent = tmp.newFolder()
+        var spaceChecks = 0
+        val c = code { ArchiveExtractor.extractZip(zip("top/big" to ByteArray(100_000)), File(parent, "m"), maxExtractedBytes = 50_000) { spaceChecks++ } }
+        assertEquals(DownloadErrorCode.ARCHIVE_ENTRY_SIZE, c)
+        assertEquals("an oversize zip must be refused before it is considered for unpacking", 0, spaceChecks)
+        assertEquals(0, parent.list()!!.size)
+    }
+
     @Test fun aZipThatIsNotAZipIsUnreadableAndAnExistingModelFolderSurvives() {
         val parent = tmp.newFolder(); val dest = File(parent, "m").also { it.mkdirs(); File(it, "old").writeText("keep") }
         val junk = tmp.newFile().also { it.writeBytes(ByteArray(500) { 3 }) }
