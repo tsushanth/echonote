@@ -210,7 +210,7 @@ numpy huggingface_hub pyarrow`; sherpa-onnx 1.13.8 is the version of the AAR in 
   `LanguageSupport.kt`; `lang_docs.py <worktree>` writes `docs/LANGUAGES.md`.
 * `lang_pins.py NAME...` downloads release archives and prints the size and SHA-256 of each archive and of every file in it (checked
   against the release's `checksum.txt`, which can be stale: the Parakeet archive was re-uploaded on 2026-11-07 and the list was not
-  updated). `lang_pins_kt.py` turns that into `SherpaModelPins.kt`. `lang_vosk_pins.py` does the same for the Vosk zips.
+  updated). `lang_pins.py` merges its result into the tracked `pins/sherpa_pins.json`; `lang_pins_kt.py` turns that file (never the untracked `out/`) into `SherpaModelPins.kt`, and `check_pins_generated.sh` fails if the two disagree. `lang_vosk_pins.py` does the same for all 21 Vosk zips into `pins/vosk_pins.json` (the pins in `Recording.kt` are edited by hand to match; `SherpaPinsDriftTest` checks both). `tools/check-model-pins.mjs` compares every pin with what the hosts serve now.
 
 Headline: 31 languages added to the 10 that shipped. Same scorer as the October run: Whisper small reproduces October's Hindi (90.7)
 and Italian (9.8) exactly. Best engines found: Zipformer Russian 9.5, Zipformer Vietnamese 8.5, NeMo 10-language Polish 14.7 and

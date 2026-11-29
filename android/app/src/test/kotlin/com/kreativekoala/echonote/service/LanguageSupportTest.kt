@@ -39,7 +39,8 @@ class LanguageSupportTest {
         assertEquals("vosk-model-small-cn-0.22.zip", TranscriptionLanguage.CHINESE.modelFileName)
         assertEquals("vosk-model-cn", TranscriptionLanguage.CHINESE.modelDirName)
         assertEquals("https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip", TranscriptionLanguage.ENGLISH.vosk!!.url)
-        firstTen.forEach { assertNull(it.name, it.vosk!!.sha256) } // legacy downloads stay as they were
+        // pinned since 2026-11-28 (hashes of the zips as served, each equal to the MD5 Alpha Cephei publishes)
+        firstTen.forEach { assertTrue(it.name, Regex("[0-9a-f]{64}").matches(it.vosk!!.sha256.orEmpty()) && it.vosk!!.sizeBytes > 0) }
     }
 
     @Test
@@ -87,7 +88,7 @@ class LanguageSupportTest {
                 assertEquals(engine.name, engine.downloadMb.toDouble(), it.sizeBytes / 1_000_000.0, 1.0)
             }
         }
-        for (lang in TranscriptionLanguage.entries - firstTen.toSet()) {
+        for (lang in TranscriptionLanguage.entries) {
             val pack = lang.vosk ?: continue
             assertTrue("${lang.name} Vosk zip must be pinned", pack.sha256 != null && Regex("[0-9a-f]{64}").matches(pack.sha256!!) && pack.sizeBytes > 0)
         }

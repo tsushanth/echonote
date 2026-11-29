@@ -37,7 +37,9 @@ enum class ReportReason {
     FILE_MISSING, DECODE_FAILED, NO_AUDIO, EMPTY_RESULT,
     HTTP_STATUS, SIZE_SHORT, SIZE_LONG, CHECKSUM_MISMATCH, ENTRY_SIZE, MISSING_ENTRY, CACHED_MODEL_UNREADABLE,
     MEDIA_RECORDER_ERROR, NO_OUTPUT_FILE, EMPTY_FILE,
-    CONNECT_TIMEOUT, SETUP_FAILED, QUERY_TIMEOUT, QUERY_FAILED;
+    CONNECT_TIMEOUT, SETUP_FAILED, QUERY_TIMEOUT, QUERY_FAILED,
+    // Model download engine (modeldl): one fixed code per way a download or unpacking can end badly
+    NO_SPACE, OFFLINE, DOWNLOAD_TIMEOUT, BAD_RESPONSE, RETRIES_EXHAUSTED, ARCHIVE_UNREADABLE, STORAGE_ERROR;
 
     val code: String get() = name.lowercase(Locale.ROOT)
 }
@@ -75,6 +77,11 @@ object FailureSanitizer {
         // Model download and verification (ModelDownloader); file names are dropped even though they are app constants
         Regex("Download failed \\(HTTP \\d{3}\\)") to null,
         Regex("Downloaded model failed its integrity check") to null,
+        Regex("Downloaded model failed its size check") to null,
+        Regex("Not enough free storage \\(about \\d{1,6} MB needed\\)") to null,
+        Regex("No internet connection|The connection timed out|The model server sent an unexpected response|The model address is not secure") to null,
+        Regex("The download kept failing|The model archive could not be unpacked|Could not save a model file") to null,
+        Regex("Archive entry has an unexpected size|Extracted file failed its integrity check|Archive is missing a model file") to null,
         Regex("Extracted \\S+ failed its integrity check") to "Extracted file failed its integrity check",
         Regex("Archive entry \\S+ has an unexpected size") to "Archive entry has an unexpected size",
         Regex("Archive is missing .*") to "Archive is missing a model file",

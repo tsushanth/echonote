@@ -12,6 +12,9 @@ import com.kreativekoala.echonote.diagnostics.ReportReason
 import com.kreativekoala.echonote.diagnostics.TranscriptionFailure
 import com.kreativekoala.echonote.diagnostics.ctx
 import com.kreativekoala.echonote.diagnostics.testEngine
+import com.kreativekoala.echonote.modeldl.DownloadEnvironment
+import com.kreativekoala.echonote.modeldl.DownloadErrorCode
+import com.kreativekoala.echonote.modeldl.ModelDownloadException
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkConstructor
@@ -89,7 +92,7 @@ class FailureCallSitesTest {
 
     private fun downloadError(status: String, body: ByteArray, expected: ByteArray): Throwable = serving(status, body) { url ->
         val file = ModelFile(url, "model.onnx", expected.size.toLong(), sha(expected))
-        runCatching { ModelDownloader.ensure(tmp.newFolder(), listOf(file)) {} }.exceptionOrNull()!!
+        runCatching { ModelDownloader.ensure(tmp.newFolder(), listOf(file), DownloadEnvironment(cleartextAllowed = { true })) {} }.exceptionOrNull()!!
     }
 
     @Test
@@ -99,7 +102,7 @@ class FailureCallSitesTest {
         ModelDownloader.reportFailure(error, SherpaModels.WHISPER_SMALL_DIR, AsrEngine.WHISPER_SMALL)
         val report = transport.reports.single()
         assertEquals("model.download", report.getString("flow"))
-        assertEquals("http_status | ModelHttpException: Download failed (HTTP 404)", report.getString("message"))
+        assertEquals("http_status | ModelDownloadException: Download failed (HTTP 404)", report.getString("message"))
         assertEquals("404", report.ctx("status"))
         assertEquals("whisper-small-int8", report.ctx("model"))
         assertEquals("WHISPER_SMALL", report.ctx("engine"))
@@ -118,7 +121,8 @@ class FailureCallSitesTest {
     @Test
     fun aShortFileIsToldApartFromACorruptOne() {
         val error = downloadError("200 OK", ByteArray(4), ByteArray(10))
-        assertEquals(ReportReason.SIZE_SHORT, (error as ModelIntegrityException).reason)
+        assertEquals(DownloadErrorCode.SIZE_MISMATCH, (error as ModelDownloadException).code)
+        assertEquals(ReportReason.SIZE_SHORT, ModelDownloader.classify(error).second)
         assertEquals(ReportReason.SIZE_LONG, ModelDownloader.integrityReason(11, 10))
         assertEquals(ReportReason.CHECKSUM_MISMATCH, ModelDownloader.integrityReason(10, 10))
     }

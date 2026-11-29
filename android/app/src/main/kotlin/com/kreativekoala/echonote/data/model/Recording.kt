@@ -9,9 +9,9 @@ import androidx.room.PrimaryKey
 import java.util.UUID
 
 /**
- * A Vosk small model, a zip on alphacephei.com. The ten languages that shipped first are fetched as they always
- * were (size for display only, no pin); every language added since is pinned by size and SHA-256, because Vosk
- * parses the model natively.
+ * A Vosk small model, a zip on alphacephei.com, pinned by exact size and SHA-256 because Vosk parses it natively. The first
+ * ten languages were unpinned until 2026-11-28; their hashes were taken from the zips as served that day and each matches the
+ * MD5 Alpha Cephei publishes in models/model-list.json (docs/model-hashes.md).
  */
 data class VoskPackage(val zipName: String, val sizeBytes: Long = 0L, val sha256: String? = null) {
     val url: String get() = "https://alphacephei.com/vosk/models/$zipName"
@@ -34,16 +34,16 @@ enum class TranscriptionLanguage(
     /** Code given to Whisper when it differs from the first part of [bcp47Tag]. */
     val whisperCode: String? = null
 ) {
-    ENGLISH("English", "English", "en-US", VoskPackage("vosk-model-small-en-us-0.15.zip", 41_205_931), "vosk-model-en"),
-    SPANISH("Spanish", "Español", "es-ES", VoskPackage("vosk-model-small-es-0.42.zip", 39_817_833), "vosk-model-es"),
-    FRENCH("French", "Français", "fr-FR", VoskPackage("vosk-model-small-fr-0.22.zip", 42_233_323), "vosk-model-fr"),
-    GERMAN("German", "Deutsch", "de-DE", VoskPackage("vosk-model-small-de-0.15.zip", 46_499_967), "vosk-model-de"),
-    PORTUGUESE("Portuguese", "Português", "pt-PT", VoskPackage("vosk-model-small-pt-0.3.zip", 32_453_112), "vosk-model-pt"),
-    CHINESE("Chinese", "中文", "zh-CN", VoskPackage("vosk-model-small-cn-0.22.zip", 43_898_754), "vosk-model-cn"),
-    ITALIAN("Italian", "Italiano", "it-IT", VoskPackage("vosk-model-small-it-0.22.zip", 49_665_141), "vosk-model-it"),
-    HINDI("Hindi", "हिन्दी", "hi-IN", VoskPackage("vosk-model-small-hi-0.22.zip", 44_458_845), "vosk-model-hi"),
-    JAPANESE("Japanese", "日本語", "ja-JP", VoskPackage("vosk-model-small-ja-0.22.zip", 49_704_573), "vosk-model-ja"),
-    KOREAN("Korean", "한국어", "ko-KR", VoskPackage("vosk-model-small-ko-0.22.zip", 86_914_329), "vosk-model-ko"),
+    ENGLISH("English", "English", "en-US", VoskPackage("vosk-model-small-en-us-0.15.zip", 41_205_931, "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"), "vosk-model-en"),
+    SPANISH("Spanish", "Español", "es-ES", VoskPackage("vosk-model-small-es-0.42.zip", 39_817_833, "09b239888f633ef2f0b4e09736e3d9936acfd810bc65d53fad45261762c6511f"), "vosk-model-es"),
+    FRENCH("French", "Français", "fr-FR", VoskPackage("vosk-model-small-fr-0.22.zip", 42_233_323, "cabf6180e177eb9b3a9a9d43a437bd5e549f3a7d09525e5d69a3fed787be12ad"), "vosk-model-fr"),
+    GERMAN("German", "Deutsch", "de-DE", VoskPackage("vosk-model-small-de-0.15.zip", 46_499_967, "b7e53c90b1f0a38456f4cd62b366ecd58803cd97cd42b06438e2c131713d5e43"), "vosk-model-de"),
+    PORTUGUESE("Portuguese", "Português", "pt-PT", VoskPackage("vosk-model-small-pt-0.3.zip", 32_453_112, "6e1ce909032e1afa7a88e68a3d628ecafff302bdf195befab308826c395e93b7"), "vosk-model-pt"),
+    CHINESE("Chinese", "中文", "zh-CN", VoskPackage("vosk-model-small-cn-0.22.zip", 43_898_754, "3af8b0e7e0f835ae9d414ce5df580237a3cfb08d586c9fbbb0f7ff29ad5b14ba"), "vosk-model-cn"),
+    ITALIAN("Italian", "Italiano", "it-IT", VoskPackage("vosk-model-small-it-0.22.zip", 49_665_141, "9ec65e75861d1c6c2e457cccd932705340dcdf233f5b239f00733b4de0bf3267"), "vosk-model-it"),
+    HINDI("Hindi", "हिन्दी", "hi-IN", VoskPackage("vosk-model-small-hi-0.22.zip", 44_458_845, "7c50a10866889f0ac21d912c20537a055a597ed09fc1d3e5bcd798f9f0017e48"), "vosk-model-hi"),
+    JAPANESE("Japanese", "日本語", "ja-JP", VoskPackage("vosk-model-small-ja-0.22.zip", 49_704_573, "efa092d280153a77615e9e0c7d7283e93e600de3d19d3bec686c57ef19d52eac"), "vosk-model-ja"),
+    KOREAN("Korean", "한국어", "ko-KR", VoskPackage("vosk-model-small-ko-0.22.zip", 86_914_329, "eea36124087fed26c59996a4761519458e3bd185e8ea9d9865ad8760c4a1d989"), "vosk-model-ko"),
     ARABIC("Arabic", "العربية", "ar", null, "vosk-model-ar"),
     RUSSIAN("Russian", "Русский", "ru-RU", VoskPackage("vosk-model-small-ru-0.22.zip", 46_236_750, "961d5ff98a17f4aa6de69864d0aa71fa5bac682301d2b5d17a3f24c5c99a46d4"), "vosk-model-ru"),
     TURKISH("Turkish", "Türkçe", "tr-TR", VoskPackage("vosk-model-small-tr-0.3.zip", 36_855_784, "8c8d07cec1bce31add14967c16891c84152cdf76d391e33c08278119b9ea96e5"), "vosk-model-tr"),
