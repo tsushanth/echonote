@@ -1,0 +1,1 @@
+Fixes failed model downloads and makes downloads resume after interruptions
