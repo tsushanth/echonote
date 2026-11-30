@@ -102,6 +102,15 @@ class FunnelTracker(
         if (once.firstTime("lf_first_launch")) sink.log("first_launch", mapOf("ui_lang" to gate.uiLanguage()))
     }
 
+    /** Once per install; [src] and [cmp] come from the closed sets in InstallReferrerParser. Also set as user properties so every later event can be sliced by them. */
+    fun installReferrer(src: String, cmp: String) {
+        if (!gate.on()) return
+        if (!once.firstTime("lf_install_referrer")) return
+        sink.log("install_referrer", mapOf("src" to src, "cmp" to cmp, "ui_lang" to gate.uiLanguage()))
+        sink.setUserProperty("install_src", src)
+        sink.setUserProperty("install_cmp", cmp)
+    }
+
     /** Sets the user properties that let GA4 slice every event (also the existing ones) by language. */
     fun languageProperties() {
         if (!gate.on()) return
@@ -228,5 +237,6 @@ object Funnel {
 
     fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T = tracker?.trackModelDownload(info, block) ?: block()
     fun firstLaunch() { tracker?.firstLaunch() }
+    fun installReferrer(src: String, cmp: String) { tracker?.installReferrer(src, cmp) }
     fun languageProperties() { tracker?.languageProperties() }
 }

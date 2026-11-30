@@ -1,0 +1,158 @@
+{
+  "scheme": "install-referrer-v1",
+  "note": "Label scheme shared with RiddleVerse (PR #124): the seven labels and the rules for them are the same; ClearVoice drops the shared-game rule (utm_source=rv_share) and adds a closed campaign list. Read by InstallReferrerTest. See docs/language-funnel.md.",
+  "labels": [
+    "none",
+    "organic",
+    "invite",
+    "share",
+    "web",
+    "ads",
+    "other"
+  ],
+  "campaigns": [
+    "none",
+    "exp100_c",
+    "other"
+  ],
+  "cases": [
+    {
+      "name": "missing referrer",
+      "referrer": null,
+      "label": "none",
+      "campaign": "none"
+    },
+    {
+      "name": "empty string",
+      "referrer": "",
+      "label": "none",
+      "campaign": "none"
+    },
+    {
+      "name": "blank string",
+      "referrer": "   ",
+      "label": "none",
+      "campaign": "none"
+    },
+    {
+      "name": "play organic",
+      "referrer": "utm_source=google-play&utm_medium=organic",
+      "label": "organic",
+      "campaign": "none"
+    },
+    {
+      "name": "play no campaign data, decoded",
+      "referrer": "utm_source=(not set)&utm_medium=(not set)",
+      "label": "none",
+      "campaign": "none"
+    },
+    {
+      "name": "play no campaign data, encoded",
+      "referrer": "utm_source=(not%20set)&utm_medium=(not%20set)",
+      "label": "none",
+      "campaign": "none"
+    },
+    {
+      "name": "one field unset is not no data",
+      "referrer": "utm_source=(not set)&utm_medium=email",
+      "label": "other",
+      "campaign": "none"
+    },
+    {
+      "name": "our ad link, own campaign",
+      "referrer": "utm_source=google&utm_medium=cpc&utm_campaign=exp100_c",
+      "label": "ads",
+      "campaign": "exp100_c"
+    },
+    {
+      "name": "our ad link, own campaign, upper case",
+      "referrer": "UTM_SOURCE=Google&UTM_MEDIUM=CPC&UTM_CAMPAIGN=EXP100_C",
+      "label": "ads",
+      "campaign": "exp100_c"
+    },
+    {
+      "name": "our ad link, encoded twice",
+      "referrer": "utm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Dexp100_c",
+      "label": "ads",
+      "campaign": "exp100_c"
+    },
+    {
+      "name": "click id only",
+      "referrer": "gclid=Cj0KCQiA_abc123",
+      "label": "ads",
+      "campaign": "none"
+    },
+    {
+      "name": "click id with own campaign",
+      "referrer": "gclid=Cj0KCQiA_abc123&utm_campaign=exp100_c",
+      "label": "ads",
+      "campaign": "exp100_c"
+    },
+    {
+      "name": "click id in a play organic string",
+      "referrer": "gclid=abc&utm_source=google-play&utm_medium=organic",
+      "label": "ads",
+      "campaign": "none"
+    },
+    {
+      "name": "someone else's campaign",
+      "referrer": "utm_source=newsletter&utm_medium=email&utm_campaign=spring",
+      "label": "other",
+      "campaign": "other"
+    },
+    {
+      "name": "campaign name that only starts like ours",
+      "referrer": "utm_source=newsletter&utm_campaign=exp100_c_extra",
+      "label": "other",
+      "campaign": "other"
+    },
+    {
+      "name": "web page link",
+      "referrer": "utm_source=web&utm_medium=landing&utm_campaign=exp100_c",
+      "label": "web",
+      "campaign": "exp100_c"
+    },
+    {
+      "name": "invite",
+      "referrer": "utm_source=friend&utm_medium=invite&utm_campaign=ref&ref=AB12CD34",
+      "label": "invite",
+      "campaign": "other"
+    },
+    {
+      "name": "a bare ref is not an invite",
+      "referrer": "ref=AB12CD34",
+      "label": "other",
+      "campaign": "none"
+    },
+    {
+      "name": "share by source",
+      "referrer": "utm_source=share&utm_medium=text",
+      "label": "share",
+      "campaign": "none"
+    },
+    {
+      "name": "share by src",
+      "referrer": "src=share",
+      "label": "share",
+      "campaign": "none"
+    },
+    {
+      "name": "encoded ampersand stays inside the value",
+      "referrer": "utm_source=newsletter&utm_campaign=x%26utm_medium%3Dcpc",
+      "label": "other",
+      "campaign": "other"
+    },
+    {
+      "name": "garbage without equals sign",
+      "referrer": "hello world",
+      "label": "other",
+      "campaign": "none"
+    },
+    {
+      "name": "more than 1024 characters",
+      "referrer": "utm_source=google&utm_medium=cpc&utm_campaign=exp100_c&x=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "label": "other",
+      "campaign": "other"
+    }
+  ]
+}

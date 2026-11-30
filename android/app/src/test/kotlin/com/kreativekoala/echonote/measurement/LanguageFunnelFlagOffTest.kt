@@ -95,6 +95,7 @@ class LanguageFunnelFlagOffTest {
         val s = Sink(); val o = Once()
         val t = FunnelTracker(s, o, OffAndSilent)
         t.firstLaunch()
+        t.installReferrer("ads", "exp100_c")
         t.languageProperties()
         var infoBuilt = false
         var ran = 0
