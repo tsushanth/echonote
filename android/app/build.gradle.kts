@@ -211,6 +211,10 @@ dependencies {
     androidTestImplementation(composeBom)
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")
 
+    // Google Play Install Referrer API, used once per new install by measurement/PlayReferrerSource (flag install_referrer_read).
+    // Version 1.0 of this library is already in the app through the Meta SDK; its permission is already merged through Firebase.
+    implementation("com.android.installreferrer:installreferrer:2.2")
+
     // Firebase Analytics (for Google Ads conversion tracking)
     implementation(platform("com.google.firebase:firebase-bom:33.7.0"))
     implementation("com.google.firebase:firebase-analytics")

@@ -100,6 +100,13 @@ class LanguageFunnelOnTest {
         assertEquals(listOf("first_launch" to mapOf("ui_lang" to "id")), s.events)
     }
 
+    @Test fun installReferrerIsReportedOncePerInstallWithItsTwoLabels() {
+        val s = Sink(); val t = FunnelTracker(s, Once(), On())
+        t.installReferrer("ads", "exp100_c"); t.installReferrer("organic", "none")
+        assertEquals(listOf("install_referrer" to mapOf("src" to "ads", "cmp" to "exp100_c", "ui_lang" to "id")), s.events)
+        assertEquals(listOf<Pair<String, String?>>("install_src" to "ads", "install_cmp" to "exp100_c"), s.properties)
+    }
+
     @Test fun languagePropertiesAreSetForEveryLaterEvent() {
         val s = Sink(); val g = On()
         FunnelTracker(s, Once(), g).languageProperties()

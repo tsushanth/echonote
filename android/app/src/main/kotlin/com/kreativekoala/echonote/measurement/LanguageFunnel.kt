@@ -53,7 +53,7 @@ object LanguageFunnel : FunnelGate {
             },
             fetch = { fetch(flagUrl) },
             nowMs = System::currentTimeMillis,
-            keys = listOf(FLAG)
+            keys = listOf(FLAG, InstallReferrerParser.FLAG)
         )
         flags.refreshIfStale()
         if (!flags.cached(FLAG)) return
@@ -61,6 +61,16 @@ object LanguageFunnel : FunnelGate {
         val installedAt = try { app.packageManager.getPackageInfo(app.packageName, 0).firstInstallTime } catch (_: Throwable) { 0L }
         if (InstallAge.eligible(installedAt, System.currentTimeMillis())) Funnel.firstLaunch()
         Funnel.languageProperties()
+        if (referrerWanted(flags)) {
+            ReferrerCollector(
+                store = object : KeyValueStore {
+                    override fun getString(key: String) = prefs.getString(key, null)
+                    override fun putString(key: String, value: String) { prefs.edit().putString(key, value).apply() }
+                },
+                source = { PlayReferrerSource(app) },
+                report = { src, cmp -> Funnel.installReferrer(src, cmp) }
+            ).run(installedAt, System.currentTimeMillis())
+        }
         scope.launch {
             try {
                 languages.collect {
@@ -81,6 +91,9 @@ object LanguageFunnel : FunnelGate {
         }
         return out.toString("UTF-8")
     }
+
+    /** The install referrer is only read when BOTH switches are on: its labels travel as events of the language funnel. */
+    fun referrerWanted(flags: AppFlags): Boolean = flags.cached(FLAG) && flags.cached(InstallReferrerParser.FLAG)
 
     /** The flag file as text, or null. https only, no redirects, no cookies, 4 KB at most; nothing about the user or the phone is sent. */
     private fun fetch(address: String): String? {
