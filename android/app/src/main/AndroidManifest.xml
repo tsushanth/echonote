@@ -84,6 +84,27 @@
                 android:resource="@xml/file_paths" />
         </provider>
 
+        <!--
+          Activities that libraries declare but this app never starts. Each one reads the intent that was
+          meant to start it (BUY_INTENT for Play Billing, ACTION_INTENT for Glance) and throws when it is
+          started without it, so a bare launch of the component crashes the app. 1.15.3 reported both
+          crashes (fingerprint e784b492e3). Billing here is read-only (no purchase flow) and the widget has
+          no list, so nothing starts them. If a purchase flow or a list inside the widget is added, delete
+          the matching line below.
+        -->
+        <activity
+            android:name="com.android.billingclient.api.ProxyBillingActivity"
+            tools:node="remove" />
+        <activity
+            android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+            tools:node="remove" />
+        <activity
+            android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+            tools:node="remove" />
+        <activity
+            android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+            tools:node="remove" />
+
         <!-- WorkManager is initialized manually via Configuration.Provider (Hilt worker factory). -->
         <provider
             android:name="androidx.startup.InitializationProvider"

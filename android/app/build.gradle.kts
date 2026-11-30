@@ -121,6 +121,11 @@ android {
     }
 }
 
+// UnusedLibraryActivitiesTest reads the manifest as a file; declare it so a manifest-only edit re-runs the tests.
+tasks.withType<Test>().configureEach {
+    inputs.file("src/main/AndroidManifest.xml").withPropertyName("appManifest")
+}
+
 dependencies {
     // CrossPromoKit
     implementation(project(":crosspromokit"))
