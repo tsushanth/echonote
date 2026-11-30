@@ -2,6 +2,7 @@
 
 | Date | Version | versionCode | Track state | main SHA | AAB sha256 |
 |---|---|---|---|---|---|
+| 2026-11-30 | 1.15.4 | 53 | production completed 100% (raised 20% -> 50% on 2026-11-29, 50% -> 100% on 2026-11-30; 1.15.1 / 50 replaced) | 3a94630 (tag play/1.15.4-53 at fe6d5b7) | b12c85a6463f7288f40d4317f6d3427fd8487c118e24939cfd67e599e6c2d617 |
 | 2026-11-28 | 1.15.4 | 53 | production inProgress 20% (1.15.1 / 50 stays completed; 52 replaced in production) | fe6d5b7 (tag play/1.15.4-53) | b12c85a6463f7288f40d4317f6d3427fd8487c118e24939cfd67e599e6c2d617 |
 | 2026-11-28 | 1.15.3 | 52 | production inProgress 20% (1.15.1 / 50 stays completed; 51 replaced in production) | a484445 (tag play/1.15.3-52) | 42154d7d25952f8d787e1b03102a6c9eb4eff214f278f4c18434a76f0b502387 |
 | 2026-11-25 | 1.15.2 | 51 | production inProgress 20% (1.15.1 / 50 stays completed) | fb3899a (tag play/1.15.2-51) | 6607efc63bd95dfd36807931be2f303cbc0af73da4c82bf972669d529a79a17f |
@@ -34,3 +35,4 @@ Built from main with `bundleRelease`; 234 unit tests pass. `lintDebug` reports 4
 - Observed, not fixed: while an archive unpacks (Starling about 45 s, Omnilingual about 60 s on a Pixel 9 Pro) the progress sits at 19% with no traffic, so it looks stalled. Killing the app during that unpacking made the next attempt download the whole archive again (Starling: about 537 MB received for a 259 MB archive).
 - Rollback: halt the rollout; 1.15.1 (50) stays completed in production.
 
+1.15.4 (2026-11-30, 100%): owner approved 50% on 2026-11-29 and 100% on 2026-11-30. Play read back after commit: production 1.15.4 (53) completed, no other release on the track. Evidence at the time of the raise: no model.download, model.verify or crash report from a non-test device on 53 (failure reporter, which only covers builds 51 and up); Play vitals returned no crash or ANR rate rows at this volume; no reviews. The one recurring crash fingerprint (e784b492e3, on 1.15.3) is a library activity launched with an empty intent (Glance trampoline and Play Billing proxy), not a user action; draft PR #39 removes those activities and is not part of this release. No install denominator exists. Rollback: re-upload versionCode 50 (or 52) as a new completed release; halting is no longer possible at 100%.
