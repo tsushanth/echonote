@@ -64,6 +64,9 @@ android {
         buildConfigField("String", "INGEST_KEY", "\"${ingestProp("clearvoice.ingestKey")}\"")
         // Failure reporting (diagnostics/FailureReporter). Blank = the reporter is completely inactive.
         buildConfigField("String", "REPORTER_KEY", "\"${ingestProp("clearvoice.reporterKey")}\"")
+        // Per-language funnel (measurement/LanguageFunnel). Address of the remote flag file, https only. Blank = the funnel code
+        // returns at once and does nothing, not even a network request. Never committed (local.properties).
+        buildConfigField("String", "FUNNEL_FLAG_URL", "\"${ingestProp("clearvoice.funnelFlagUrl")}\"")
     }
 
     signingConfigs {

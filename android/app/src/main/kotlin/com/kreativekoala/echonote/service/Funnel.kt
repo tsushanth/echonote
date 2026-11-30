@@ -4,6 +4,10 @@ import android.content.Context
 import android.os.Bundle
 import android.util.Log
 import com.kreativekoala.echonote.BuildConfig
+import com.kreativekoala.echonote.measurement.FunnelGate
+import com.kreativekoala.echonote.measurement.FunnelLabels
+import com.kreativekoala.echonote.measurement.ModelDownloadInfo
+import java.util.concurrent.CancellationException
 import com.google.firebase.analytics.FirebaseAnalytics
 import com.google.firebase.analytics.ktx.analytics
 import com.google.firebase.ktx.Firebase
@@ -19,6 +23,9 @@ import com.google.firebase.ktx.Firebase
  */
 interface FunnelSink {
     fun log(name: String, params: Map<String, String> = emptyMap())
+
+    /** Only used by the language funnel (flag `language_funnel`); a sink that does not support it ignores it. */
+    fun setUserProperty(name: String, value: String?) {}
 }
 
 /** Remembers which one-time ("first_*") events were already sent, across launches. */
@@ -27,28 +34,80 @@ interface OnceStore {
     fun firstTime(key: String): Boolean
 }
 
-class FunnelTracker(private val sink: FunnelSink, private val once: OnceStore) {
+class FunnelTracker(
+    private val sink: FunnelSink,
+    private val once: OnceStore,
+    /** Everything the language funnel adds is behind this gate; with [FunnelGate.Off] nothing below differs from before it existed. */
+    private val gate: FunnelGate = FunnelGate.Off
+) {
+
+    /** The app language and the chosen transcription language as closed labels; empty while the gate is off. */
+    private fun languageParams(): Map<String, String> {
+        if (!gate.on()) return emptyMap()
+        val p = LinkedHashMap<String, String>()
+        p["ui_lang"] = gate.uiLanguage()
+        gate.transcriptionLanguage()?.let { p["lang"] = it }
+        return p
+    }
 
     fun recordingStarted() {
-        if (once.firstTime("recording_started")) sink.log("first_recording_started")
+        if (once.firstTime("recording_started")) sink.log("first_recording_started", languageParams())
         sink.log("recording_started")
     }
 
     fun recordingCompleted(durationMs: Long) {
         val bucket = durationBucket(durationMs)
-        if (once.firstTime("recording_completed")) sink.log("first_recording_completed", mapOf("duration" to bucket))
+        if (once.firstTime("recording_completed")) sink.log("first_recording_completed", mapOf("duration" to bucket) + languageParams())
         sink.log("recording_completed", mapOf("duration" to bucket))
     }
 
-    fun transcriptionStarted() = sink.log("transcription_started")
+    fun transcriptionStarted() = sink.log("transcription_started", languageParams())
 
-    fun transcriptionCompleted() {
-        if (once.firstTime("transcription_completed")) sink.log("first_transcription_completed")
-        sink.log("transcription_completed")
+    /** [engine] and [recordingMs] describe the run that just finished; they are only sent while the gate is on. */
+    fun transcriptionCompleted(engine: AsrEngine? = null, recordingMs: Long = -1) {
+        val params = LinkedHashMap<String, String>()
+        if (gate.on()) {
+            params.putAll(languageParams())
+            if (engine != null) params["engine"] = engine.name.lowercase()
+            if (recordingMs >= 0) params["duration"] = durationBucket(recordingMs)
+        }
+        if (once.firstTime("transcription_completed")) sink.log("first_transcription_completed", params)
+        sink.log("transcription_completed", params)
     }
 
     fun transcriptionFailed(message: String) =
-        sink.log("transcription_failed", mapOf("error_code" to errorCode(message)))
+        sink.log("transcription_failed", mapOf("error_code" to errorCode(message)) + languageParams())
+
+    // --- Language funnel (flag `language_funnel`, default off). Nothing below sends anything while the gate is off. ---
+
+    /** Runs [block] (a model download) and reports start, success or failure with closed labels; [info] is only built while the gate is on. Always rethrows. */
+    fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T {
+        if (!gate.on()) return block()
+        val i = try { info() } catch (_: Throwable) { return block() }
+        val base = linkedMapOf("lang" to i.language, "engine" to i.engine, "size" to i.size, "free" to i.free, "ui_lang" to gate.uiLanguage())
+        sink.log("model_download_started", base)
+        try {
+            return block().also { sink.log("model_download_completed", base) }
+        } catch (e: CancellationException) {
+            throw e // a cancelled download is not a failure; the partial file is kept
+        } catch (e: Throwable) {
+            sink.log("model_download_failed", base + ("reason" to FunnelLabels.downloadFailure(e)))
+            throw e
+        }
+    }
+
+    /** Once per install: the first run of a build with the flag on. */
+    fun firstLaunch() {
+        if (!gate.on()) return
+        if (once.firstTime("lf_first_launch")) sink.log("first_launch", mapOf("ui_lang" to gate.uiLanguage()))
+    }
+
+    /** Sets the user properties that let GA4 slice every event (also the existing ones) by language. */
+    fun languageProperties() {
+        if (!gate.on()) return
+        sink.setUserProperty("ui_lang", gate.uiLanguage())
+        gate.transcriptionLanguage()?.let { sink.setUserProperty("tr_lang", it) }
+    }
 
     /** [what] is one of "recording", "transcript". */
     fun shared(what: String) {
@@ -120,6 +179,10 @@ class FunnelTracker(private val sink: FunnelSink, private val once: OnceStore) {
 
 private class FirebaseSink : FunnelSink {
     private val analytics: FirebaseAnalytics? = try { Firebase.analytics } catch (_: Exception) { null }
+    override fun setUserProperty(name: String, value: String?) {
+        try { analytics?.setUserProperty(name, value) } catch (_: Exception) { /* analytics must never break the app */ }
+    }
+
     override fun log(name: String, params: Map<String, String>) {
         if (BuildConfig.DEBUG) Log.d("Funnel", "$name $params")
         try {
@@ -143,14 +206,15 @@ private class PrefsOnceStore(context: Context) : OnceStore {
 object Funnel {
     @Volatile private var tracker: FunnelTracker? = null
 
-    fun init(context: Context) {
-        tracker = FunnelTracker(FirebaseSink(), PrefsOnceStore(context.applicationContext))
+    /** [gate] is the language funnel's switch; the default keeps everything as it was. */
+    fun init(context: Context, gate: FunnelGate = FunnelGate.Off) {
+        tracker = FunnelTracker(FirebaseSink(), PrefsOnceStore(context.applicationContext), gate)
     }
 
     fun recordingStarted() { tracker?.recordingStarted() }
     fun recordingCompleted(durationMs: Long) { tracker?.recordingCompleted(durationMs) }
     fun transcriptionStarted() { tracker?.transcriptionStarted() }
-    fun transcriptionCompleted() { tracker?.transcriptionCompleted() }
+    fun transcriptionCompleted(engine: AsrEngine? = null, recordingMs: Long = -1) { tracker?.transcriptionCompleted(engine, recordingMs) }
     fun transcriptionFailed(message: String) { tracker?.transcriptionFailed(message) }
     fun shared(what: String) { tracker?.shared(what) }
     fun listenStarted(source: String) { tracker?.listenStarted(source) }
@@ -161,4 +225,8 @@ object Funnel {
     fun askResultOpened(scope: String) { tracker?.askResultOpened(scope) }
     fun premiumRowViewed() { tracker?.premiumRowViewed() }
     fun premiumSheetOpened() { tracker?.premiumSheetOpened() }
+
+    fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T = tracker?.trackModelDownload(info, block) ?: block()
+    fun firstLaunch() { tracker?.firstLaunch() }
+    fun languageProperties() { tracker?.languageProperties() }
 }

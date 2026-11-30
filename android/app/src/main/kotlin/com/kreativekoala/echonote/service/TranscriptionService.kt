@@ -25,6 +25,8 @@ import com.kreativekoala.echonote.diagnostics.TranscriptionFailure
 import com.kreativekoala.echonote.modeldl.DownloadEnvironment
 import com.kreativekoala.echonote.modeldl.DownloadFile
 import com.kreativekoala.echonote.modeldl.ModelDownloadException
+import com.kreativekoala.echonote.measurement.FunnelLabels
+import com.kreativekoala.echonote.measurement.ModelDownloadInfo
 import org.vosk.Model
 import org.vosk.Recognizer
 import java.io.File
@@ -35,7 +37,8 @@ import kotlinx.coroutines.flow.first
 import org.json.JSONObject
 
 sealed class TranscriptionResult {
-    data class Success(val text: String, val segments: List<TranscriptSegment> = emptyList()) : TranscriptionResult()
+    /** [engine] is the engine that produced the text; it only feeds the closed `engine` label of the language funnel. */
+    data class Success(val text: String, val segments: List<TranscriptSegment> = emptyList(), val engine: AsrEngine = AsrEngine.VOSK) : TranscriptionResult()
     data class Error(val message: String) : TranscriptionResult()
 }
 
@@ -78,6 +81,14 @@ class TranscriptionService @Inject constructor(
 
     private fun modelDir(language: TranscriptionLanguage): File =
         File(context.filesDir, language.modelDirName)
+
+    /** Closed labels for a model download (language funnel); only built while that flag is on. */
+    private fun downloadInfo(language: TranscriptionLanguage, engine: String, fetchBytes: Long) = ModelDownloadInfo(
+        language = FunnelLabels.transcriptionLanguage(language),
+        engine = engine,
+        size = FunnelLabels.sizeBucket(fetchBytes),
+        free = FunnelLabels.freeSpaceBucket(context.filesDir.usableSpace)
+    )
 
     fun isAvailable(): Boolean = true
 
@@ -194,16 +205,18 @@ class TranscriptionService @Inject constructor(
         try {
             // Resumable, retried, free-space-checked and hash-verified download; the zip is unpacked into a staging
             // folder and moved into place only when complete, so the model folder is never half there.
-            ModelDownloader.ensureZip(
-                dir, tempZip, DownloadFile(listOf(pack.url), pack.zipName, pack.sizeBytes, pack.sha256),
-                newDownloadEnvironment()
-            ) { fraction ->
-                _progress.value = 0.05f + fraction * 0.23f
-                if (fraction < 0.8f) {
-                    _statusMessage.value = context.getString(R.string.status_downloading_model_pct, (fraction / 0.8f * 100).toInt())
-                } else if (stage == "download") {
-                    stage = "extract"
-                    _statusMessage.value = context.getString(R.string.status_extracting_model)
+            Funnel.trackModelDownload({ downloadInfo(language, AsrEngine.VOSK.name.lowercase(), pack.sizeBytes) }) {
+                ModelDownloader.ensureZip(
+                    dir, tempZip, DownloadFile(listOf(pack.url), pack.zipName, pack.sizeBytes, pack.sha256),
+                    newDownloadEnvironment()
+                ) { fraction ->
+                    _progress.value = 0.05f + fraction * 0.23f
+                    if (fraction < 0.8f) {
+                        _statusMessage.value = context.getString(R.string.status_downloading_model_pct, (fraction / 0.8f * 100).toInt())
+                    } else if (stage == "download") {
+                        stage = "extract"
+                        _statusMessage.value = context.getString(R.string.status_extracting_model)
+                    }
                 }
             }
 
@@ -268,10 +281,13 @@ class TranscriptionService @Inject constructor(
         try {
             if (!ModelDownloader.isReady(modelDir, files)) {
                 _statusMessage.value = context.getString(R.string.status_downloading_engine_model, language.displayName, engine.downloadMb)
-                if (layout.archive != null) {
-                    ModelDownloader.ensureArchive(modelDir, layout.archive, env) { _progress.value = 0.02f + it * 0.2f }
-                } else {
-                    ModelDownloader.ensure(modelDir, files, env) { _progress.value = 0.02f + it * 0.2f }
+                val fetchBytes = layout.archive?.sizeBytes ?: files.sumOf { it.sizeBytes }
+                Funnel.trackModelDownload({ downloadInfo(language, engine.name.lowercase(), fetchBytes) }) {
+                    if (layout.archive != null) {
+                        ModelDownloader.ensureArchive(modelDir, layout.archive, env) { _progress.value = 0.02f + it * 0.2f }
+                    } else {
+                        ModelDownloader.ensure(modelDir, files, env) { _progress.value = 0.02f + it * 0.2f }
+                    }
                 }
             } else {
                 // Installed before end-to-end hashing: check it once in the background and record the result (never deletes).
@@ -348,7 +364,7 @@ class TranscriptionService @Inject constructor(
             words = markUncertainWords(fileUri, language, words, keptAudio)
         }
         _progress.value = 1f
-        return TranscriptionResult.Success(joinWords(words.map { it.word }), words)
+        return TranscriptionResult.Success(joinWords(words.map { it.word }), words, engine)
     }
 
     /**
