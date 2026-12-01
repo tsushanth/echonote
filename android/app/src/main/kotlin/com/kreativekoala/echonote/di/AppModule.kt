@@ -5,6 +5,14 @@ import com.kreativekoala.echonote.data.local.EchoNoteDatabase
 import com.kreativekoala.echonote.data.local.BookmarkDao
 import com.kreativekoala.echonote.data.local.RecordingDao
 import com.kreativekoala.echonote.data.local.RecordingFolderDao
+import com.kreativekoala.echonote.recovery.AudioProbe
+import com.kreativekoala.echonote.recovery.MediaAudioProbe
+import com.kreativekoala.echonote.recovery.RecordingJournal
+import com.kreativekoala.echonote.recovery.RecordingRecovery
+import com.kreativekoala.echonote.util.DateFormatting
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -36,4 +44,19 @@ object AppModule {
     fun provideBookmarkDao(database: EchoNoteDatabase): BookmarkDao {
         return database.bookmarkDao()
     }
+
+    @Provides
+    @Singleton
+    fun provideAudioProbe(): AudioProbe = MediaAudioProbe()
+
+    @Provides
+    @Singleton
+    fun provideRecordingRecovery(dao: RecordingDao, probe: AudioProbe): RecordingRecovery =
+        RecordingRecovery(dao, probe, titleFor = { DateFormatting.formatDateTime(it) })
+
+    /** One journal for the whole process, on its own scope, so a screen being closed never cancels a database write. */
+    @Provides
+    @Singleton
+    fun provideRecordingJournal(dao: RecordingDao, recovery: RecordingRecovery): RecordingJournal =
+        RecordingJournal(dao, CoroutineScope(SupervisorJob() + Dispatchers.IO), recovery)
 }

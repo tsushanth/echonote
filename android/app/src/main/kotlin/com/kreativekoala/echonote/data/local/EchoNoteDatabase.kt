@@ -12,8 +12,8 @@ import com.kreativekoala.echonote.data.model.RecordingFolder
 
 @Database(
     entities = [Recording::class, RecordingFolder::class, Bookmark::class],
-    version = 4,
-    exportSchema = false
+    version = 5,
+    exportSchema = true
 )
 abstract class EchoNoteDatabase : RoomDatabase() {
 
@@ -42,13 +42,23 @@ abstract class EchoNoteDatabase : RoomDatabase() {
             }
         }
 
+        /**
+         * Rows are written when recording starts, so each one says whether it is finished. Every existing row was saved at
+         * the end of a recording, hence COMPLETE. No data is rewritten or removed.
+         */
+        val MIGRATION_4_5 = object : Migration(4, 5) {
+            override fun migrate(database: SupportSQLiteDatabase) {
+                database.execSQL("ALTER TABLE recordings ADD COLUMN state TEXT NOT NULL DEFAULT 'COMPLETE'")
+            }
+        }
+
         fun create(context: Context): EchoNoteDatabase {
             return Room.databaseBuilder(
                 context.applicationContext,
                 EchoNoteDatabase::class.java,
                 "echonote.db"
             )
-                .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4)
+                .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5)
                 .build()
         }
     }

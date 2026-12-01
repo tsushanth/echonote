@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">Sonra</string>
     <string name="recording_error_permission">Ses kaydetmek için mikrofon izni gerekir.</string>
     <string name="widget_description">ClearVoice Widget\'ı</string>
+    <string name="recording_state_recovered">Kesintiden sonra kurtarıldı</string>
+    <string name="recording_state_interrupted">Kesintiye uğradı: ses bozulmuş olabilir</string>
 </resources>

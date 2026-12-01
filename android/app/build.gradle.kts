@@ -121,6 +121,11 @@ android {
     }
 }
 
+// Room writes one JSON per database version here; the migration test reads them. Commit every new version.
+ksp {
+    arg("room.schemaLocation", "$projectDir/schemas")
+}
+
 dependencies {
     // CrossPromoKit
     implementation(project(":crosspromokit"))
@@ -203,6 +208,7 @@ dependencies {
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0")
     testImplementation("io.mockk:mockk:1.13.13")
     testImplementation("com.squareup.okhttp3:mockwebserver:4.12.0") // download engine tests (modeldl)
+    testImplementation("org.xerial:sqlite-jdbc:3.46.1.3") // runs the Room migration and the DAO SQL against real SQLite on the JVM
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
     androidTestImplementation(composeBom)

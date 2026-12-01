@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">Später</string>
     <string name="recording_error_permission">Zum Aufnehmen von Audio ist die Mikrofonberechtigung erforderlich.</string>
     <string name="widget_description">ClearVoice-Widget</string>
+    <string name="recording_state_recovered">Nach einer Unterbrechung wiederhergestellt</string>
+    <string name="recording_state_interrupted">Unterbrochen: Audio könnte beschädigt sein</string>
 </resources>

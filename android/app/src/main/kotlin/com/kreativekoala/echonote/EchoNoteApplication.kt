@@ -3,6 +3,8 @@ package com.kreativekoala.echonote
 import android.app.Application
 import androidx.hilt.work.HiltWorkerFactory
 import androidx.work.Configuration
+import com.kreativekoala.echonote.recovery.RecordingJournal
+import com.kreativekoala.echonote.recovery.RecordingRecovery
 import com.kreativekoala.echonote.service.AppOpenTracker
 import com.kreativekoala.echonote.service.CLEARVOICE_RATING_CONFIG
 import com.kreativekoala.echonote.service.FacebookSDKHelper
@@ -17,6 +19,8 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import com.kreativekoala.echonote.util.Constants
+import java.io.File
 import javax.inject.Inject
 
 @HiltAndroidApp
@@ -25,6 +29,8 @@ class EchoNoteApplication : Application(), Configuration.Provider {
     @Inject lateinit var appOpenTracker: AppOpenTracker
     @Inject lateinit var workerFactory: HiltWorkerFactory
     @Inject lateinit var entitlements: EntitlementRepository
+    @Inject lateinit var recordingRecovery: RecordingRecovery
+    @Inject lateinit var recordingJournal: RecordingJournal
 
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
@@ -45,5 +51,16 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         appOpenTracker.incrementOpenCount()
         // Restore on launch: ask Google Play which legacy subscriptions are active. Read-only; gates nothing.
         appScope.launch { entitlements.refresh() }
+        // A new process has no recorder running, so anything still marked in progress, or any audio file with no row, is a
+        // recording an earlier process lost track of. Put it back in the list. Never deletes audio; never blocks launch.
+        appScope.launch {
+            try {
+                recordingRecovery.run(File(filesDir, Constants.RECORDINGS_DIRECTORY), isLive = recordingJournal::isLive)
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (_: Throwable) {
+                // Recovery is best effort; the next launch tries again.
+            }
+        }
     }
 }

@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">나중에</string>
     <string name="recording_error_permission">오디오를 녹음하려면 마이크 권한이 필요합니다.</string>
     <string name="widget_description">ClearVoice 위젯</string>
+    <string name="recording_state_recovered">중단 후 복구됨</string>
+    <string name="recording_state_interrupted">중단됨: 오디오가 손상되었을 수 있습니다</string>
 </resources>
