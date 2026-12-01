@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">Позже</string>
     <string name="recording_error_permission">Для записи звука нужно разрешение на использование микрофона.</string>
     <string name="widget_description">Виджет ClearVoice</string>
+    <string name="recording_state_recovered">Восстановлено после прерывания</string>
+    <string name="recording_state_interrupted">Прервано: аудио может быть повреждено</string>
 </resources>

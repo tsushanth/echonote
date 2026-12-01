@@ -17,6 +17,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.kreativekoala.echonote.R
 import com.kreativekoala.echonote.data.model.Recording
+import com.kreativekoala.echonote.data.model.RecordingState
 import com.kreativekoala.echonote.ui.theme.EchoTheme
 import com.kreativekoala.echonote.ui.theme.SourceSerif
 import com.kreativekoala.echonote.ui.theme.TimerTextStyle
@@ -67,6 +68,20 @@ fun RecordingRowItem(
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
+            }
+            // An interrupted recording is kept and listed; say so, and warn when the file could not be read as audio.
+            when (recording.state) {
+                RecordingState.RECOVERED -> Text(
+                    text = stringResource(R.string.recording_state_recovered),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = colors.primary
+                )
+                RecordingState.INTERRUPTED -> Text(
+                    text = stringResource(R.string.recording_state_interrupted),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = colors.error
+                )
+                else -> {}
             }
             Spacer(modifier = Modifier.height(8.dp))
             Row(

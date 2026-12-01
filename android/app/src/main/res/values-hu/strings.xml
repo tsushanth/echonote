@@ -186,4 +186,6 @@
     <string name="acknowledgments_view_licenses">Teljes licencszövegek megtekintése</string>
     <string name="acknowledgments_nemo_desc">Pontos átírás németre, spanyolra és franciára. CC BY 4.0 vagy Apache 2.0.</string>
     <string name="licenses_title">Nyílt forráskódú licencek</string>
+    <string name="recording_state_recovered">Megszakadás után helyreállítva</string>
+    <string name="recording_state_interrupted">Megszakadt: a hang sérült lehet</string>
 </resources>

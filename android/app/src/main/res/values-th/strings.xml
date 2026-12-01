@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">ภายหลัง</string>
     <string name="recording_error_permission">ต้องได้รับอนุญาตให้ใช้ไมโครโฟนจึงจะบันทึกเสียงได้</string>
     <string name="widget_description">วิดเจ็ต ClearVoice</string>
+    <string name="recording_state_recovered">กู้คืนหลังจากการหยุดชะงัก</string>
+    <string name="recording_state_interrupted">ถูกขัดจังหวะ: เสียงอาจเสียหาย</string>
 </resources>
