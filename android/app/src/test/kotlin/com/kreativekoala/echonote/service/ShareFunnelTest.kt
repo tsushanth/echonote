@@ -48,7 +48,7 @@ class ShareFunnelTest {
         val s = Sink(); val t = FunnelTracker(s, Once())
         t.shareTargetOpened("com.secret.package", 12)
         assertEquals("other", s.events.single().second["source"])
-        assertEquals("gt_20", s.events.single().second["files"])
+        assertEquals("6_20", s.events.single().second["files"])
         t.shareDecode(ok = false, reason = "/storage/emulated/0/private.opus")
         assertEquals("share_decode_fail", s.events.last().first)
         assertEquals("other", s.events.last().second["reason"])
