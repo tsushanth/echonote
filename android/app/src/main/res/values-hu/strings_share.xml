@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Átirat ClearVoice-szal</string>
+    <string name="share_preparing">A hang előkészítése…</string>
+    <string name="share_retry">Újra</string>
+    <string name="share_close">Bezárás</string>
+    <string name="share_continue">Tovább</string>
+    <string name="share_partial">%1$d hozzáadva, %2$d nem nyitható meg.</string>
+    <string name="share_added_many">Hozzáadott hangfájlok: %1$d</string>
+    <string name="share_err_copy">A ClearVoice nem tudta beolvasni a megosztott fájlt. Próbáld meg újra megosztani.</string>
+    <string name="share_err_no_space">Nincs elég szabad hely a telefonon a hangfájl megnyitásához.</string>
+    <string name="share_err_too_long">Ez a hangfájl túl hosszú a megnyitáshoz. A ClearVoice legfeljebb 2 órás és 300 MB-os fájlokat fogad.</string>
+    <string name="share_err_no_audio">Ebben a fájlban nincs hang.</string>
+    <string name="share_err_unreadable">A ClearVoice nem tudta lejátszani ezt a hangot. Lehet, hogy sérült, vagy a telefon nem támogatja a formátumát.</string>
+</resources>

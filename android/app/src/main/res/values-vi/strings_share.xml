@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Chuyển thành văn bản với ClearVoice</string>
+    <string name="share_preparing">Đang chuẩn bị âm thanh…</string>
+    <string name="share_retry">Thử lại</string>
+    <string name="share_close">Đóng</string>
+    <string name="share_continue">Tiếp tục</string>
+    <string name="share_partial">Đã thêm %1$d, không thể mở %2$d.</string>
+    <string name="share_added_many">Số tệp âm thanh đã thêm: %1$d</string>
+    <string name="share_err_copy">ClearVoice không đọc được tệp được chia sẻ. Hãy thử chia sẻ lại.</string>
+    <string name="share_err_no_space">Điện thoại không đủ dung lượng trống để mở âm thanh này.</string>
+    <string name="share_err_too_long">Âm thanh này quá dài nên không mở được. ClearVoice hỗ trợ tệp tối đa 2 giờ và 300 MB.</string>
+    <string name="share_err_no_audio">Tệp này không có âm thanh.</string>
+    <string name="share_err_unreadable">ClearVoice không phát được âm thanh này. Tệp có thể bị hỏng hoặc có định dạng mà điện thoại không hỗ trợ.</string>
+</resources>

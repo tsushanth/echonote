@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Přepsat v ClearVoice</string>
+    <string name="share_preparing">Připravuji zvuk…</string>
+    <string name="share_retry">Zkusit znovu</string>
+    <string name="share_close">Zavřít</string>
+    <string name="share_continue">Pokračovat</string>
+    <string name="share_partial">Přidáno: %1$d, nepodařilo se otevřít: %2$d.</string>
+    <string name="share_added_many">Přidané zvukové soubory: %1$d</string>
+    <string name="share_err_copy">ClearVoice nemohl přečíst sdílený soubor. Zkuste ho sdílet znovu.</string>
+    <string name="share_err_no_space">V telefonu není dost volného místa pro otevření tohoto zvuku.</string>
+    <string name="share_err_too_long">Tento zvuk je příliš dlouhý. ClearVoice přijímá soubory do 2 hodin a 300 MB.</string>
+    <string name="share_err_no_audio">V tomto souboru není žádný zvuk.</string>
+    <string name="share_err_unreadable">ClearVoice nemohl tento zvuk přehrát. Může být poškozený nebo ve formátu, který telefon nepodporuje.</string>
+</resources>

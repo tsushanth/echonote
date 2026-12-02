@@ -9,6 +9,7 @@ import com.kreativekoala.echonote.data.local.RecordingDao
 import com.kreativekoala.echonote.data.model.Recording
 import com.kreativekoala.echonote.data.repository.SettingsRepository
 import com.kreativekoala.echonote.service.InstallIdProvider
+import com.kreativekoala.echonote.share.SharedAudio
 import dagger.assisted.Assisted
 import dagger.assisted.AssistedInject
 import kotlinx.coroutines.Dispatchers
@@ -57,7 +58,9 @@ class ContributionUploadWorker @AssistedInject constructor(
         // will never happen for this recording, so if PlayerViewModel deferred the
         // user's auto-delete preference waiting on this worker (pendingContribution),
         // apply that deletion now instead of leaving the audio file stranded forever.
-        if (!contributeEnabled || transcript.isNullOrBlank() || language == null || recording.contributedAt != null) {
+        // Audio shared in from another app (a WhatsApp voice note) is someone else's voice: it is never contributed.
+        val sharedIn = SharedAudio.isSharedIn(File(recording.fileUri).name)
+        if (!contributeEnabled || sharedIn || transcript.isNullOrBlank() || language == null || recording.contributedAt != null) {
             if (recording.pendingContribution) {
                 applyDeferredAutoDelete(recording)
             }

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Μεταγραφή με ClearVoice</string>
+    <string name="share_preparing">Προετοιμασία του ήχου…</string>
+    <string name="share_retry">Δοκιμάστε ξανά</string>
+    <string name="share_close">Κλείσιμο</string>
+    <string name="share_continue">Συνέχεια</string>
+    <string name="share_partial">Προστέθηκαν %1$d, δεν άνοιξαν %2$d.</string>
+    <string name="share_added_many">Αρχεία ήχου που προστέθηκαν: %1$d</string>
+    <string name="share_err_copy">Το ClearVoice δεν μπόρεσε να διαβάσει το κοινόχρηστο αρχείο. Δοκιμάστε να το μοιραστείτε ξανά.</string>
+    <string name="share_err_no_space">Δεν υπάρχει αρκετός ελεύθερος χώρος σε αυτό το τηλέφωνο για το άνοιγμα αυτού του ήχου.</string>
+    <string name="share_err_too_long">Αυτός ο ήχος είναι πολύ μεγάλος για να ανοίξει. Το ClearVoice δέχεται αρχεία έως 2 ώρες και 300 MB.</string>
+    <string name="share_err_no_audio">Αυτό το αρχείο δεν περιέχει ήχο.</string>
+    <string name="share_err_unreadable">Το ClearVoice δεν μπόρεσε να αναπαραγάγει αυτόν τον ήχο. Μπορεί να είναι κατεστραμμένος ή σε μορφή που δεν υποστηρίζεται από αυτό το τηλέφωνο.</string>
+</resources>

@@ -19,6 +19,7 @@ import com.kreativekoala.echonote.service.AudioPlayerService
 import com.kreativekoala.ratingkit.RatingKit
 import com.kreativekoala.echonote.service.applyParagraphEdit
 import com.kreativekoala.echonote.service.transcriptText
+import com.kreativekoala.echonote.share.SharedAudio
 import com.kreativekoala.echonote.service.TranscriptionResult
 import com.kreativekoala.echonote.service.TranscriptionService
 import com.kreativekoala.echonote.service.summary.SummaryManager
@@ -252,6 +253,7 @@ class PlayerViewModel @Inject constructor(
             when (val result = transcriptionService.transcribe(rec.fileUri)) {
                 is TranscriptionResult.Success -> {
                     Funnel.transcriptionCompleted()
+                    if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscribed()
                     _transcriptionResult.value = result.text
                     _transcriptSegments.value = result.segments
                     _transcriptionError.value = null
@@ -303,6 +305,7 @@ class PlayerViewModel @Inject constructor(
                 }
                 is TranscriptionResult.Error -> {
                     Funnel.transcriptionFailed(result.message)
+                    if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscriptionFailed(result.message)
                     RatingKit.reportError() // stay quiet for a while after a visible failure
                     _transcriptionError.value = result.message
                 }

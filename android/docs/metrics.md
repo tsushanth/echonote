@@ -40,6 +40,31 @@ All on-device features. Params are whitelisted in `FunnelTracker`; anything outs
 Never sent for these events: the query or question text, the passages, recording titles or ids, timestamps, the voice
 engine name, the language. Voice search audio is processed by the phone's on-device recognizer only and is not stored.
 
+### Share target (audio shared into ClearVoice, mostly WhatsApp voice notes)
+
+Share > ClearVoice (`share/ShareReceiverActivity`, intent filters `SEND` and `SEND_MULTIPLE` for `audio/*` and `application/ogg`). No permission is
+requested; the sender grants read access to the shared URI. Params are fixed codes; the raw package name, file name and URI are never sent.
+
+| Event | When | Params |
+|---|---|---|
+| `share_target_opened` | someone picked ClearVoice in the share sheet | `source`: `whatsapp`, `whatsapp_business`, `telegram`, `other`, `unknown` (URI authority first, caller package second); `files`: count bucket; `first_session`: `1` when the app had never been opened from the launcher before this share |
+| `share_decode_ok` | one file was copied, opened with MediaExtractor and its first samples decoded by a MediaCodec decoder (this is "decodes", not speech recognition) | none |
+| `share_decode_fail` | one file could not be imported | `reason`: `copy_failed`, `no_space`, `too_long` (over 2 h or 300 MB), `no_audio`, `unreadable` |
+| `share_retry` | the person tapped Try again | none |
+| `share_completed` | every file is in the list and the person is handed to the app | `files`, `failed` (count buckets), `retried`, `first_session` (`1` for installs that arrived through a share) |
+| `share_transcript_completed` | a transcript of shared-in audio finished | `first_session` |
+| `share_transcript_failed` | transcribing shared-in audio failed | `error_code` (same fixed codes as `transcription_failed`), `first_session` |
+
+User property `via_share` = `1` is set once, on installs whose first contact with the app was a share (the app had not been opened from the
+launcher). Use it to split `first_transcription_completed` and the retention reports by "came in through a share". Both `first_session`
+and `via_share` are local flags, not identifiers.
+
+Reading the effect: Firebase events `share_target_opened` per week (stop rule in the plan: under 10 in 4 weeks); share-to-transcript completion =
+`share_transcript_completed` / `share_completed`; decode failure rate = `share_decode_fail` / (`share_decode_ok` + `share_decode_fail`); new installs
+that arrived by share = users with `via_share` = 1 and `first_open`.
+
+Shared-in audio is stored as `Shared_<time>_<n>.<ext>` and is never uploaded by the voice-data contribution (it is someone else's voice).
+
 Funnel in the Firebase console: `first_open` -> `first_recording_started` -> `first_recording_completed` ->
 `first_transcription_completed` -> `first_share`.
 

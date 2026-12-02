@@ -45,6 +45,31 @@
             </intent-filter>
         </activity>
 
+        <!--
+            Share > ClearVoice for audio (a WhatsApp voice note is Ogg Opus behind a content:// URI). The sender grants read
+            access to the shared URI, so no storage or media permission is needed. Own (empty) task affinity so it never becomes the root of the app's task, which would make Android deliver a second share to MainActivity. Never shown in Recents.
+        -->
+        <activity
+            android:name=".share.ShareReceiverActivity"
+            android:exported="true"
+            android:label="@string/share_target_label"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.EchoNote">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="audio/*" />
+                <data android:mimeType="application/ogg" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="audio/*" />
+                <data android:mimeType="application/ogg" />
+            </intent-filter>
+        </activity>
+
         <!-- Meta / Facebook SDK -->
         <meta-data
             android:name="com.facebook.sdk.ApplicationId"

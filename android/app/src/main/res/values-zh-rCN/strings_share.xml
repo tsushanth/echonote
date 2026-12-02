@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">用 ClearVoice 转写</string>
+    <string name="share_preparing">正在准备音频…</string>
+    <string name="share_retry">重试</string>
+    <string name="share_close">关闭</string>
+    <string name="share_continue">继续</string>
+    <string name="share_partial">已添加 %1$d 个，%2$d 个无法打开。</string>
+    <string name="share_added_many">已添加的音频文件：%1$d</string>
+    <string name="share_err_copy">ClearVoice 无法读取分享的文件。请重新分享。</string>
+    <string name="share_err_no_space">手机可用空间不足，无法打开此音频。</string>
+    <string name="share_err_too_long">此音频太长，无法打开。ClearVoice 支持最长 2 小时、300 MB 的文件。</string>
+    <string name="share_err_no_audio">此文件中没有音频。</string>
+    <string name="share_err_unreadable">ClearVoice 无法播放此音频。文件可能已损坏，或格式不受此手机支持。</string>
+</resources>

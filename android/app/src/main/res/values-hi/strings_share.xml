@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">ClearVoice से ट्रांसक्राइब करें</string>
+    <string name="share_preparing">आपका ऑडियो तैयार हो रहा है…</string>
+    <string name="share_retry">फिर कोशिश करें</string>
+    <string name="share_close">बंद करें</string>
+    <string name="share_continue">जारी रखें</string>
+    <string name="share_partial">%1$d जोड़ी गईं, %2$d खोली नहीं जा सकीं।</string>
+    <string name="share_added_many">जोड़ी गई ऑडियो फ़ाइलें: %1$d</string>
+    <string name="share_err_copy">ClearVoice शेयर की गई फ़ाइल नहीं पढ़ सका। इसे दोबारा शेयर करके देखें।</string>
+    <string name="share_err_no_space">इस ऑडियो को खोलने के लिए इस फ़ोन में पर्याप्त खाली जगह नहीं है।</string>
+    <string name="share_err_too_long">यह ऑडियो खोलने के लिए बहुत लंबा है। ClearVoice 2 घंटे और 300 MB तक की फ़ाइलें लेता है।</string>
+    <string name="share_err_no_audio">इस फ़ाइल में कोई ऑडियो नहीं है।</string>
+    <string name="share_err_unreadable">ClearVoice यह ऑडियो नहीं चला सका। यह खराब हो सकता है या ऐसे फ़ॉर्मैट में हो सकता है जिसे यह फ़ोन सपोर्ट नहीं करता।</string>
+</resources>
