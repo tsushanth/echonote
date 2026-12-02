@@ -81,6 +81,7 @@ class ShareReceiverActivity : AppCompatActivity() {
         val launch = Intent(this, MainActivity::class.java)
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
         if (ids.size == 1) launch.putExtra(MainActivity.EXTRA_OPEN_RECORDING_ID, ids.first())
+        else launch.putExtra(MainActivity.EXTRA_OPEN_LIST, true)
         startActivity(launch)
         finish()
     }

@@ -9,6 +9,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.kreativekoala.echonote.service.Funnel
+import com.kreativekoala.echonote.ui.navigation.OpenRequest
 import androidx.appcompat.app.AppCompatActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -26,8 +27,14 @@ class MainActivity : AppCompatActivity() {
         ActivityResultContracts.RequestMultiplePermissions()
     ) { _ -> }
 
-    /** A recording the share target just added; the navigation opens it, then clears this. */
-    private var openRecordingId by mutableStateOf<String?>(null)
+    /** What the share target just added; the navigation shows it, then clears this. */
+    private var openRequest by mutableStateOf<OpenRequest?>(null)
+
+    private fun Intent.toOpenRequest(): OpenRequest? = when {
+        hasExtra(EXTRA_OPEN_RECORDING_ID) -> OpenRequest(getStringExtra(EXTRA_OPEN_RECORDING_ID))
+        getBooleanExtra(EXTRA_OPEN_LIST, false) -> OpenRequest(null)
+        else -> null
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -36,12 +43,12 @@ class MainActivity : AppCompatActivity() {
         Funnel.mainOpened()
         requestPermissionsIfNeeded()
         // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
-        if (savedInstanceState == null) openRecordingId = intent?.getStringExtra(EXTRA_OPEN_RECORDING_ID)
+        if (savedInstanceState == null) openRequest = intent?.toOpenRequest()
         setContent {
             EchoNoteTheme {
                 EchoNoteNavigation(
-                    openRecordingId = openRecordingId,
-                    onOpenRecordingHandled = { openRecordingId = null }
+                    openRequest = openRequest,
+                    onOpenRequestHandled = { openRequest = null }
                 )
             }
         }
@@ -51,11 +58,12 @@ class MainActivity : AppCompatActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
-        intent.getStringExtra(EXTRA_OPEN_RECORDING_ID)?.let { openRecordingId = it }
+        intent.toOpenRequest()?.let { openRequest = it }
     }
 
     companion object {
         const val EXTRA_OPEN_RECORDING_ID = "com.kreativekoala.echonote.OPEN_RECORDING_ID"
+        const val EXTRA_OPEN_LIST = "com.kreativekoala.echonote.OPEN_LIST"
     }
 
     private fun requestPermissionsIfNeeded() {
