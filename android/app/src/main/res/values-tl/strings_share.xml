@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">I-transcribe gamit ang ClearVoice</string>
+    <string name="share_preparing">Inihahanda ang audio mo…</string>
+    <string name="share_retry">Subukan ulit</string>
+    <string name="share_close">Isara</string>
+    <string name="share_continue">Magpatuloy</string>
+    <string name="share_partial">%1$d ang naidagdag, %2$d ang hindi mabuksan.</string>
+    <string name="share_added_many">Mga audio file na naidagdag: %1$d</string>
+    <string name="share_err_copy">Hindi mabasa ng ClearVoice ang ibinahaging file. Subukan itong ibahagi ulit.</string>
+    <string name="share_err_no_space">Walang sapat na libreng espasyo sa phone na ito para buksan ang audio na ito.</string>
+    <string name="share_err_too_long">Masyadong mahaba ang audio na ito para buksan. Tumatanggap ang ClearVoice ng mga file na hanggang 2 oras at 300 MB.</string>
+    <string name="share_err_no_audio">Walang audio sa file na ito.</string>
+    <string name="share_err_unreadable">Hindi mapatugtog ng ClearVoice ang audio na ito. Maaaring sira ito o nasa format na hindi sinusuportahan ng phone na ito.</string>
+</resources>

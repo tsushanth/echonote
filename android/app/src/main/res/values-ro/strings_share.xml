@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Transcrie cu ClearVoice</string>
+    <string name="share_preparing">Se pregătește audio…</string>
+    <string name="share_retry">Încearcă din nou</string>
+    <string name="share_close">Închide</string>
+    <string name="share_continue">Continuă</string>
+    <string name="share_partial">%1$d adăugate, %2$d nu au putut fi deschise.</string>
+    <string name="share_added_many">Fișiere audio adăugate: %1$d</string>
+    <string name="share_err_copy">ClearVoice nu a putut citi fișierul partajat. Încearcă să îl partajezi din nou.</string>
+    <string name="share_err_no_space">Nu există suficient spațiu liber pe acest telefon pentru a deschide acest fișier audio.</string>
+    <string name="share_err_too_long">Acest fișier audio este prea lung pentru a fi deschis. ClearVoice acceptă fișiere de până la 2 ore și 300 MB.</string>
+    <string name="share_err_no_audio">Acest fișier nu conține audio.</string>
+    <string name="share_err_unreadable">ClearVoice nu a putut reda acest fișier audio. Poate fi deteriorat sau într-un format neacceptat de acest telefon.</string>
+</resources>

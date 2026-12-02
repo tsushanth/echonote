@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">تفريغ صوتي باستخدام ClearVoice</string>
+    <string name="share_preparing">جارٍ تجهيز الصوت…</string>
+    <string name="share_retry">حاول مرة أخرى</string>
+    <string name="share_close">إغلاق</string>
+    <string name="share_continue">متابعة</string>
+    <string name="share_partial">تمت إضافة %1$d، وتعذر فتح %2$d.</string>
+    <string name="share_added_many">الملفات الصوتية المضافة: %1$d</string>
+    <string name="share_err_copy">تعذر على ClearVoice قراءة الملف المشارَك. جرّب مشاركته مرة أخرى.</string>
+    <string name="share_err_no_space">لا توجد مساحة خالية كافية على هذا الهاتف لفتح هذا الملف الصوتي.</string>
+    <string name="share_err_too_long">هذا الملف الصوتي طويل جدًا ولا يمكن فتحه. يقبل ClearVoice ملفات حتى ساعتين و300 ميغابايت.</string>
+    <string name="share_err_no_audio">لا يوجد صوت في هذا الملف.</string>
+    <string name="share_err_unreadable">تعذر على ClearVoice تشغيل هذا الصوت. قد يكون تالفًا أو بصيغة لا يدعمها هذا الهاتف.</string>
+</resources>

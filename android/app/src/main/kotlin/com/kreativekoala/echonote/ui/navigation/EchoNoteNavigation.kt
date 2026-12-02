@@ -75,7 +75,11 @@ sealed class BottomNavItem(val route: String, val labelResId: Int, val icon: Ima
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun EchoNoteNavigation() {
+fun EchoNoteNavigation(
+    /** A recording to open as soon as nothing is being recorded (set when audio is shared into the app). */
+    openRecordingId: String? = null,
+    onOpenRecordingHandled: () -> Unit = {}
+) {
     val context = LocalContext.current
     val entryPoint = remember {
         EntryPointAccessors.fromApplication(
@@ -125,6 +129,16 @@ fun EchoNoteNavigation() {
         findRecordingId = recordingId; findRecordingTitle = title; findAsk = ask
         findViewModel.open(FindScope(recordingId, title), if (ask) FindMode.ASK else FindMode.FIND, fresh = true)
         showFind = true
+    }
+
+    // Audio shared into the app: open it in the player. A recording in progress is never interrupted; this waits for it.
+    LaunchedEffect(openRecordingId, showRecordingSheet) {
+        val id = openRecordingId
+        if (id != null && !showRecordingSheet) {
+            showRecycleBin = false; showFind = false; showFolderDetail = false
+            playerViewModel.openRecordingAt(id, null) { showPlaybackScreen = true }
+            onOpenRecordingHandled()
+        }
     }
 
     val folders by folderViewModel.folders.collectAsState()

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Розшифрувати в ClearVoice</string>
+    <string name="share_preparing">Готуємо аудіо…</string>
+    <string name="share_retry">Спробувати ще раз</string>
+    <string name="share_close">Закрити</string>
+    <string name="share_continue">Продовжити</string>
+    <string name="share_partial">Додано: %1$d, не вдалося відкрити: %2$d.</string>
+    <string name="share_added_many">Додано аудіофайлів: %1$d</string>
+    <string name="share_err_copy">ClearVoice не вдалося прочитати файл. Спробуйте поділитися ним ще раз.</string>
+    <string name="share_err_no_space">На телефоні недостатньо вільного місця, щоб відкрити це аудіо.</string>
+    <string name="share_err_too_long">Це аудіо задовге, щоб його відкрити. ClearVoice приймає файли до 2 годин і 300 МБ.</string>
+    <string name="share_err_no_audio">У цьому файлі немає аудіо.</string>
+    <string name="share_err_unreadable">ClearVoice не вдалося відтворити це аудіо. Файл може бути пошкоджений або мати формат, який телефон не підтримує.</string>
+</resources>

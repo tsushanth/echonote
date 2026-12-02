@@ -2,8 +2,13 @@ package com.kreativekoala.echonote
 
 import android.Manifest
 import android.content.pm.PackageManager
+import android.content.Intent
 import android.os.Build
 import android.os.Bundle
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import com.kreativekoala.echonote.service.Funnel
 import androidx.appcompat.app.AppCompatActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -21,16 +26,36 @@ class MainActivity : AppCompatActivity() {
         ActivityResultContracts.RequestMultiplePermissions()
     ) { _ -> }
 
+    /** A recording the share target just added; the navigation opens it, then clears this. */
+    private var openRecordingId by mutableStateOf<String?>(null)
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         RatingKit.trackAppOpen(this)
+        Funnel.mainOpened()
         requestPermissionsIfNeeded()
+        // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
+        if (savedInstanceState == null) openRecordingId = intent?.getStringExtra(EXTRA_OPEN_RECORDING_ID)
         setContent {
             EchoNoteTheme {
-                EchoNoteNavigation()
+                EchoNoteNavigation(
+                    openRecordingId = openRecordingId,
+                    onOpenRecordingHandled = { openRecordingId = null }
+                )
             }
         }
+    }
+
+    /** The share target brings an already open app to the front with the new recording. */
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        intent.getStringExtra(EXTRA_OPEN_RECORDING_ID)?.let { openRecordingId = it }
+    }
+
+    companion object {
+        const val EXTRA_OPEN_RECORDING_ID = "com.kreativekoala.echonote.OPEN_RECORDING_ID"
     }
 
     private fun requestPermissionsIfNeeded() {
