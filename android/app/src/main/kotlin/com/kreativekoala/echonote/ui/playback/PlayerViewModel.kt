@@ -37,9 +37,7 @@ import androidx.work.WorkManager
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
@@ -107,8 +105,9 @@ class PlayerViewModel @Inject constructor(
         active
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), -1)
 
-    private val _triggerReview = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
-    val triggerReview: SharedFlow<Unit> = _triggerReview
+    // Counts transcripts finished while this view model lives, so a screen that is already up can re-check for a rating ask.
+    private val _finishedTranscripts = MutableStateFlow(0)
+    val finishedTranscripts: StateFlow<Int> = _finishedTranscripts
 
     // Trim state
     private val _isTrimming = MutableStateFlow(false)
@@ -270,9 +269,12 @@ class PlayerViewModel @Inject constructor(
                     recordingRepository.updateRecording(updatedRec)
                     _currentRecording.value = updatedRec
                     loadStoredSummary(updatedRec) // marks an existing summary as out of date
-                    // Magic moment: the user now has their finished transcript. RatingKit decides whether to ask (it
-                    // needs several moments and a few days of use first); the screen calls it once this is visible.
-                    _triggerReview.tryEmit(Unit)
+                    // Magic moment: the user now has their finished transcript. The user may be anywhere by now, so the
+                    // success is remembered and the ask happens on the next screen that shows it (AskForRatingWhenSettled).
+                    if (result.text.isNotBlank()) {
+                        RatingKit.recordSuccess(context)
+                        _finishedTranscripts.value++
+                    }
                     val contributeVoiceData = settingsRepository.contributeVoiceData.first()
                     enqueueContributionUpload(updatedRec.id)
                     // Auto-copy transcript

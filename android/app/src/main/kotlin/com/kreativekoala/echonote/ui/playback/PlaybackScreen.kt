@@ -7,7 +7,7 @@ import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.widget.Toast
-import com.kreativekoala.ratingkit.RatingKit
+import com.kreativekoala.echonote.ui.components.AskForRatingWhenSettled
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.rememberLazyListState
@@ -95,18 +95,18 @@ fun PlaybackScreen(
     var confirmRetranscribe by remember { mutableStateOf(false) }
     val hasEdits by viewModel.hasEdits.collectAsState()
 
-    LaunchedEffect(Unit) {
-        viewModel.triggerReview.collect {
-            val activity = context as? Activity ?: return@collect
-            RatingKit.trackAction(activity)
-        }
-    }
+    val finishedTranscripts by viewModel.finishedTranscripts.collectAsState()
 
     val rec = recording ?: return
 
     val progress = if (durationMs > 0) currentPositionMs.toFloat() / durationMs.toFloat() else 0f
     val paragraphs = remember(transcriptSegments) { buildParagraphs(transcriptSegments) }
     val hasText = !transcriptionResult.isNullOrBlank()
+    // The rating ask: only with a finished transcript on screen and nothing playing, being read aloud or being edited.
+    AskForRatingWhenSettled(
+        successes = finishedTranscripts,
+        ready = hasText && !isTranscribing && !isPlaying && listenTarget == LISTEN_NONE && editTarget == null && !confirmRetranscribe,
+    )
 
     // Items that sit above the transcript in the list; needed to scroll to the right row.
     val leadingItems = 1 + (if (isTranscribing) 1 else 0) + (if (transcriptionError != null) 1 else 0) +
