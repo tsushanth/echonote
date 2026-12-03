@@ -48,6 +48,8 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         TikTokHelper.initialize(this)
         FacebookSDKHelper.initialize(this)
         RatingKit.init(this, appId = "clearvoice", config = CLEARVOICE_RATING_CONFIG)
+        // Counters, reasons and timings only: tells us whether the review ask is ever reached.
+        RatingKit.setEventListener { Funnel.rating(it.analyticsName, it.analyticsParams) }
         appOpenTracker.incrementOpenCount()
         // Restore on launch: ask Google Play which legacy subscriptions are active. Read-only; gates nothing.
         appScope.launch { entitlements.refresh() }

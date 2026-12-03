@@ -62,6 +62,9 @@ class FunnelTracker(private val sink: FunnelSink, private val once: OnceStore) {
         sink.log("share", mapOf("what" to what))
     }
 
+    /** Play review ask (RatingKit.setEventListener): fixed names, reasons, counters and timings; no user data. */
+    fun rating(name: String, params: Map<String, String>) = sink.log(name, params)
+
     // --- Listen / Find / Ask. Params are whitelisted below, so text can never reach analytics. ---
 
     /** [source] is one of "summary", "segment", "transcript", "passage". */
@@ -229,4 +232,5 @@ object Funnel {
     fun shareTranscriptionFailed(message: String) { tracker?.shareTranscriptionFailed(message) }
     fun premiumRowViewed() { tracker?.premiumRowViewed() }
     fun premiumSheetOpened() { tracker?.premiumSheetOpened() }
+    fun rating(name: String, params: Map<String, String>) { tracker?.rating(name, params) }
 }

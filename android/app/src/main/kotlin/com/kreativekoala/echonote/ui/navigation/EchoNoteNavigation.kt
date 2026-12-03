@@ -26,6 +26,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.hilt.navigation.compose.hiltViewModel
+import com.kreativekoala.echonote.ui.components.AskForRatingWhenSettled
 import com.kreativekoala.echonote.R
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.NavGraph.Companion.findStartDestination
@@ -251,6 +252,10 @@ fun EchoNoteNavigation(
                 modifier = Modifier.padding(innerPadding)
             ) {
                 composable(BottomNavItem.Recordings.route) {
+                    // A transcript that finished while the user was not on it (they left the player) is asked about here.
+                    val finishedTranscripts by playerViewModel.finishedTranscripts.collectAsState()
+                    val playing by playerViewModel.isPlaying.collectAsState()
+                    AskForRatingWhenSettled(successes = finishedTranscripts, ready = !showConsentScreen && !playing)
                     RecordingsListScreen(
                         onRecordClick = { showRecordingSheet = true },
                         onRecordingClick = { recording ->

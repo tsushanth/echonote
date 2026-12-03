@@ -122,3 +122,10 @@ campaigns. Removing those SDKs would shrink the disclosure; that is a separate d
 
 Firebase console > Analytics > Events / Funnels (events appear after about a day; DebugView is immediate on a
 device with `adb shell setprop debug.firebase.analytics.app <package>`).
+
+## Play review ask (since 1.15.7)
+
+Sent from the RatingKit listener through `Funnel.rating`: `rating_moment` (source, moments), `rating_eligible`,
+`rating_blocked` (reason), `rating_ask` (attempt), `rating_request_failed`, `rating_flow` (elapsed_ms, likely_shown).
+Google never says whether the sheet was shown; `likely_shown` only means the call took at least a second. Experiment from
+2026-12-03: no day gate (first transcript on install day can be asked about); read after four weeks against Play ratings.
