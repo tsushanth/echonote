@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">علامت‌گذاری کلمات نامطمئن</string>
+    <string name="flags_setting_desc">زیر کلماتی که بررسی دوم با آن‌ها موافق نیست خط می‌کشد. به کیفیت دقیق و یک دانلود یک‌باره حدود 45 MB (مدل سریع) نیاز دارد و زمان پردازش را بیشتر می‌کند. روی دستگاه شما اجرا می‌شود.</string>
+    <string name="flags_setting_unsupported">برای %1$s در دسترس نیست، بنابراین کلمه‌ای علامت‌گذاری نمی‌شود.</string>
+    <string name="flags_a11y_unsure">نامطمئن</string>
+</resources>

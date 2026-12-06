@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Prepisovanje v jeziku: %1$s</string>
+    <string name="first_run_language_body">Vsak jezik se prenese enkrat, nato prepisuje v telefonu brez interneta.</string>
+    <string name="first_run_language_change">Spremeni</string>
+    <string name="first_run_language_ok">Videti je prav</string>
+    <string name="first_run_engine_hint">Za jezik %1$s Natančno naredi precej manj napak: v našem testu približno %3$d%% napak proti %2$d%% pri Hitro. Prenos je velik %4$d MB, enkrat.</string>
+    <string name="first_run_engine_use">Uporabi Natančno</string>
+    <string name="first_run_engine_on">Natančno je vklopljeno. Ob prvem prepisu prenese %1$d MB, enkrat.</string>
+</resources>

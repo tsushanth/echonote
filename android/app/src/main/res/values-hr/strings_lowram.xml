@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Precizni model treba više memorije nego što ovaj telefon ima, pa jezik %1$s umjesto njega koristi brzi. Oznake govornika nisu dostupne.</string>
+    <string name="settings_accurate_lowram_smaller">Ovaj telefon ima manje memorije nego što je potrebno najboljem modelu, pa precizni način koristi manji model (preuzimanje od %1$d MB, jednokratno). Malo je manje točan nego na telefonima s više memorije. Oznake govornika i dalje rade.</string>
+</resources>

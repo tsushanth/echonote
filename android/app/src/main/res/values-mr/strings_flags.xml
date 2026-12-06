@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">अनिश्चित शब्द चिन्हांकित करा</string>
+    <string name="flags_setting_desc">दुसऱ्या तपासणीत जुळत नसलेल्या शब्दांना अधोरेखित करते. Accurate गुणवत्ता आवश्यक आहे, सुमारे 45 MB (Fast मॉडेल) चे एकदाच डाउनलोड लागते आणि प्रक्रियेला जास्त वेळ लागतो. तुमच्या डिव्हाइसवर चालते.</string>
+    <string name="flags_setting_unsupported">%1$s साठी उपलब्ध नाही, त्यामुळे कोणतेही शब्द चिन्हांकित केले जात नाहीत.</string>
+    <string name="flags_a11y_unsure">अनिश्चित</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Transkripcijos kalba</string>
+    <string name="language_picker_close">Uždaryti</string>
+    <string name="language_picker_intro">Ženkleliai pagrįsti skaitomos kalbos testais. Tikri įrašai su triukšmu, akcentais ar tarmėmis yra sudėtingesni, todėl tikėkitės daugiau klaidų, nei rodo skaičiai.</string>
+    <string name="language_section_supported">Palaikoma</string>
+    <string name="language_section_experimental">Eksperimentinė: tikėkitės daug klaidų</string>
+    <string name="language_section_bigger_phone">Reikia galingesnio telefono</string>
+    <string name="language_section_not_yet">Dar nepalaikoma</string>
+    <string name="language_badge_supported">Palaikoma</string>
+    <string name="language_badge_experimental">Eksperimentinė</string>
+    <string name="language_accurate_size">Tikslus: %1$s, %2$d MB atsisiuntimas, vieną kartą.</string>
+    <string name="language_accurate_size_large">Tikslus: %1$s, %2$d MB atsisiuntimas, vieną kartą. Didelis atsisiuntimas: naudokite Wi-Fi.</string>
+    <string name="language_fast_size">Greitas: %1$d MB atsisiuntimas, vieną kartą.</string>
+    <string name="language_fast_unavailable">Šiai kalbai nėra Greito modelio. Visada naudojamas Tikslus.</string>
+    <string name="language_fast_poor">Greitas nėra pakankamai tikslus šiai kalbai, todėl visada naudojamas Tikslus.</string>
+    <string name="language_ram_smaller">Šiame telefone yra mažiau atminties, nei reikia geriausiam modeliui, todėl naudojamas mažesnis ir rezultatai yra mažiau tikslūs.</string>
+    <string name="language_ram_needs_bigger">Reikia telefono su 6 GB ar daugiau atminties (%1$s, %2$d MB). Šis telefonas jo paleisti negali.</string>
+    <string name="language_not_yet_closest">Dar nepalaikoma: mūsų teste klaidų buvo %1$d%%. Artimiausia galima: %2$s.</string>
+    <string name="language_not_yet_none">Dar nepalaikoma: mūsų teste klaidų buvo %1$d%%, per daug, kad būtų naudinga. Nėra nieko panašaus.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s neturi Greito modelio, todėl visada naudojamas Tikslus (%2$s, %3$d MB atsisiuntimas, vieną kartą).</string>
+    <string name="settings_accurate_fast_poor">Greitas nėra pakankamai tikslus kalbai %1$s, todėl visada naudojamas Tikslus (%2$s, %3$d MB atsisiuntimas, vieną kartą).</string>
+    <string name="settings_accurate_needs_bigger">Kalbai %1$s reikia telefono su 6 GB ar daugiau atminties (%2$s, %3$d MB). Šis telefonas jo paleisti negali.</string>
+    <string name="settings_language_experimental_note">%1$s yra eksperimentinė: mūsų teste apie %2$d%% rezultato buvo neteisinga.</string>
+    <string name="language_dialect_warning">%1$s tinka standartinei (oficialiai) kalbai, pavyzdžiui, naujienoms ir paskaitoms. Kasdienė tarmiška kalba atpažįstama gerokai prasčiau: mūsų Egipto tarmės teste apie du trečdaliai žodžių buvo neteisingi.</string>
+    <string name="language_search_hint">Ieškoti kalbų</string>
+    <string name="language_search_no_match">Nėra kalbų, atitinkančių paiešką.</string>
+</resources>

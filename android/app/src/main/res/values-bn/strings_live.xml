@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">লাইভ ট্রান্সক্রিপ্ট</string>
+    <string name="live_transcript_starting">প্রস্তুত হচ্ছে...</string>
+    <string name="live_transcript_listening">শুনছে...</string>
+    <string name="live_transcript_no_model">লাইভ ট্রান্সক্রিপ্টের জন্য দ্রুত মডেল দরকার। ডাউনলোড করতে একবার দ্রুত ট্রান্সক্রিপশন চালান। রেকর্ডিং চলতে থাকবে।</string>
+    <string name="live_transcript_not_for_language">এই ভাষার জন্য লাইভ শব্দ উপলব্ধ নেই। আপনি থামালে রেকর্ডিং ট্রান্সক্রাইব করা হবে।</string>
+    <string name="live_transcript_unavailable">লাইভ ট্রান্সক্রিপ্ট বন্ধ হয়েছে। রেকর্ডিং চলতে থাকবে।</string>
+    <string name="settings_live_transcript_title">রেকর্ডিংয়ের সময় লাইভ ট্রান্সক্রিপ্ট</string>
+    <string name="settings_live_transcript_subtitle">আপনি বলার সঙ্গে সঙ্গে শব্দ দেখায়। বেশি ব্যাটারি লাগে। আপনার ভাষার জন্য দ্রুত মডেল দরকার (Android 10 বা নতুন)।</string>
+</resources>

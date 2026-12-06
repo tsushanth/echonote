@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Natančno potrebuje več pomnilnika, kot ga ima ta telefon, zato jezik %1$s uporablja Hitro. Oznake govorcev niso na voljo.</string>
+    <string name="settings_accurate_lowram_smaller">Ta telefon ima manj pomnilnika, kot ga potrebuje najboljši model, zato Natančno uporablja manjši model (enkratni prenos %1$d MB). Je malo manj natančen kot na telefonih z več pomnilnika. Oznake govorcev še vedno delujejo.</string>
+</resources>

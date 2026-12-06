@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Transkripsjonsspråk</string>
+    <string name="language_picker_close">Lukk</string>
+    <string name="language_picker_intro">Merkene er basert på tester med opplest tale. Ekte opptak med støy, aksenter eller dialekter er vanskeligere, så forvent flere feil enn tallene tilsier.</string>
+    <string name="language_section_supported">Støttet</string>
+    <string name="language_section_experimental">Eksperimentell: forvent mange feil</string>
+    <string name="language_section_bigger_phone">Krever en kraftigere telefon</string>
+    <string name="language_section_not_yet">Ikke støttet ennå</string>
+    <string name="language_badge_supported">Støttet</string>
+    <string name="language_badge_experimental">Eksperimentell</string>
+    <string name="language_accurate_size">Nøyaktig: %1$s, %2$d MB nedlasting, én gang.</string>
+    <string name="language_accurate_size_large">Nøyaktig: %1$s, %2$d MB nedlasting, én gang. Stor nedlasting: bruk Wi-Fi.</string>
+    <string name="language_fast_size">Rask: %1$d MB nedlasting, én gang.</string>
+    <string name="language_fast_unavailable">Ingen Rask-modell for dette språket. Nøyaktig brukes alltid.</string>
+    <string name="language_fast_poor">Rask er ikke nøyaktig nok for dette språket, så Nøyaktig brukes alltid.</string>
+    <string name="language_ram_smaller">Denne telefonen har mindre minne enn den beste modellen krever, så en mindre modell brukes, og resultatene blir mindre nøyaktige.</string>
+    <string name="language_ram_needs_bigger">Krever en telefon med 6 GB minne eller mer (%1$s, %2$d MB). Denne telefonen kan ikke kjøre den.</string>
+    <string name="language_not_yet_closest">Støttes ikke ennå: den fikk %1$d%% feil i testen vår. Nærmeste tilgjengelige: %2$s.</string>
+    <string name="language_not_yet_none">Støttes ikke ennå: den fikk %1$d%% feil i testen vår, for mange til å være nyttig. Ingenting i nærheten er tilgjengelig.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s har ingen Rask-modell, så Nøyaktig (%2$s, %3$d MB nedlasting, én gang) brukes alltid.</string>
+    <string name="settings_accurate_fast_poor">Rask er ikke nøyaktig nok for %1$s, så Nøyaktig (%2$s, %3$d MB nedlasting, én gang) brukes alltid.</string>
+    <string name="settings_accurate_needs_bigger">%1$s krever en telefon med 6 GB minne eller mer (%2$s, %3$d MB). Denne telefonen kan ikke kjøre den.</string>
+    <string name="settings_language_experimental_note">%1$s er eksperimentell: i testen vår ble omtrent %2$d%% av den feil.</string>
+    <string name="language_dialect_warning">%1$s fungerer for standard (formelt) talespråk, som nyheter og forelesninger. Dagligdags dialekttale er mye dårligere: omtrent to tredjedeler av ordene ble feil i vår test med egyptisk dialekt.</string>
+    <string name="language_search_hint">Søk etter språk</string>
+    <string name="language_search_no_match">Ingen språk samsvarer med søket ditt.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Apkopot</string>
+    <string name="summary_title_key_points">Galvenie punkti</string>
+    <string name="summary_title_ai">Kopsavilkums</string>
+    <string name="summary_note_extracted">Teikumi, kas izvēlēti no atšifrējuma</string>
+    <string name="summary_note_ai">Uzrakstījis ierīces MI</string>
+    <string name="summary_working">Meklē galvenos punktus…</string>
+    <string name="summary_too_short">Šis atšifrējums ir pārāk īss, lai to apkopotu.</string>
+    <string name="summary_stale">Atšifrējums mainījās pēc šo galveno punktu izveides.</string>
+    <string name="summary_update">Atjaunināt</string>
+    <string name="summary_copy">Kopēt galvenos punktus</string>
+    <string name="summary_copied">Galvenie punkti nokopēti</string>
+    <string name="summary_hide">Paslēpt galvenos punktus</string>
+    <string name="summary_show">Rādīt galvenos punktus</string>
+</resources>

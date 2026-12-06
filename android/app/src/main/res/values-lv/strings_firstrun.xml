@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Transkribēšana valodā: %1$s</string>
+    <string name="first_run_language_body">Katra valoda tiek lejupielādēta vienreiz, pēc tam transkribē jūsu tālrunī bez interneta.</string>
+    <string name="first_run_language_change">Mainīt</string>
+    <string name="first_run_language_ok">Šķiet pareizi</string>
+    <string name="first_run_engine_hint">Valodai %1$s režīms Precīzi pieļauj ievērojami mazāk kļūdu: mūsu testā aptuveni %3$d%% kļūdu pret %2$d%% režīmā Ātri. Tā ir %4$d MB lejupielāde, vienreiz.</string>
+    <string name="first_run_engine_use">Izmantot Precīzi</string>
+    <string name="first_run_engine_on">Režīms Precīzi ir ieslēgts. Pirmajā transkribēšanas reizē tiks lejupielādēti %1$d MB, vienreiz.</string>
+</resources>

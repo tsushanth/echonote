@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">অনিশ্চিত শব্দ চিহ্নিত করুন</string>
+    <string name="flags_setting_desc">দ্বিতীয় যাচাইয়ে যে শব্দগুলো মেলে না সেগুলোর নিচে দাগ দেয়। Accurate মান প্রয়োজন, প্রায় 45 MB-এর একবারের ডাউনলোড (Fast মডেল) এবং প্রসেসিংয়ে বেশি সময় লাগে। আপনার ডিভাইসেই চলে।</string>
+    <string name="flags_setting_unsupported">%1$s-এর জন্য উপলব্ধ নয়, তাই কোনো শব্দ চিহ্নিত হবে না।</string>
+    <string name="flags_a11y_unsure">অনিশ্চিত</string>
+</resources>

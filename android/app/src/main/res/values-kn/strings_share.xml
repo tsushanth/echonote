@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice ಮೂಲಕ ಪ್ರತಿಲೇಖಿಸಿ</string>
+    <string name="share_preparing">ನಿಮ್ಮ ಆಡಿಯೊ ಸಿದ್ಧವಾಗುತ್ತಿದೆ…</string>
+    <string name="share_retry">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="share_close">ಮುಚ್ಚಿ</string>
+    <string name="share_continue">ಮುಂದುವರಿಸಿ</string>
+    <string name="share_partial">%1$d ಸೇರಿಸಲಾಗಿದೆ, %2$d ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="share_added_many">ಸೇರಿಸಿದ ಆಡಿಯೊ ಫೈಲ್‌ಗಳು: %1$d</string>
+    <string name="share_err_copy">ClearVoice ಹಂಚಿದ ಫೈಲ್ ಅನ್ನು ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೊಮ್ಮೆ ಹಂಚಲು ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="share_err_no_space">ಈ ಆಡಿಯೊ ತೆರೆಯಲು ಈ ಫೋನ್‌ನಲ್ಲಿ ಸಾಕಷ್ಟು ಖಾಲಿ ಸ್ಥಳವಿಲ್ಲ.</string>
+    <string name="share_err_too_long">ಈ ಆಡಿಯೊ ತೆರೆಯಲು ತುಂಬಾ ಉದ್ದವಾಗಿದೆ. ClearVoice 2 ಗಂಟೆ ಮತ್ತು 300 MB ವರೆಗಿನ ಫೈಲ್‌ಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ.</string>
+    <string name="share_err_no_audio">ಈ ಫೈಲ್‌ನಲ್ಲಿ ಆಡಿಯೊ ಇಲ್ಲ.</string>
+    <string name="share_err_unreadable">ClearVoice ಈ ಆಡಿಯೊವನ್ನು ಪ್ಲೇ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಇದು ಹಾನಿಗೊಳಗಾಗಿರಬಹುದು ಅಥವಾ ಈ ಫೋನ್ ಬೆಂಬಲಿಸದ ಫಾರ್ಮ್ಯಾಟ್‌ನಲ್ಲಿರಬಹುದು.</string>
+</resources>

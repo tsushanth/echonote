@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice மூலம் எழுத்துப்படி செய்</string>
+    <string name="share_preparing">உங்கள் ஆடியோவைத் தயார் செய்கிறது…</string>
+    <string name="share_retry">மீண்டும் முயலவும்</string>
+    <string name="share_close">மூடு</string>
+    <string name="share_continue">தொடர்க</string>
+    <string name="share_partial">%1$d சேர்க்கப்பட்டது, %2$d திறக்க முடியவில்லை.</string>
+    <string name="share_added_many">சேர்க்கப்பட்ட ஆடியோ கோப்புகள்: %1$d</string>
+    <string name="share_err_copy">பகிரப்பட்ட கோப்பை ClearVoice படிக்க முடியவில்லை. மீண்டும் பகிர்ந்து பாருங்கள்.</string>
+    <string name="share_err_no_space">இந்த ஆடியோவைத் திறக்க ஃபோனில் போதுமான காலி இடம் இல்லை.</string>
+    <string name="share_err_too_long">இந்த ஆடியோ திறக்க முடியாத அளவு நீளமானது. ClearVoice 2 மணி நேரம் மற்றும் 300 MB வரையிலான கோப்புகளை ஏற்கும்.</string>
+    <string name="share_err_no_audio">இந்தக் கோப்பில் ஆடியோ இல்லை.</string>
+    <string name="share_err_unreadable">இந்த ஆடியோவை ClearVoice இயக்க முடியவில்லை. இது சேதமடைந்திருக்கலாம் அல்லது இந்த ஃபோன் ஆதரிக்காத வடிவத்தில் இருக்கலாம்.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">सारांश करा</string>
+    <string name="summary_title_key_points">मुख्य मुद्दे</string>
+    <string name="summary_title_ai">सारांश</string>
+    <string name="summary_note_extracted">ट्रान्सक्रिप्टमधून निवडलेली वाक्ये</string>
+    <string name="summary_note_ai">डिव्हाइसवरील AI ने लिहिलेले</string>
+    <string name="summary_working">मुख्य मुद्दे शोधत आहे…</string>
+    <string name="summary_too_short">सारांश करण्यासाठी हे ट्रान्सक्रिप्ट खूप लहान आहे.</string>
+    <string name="summary_stale">हे मुख्य मुद्दे तयार केल्यानंतर ट्रान्सक्रिप्ट बदलले.</string>
+    <string name="summary_update">अपडेट करा</string>
+    <string name="summary_copy">मुख्य मुद्दे कॉपी करा</string>
+    <string name="summary_copied">मुख्य मुद्दे कॉपी केले</string>
+    <string name="summary_hide">मुख्य मुद्दे लपवा</string>
+    <string name="summary_show">मुख्य मुद्दे दाखवा</string>
+</resources>

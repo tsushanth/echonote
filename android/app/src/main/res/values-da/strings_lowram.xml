@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Nøjagtig kræver mere hukommelse, end denne telefon har, så %1$s bruger Hurtig i stedet. Talermærkater er ikke tilgængelige.</string>
+    <string name="settings_accurate_lowram_smaller">Denne telefon har mindre hukommelse, end den bedste model kræver, så Nøjagtig bruger en mindre model (%1$d MB download, kun én gang). Den er lidt mindre nøjagtig end på telefoner med mere hukommelse. Talermærkater virker stadig.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">சுருக்கு</string>
+    <string name="summary_title_key_points">முக்கியப் புள்ளிகள்</string>
+    <string name="summary_title_ai">சுருக்கம்</string>
+    <string name="summary_note_extracted">எழுத்துப்படியிலிருந்து தேர்ந்தெடுக்கப்பட்ட வாக்கியங்கள்</string>
+    <string name="summary_note_ai">சாதனத்திலேயே இயங்கும் AI எழுதியது</string>
+    <string name="summary_working">முக்கியப் புள்ளிகளைக் கண்டறிகிறது…</string>
+    <string name="summary_too_short">சுருக்குவதற்கு இந்த எழுத்துப்படி மிகவும் சிறியது.</string>
+    <string name="summary_stale">இந்த முக்கியப் புள்ளிகள் உருவாக்கப்பட்ட பிறகு எழுத்துப்படி மாறியுள்ளது.</string>
+    <string name="summary_update">புதுப்பி</string>
+    <string name="summary_copy">முக்கியப் புள்ளிகளை நகலெடு</string>
+    <string name="summary_copied">முக்கியப் புள்ளிகள் நகலெடுக்கப்பட்டன</string>
+    <string name="summary_hide">முக்கியப் புள்ளிகளை மறை</string>
+    <string name="summary_show">முக்கியப் புள்ளிகளைக் காட்டு</string>
+</resources>

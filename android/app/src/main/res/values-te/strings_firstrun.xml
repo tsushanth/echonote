@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$sలో ట్రాన్స్‌క్రైబ్ చేస్తోంది</string>
+    <string name="first_run_language_body">ప్రతి భాష ఒక్కసారి డౌన్‌లోడ్ అవుతుంది, ఆ తర్వాత ఇంటర్నెట్ లేకుండా మీ ఫోన్‌లోనే ట్రాన్స్‌క్రైబ్ అవుతుంది.</string>
+    <string name="first_run_language_change">మార్చండి</string>
+    <string name="first_run_language_ok">సరిగ్గా ఉంది</string>
+    <string name="first_run_engine_hint">%1$s కోసం, Accurate చాలా తక్కువ పొరపాట్లు చేస్తుంది: మా పరీక్షలో Fast‌కు %2$d%% ఉండగా దీనికి సుమారు %3$d%% పొరపాట్లు. ఇది %4$d MB డౌన్‌లోడ్, ఒక్కసారి మాత్రమే.</string>
+    <string name="first_run_engine_use">Accurate ఉపయోగించండి</string>
+    <string name="first_run_engine_on">Accurate ఆన్‌లో ఉంది. మీరు మొదటిసారి ట్రాన్స్‌క్రైబ్ చేసినప్పుడు %1$d MB డౌన్‌లోడ్ అవుతుంది, ఒక్కసారి మాత్రమే.</string>
+</resources>

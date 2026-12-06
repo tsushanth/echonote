@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">અનિશ્ચિત શબ્દો ચિહ્નિત કરો</string>
+    <string name="flags_setting_desc">જે શબ્દો સાથે બીજી તપાસ સહમત નથી થતી તેની નીચે લીટી દોરે છે. Accurate ગુણવત્તા જરૂરી છે, લગભગ 45 MB નું એક વારનું ડાઉનલોડ (Fast મૉડલ) અને પ્રક્રિયામાં વધુ સમય લાગે છે. તમારા ડિવાઇસ પર ચાલે છે.</string>
+    <string name="flags_setting_unsupported">%1$s માટે ઉપલબ્ધ નથી, તેથી કોઈ શબ્દ ચિહ્નિત થતા નથી.</string>
+    <string name="flags_a11y_unsure">અનિશ્ચિત</string>
+</resources>

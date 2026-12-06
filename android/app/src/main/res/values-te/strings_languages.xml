@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ట్రాన్స్‌క్రిప్షన్ భాష</string>
+    <string name="language_picker_close">మూసివేయండి</string>
+    <string name="language_picker_intro">బ్యాడ్జ్‌లు చదివిన ప్రసంగంపై చేసిన పరీక్షల నుండి వచ్చాయి. శబ్దం, యాసలు లేదా మాండలికాలు ఉన్న నిజమైన రికార్డింగ్‌లు కష్టమైనవి, కాబట్టి సంఖ్యలు సూచించిన దానికంటే ఎక్కువ పొరపాట్లు ఉండవచ్చు.</string>
+    <string name="language_section_supported">మద్దతు ఉన్నవి</string>
+    <string name="language_section_experimental">ప్రయోగాత్మకం: చాలా పొరపాట్లు ఉండవచ్చు</string>
+    <string name="language_section_bigger_phone">పెద్ద ఫోన్ అవసరం</string>
+    <string name="language_section_not_yet">ఇంకా మద్దతు లేదు</string>
+    <string name="language_badge_supported">మద్దతు ఉంది</string>
+    <string name="language_badge_experimental">ప్రయోగాత్మకం</string>
+    <string name="language_accurate_size">ఖచ్చితమైనది: %1$s, %2$d MB డౌన్‌లోడ్, ఒక్కసారి మాత్రమే.</string>
+    <string name="language_accurate_size_large">ఖచ్చితమైనది: %1$s, %2$d MB డౌన్‌లోడ్, ఒక్కసారి మాత్రమే. పెద్ద డౌన్‌లోడ్: Wi-Fi ఉపయోగించండి.</string>
+    <string name="language_fast_size">వేగవంతమైనది: %1$d MB డౌన్‌లోడ్, ఒక్కసారి మాత్రమే.</string>
+    <string name="language_fast_unavailable">ఈ భాషకు వేగవంతమైన మోడల్ లేదు. ఎల్లప్పుడూ ఖచ్చితమైనది ఉపయోగించబడుతుంది.</string>
+    <string name="language_fast_poor">ఈ భాషకు వేగవంతమైనది తగినంత ఖచ్చితంగా లేదు, కాబట్టి ఎల్లప్పుడూ ఖచ్చితమైనది ఉపయోగించబడుతుంది.</string>
+    <string name="language_ram_smaller">ఉత్తమ మోడల్‌కు అవసరమైన దానికంటే ఈ ఫోన్‌లో తక్కువ మెమరీ ఉంది, కాబట్టి చిన్న మోడల్ ఉపయోగించబడుతుంది మరియు ఫలితాలు తక్కువ ఖచ్చితంగా ఉంటాయి.</string>
+    <string name="language_ram_needs_bigger">6 GB లేదా అంతకంటే ఎక్కువ మెమరీ ఉన్న ఫోన్ అవసరం (%1$s, %2$d MB). ఈ ఫోన్‌లో ఇది పని చేయదు.</string>
+    <string name="language_not_yet_closest">ఇంకా మద్దతు లేదు: మా పరీక్షలో దీనికి %1$d%% లోపాలు వచ్చాయి. అందుబాటులో ఉన్న అత్యంత దగ్గరిది: %2$s.</string>
+    <string name="language_not_yet_none">ఇంకా మద్దతు లేదు: మా పరీక్షలో దీనికి %1$d%% లోపాలు వచ్చాయి, ఉపయోగపడటానికి చాలా ఎక్కువ. దగ్గరగా ఉన్నది ఏదీ అందుబాటులో లేదు.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s కు వేగవంతమైన మోడల్ లేదు, కాబట్టి ఎల్లప్పుడూ ఖచ్చితమైనది (%2$s, %3$d MB డౌన్‌లోడ్, ఒక్కసారి మాత్రమే) ఉపయోగించబడుతుంది.</string>
+    <string name="settings_accurate_fast_poor">%1$s కు వేగవంతమైనది తగినంత ఖచ్చితంగా లేదు, కాబట్టి ఎల్లప్పుడూ ఖచ్చితమైనది (%2$s, %3$d MB డౌన్‌లోడ్, ఒక్కసారి మాత్రమే) ఉపయోగించబడుతుంది.</string>
+    <string name="settings_accurate_needs_bigger">%1$s కు 6 GB లేదా అంతకంటే ఎక్కువ మెమరీ ఉన్న ఫోన్ అవసరం (%2$s, %3$d MB). ఈ ఫోన్‌లో ఇది పని చేయదు.</string>
+    <string name="settings_language_experimental_note">%1$s ప్రయోగాత్మకం: మా పరీక్షలో దాదాపు %2$d%% తప్పుగా వచ్చింది.</string>
+    <string name="language_dialect_warning">%1$s వార్తలు, ఉపన్యాసాల వంటి ప్రామాణిక (అధికారిక) ప్రసంగానికి పని చేస్తుంది. రోజువారీ మాండలిక ప్రసంగంలో ఫలితాలు చాలా దారుణంగా ఉంటాయి: మా ఈజిప్షియన్ మాండలిక పరీక్షలో మూడింట రెండు వంతుల పదాలు తప్పుగా వచ్చాయి.</string>
+    <string name="language_search_hint">భాషలను వెతకండి</string>
+    <string name="language_search_no_match">మీ శోధనకు సరిపోలే భాష లేదు.</string>
+</resources>

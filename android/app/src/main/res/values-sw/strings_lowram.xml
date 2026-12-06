@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Sahihi inahitaji kumbukumbu zaidi kuliko simu hii ilivyo nayo, kwa hivyo %1$s hutumia Haraka badala yake. Lebo za wazungumzaji hazipatikani.</string>
+    <string name="settings_accurate_lowram_smaller">Simu hii ina kumbukumbu ndogo kuliko modeli bora inavyohitaji, kwa hivyo Sahihi hutumia modeli ndogo zaidi (upakuaji wa MB %1$d, mara moja). Ni hafifu kidogo kuliko kwenye simu zenye kumbukumbu zaidi. Lebo za wazungumzaji bado zinafanya kazi.</string>
+</resources>

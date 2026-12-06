@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Transkripcija gyvai</string>
+    <string name="live_transcript_starting">Ruošiamasi...</string>
+    <string name="live_transcript_listening">Klausoma...</string>
+    <string name="live_transcript_no_model">Transkripcijai gyvai reikia Greito modelio. Vieną kartą atlikite Greitą transkripciją, kad jį atsisiųstumėte. Įrašymas tęsiamas.</string>
+    <string name="live_transcript_not_for_language">Žodžiai gyvai šiai kalbai nepasiekiami. Įrašas transkribuojamas, kai sustabdote.</string>
+    <string name="live_transcript_unavailable">Transkripcija gyvai sustojo. Įrašymas tęsiamas.</string>
+    <string name="settings_live_transcript_title">Transkripcija gyvai įrašant</string>
+    <string name="settings_live_transcript_subtitle">Rodo žodžius, kai kalbate. Naudoja daugiau baterijos. Reikia jūsų kalbos Greito modelio (Android 10 ar naujesnė).</string>
+</resources>

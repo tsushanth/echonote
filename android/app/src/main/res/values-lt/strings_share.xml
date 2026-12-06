@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Transkribuoti su ClearVoice</string>
+    <string name="share_preparing">Ruošiamas jūsų garso įrašas…</string>
+    <string name="share_retry">Bandyti dar kartą</string>
+    <string name="share_close">Uždaryti</string>
+    <string name="share_continue">Tęsti</string>
+    <string name="share_partial">Pridėta: %1$d, nepavyko atidaryti: %2$d.</string>
+    <string name="share_added_many">Pridėta garso failų: %1$d</string>
+    <string name="share_err_copy">ClearVoice nepavyko perskaityti bendrinamo failo. Pabandykite bendrinti dar kartą.</string>
+    <string name="share_err_no_space">Šiame telefone nepakanka laisvos vietos šiam garso įrašui atidaryti.</string>
+    <string name="share_err_too_long">Šis garso įrašas per ilgas, kad būtų atidarytas. ClearVoice priima failus iki 2 valandų ir 300 MB.</string>
+    <string name="share_err_no_audio">Šiame faile nėra garso.</string>
+    <string name="share_err_unreadable">ClearVoice nepavyko atkurti šio garso įrašo. Jis gali būti pažeistas arba tokio formato, kurio šis telefonas nepalaiko.</string>
+</resources>

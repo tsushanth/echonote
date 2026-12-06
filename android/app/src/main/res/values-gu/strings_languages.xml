@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ટ્રાન્સક્રિપ્શન ભાષા</string>
+    <string name="language_picker_close">બંધ કરો</string>
+    <string name="language_picker_intro">બૅજ વાંચેલી બોલીના ટેસ્ટ પરથી આવે છે. ઘોંઘાટ, લહેકા કે બોલીવાળા વાસ્તવિક રેકોર્ડિંગ વધુ મુશ્કેલ હોય છે, તેથી આંકડા કરતાં વધુ ભૂલોની અપેક્ષા રાખો.</string>
+    <string name="language_section_supported">સમર્થિત</string>
+    <string name="language_section_experimental">પ્રાયોગિક: ઘણી ભૂલોની અપેક્ષા રાખો</string>
+    <string name="language_section_bigger_phone">વધુ સક્ષમ ફોન જરૂરી</string>
+    <string name="language_section_not_yet">હજી સમર્થિત નથી</string>
+    <string name="language_badge_supported">સપોર્ટેડ</string>
+    <string name="language_badge_experimental">પ્રાયોગિક</string>
+    <string name="language_accurate_size">સચોટ: %1$s, %2$d MB ડાઉનલોડ, એક જ વાર.</string>
+    <string name="language_accurate_size_large">સચોટ: %1$s, %2$d MB ડાઉનલોડ, એક જ વાર. મોટું ડાઉનલોડ: Wi-Fi વાપરો.</string>
+    <string name="language_fast_size">ઝડપી: %1$d MB ડાઉનલોડ, એક જ વાર.</string>
+    <string name="language_fast_unavailable">આ ભાષા માટે ઝડપી મોડેલ નથી. હંમેશા સચોટ વપરાય છે.</string>
+    <string name="language_fast_poor">આ ભાષા માટે ઝડપી પૂરતું સચોટ નથી, તેથી હંમેશા સચોટ વપરાય છે.</string>
+    <string name="language_ram_smaller">શ્રેષ્ઠ મોડેલને જેટલી મેમરી જોઈએ તેટલી આ ફોનમાં નથી, તેથી નાનું મોડેલ વપરાય છે અને પરિણામો ઓછા સચોટ આવે છે.</string>
+    <string name="language_ram_needs_bigger">6 GB કે તેથી વધુ મેમરીવાળો ફોન જોઈએ (%1$s, %2$d MB). આ ફોન તેને ચલાવી શકતો નથી.</string>
+    <string name="language_not_yet_closest">હજી સપોર્ટેડ નથી: અમારા પરીક્ષણમાં તેમાં %1$d%% ભૂલો આવી. સૌથી નજીકની ઉપલબ્ધ: %2$s.</string>
+    <string name="language_not_yet_none">હજી સપોર્ટેડ નથી: અમારા પરીક્ષણમાં તેમાં %1$d%% ભૂલો આવી, જે ઉપયોગી થવા માટે ઘણી વધારે છે. કોઈ નજીકની ભાષા ઉપલબ્ધ નથી.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s માટે ઝડપી મોડેલ નથી, તેથી હંમેશા સચોટ (%2$s, %3$d MB ડાઉનલોડ, એક જ વાર) વપરાય છે.</string>
+    <string name="settings_accurate_fast_poor">%1$s માટે ઝડપી પૂરતું સચોટ નથી, તેથી હંમેશા સચોટ (%2$s, %3$d MB ડાઉનલોડ, એક જ વાર) વપરાય છે.</string>
+    <string name="settings_accurate_needs_bigger">%1$s માટે 6 GB કે તેથી વધુ મેમરીવાળો ફોન જોઈએ (%2$s, %3$d MB). આ ફોન તેને ચલાવી શકતો નથી.</string>
+    <string name="settings_language_experimental_note">%1$s પ્રાયોગિક છે: અમારા પરીક્ષણમાં તેનો લગભગ %2$d%% ભાગ ખોટો આવ્યો.</string>
+    <string name="language_dialect_warning">%1$s સામાન્ય (ઔપચારિક) વાણી માટે કામ કરે છે, જેમ કે સમાચાર અને વ્યાખ્યાનો. રોજિંદી બોલીની વાણી માટે પરિણામ ઘણું ખરાબ છે: અમારા ઇજિપ્શિયન બોલી પરીક્ષણમાં લગભગ બે તૃતીયાંશ શબ્દો ખોટા આવ્યા.</string>
+    <string name="language_search_hint">ભાષાઓ શોધો</string>
+    <string name="language_search_no_match">તમારી શોધ સાથે કોઈ ભાષા મેળ ખાતી નથી.</string>
+</resources>

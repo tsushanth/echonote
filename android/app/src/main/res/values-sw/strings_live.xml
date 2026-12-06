@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Manukuu ya moja kwa moja</string>
+    <string name="live_transcript_starting">Inajiandaa...</string>
+    <string name="live_transcript_listening">Inasikiliza...</string>
+    <string name="live_transcript_no_model">Manukuu ya moja kwa moja yanahitaji modeli ya Haraka. Fanya unukuzi wa Haraka mara moja ili kuipakua. Kurekodi kunaendelea.</string>
+    <string name="live_transcript_not_for_language">Maneno ya moja kwa moja hayapatikani kwa lugha hii. Rekodi yako itanukuliwa utakaposimamisha.</string>
+    <string name="live_transcript_unavailable">Manukuu ya moja kwa moja yamesimama. Kurekodi kunaendelea.</string>
+    <string name="settings_live_transcript_title">Manukuu ya moja kwa moja wakati wa kurekodi</string>
+    <string name="settings_live_transcript_subtitle">Huonyesha maneno unapozungumza. Hutumia betri zaidi. Inahitaji modeli ya Haraka ya lugha yako (Android 10 au mpya zaidi).</string>
+</resources>
