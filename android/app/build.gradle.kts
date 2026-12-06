@@ -52,8 +52,8 @@ android {
         applicationId = "com.kreativekoala.echonote"
         minSdk = 26
         targetSdk = 36
-        versionCode = 56
-        versionName = "1.15.7"
+        versionCode = 57
+        versionName = "1.15.8"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -107,6 +107,14 @@ android {
 
     kotlinOptions {
         jvmTarget = "17"
+    }
+
+    // Keep every language in the bundle so the per-app language setting (Android 13+) can switch to a language other than
+    // the phone's languages without falling back to English. With language splits on, Play delivers only the phone's languages.
+    bundle {
+        language {
+            enableSplit = false
+        }
     }
 
     buildFeatures {
