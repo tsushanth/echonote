@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Означи несигурни зборови</string>
+    <string name="flags_setting_desc">Ги подвлекува зборовите со кои не се согласува втора проверка. Бара квалитет Accurate, еднократно преземање од околу 45 MB (моделот Fast) и одзема дополнително време. Работи на вашиот уред.</string>
+    <string name="flags_setting_unsupported">Не е достапно за %1$s, па не се означуваат зборови.</string>
+    <string name="flags_a11y_unsure">несигурно</string>
+</resources>

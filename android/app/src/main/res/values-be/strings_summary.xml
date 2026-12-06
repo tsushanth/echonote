@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Падсумаваць</string>
+    <string name="summary_title_key_points">Галоўныя моманты</string>
+    <string name="summary_title_ai">Рэзюмэ</string>
+    <string name="summary_note_extracted">Сказы, абраныя з транскрыпцыі</string>
+    <string name="summary_note_ai">Напісана ШІ на прыладзе</string>
+    <string name="summary_working">Шукаем галоўныя моманты…</string>
+    <string name="summary_too_short">Гэтая транскрыпцыя занадта кароткая, каб яе падсумаваць.</string>
+    <string name="summary_stale">Транскрыпцыя змянілася пасля стварэння гэтых галоўных момантаў.</string>
+    <string name="summary_update">Абнавіць</string>
+    <string name="summary_copy">Капіяваць галоўныя моманты</string>
+    <string name="summary_copied">Галоўныя моманты скапіяваны</string>
+    <string name="summary_hide">Схаваць галоўныя моманты</string>
+    <string name="summary_show">Паказаць галоўныя моманты</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Nákvæm stilling þarfnast meira minnis en þessi sími hefur, því notar %1$s hraða stillingu í staðinn. Merkingar á ræðumönnum eru ekki í boði.</string>
+    <string name="settings_accurate_lowram_smaller">Þessi sími hefur minna minni en besta líkanið þarfnast, því notar nákvæm stilling minna líkan (%1$d MB niðurhal, einu sinni). Það er aðeins ónákvæmara en í símum með meira minni. Merkingar á ræðumönnum virka áfram.</string>
+</resources>

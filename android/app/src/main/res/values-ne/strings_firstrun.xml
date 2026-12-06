@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s मा ट्रान्सक्राइब गर्दै</string>
+    <string name="first_run_language_body">प्रत्येक भाषा एकपटक डाउनलोड हुन्छ, त्यसपछि इन्टरनेट बिना तपाईंको फोनमै ट्रान्सक्राइब हुन्छ।</string>
+    <string name="first_run_language_change">परिवर्तन गर्नुहोस्</string>
+    <string name="first_run_language_ok">ठीक छ</string>
+    <string name="first_run_engine_hint">%1$s का लागि, Accurate ले धेरै कम गल्ती गर्छ: हाम्रो परीक्षणमा Fast को %2$d%% को तुलनामा करिब %3$d%% त्रुटि। यो %4$d MB को डाउनलोड हो, एकपटक मात्र।</string>
+    <string name="first_run_engine_use">Accurate प्रयोग गर्नुहोस्</string>
+    <string name="first_run_engine_on">Accurate सक्रिय छ। पहिलो पटक ट्रान्सक्राइब गर्दा यसले %1$d MB डाउनलोड गर्छ, एकपटक मात्र।</string>
+</resources>

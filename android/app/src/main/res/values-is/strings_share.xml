@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Umrita með ClearVoice</string>
+    <string name="share_preparing">Undirbý hljóðið þitt…</string>
+    <string name="share_retry">Reyna aftur</string>
+    <string name="share_close">Loka</string>
+    <string name="share_continue">Halda áfram</string>
+    <string name="share_partial">%1$d bætt við, ekki tókst að opna %2$d.</string>
+    <string name="share_added_many">Hljóðskrám bætt við: %1$d</string>
+    <string name="share_err_copy">ClearVoice gat ekki lesið deildu skrána. Reyndu að deila henni aftur.</string>
+    <string name="share_err_no_space">Ekki er nóg laust pláss í þessum síma til að opna þetta hljóð.</string>
+    <string name="share_err_too_long">Þetta hljóð er of langt til að opna. ClearVoice tekur við skrám allt að 2 klukkustundum og 300 MB.</string>
+    <string name="share_err_no_audio">Ekkert hljóð er í þessari skrá.</string>
+    <string name="share_err_unreadable">ClearVoice gat ekki spilað þetta hljóð. Það gæti verið skemmt eða á sniði sem þessi sími styður ekki.</string>
+</resources>

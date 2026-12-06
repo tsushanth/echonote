@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">सटीकलाई यो फोनमा भएभन्दा बढी मेमोरी चाहिन्छ, त्यसैले %1$s ले बदलामा छिटो प्रयोग गर्छ। वक्ता लेबलहरू उपलब्ध छैनन्।</string>
+    <string name="settings_accurate_lowram_smaller">यो फोनमा उत्तम मोडेललाई चाहिने जति मेमोरी छैन, त्यसैले सटीकले सानो मोडेल (%1$d MB डाउनलोड, एक पटक मात्र) प्रयोग गर्छ। बढी मेमोरी भएका फोनमा भन्दा यो अलि कम सटीक छ। वक्ता लेबलहरू अझै काम गर्छन्।</string>
+</resources>

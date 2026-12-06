@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s میں ٹرانسکرائب ہو رہا ہے</string>
+    <string name="first_run_language_body">ہر زبان ایک بار ڈاؤن لوڈ ہوتی ہے، پھر انٹرنیٹ کے بغیر آپ کے فون پر ٹرانسکرائب کرتی ہے۔</string>
+    <string name="first_run_language_change">تبدیل کریں</string>
+    <string name="first_run_language_ok">ٹھیک ہے</string>
+    <string name="first_run_engine_hint">%1$s کے لیے، درست موڈ میں بہت کم غلطیاں ہوتی ہیں: ہمارے ٹیسٹ میں تیز موڈ کی %2$d%% کے مقابلے میں تقریباً %3$d%% غلطیاں۔ یہ %4$d MB کا ڈاؤن لوڈ ہے، صرف ایک بار۔</string>
+    <string name="first_run_engine_use">درست موڈ استعمال کریں</string>
+    <string name="first_run_engine_on">درست موڈ آن ہے۔ پہلی بار ٹرانسکرائب کرنے پر %1$d MB ڈاؤن لوڈ ہوگا، صرف ایک بار۔</string>
+</resources>

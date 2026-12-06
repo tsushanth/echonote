@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">සාරාංශ කරන්න</string>
+    <string name="summary_title_key_points">ප්‍රධාන කරුණු</string>
+    <string name="summary_title_ai">සාරාංශය</string>
+    <string name="summary_note_extracted">පිටපතෙන් තෝරාගත් වාක්‍ය</string>
+    <string name="summary_note_ai">උපාංගයේ AI මගින් ලියන ලදී</string>
+    <string name="summary_working">ප්‍රධාන කරුණු සොයමින්…</string>
+    <string name="summary_too_short">සාරාංශ කිරීමට මෙම පිටපත ඉතා කෙටිය.</string>
+    <string name="summary_stale">මෙම ප්‍රධාන කරුණු සෑදූ පසු පිටපත වෙනස් විය.</string>
+    <string name="summary_update">යාවත්කාලීන කරන්න</string>
+    <string name="summary_copy">ප්‍රධාන කරුණු පිටපත් කරන්න</string>
+    <string name="summary_copied">ප්‍රධාන කරුණු පිටපත් කළා</string>
+    <string name="summary_hide">ප්‍රධාන කරුණු සඟවන්න</string>
+    <string name="summary_show">ප්‍රධාන කරුණු පෙන්වන්න</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">ਲਾਈਵ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ</string>
+    <string name="live_transcript_starting">ਤਿਆਰ ਹੋ ਰਿਹਾ ਹੈ...</string>
+    <string name="live_transcript_listening">ਸੁਣ ਰਿਹਾ ਹੈ...</string>
+    <string name="live_transcript_no_model">ਲਾਈਵ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਲਈ ਤੇਜ਼ ਮਾਡਲ ਚਾਹੀਦਾ ਹੈ। ਇਸਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਇੱਕ ਵਾਰ ਤੇਜ਼ ਟ੍ਰਾਂਸਕ੍ਰਿਪਸ਼ਨ ਚਲਾਓ। ਰਿਕਾਰਡਿੰਗ ਜਾਰੀ ਹੈ।</string>
+    <string name="live_transcript_not_for_language">ਇਸ ਭਾਸ਼ਾ ਲਈ ਲਾਈਵ ਸ਼ਬਦ ਉਪਲਬਧ ਨਹੀਂ ਹਨ। ਤੁਹਾਡੇ ਰੋਕਣ \'ਤੇ ਰਿਕਾਰਡਿੰਗ ਦੀ ਟ੍ਰਾਂਸਕ੍ਰਿਪਸ਼ਨ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।</string>
+    <string name="live_transcript_unavailable">ਲਾਈਵ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਰੁਕ ਗਈ। ਰਿਕਾਰਡਿੰਗ ਜਾਰੀ ਹੈ।</string>
+    <string name="settings_live_transcript_title">ਰਿਕਾਰਡਿੰਗ ਦੌਰਾਨ ਲਾਈਵ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ</string>
+    <string name="settings_live_transcript_subtitle">ਤੁਹਾਡੇ ਬੋਲਦੇ ਹੀ ਸ਼ਬਦ ਦਿਖਾਉਂਦਾ ਹੈ। ਬੈਟਰੀ ਵੱਧ ਵਰਤਦਾ ਹੈ। ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਲਈ ਤੇਜ਼ ਮਾਡਲ ਚਾਹੀਦਾ ਹੈ (Android 10 ਜਾਂ ਨਵਾਂ)।</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Խմբագրել տառադարձը</string>
+    <string name="edit_title">Խմբագրել տեքստը</string>
+    <string name="edit_blank">Տեքստը չի կարող դատարկ լինել</string>
+    <string name="edit_save">Պահել</string>
+    <string name="edit_cancel">Չեղարկել</string>
+    <string name="edit_retranscribe_title">Փոխարինե՞լ ձեր խմբագրումները</string>
+    <string name="edit_retranscribe_body">Կրկնակի վերծանումը կփոխարինի ձեր ուղղած տեքստը։</string>
+    <string name="edit_retranscribe_confirm">Վերծանել կրկին</string>
+</resources>

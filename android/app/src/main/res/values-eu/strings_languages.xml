@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Transkripzio-hizkuntza</string>
+    <string name="language_picker_close">Itxi</string>
+    <string name="language_picker_intro">Txapak ahots irakurriarekin egindako probetatik datoz. Zarata, azentu edo dialektoak dituzten benetako grabazioak zailagoak dira, beraz espero baino akats gehiago izan daitezke.</string>
+    <string name="language_section_supported">Onartuak</string>
+    <string name="language_section_experimental">Esperimentala: akats asko izango dira</string>
+    <string name="language_section_bigger_phone">Telefono handiagoa behar da</string>
+    <string name="language_section_not_yet">Oraindik ez da onartzen</string>
+    <string name="language_badge_supported">Onartua</string>
+    <string name="language_badge_experimental">Esperimentala</string>
+    <string name="language_accurate_size">Zehatza: %1$s, %2$d MB deskargatu, behin bakarrik.</string>
+    <string name="language_accurate_size_large">Zehatza: %1$s, %2$d MB deskargatu, behin bakarrik. Deskarga handia: erabili Wi-Fi.</string>
+    <string name="language_fast_size">Azkarra: %1$d MB deskargatu, behin bakarrik.</string>
+    <string name="language_fast_unavailable">Ez dago Azkarra eredurik hizkuntza honetarako. Zehatza erabiltzen da beti.</string>
+    <string name="language_fast_poor">Azkarra ez da nahikoa zehatza hizkuntza honetarako, beraz Zehatza erabiltzen da beti.</string>
+    <string name="language_ram_smaller">Telefono honek eredurik onenak behar duena baino memoria gutxiago du, beraz txikiago bat erabiltzen da eta emaitzak ez dira hain zehatzak.</string>
+    <string name="language_ram_needs_bigger">6 GB edo memoria gehiago duen telefono bat behar du (%1$s, %2$d MB). Telefono honek ezin du exekutatu.</string>
+    <string name="language_not_yet_closest">Oraindik ez da onartzen: %1$d%% errore izan ditu gure probetan. Erabilgarri dagoen hurbilena: %2$s.</string>
+    <string name="language_not_yet_none">Oraindik ez da onartzen: %1$d%% errore izan ditu gure probetan, erabilgarria izateko gehiegi. Ez dago hurbileko ezer erabilgarri.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s hizkuntzak ez du Azkarra eredurik, beraz Zehatza (%2$s, %3$d MB deskargatu, behin bakarrik) erabiltzen da beti.</string>
+    <string name="settings_accurate_fast_poor">Azkarra ez da nahikoa zehatza %1$s hizkuntzarako, beraz Zehatza (%2$s, %3$d MB deskargatu, behin bakarrik) erabiltzen da beti.</string>
+    <string name="settings_accurate_needs_bigger">%1$s hizkuntzak 6 GB edo memoria gehiago duen telefono bat behar du (%2$s, %3$d MB). Telefono honek ezin du exekutatu.</string>
+    <string name="settings_language_experimental_note">%1$s esperimentala da: gure probetan %2$d%% inguru oker atera zen.</string>
+    <string name="language_dialect_warning">%1$s hizkuntzak ondo funtzionatzen du hizketa estandarrean (formalean), hala nola albisteetan eta hitzaldietan. Eguneroko dialekto-hizketan askoz okerrago dabil: gure egiptoar dialektoaren probetan hitzen bi herenak oker zeuden.</string>
+    <string name="language_search_hint">Bilatu hizkuntzak</string>
+    <string name="language_search_no_match">Ez dago zure bilaketarekin bat datorren hizkuntzarik.</string>
+</resources>

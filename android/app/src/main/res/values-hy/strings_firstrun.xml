@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Վերծանում՝ %1$s լեզվով</string>
+    <string name="first_run_language_body">Յուրաքանչյուր լեզու ներբեռնվում է մեկ անգամ, ապա վերծանվում է ձեր հեռախոսում՝ առանց ինտերնետի։</string>
+    <string name="first_run_language_change">Փոխել</string>
+    <string name="first_run_language_ok">Ճիշտ է</string>
+    <string name="first_run_engine_hint">%1$s լեզվի համար Accurate-ը շատ ավելի քիչ սխալ է թույլ տալիս. մեր թեստում մոտ %3$d%% սխալ՝ Fast-ի %2$d%%-ի դիմաց։ Սա %4$d MB ներբեռնում է, մեկ անգամ։</string>
+    <string name="first_run_engine_use">Օգտագործել Accurate</string>
+    <string name="first_run_engine_on">Accurate-ը միացված է։ Այն ներբեռնում է %1$d MB՝ առաջին վերծանման ժամանակ, մեկ անգամ։</string>
+</resources>

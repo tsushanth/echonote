@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice ilə transkripsiya et</string>
+    <string name="share_preparing">Audionuz hazırlanır…</string>
+    <string name="share_retry">Yenidən cəhd edin</string>
+    <string name="share_close">Bağla</string>
+    <string name="share_continue">Davam et</string>
+    <string name="share_partial">%1$d əlavə edildi, %2$d açıla bilmədi.</string>
+    <string name="share_added_many">Əlavə edilən audio fayllar: %1$d</string>
+    <string name="share_err_copy">ClearVoice paylaşılan faylı oxuya bilmədi. Yenidən paylaşmağa çalışın.</string>
+    <string name="share_err_no_space">Bu audionu açmaq üçün telefonda kifayət qədər boş yer yoxdur.</string>
+    <string name="share_err_too_long">Bu audio açmaq üçün çox uzundur. ClearVoice 2 saata və 300 MB-a qədər faylları qəbul edir.</string>
+    <string name="share_err_no_audio">Bu faylda audio yoxdur.</string>
+    <string name="share_err_unreadable">ClearVoice bu audionu oxuda bilmədi. Fayl zədələnmiş ola bilər və ya telefonun dəstəkləmədiyi formatdadır.</string>
+</resources>

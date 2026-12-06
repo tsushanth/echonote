@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s ਵਿੱਚ ਟ੍ਰਾਂਸਕ੍ਰਾਈਬ ਹੋ ਰਿਹਾ ਹੈ</string>
+    <string name="first_run_language_body">ਹਰ ਭਾਸ਼ਾ ਇੱਕ ਵਾਰ ਡਾਊਨਲੋਡ ਹੁੰਦੀ ਹੈ, ਫਿਰ ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਤੁਹਾਡੇ ਫ਼ੋਨ \'ਤੇ ਟ੍ਰਾਂਸਕ੍ਰਾਈਬ ਕਰਦੀ ਹੈ।</string>
+    <string name="first_run_language_change">ਬਦਲੋ</string>
+    <string name="first_run_language_ok">ਠੀਕ ਲੱਗਦਾ ਹੈ</string>
+    <string name="first_run_engine_hint">%1$s ਲਈ, ਸਟੀਕ ਵਿੱਚ ਬਹੁਤ ਘੱਟ ਗਲਤੀਆਂ ਹੁੰਦੀਆਂ ਹਨ: ਸਾਡੀ ਜਾਂਚ ਵਿੱਚ ਤੇਜ਼ ਦੀਆਂ %2$d%% ਦੇ ਮੁਕਾਬਲੇ ਲਗਭਗ %3$d%% ਗਲਤੀਆਂ। ਇਹ %4$d MB ਦਾ ਡਾਊਨਲੋਡ ਹੈ, ਸਿਰਫ਼ ਇੱਕ ਵਾਰ।</string>
+    <string name="first_run_engine_use">ਸਟੀਕ ਵਰਤੋ</string>
+    <string name="first_run_engine_on">ਸਟੀਕ ਚਾਲੂ ਹੈ। ਇਹ ਪਹਿਲੀ ਵਾਰ ਟ੍ਰਾਂਸਕ੍ਰਾਈਬ ਕਰਨ \'ਤੇ %1$d MB ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ, ਸਿਰਫ਼ ਇੱਕ ਵਾਰ।</string>
+</resources>

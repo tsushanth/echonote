@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s dilində mətnə çevrilir</string>
+    <string name="first_run_language_body">Hər dil bir dəfə endirilir, sonra telefonunuzda internetsiz mətnə çevrilir.</string>
+    <string name="first_run_language_change">Dəyiş</string>
+    <string name="first_run_language_ok">Düzdür</string>
+    <string name="first_run_engine_hint">%1$s üçün Dəqiq rejim xeyli az səhv edir: testimizdə Sürətli rejimdə təxminən %2$d%% səhv olduğu halda, Dəqiq rejimdə %3$d%% səhv var. Bu, bir dəfəlik %4$d MB endirmədir.</string>
+    <string name="first_run_engine_use">Dəqiq rejimi istifadə et</string>
+    <string name="first_run_engine_on">Dəqiq rejim aktivdir. İlk mətnə çevirmə zamanı bir dəfə %1$d MB endirilir.</string>
+</resources>

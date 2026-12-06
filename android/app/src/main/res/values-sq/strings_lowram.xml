@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Modeli i saktë kërkon më shumë memorie sesa ka ky telefon, ndaj %1$s përdor modelin e shpejtë. Etiketimi i folësve nuk është i disponueshëm.</string>
+    <string name="settings_accurate_lowram_smaller">Ky telefon ka më pak memorie sesa i duhet modelit më të mirë, ndaj modeli i saktë përdor një model më të vogël (shkarkim %1$d MB, vetëm një herë). Është pak më i pasaktë se në telefonat me më shumë memorie. Etiketimi i folësve funksionon prapë.</string>
+</resources>
