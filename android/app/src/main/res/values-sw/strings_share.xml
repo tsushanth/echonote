@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Nukuu kwa ClearVoice</string>
+    <string name="share_preparing">Inaandaa sauti yako…</string>
+    <string name="share_retry">Jaribu tena</string>
+    <string name="share_close">Funga</string>
+    <string name="share_continue">Endelea</string>
+    <string name="share_partial">%1$d imeongezwa, %2$d haikuweza kufunguliwa.</string>
+    <string name="share_added_many">Faili za sauti zilizoongezwa: %1$d</string>
+    <string name="share_err_copy">ClearVoice haikuweza kusoma faili iliyoshirikiwa. Jaribu kuishiriki tena.</string>
+    <string name="share_err_no_space">Hakuna nafasi ya kutosha kwenye simu hii kufungua sauti hii.</string>
+    <string name="share_err_too_long">Sauti hii ni ndefu mno kufunguliwa. ClearVoice hupokea faili hadi saa 2 na MB 300.</string>
+    <string name="share_err_no_audio">Hakuna sauti katika faili hii.</string>
+    <string name="share_err_unreadable">ClearVoice haikuweza kucheza sauti hii. Huenda imeharibika au iko katika umbizo ambalo simu hii haliungi mkono.</string>
+</resources>

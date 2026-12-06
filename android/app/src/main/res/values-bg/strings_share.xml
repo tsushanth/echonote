@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Транскрибиране с ClearVoice</string>
+    <string name="share_preparing">Подготвяне на аудиото ви…</string>
+    <string name="share_retry">Опитайте отново</string>
+    <string name="share_close">Затваряне</string>
+    <string name="share_continue">Продължи</string>
+    <string name="share_partial">Добавени: %1$d, неуспешно отваряне: %2$d.</string>
+    <string name="share_added_many">Добавени аудио файлове: %1$d</string>
+    <string name="share_err_copy">ClearVoice не можа да прочете споделения файл. Опитайте да го споделите отново.</string>
+    <string name="share_err_no_space">На този телефон няма достатъчно свободно място, за да се отвори това аудио.</string>
+    <string name="share_err_too_long">Това аудио е твърде дълго, за да се отвори. ClearVoice приема файлове до 2 часа и 300 MB.</string>
+    <string name="share_err_no_audio">В този файл няма аудио.</string>
+    <string name="share_err_unreadable">ClearVoice не можа да възпроизведе това аудио. Може да е повредено или във формат, който този телефон не поддържа.</string>
+</resources>

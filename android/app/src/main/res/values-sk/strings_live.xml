@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Živý prepis</string>
+    <string name="live_transcript_starting">Pripravuje sa...</string>
+    <string name="live_transcript_listening">Počúvam...</string>
+    <string name="live_transcript_no_model">Živý prepis vyžaduje model Rýchly. Raz spustite rýchly prepis, aby sa stiahol. Nahrávanie pokračuje.</string>
+    <string name="live_transcript_not_for_language">Živé slová nie sú pre tento jazyk dostupné. Nahrávka sa prepíše po zastavení.</string>
+    <string name="live_transcript_unavailable">Živý prepis sa zastavil. Nahrávanie pokračuje.</string>
+    <string name="settings_live_transcript_title">Živý prepis počas nahrávania</string>
+    <string name="settings_live_transcript_subtitle">Zobrazuje slová počas rozprávania. Spotrebúva viac batérie. Vyžaduje model Rýchly pre váš jazyk (Android 10 alebo novší).</string>
+</resources>

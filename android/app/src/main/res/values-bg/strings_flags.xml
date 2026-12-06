@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Отбелязване на несигурни думи</string>
+    <string name="flags_setting_desc">Подчертава думи, с които втора проверка не е съгласна. Изисква качество Точно, еднократно изтегляне на около 45 MB (моделът Бързо) и добавя време за обработка. Работи на вашето устройство.</string>
+    <string name="flags_setting_unsupported">Не е налично за %1$s, затова няма да се отбелязват думи.</string>
+    <string name="flags_a11y_unsure">несигурно</string>
+</resources>

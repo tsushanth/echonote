@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">అనిశ్చిత పదాలను గుర్తించండి</string>
+    <string name="flags_setting_desc">రెండవ తనిఖీ ఏకీభవించని పదాలకు అండర్‌లైన్ చేస్తుంది. Accurate నాణ్యత అవసరం, సుమారు 45 MB (Fast మోడల్) ఒక్కసారి డౌన్‌లోడ్ చేయాలి, ప్రాసెసింగ్ సమయం పెరుగుతుంది. మీ పరికరంలోనే నడుస్తుంది.</string>
+    <string name="flags_setting_unsupported">%1$s కోసం అందుబాటులో లేదు, కాబట్టి పదాలు గుర్తించబడవు.</string>
+    <string name="flags_a11y_unsure">అనిశ్చితం</string>
+</resources>

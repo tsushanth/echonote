@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Zhrnúť</string>
+    <string name="summary_title_key_points">Kľúčové body</string>
+    <string name="summary_title_ai">Zhrnutie</string>
+    <string name="summary_note_extracted">Vety vybrané z prepisu</string>
+    <string name="summary_note_ai">Napísala AI v zariadení</string>
+    <string name="summary_working">Hľadajú sa kľúčové body…</string>
+    <string name="summary_too_short">Tento prepis je príliš krátky na zhrnutie.</string>
+    <string name="summary_stale">Prepis sa zmenil po vytvorení týchto kľúčových bodov.</string>
+    <string name="summary_update">Aktualizovať</string>
+    <string name="summary_copy">Kopírovať kľúčové body</string>
+    <string name="summary_copied">Kľúčové body boli skopírované</string>
+    <string name="summary_hide">Skryť kľúčové body</string>
+    <string name="summary_show">Zobraziť kľúčové body</string>
+</resources>

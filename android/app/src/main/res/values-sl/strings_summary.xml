@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Povzemi</string>
+    <string name="summary_title_key_points">Ključne točke</string>
+    <string name="summary_title_ai">Povzetek</string>
+    <string name="summary_note_extracted">Stavki, izbrani iz prepisa</string>
+    <string name="summary_note_ai">Napisala umetna inteligenca v napravi</string>
+    <string name="summary_working">Iskanje ključnih točk …</string>
+    <string name="summary_too_short">Ta prepis je prekratek za povzetek.</string>
+    <string name="summary_stale">Prepis se je spremenil po nastanku teh ključnih točk.</string>
+    <string name="summary_update">Posodobi</string>
+    <string name="summary_copy">Kopiraj ključne točke</string>
+    <string name="summary_copied">Ključne točke kopirane</string>
+    <string name="summary_hide">Skrij ključne točke</string>
+    <string name="summary_show">Pokaži ključne točke</string>
+</resources>

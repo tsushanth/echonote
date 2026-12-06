@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">סימון מילים לא בטוחות</string>
+    <string name="flags_setting_desc">מסמן בקו תחתון מילים שבדיקה שנייה לא מסכימה איתן. דורש איכות מדויקת, הורדה חד-פעמית של כ-45 MB (המודל המהיר) ומוסיף זמן עיבוד. פועל במכשיר שלך.</string>
+    <string name="flags_setting_unsupported">לא זמין עבור %1$s, ולכן לא יסומנו מילים.</string>
+    <string name="flags_a11y_unsure">לא בטוח</string>
+</resources>

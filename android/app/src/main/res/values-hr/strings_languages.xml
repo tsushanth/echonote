@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Jezik transkripcije</string>
+    <string name="language_picker_close">Zatvori</string>
+    <string name="language_picker_intro">Oznake dolaze iz testova na čitanom govoru. Stvarne snimke sa šumom, naglascima ili dijalektima teže su, pa očekujte više pogrešaka nego što brojke upućuju.</string>
+    <string name="language_section_supported">Podržano</string>
+    <string name="language_section_experimental">Eksperimentalno: očekujte mnogo pogrešaka</string>
+    <string name="language_section_bigger_phone">Potreban je jači telefon</string>
+    <string name="language_section_not_yet">Još nije podržano</string>
+    <string name="language_badge_supported">Podržano</string>
+    <string name="language_badge_experimental">Eksperimentalno</string>
+    <string name="language_accurate_size">Precizno: %1$s, preuzimanje od %2$d MB, jednokratno.</string>
+    <string name="language_accurate_size_large">Precizno: %1$s, preuzimanje od %2$d MB, jednokratno. Veliko preuzimanje: koristite Wi-Fi.</string>
+    <string name="language_fast_size">Brzo: preuzimanje od %1$d MB, jednokratno.</string>
+    <string name="language_fast_unavailable">Za ovaj jezik nema brzog modela. Uvijek se koristi precizni.</string>
+    <string name="language_fast_poor">Brzi model nije dovoljno točan za ovaj jezik, pa se uvijek koristi precizni.</string>
+    <string name="language_ram_smaller">Ovaj telefon ima manje memorije nego što je potrebno najboljem modelu, pa se koristi manji model, a rezultati su manje točni.</string>
+    <string name="language_ram_needs_bigger">Potreban je telefon sa 6 GB memorije ili više (%1$s, %2$d MB). Ovaj telefon ga ne može pokrenuti.</string>
+    <string name="language_not_yet_closest">Još nije podržano: u našem testu imalo je %1$d%% pogrešaka. Najbliže dostupno: %2$s.</string>
+    <string name="language_not_yet_none">Još nije podržano: u našem testu imalo je %1$d%% pogrešaka, što je previše da bi bilo korisno. Nema dostupne bliske alternative.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s nema brzi model, pa se uvijek koristi precizni (%2$s, preuzimanje od %3$d MB, jednokratno).</string>
+    <string name="settings_accurate_fast_poor">Brzi model nije dovoljno točan za jezik %1$s, pa se uvijek koristi precizni (%2$s, preuzimanje od %3$d MB, jednokratno).</string>
+    <string name="settings_accurate_needs_bigger">%1$s zahtijeva telefon sa 6 GB memorije ili više (%2$s, %3$d MB). Ovaj telefon ga ne može pokrenuti.</string>
+    <string name="settings_language_experimental_note">%1$s je eksperimentalan: u našem testu oko %2$d%% teksta bilo je pogrešno.</string>
+    <string name="language_dialect_warning">%1$s radi za standardni (formalni) govor, poput vijesti i predavanja. Svakodnevni dijalektalni govor puno je lošiji: u našem testu egipatskog dijalekta oko dvije trećine riječi bilo je pogrešno.</string>
+    <string name="language_search_hint">Pretraži jezike</string>
+    <string name="language_search_no_match">Nijedan jezik ne odgovara vašem pretraživanju.</string>
+</resources>

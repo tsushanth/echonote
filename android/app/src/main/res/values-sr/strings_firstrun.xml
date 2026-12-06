@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Транскрипција на језику: %1$s</string>
+    <string name="first_run_language_body">Сваки језик се преузима једном, а затим се транскрибује на телефону без интернета.</string>
+    <string name="first_run_language_change">Промени</string>
+    <string name="first_run_language_ok">Изгледа тачно</string>
+    <string name="first_run_engine_hint">За језик %1$s, Accurate прави знатно мање грешака: око %3$d%% грешака наспрам %2$d%% за Fast у нашем тесту. Преузимање је %4$d MB, једном.</string>
+    <string name="first_run_engine_use">Користи Accurate</string>
+    <string name="first_run_engine_on">Accurate је укључен. Преузима %1$d MB први пут када транскрибујете, једном.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Транскрипт уживо</string>
+    <string name="live_transcript_starting">Припремање...</string>
+    <string name="live_transcript_listening">Слушање...</string>
+    <string name="live_transcript_no_model">Транскрипт уживо захтева модел Брзо. Једном покрените транскрипцију Брзо да бисте га преузели. Снимање се наставља.</string>
+    <string name="live_transcript_not_for_language">Речи уживо нису доступне за овај језик. Снимак се транскрибује када зауставите снимање.</string>
+    <string name="live_transcript_unavailable">Транскрипт уживо је заустављен. Снимање се наставља.</string>
+    <string name="settings_live_transcript_title">Транскрипт уживо током снимања</string>
+    <string name="settings_live_transcript_subtitle">Приказује речи док говорите. Троши више батерије. Потребан је модел Брзо за ваш језик (Android 10 или новији).</string>
+</resources>

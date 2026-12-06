@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Presný vyžaduje viac pamäte, než má tento telefón, preto jazyk %1$s používa Rýchly. Označovanie rečníkov nie je k dispozícii.</string>
+    <string name="settings_accurate_lowram_smaller">Tento telefón má menej pamäte, než potrebuje najlepší model, preto Presný používa menší model (jednorazové stiahnutie %1$d MB). Je o trochu menej presný než na telefónoch s viac pamäťou. Označovanie rečníkov stále funguje.</string>
+</resources>

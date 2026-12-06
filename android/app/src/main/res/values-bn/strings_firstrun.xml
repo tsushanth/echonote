@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s ভাষায় ট্রান্সক্রাইব হচ্ছে</string>
+    <string name="first_run_language_body">প্রতিটি ভাষা একবার ডাউনলোড হয়, তারপর ইন্টারনেট ছাড়াই আপনার ফোনে ট্রান্সক্রাইব হয়।</string>
+    <string name="first_run_language_change">পরিবর্তন করুন</string>
+    <string name="first_run_language_ok">ঠিক আছে</string>
+    <string name="first_run_engine_hint">%1$s-এর জন্য Accurate অনেক কম ভুল করে: আমাদের পরীক্ষায় Fast-এর %2$d%% ভুলের বিপরীতে প্রায় %3$d%% ভুল। এটি %4$d MB ডাউনলোড, মাত্র একবার।</string>
+    <string name="first_run_engine_use">Accurate ব্যবহার করুন</string>
+    <string name="first_run_engine_on">Accurate চালু আছে। প্রথমবার ট্রান্সক্রাইব করার সময় এটি %1$d MB ডাউনলোড করে, মাত্র একবার।</string>
+</resources>

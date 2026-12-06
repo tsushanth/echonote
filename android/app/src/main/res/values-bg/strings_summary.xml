@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Обобщи</string>
+    <string name="summary_title_key_points">Основни points</string>
+    <string name="summary_title_ai">Резюме</string>
+    <string name="summary_note_extracted">Изречения, избрани от транскрипцията</string>
+    <string name="summary_note_ai">Написано от ИИ на устройството</string>
+    <string name="summary_working">Откриване на основните моменти…</string>
+    <string name="summary_too_short">Тази транскрипция е твърде кратка за обобщаване.</string>
+    <string name="summary_stale">Транскрипцията е променена, след като са направени тези основни моменти.</string>
+    <string name="summary_update">Обнови</string>
+    <string name="summary_copy">Копиране на основните моменти</string>
+    <string name="summary_copied">Основните моменти са копирани</string>
+    <string name="summary_hide">Скриване на основните моменти</string>
+    <string name="summary_show">Показване на основните моменти</string>
+</resources>

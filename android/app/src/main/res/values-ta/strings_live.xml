@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">நேரலை எழுத்துப்படி</string>
+    <string name="live_transcript_starting">தயாராகிறது...</string>
+    <string name="live_transcript_listening">கவனிக்கிறது...</string>
+    <string name="live_transcript_no_model">நேரலை எழுத்துப்படிக்கு வேகமான மாடல் தேவை. அதைப் பதிவிறக்க ஒரு முறை வேகமான எழுத்துப்படியை இயக்குங்கள். பதிவு தொடரும்.</string>
+    <string name="live_transcript_not_for_language">இந்த மொழிக்கு நேரலைச் சொற்கள் கிடைக்காது. நீங்கள் நிறுத்தும்போது உங்கள் பதிவு எழுத்துப்படி செய்யப்படும்.</string>
+    <string name="live_transcript_unavailable">நேரலை எழுத்துப்படி நிறுத்தப்பட்டது. பதிவு தொடரும்.</string>
+    <string name="settings_live_transcript_title">பதிவு செய்யும்போது நேரலை எழுத்துப்படி</string>
+    <string name="settings_live_transcript_subtitle">நீங்கள் பேசும்போதே சொற்களைக் காட்டும். பேட்டரி அதிகம் செலவாகும். உங்கள் மொழிக்கு வேகமான மாடல் தேவை (Android 10 அல்லது புதியது).</string>
+</resources>

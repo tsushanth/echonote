@@ -45,7 +45,12 @@ class StringParityTest {
     private fun required(folder: String): Set<String> = when (folder.removePrefix("values-").substringBefore("-r")) {
         "ar" -> setOf("zero", "one", "two", "few", "many", "other")
         "pl", "ru", "cs", "uk" -> setOf("one", "few", "many", "other")
-        "ro" -> setOf("one", "few", "other")
+        "ro", "hr", "sr" -> setOf("one", "few", "other")
+        "sk", "lt" -> setOf("one", "few", "many", "other")
+        "sl" -> setOf("one", "two", "few", "other")
+        "iw" -> setOf("one", "two", "many", "other")
+        "lv" -> setOf("zero", "one", "other")
+        "ca" -> setOf("one", "many", "other")
         "fr", "es", "it", "pt" -> setOf("one", "many", "other")
         "ja", "ko", "zh", "b+zh+Hant", "th", "vi", "in", "ms" -> setOf("other")
         else -> setOf("one", "other")
@@ -56,8 +61,8 @@ class StringParityTest {
         val base = load(File(res, "values"))
         assertTrue("default strings not found (run from android/)", base.size > 300)
         val locales = res.listFiles { f -> f.isDirectory && f.name.startsWith("values-") && File(f, "strings.xml").exists() }!!
-        // 26 languages; Traditional Chinese adds zh-rTW, zh-rHK and the b+zh+Hant script fallback.
-        assertEquals(29, locales.size)
+        // 46 languages; Traditional Chinese adds zh-rTW, zh-rHK and the b+zh+Hant script fallback.
+        assertEquals(49, locales.size)
         for (dir in locales) {
             val got = load(dir)
             assertEquals("${dir.name} missing keys", emptySet<String>(), base.keys - got.keys)
@@ -78,6 +83,7 @@ class StringParityTest {
             .map {
                 when (val c = it.name.removePrefix("values-")) {
                     "in" -> "id"
+                    "iw" -> "he"
                     "tl" -> "fil"
                     "pt-rBR" -> "pt-BR"
                     "zh-rCN" -> "zh-CN"

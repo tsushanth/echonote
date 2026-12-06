@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ट्रान्सक्रिप्शन भाषा</string>
+    <string name="language_picker_close">बंद करा</string>
+    <string name="language_picker_intro">बॅज हे वाचून दाखवलेल्या भाषणावरील चाचण्यांमधून येतात. आवाज, उच्चार किंवा बोलीभाषा असलेले खरे रेकॉर्डिंग अधिक कठीण असतात, त्यामुळे आकड्यांपेक्षा जास्त चुका अपेक्षित आहेत.</string>
+    <string name="language_section_supported">समर्थित</string>
+    <string name="language_section_experimental">प्रायोगिक: अनेक चुका अपेक्षित</string>
+    <string name="language_section_bigger_phone">जास्त क्षमतेचा फोन आवश्यक</string>
+    <string name="language_section_not_yet">अद्याप समर्थित नाही</string>
+    <string name="language_badge_supported">समर्थित</string>
+    <string name="language_badge_experimental">प्रायोगिक</string>
+    <string name="language_accurate_size">अचूक: %1$s, %2$d MB डाउनलोड, एकदाच.</string>
+    <string name="language_accurate_size_large">अचूक: %1$s, %2$d MB डाउनलोड, एकदाच. मोठा डाउनलोड: Wi-Fi वापरा.</string>
+    <string name="language_fast_size">जलद: %1$d MB डाउनलोड, एकदाच.</string>
+    <string name="language_fast_unavailable">या भाषेसाठी जलद मॉडेल नाही. नेहमी अचूक मॉडेल वापरले जाते.</string>
+    <string name="language_fast_poor">या भाषेसाठी जलद मॉडेल पुरेसे अचूक नाही, म्हणून नेहमी अचूक मॉडेल वापरले जाते.</string>
+    <string name="language_ram_smaller">सर्वोत्तम मॉडेलला लागते त्यापेक्षा या फोनमध्ये कमी मेमरी आहे, म्हणून लहान मॉडेल वापरले जाते आणि निकाल कमी अचूक असतात.</string>
+    <string name="language_ram_needs_bigger">6 GB किंवा अधिक मेमरी असलेला फोन लागतो (%1$s, %2$d MB). हा फोन ते चालवू शकत नाही.</string>
+    <string name="language_not_yet_closest">अद्याप समर्थित नाही: आमच्या चाचणीत त्यात %1$d%% चुका आढळल्या. सर्वात जवळचा उपलब्ध पर्याय: %2$s.</string>
+    <string name="language_not_yet_none">अद्याप समर्थित नाही: आमच्या चाचणीत त्यात %1$d%% चुका आढळल्या, जे उपयुक्त ठरण्यासाठी खूप जास्त आहे. जवळचा कोणताही पर्याय उपलब्ध नाही.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s साठी जलद मॉडेल नाही, म्हणून नेहमी अचूक (%2$s, %3$d MB डाउनलोड, एकदाच) वापरले जाते.</string>
+    <string name="settings_accurate_fast_poor">%1$s साठी जलद मॉडेल पुरेसे अचूक नाही, म्हणून नेहमी अचूक (%2$s, %3$d MB डाउनलोड, एकदाच) वापरले जाते.</string>
+    <string name="settings_accurate_needs_bigger">%1$s साठी 6 GB किंवा अधिक मेमरी असलेला फोन लागतो (%2$s, %3$d MB). हा फोन ते चालवू शकत नाही.</string>
+    <string name="settings_language_experimental_note">%1$s प्रायोगिक आहे: आमच्या चाचणीत त्यातील सुमारे %2$d%% चुकीचे आले.</string>
+    <string name="language_dialect_warning">%1$s प्रमाण (औपचारिक) भाषणासाठी, जसे की बातम्या आणि व्याख्याने, चांगले काम करते. रोजच्या बोलीभाषेतील भाषण खूपच वाईट आहे: आमच्या इजिप्शियन बोलीभाषेच्या चाचणीत सुमारे दोन तृतीयांश शब्द चुकीचे आले.</string>
+    <string name="language_search_hint">भाषा शोधा</string>
+    <string name="language_search_no_match">तुमच्या शोधाशी जुळणारी कोणतीही भाषा नाही.</string>
+</resources>

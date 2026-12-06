@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Upraviť prepis</string>
+    <string name="edit_title">Upraviť text</string>
+    <string name="edit_blank">Text nemôže byť prázdny</string>
+    <string name="edit_save">Uložiť</string>
+    <string name="edit_cancel">Zrušiť</string>
+    <string name="edit_retranscribe_title">Nahradiť vaše úpravy?</string>
+    <string name="edit_retranscribe_body">Opätovný prepis nahradí text, ktorý ste opravili.</string>
+    <string name="edit_retranscribe_confirm">Prepísať znova</string>
+</resources>

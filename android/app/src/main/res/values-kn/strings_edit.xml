@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ಲಿಪ್ಯಂತರ ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string name="edit_title">ಪಠ್ಯ ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string name="edit_blank">ಪಠ್ಯ ಖಾಲಿ ಇರಬಾರದು</string>
+    <string name="edit_save">ಉಳಿಸಿ</string>
+    <string name="edit_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="edit_retranscribe_title">ನಿಮ್ಮ ತಿದ್ದುಪಡಿಗಳನ್ನು ಬದಲಾಯಿಸಬೇಕೇ?</string>
+    <string name="edit_retranscribe_body">ಮರು-ಲಿಪ್ಯಂತರ ಮಾಡಿದರೆ ನೀವು ಸರಿಪಡಿಸಿದ ಪಠ್ಯ ಬದಲಾಗುತ್ತದೆ.</string>
+    <string name="edit_retranscribe_confirm">ಮರು-ಲಿಪ್ಯಂತರಿಸಿ</string>
+</resources>

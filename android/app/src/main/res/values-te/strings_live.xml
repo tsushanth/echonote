@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">ప్రత్యక్ష ట్రాన్స్‌క్రిప్ట్</string>
+    <string name="live_transcript_starting">సిద్ధమవుతోంది...</string>
+    <string name="live_transcript_listening">వింటోంది...</string>
+    <string name="live_transcript_no_model">ప్రత్యక్ష ట్రాన్స్‌క్రిప్ట్‌కు వేగవంతమైన మోడల్ అవసరం. దాన్ని డౌన్‌లోడ్ చేయడానికి ఒకసారి వేగవంతమైన ట్రాన్స్‌క్రిప్షన్ చేయండి. రికార్డింగ్ కొనసాగుతుంది.</string>
+    <string name="live_transcript_not_for_language">ఈ భాషకు ప్రత్యక్ష పదాలు అందుబాటులో లేవు. మీరు ఆపినప్పుడు మీ రికార్డింగ్ ట్రాన్స్‌క్రైబ్ చేయబడుతుంది.</string>
+    <string name="live_transcript_unavailable">ప్రత్యక్ష ట్రాన్స్‌క్రిప్ట్ ఆగిపోయింది. రికార్డింగ్ కొనసాగుతుంది.</string>
+    <string name="settings_live_transcript_title">రికార్డింగ్ సమయంలో ప్రత్యక్ష ట్రాన్స్‌క్రిప్ట్</string>
+    <string name="settings_live_transcript_subtitle">మీరు మాట్లాడుతుండగానే పదాలను చూపిస్తుంది. ఎక్కువ బ్యాటరీ ఉపయోగిస్తుంది. మీ భాషకు వేగవంతమైన మోడల్ అవసరం (Android 10 లేదా కొత్తది).</string>
+</resources>

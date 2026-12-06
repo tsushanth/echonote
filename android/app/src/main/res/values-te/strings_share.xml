@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice తో ట్రాన్స్‌క్రైబ్ చేయండి</string>
+    <string name="share_preparing">మీ ఆడియోను సిద్ధం చేస్తోంది…</string>
+    <string name="share_retry">మళ్లీ ప్రయత్నించండి</string>
+    <string name="share_close">మూసివేయండి</string>
+    <string name="share_continue">కొనసాగించండి</string>
+    <string name="share_partial">%1$d జోడించబడ్డాయి, %2$d తెరవడం సాధ్యం కాలేదు.</string>
+    <string name="share_added_many">జోడించిన ఆడియో ఫైళ్లు: %1$d</string>
+    <string name="share_err_copy">షేర్ చేసిన ఫైల్‌ను ClearVoice చదవలేకపోయింది. దాన్ని మళ్లీ షేర్ చేసి చూడండి.</string>
+    <string name="share_err_no_space">ఈ ఆడియోను తెరవడానికి ఈ ఫోన్‌లో తగినంత ఖాళీ స్థలం లేదు.</string>
+    <string name="share_err_too_long">ఈ ఆడియో తెరవడానికి చాలా పొడవుగా ఉంది. ClearVoice 2 గంటలు మరియు 300 MB వరకు ఉన్న ఫైళ్లను తీసుకుంటుంది.</string>
+    <string name="share_err_no_audio">ఈ ఫైల్‌లో ఆడియో లేదు.</string>
+    <string name="share_err_unreadable">ClearVoice ఈ ఆడియోను ప్లే చేయలేకపోయింది. ఇది పాడైపోయి ఉండవచ్చు లేదా ఈ ఫోన్ మద్దతు ఇవ్వని ఫార్మాట్‌లో ఉండవచ్చు.</string>
+</resources>

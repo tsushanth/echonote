@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Hariri nukuu</string>
+    <string name="edit_title">Hariri maandishi</string>
+    <string name="edit_blank">Maandishi hayawezi kuwa tupu</string>
+    <string name="edit_save">Hifadhi</string>
+    <string name="edit_cancel">Ghairi</string>
+    <string name="edit_retranscribe_title">Kubadilisha marekebisho yako?</string>
+    <string name="edit_retranscribe_body">Kunukuu upya kunabadilisha maandishi uliyorekebisha.</string>
+    <string name="edit_retranscribe_confirm">Nukuu upya</string>
+</resources>

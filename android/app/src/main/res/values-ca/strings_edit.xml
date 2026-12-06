@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Edita la transcripció</string>
+    <string name="edit_title">Edita el text</string>
+    <string name="edit_blank">El text no pot estar buit</string>
+    <string name="edit_save">Desa</string>
+    <string name="edit_cancel">Cancel·la</string>
+    <string name="edit_retranscribe_title">Voleu substituir les vostres edicions?</string>
+    <string name="edit_retranscribe_body">Si torneu a transcriure, se substituirà el text que heu corregit.</string>
+    <string name="edit_retranscribe_confirm">Transcriu de nou</string>
+</resources>

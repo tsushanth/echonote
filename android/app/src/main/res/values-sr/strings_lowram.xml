@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Прецизно захтева више меморије него што овај телефон има, па %1$s користи Брзо. Ознаке говорника нису доступне.</string>
+    <string name="settings_accurate_lowram_smaller">Овај телефон има мање меморије него што је потребно за најбољи модел, па Прецизно користи мањи модел (преузимање %1$d MB, једном). Нешто је мање прецизан него на телефонима са више меморије. Ознаке говорника и даље раде.</string>
+</resources>

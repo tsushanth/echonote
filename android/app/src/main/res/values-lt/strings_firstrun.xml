@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Transkribuojama kalba: %1$s</string>
+    <string name="first_run_language_body">Kiekviena kalba atsisiunčiama vieną kartą, tada transkribuojama jūsų telefone be interneto.</string>
+    <string name="first_run_language_change">Keisti</string>
+    <string name="first_run_language_ok">Atrodo gerai</string>
+    <string name="first_run_engine_hint">Kalbai %1$s režimas „Tikslus“ daro gerokai mažiau klaidų: maždaug %3$d%% klaidų, palyginti su %2$d%% režimu „Greitas“ mūsų teste. Tai %4$d MB atsisiuntimas, vieną kartą.</string>
+    <string name="first_run_engine_use">Naudoti „Tikslus“</string>
+    <string name="first_run_engine_on">„Tikslus“ įjungtas. Pirmą kartą transkribuojant atsisiunčiama %1$d MB, vieną kartą.</string>
+</resources>

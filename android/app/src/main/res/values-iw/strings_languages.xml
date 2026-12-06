@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">שפת התמלול</string>
+    <string name="language_picker_close">סגירה</string>
+    <string name="language_picker_intro">התגים מבוססים על בדיקות של דיבור מוקרא. הקלטות אמיתיות עם רעש, מבטאים או ניבים קשות יותר, ולכן צפו ליותר טעויות ממה שהמספרים מרמזים.</string>
+    <string name="language_section_supported">נתמכות</string>
+    <string name="language_section_experimental">ניסיוניות: צפו להרבה טעויות</string>
+    <string name="language_section_bigger_phone">דורשות טלפון חזק יותר</string>
+    <string name="language_section_not_yet">עדיין לא נתמכות</string>
+    <string name="language_badge_supported">נתמכת</string>
+    <string name="language_badge_experimental">ניסיונית</string>
+    <string name="language_accurate_size">מדויק: %1$s, הורדה של %2$d MB, פעם אחת.</string>
+    <string name="language_accurate_size_large">מדויק: %1$s, הורדה של %2$d MB, פעם אחת. הורדה גדולה: מומלץ להשתמש ב-Wi-Fi.</string>
+    <string name="language_fast_size">מהיר: הורדה של %1$d MB, פעם אחת.</string>
+    <string name="language_fast_unavailable">אין מודל מהיר לשפה זו. תמיד נעשה שימוש במודל המדויק.</string>
+    <string name="language_fast_poor">המודל המהיר אינו מדויק מספיק לשפה זו, ולכן תמיד נעשה שימוש במודל המדויק.</string>
+    <string name="language_ram_smaller">בטלפון זה יש פחות זיכרון ממה שהמודל הטוב ביותר דורש, ולכן נעשה שימוש במודל קטן יותר והתוצאות פחות מדויקות.</string>
+    <string name="language_ram_needs_bigger">נדרש טלפון עם 6 GB זיכרון או יותר (%1$s, %2$d MB). הטלפון הזה אינו יכול להריץ אותו.</string>
+    <string name="language_not_yet_closest">עדיין לא נתמכת: בבדיקה שלנו היא קיבלה %1$d%% שגיאות. האפשרות הקרובה ביותר: %2$s.</string>
+    <string name="language_not_yet_none">עדיין לא נתמכת: בבדיקה שלנו היא קיבלה %1$d%% שגיאות, יותר מדי כדי להועיל. אין אפשרות קרובה.</string>
+    <string name="settings_accurate_fast_unavailable">ל%1$s אין מודל מהיר, ולכן תמיד נעשה שימוש במודל המדויק (%2$s, הורדה של %3$d MB, פעם אחת).</string>
+    <string name="settings_accurate_fast_poor">המודל המהיר אינו מדויק מספיק עבור %1$s, ולכן תמיד נעשה שימוש במודל המדויק (%2$s, הורדה של %3$d MB, פעם אחת).</string>
+    <string name="settings_accurate_needs_bigger">%1$s דורשת טלפון עם 6 GB זיכרון או יותר (%2$s, %3$d MB). הטלפון הזה אינו יכול להריץ אותה.</string>
+    <string name="settings_language_experimental_note">%1$s היא ניסיונית: בבדיקה שלנו כ-%2$d%% מהתוצאה יצאו שגויים.</string>
+    <string name="language_dialect_warning">%1$s מתאימה לדיבור תקני (רשמי) כמו חדשות והרצאות. דיבור יומיומי בניב מקומי גרוע בהרבה: בבדיקת הניב המצרי שלנו כשני שליש מהמילים היו שגויות.</string>
+    <string name="language_search_hint">חיפוש שפות</string>
+    <string name="language_search_no_match">אין שפה שתואמת לחיפוש שלך.</string>
+</resources>

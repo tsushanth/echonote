@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">زبان تبدیل گفتار به متن</string>
+    <string name="language_picker_close">بستن</string>
+    <string name="language_picker_intro">نشان‌ها از آزمایش روی گفتار خوانده‌شده به دست آمده‌اند. ضبط‌های واقعی با نویز، لهجه یا گویش دشوارتر هستند، پس انتظار اشتباهات بیشتری از اعداد نشان‌داده‌شده داشته باشید.</string>
+    <string name="language_section_supported">پشتیبانی‌شده</string>
+    <string name="language_section_experimental">آزمایشی: انتظار اشتباهات زیاد را داشته باشید</string>
+    <string name="language_section_bigger_phone">به گوشی قوی‌تری نیاز دارد</string>
+    <string name="language_section_not_yet">هنوز پشتیبانی نمی‌شود</string>
+    <string name="language_badge_supported">پشتیبانی‌شده</string>
+    <string name="language_badge_experimental">آزمایشی</string>
+    <string name="language_accurate_size">دقیق: %1$s، دانلود %2$d MB، فقط یک بار.</string>
+    <string name="language_accurate_size_large">دقیق: %1$s، دانلود %2$d MB، فقط یک بار. دانلود حجیم: از Wi-Fi استفاده کنید.</string>
+    <string name="language_fast_size">سریع: دانلود %1$d MB، فقط یک بار.</string>
+    <string name="language_fast_unavailable">برای این زبان مدل سریع وجود ندارد. همیشه از حالت دقیق استفاده می‌شود.</string>
+    <string name="language_fast_poor">حالت سریع برای این زبان به اندازهٔ کافی دقیق نیست، بنابراین همیشه از حالت دقیق استفاده می‌شود.</string>
+    <string name="language_ram_smaller">حافظهٔ این گوشی کمتر از حافظهٔ موردنیاز بهترین مدل است، بنابراین مدل کوچک‌تری استفاده می‌شود و نتایج دقت کمتری دارند.</string>
+    <string name="language_ram_needs_bigger">به گوشی با حافظهٔ ۶ GB یا بیشتر نیاز دارد (%1$s، %2$d MB). این گوشی نمی‌تواند آن را اجرا کند.</string>
+    <string name="language_not_yet_closest">هنوز پشتیبانی نمی‌شود: در آزمایش ما %1$d%% خطا داشت. نزدیک‌ترین گزینهٔ موجود: %2$s.</string>
+    <string name="language_not_yet_none">هنوز پشتیبانی نمی‌شود: در آزمایش ما %1$d%% خطا داشت که برای مفید بودن بیش از حد است. گزینهٔ نزدیکی موجود نیست.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s مدل سریع ندارد، بنابراین همیشه از حالت دقیق (%2$s، دانلود %3$d MB، فقط یک بار) استفاده می‌شود.</string>
+    <string name="settings_accurate_fast_poor">حالت سریع برای %1$s به اندازهٔ کافی دقیق نیست، بنابراین همیشه از حالت دقیق (%2$s، دانلود %3$d MB، فقط یک بار) استفاده می‌شود.</string>
+    <string name="settings_accurate_needs_bigger">%1$s به گوشی با حافظهٔ ۶ GB یا بیشتر نیاز دارد (%2$s، %3$d MB). این گوشی نمی‌تواند آن را اجرا کند.</string>
+    <string name="settings_language_experimental_note">%1$s آزمایشی است: در آزمایش ما حدود %2$d%% آن اشتباه بود.</string>
+    <string name="language_dialect_warning">%1$s برای گفتار استاندارد (رسمی) مثل اخبار و سخنرانی‌ها کار می‌کند. گفتار محاوره‌ای با لهجه بسیار ضعیف‌تر است: در آزمایش لهجهٔ مصری ما حدود دو سوم کلمات اشتباه بودند.</string>
+    <string name="language_search_hint">جستجوی زبان‌ها</string>
+    <string name="language_search_no_match">زبانی با جستجوی شما مطابقت ندارد.</string>
+</resources>

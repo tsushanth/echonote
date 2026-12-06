@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Jazyk prepisu</string>
+    <string name="language_picker_close">Zavrieť</string>
+    <string name="language_picker_intro">Odznaky vychádzajú z testov na čítanej reči. Skutočné nahrávky s hlukom, prízvukom alebo nárečím sú náročnejšie, preto očakávajte viac chýb, než naznačujú čísla.</string>
+    <string name="language_section_supported">Podporované</string>
+    <string name="language_section_experimental">Experimentálne: očakávajte veľa chýb</string>
+    <string name="language_section_bigger_phone">Vyžaduje výkonnejší telefón</string>
+    <string name="language_section_not_yet">Zatiaľ nepodporované</string>
+    <string name="language_badge_supported">Podporované</string>
+    <string name="language_badge_experimental">Experimentálne</string>
+    <string name="language_accurate_size">Presný: %1$s, jednorazové stiahnutie %2$d MB.</string>
+    <string name="language_accurate_size_large">Presný: %1$s, jednorazové stiahnutie %2$d MB. Veľké stiahnutie: použite Wi-Fi.</string>
+    <string name="language_fast_size">Rýchly: jednorazové stiahnutie %1$d MB.</string>
+    <string name="language_fast_unavailable">Pre tento jazyk nie je model Rýchly. Vždy sa používa Presný.</string>
+    <string name="language_fast_poor">Rýchly nie je pre tento jazyk dostatočne presný, preto sa vždy používa Presný.</string>
+    <string name="language_ram_smaller">Tento telefón má menej pamäte, než potrebuje najlepší model, preto sa používa menší a výsledky sú menej presné.</string>
+    <string name="language_ram_needs_bigger">Vyžaduje telefón s pamäťou 6 GB alebo viac (%1$s, %2$d MB). Tento telefón ho nedokáže spustiť.</string>
+    <string name="language_not_yet_closest">Zatiaľ nie je podporované: v našom teste dosiahlo %1$d%% chýb. Najbližší dostupný: %2$s.</string>
+    <string name="language_not_yet_none">Zatiaľ nie je podporované: v našom teste dosiahlo %1$d%% chýb, čo je príliš veľa na užitočné použitie. Nie je dostupný žiadny blízky jazyk.</string>
+    <string name="settings_accurate_fast_unavailable">Jazyk %1$s nemá model Rýchly, preto sa vždy používa Presný (%2$s, jednorazové stiahnutie %3$d MB).</string>
+    <string name="settings_accurate_fast_poor">Rýchly nie je pre jazyk %1$s dostatočne presný, preto sa vždy používa Presný (%2$s, jednorazové stiahnutie %3$d MB).</string>
+    <string name="settings_accurate_needs_bigger">Jazyk %1$s vyžaduje telefón s pamäťou 6 GB alebo viac (%2$s, %3$d MB). Tento telefón ho nedokáže spustiť.</string>
+    <string name="settings_language_experimental_note">Jazyk %1$s je experimentálny: v našom teste vyšlo nesprávne približne %2$d%% textu.</string>
+    <string name="language_dialect_warning">Jazyk %1$s funguje pri spisovnej (formálnej) reči, napríklad v správach a prednáškach. Pri bežnej nárečovej reči je výsledok oveľa horší: v našom teste egyptského nárečia bolo nesprávnych asi dve tretiny slov.</string>
+    <string name="language_search_hint">Hľadať jazyky</string>
+    <string name="language_search_no_match">Vášmu hľadaniu nezodpovedá žiadny jazyk.</string>
+</resources>

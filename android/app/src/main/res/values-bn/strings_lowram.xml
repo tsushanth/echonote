@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">নির্ভুল মডেলের জন্য এই ফোনের চেয়ে বেশি মেমরি দরকার, তাই %1$s-এর জন্য দ্রুত মডেল ব্যবহার করা হয়। স্পিকার লেবেল উপলব্ধ নেই।</string>
+    <string name="settings_accurate_lowram_smaller">সেরা মডেলের জন্য যতটা মেমরি দরকার, এই ফোনে তা নেই। তাই নির্ভুল একটি ছোট মডেল ব্যবহার করে (%1$d MB ডাউনলোড, একবারই)। বেশি মেমরির ফোনের তুলনায় এটি একটু কম নির্ভুল। স্পিকার লেবেল তবুও কাজ করে।</string>
+</resources>

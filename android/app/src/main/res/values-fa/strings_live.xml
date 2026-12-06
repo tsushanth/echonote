@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">متن زنده</string>
+    <string name="live_transcript_starting">در حال آماده‌سازی...</string>
+    <string name="live_transcript_listening">در حال گوش دادن...</string>
+    <string name="live_transcript_no_model">متن زنده به مدل سریع نیاز دارد. برای دانلود آن یک بار رونویسی سریع اجرا کنید. ضبط ادامه می‌یابد.</string>
+    <string name="live_transcript_not_for_language">کلمات زنده برای این زبان در دسترس نیست. ضبط شما هنگام توقف رونویسی می‌شود.</string>
+    <string name="live_transcript_unavailable">متن زنده متوقف شد. ضبط ادامه می‌یابد.</string>
+    <string name="settings_live_transcript_title">متن زنده هنگام ضبط</string>
+    <string name="settings_live_transcript_subtitle">کلمات را هم‌زمان با صحبت شما نشان می‌دهد. باتری بیشتری مصرف می‌کند. به مدل سریع زبان شما نیاز دارد (Android 10 یا جدیدتر).</string>
+</resources>

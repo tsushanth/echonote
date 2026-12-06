@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ട്രാൻസ്ക്രിപ്ഷൻ ഭാഷ</string>
+    <string name="language_picker_close">അടയ്ക്കുക</string>
+    <string name="language_picker_intro">ബാഡ്ജുകൾ വായിച്ച സംഭാഷണങ്ങളിലെ പരിശോധനകളിൽ നിന്നുള്ളതാണ്. ശബ്ദകോലാഹലം, ഉച്ചാരണഭേദങ്ങൾ, ഭാഷാഭേദങ്ങൾ എന്നിവയുള്ള യഥാർത്ഥ റെക്കോർഡിംഗുകൾ കൂടുതൽ ബുദ്ധിമുട്ടുള്ളതാണ്, അതിനാൽ സംഖ്യകൾ സൂചിപ്പിക്കുന്നതിലും കൂടുതൽ തെറ്റുകൾ പ്രതീക്ഷിക്കുക.</string>
+    <string name="language_section_supported">പിന്തുണയ്ക്കുന്നവ</string>
+    <string name="language_section_experimental">പരീക്ഷണാത്മകം: ധാരാളം തെറ്റുകൾ പ്രതീക്ഷിക്കുക</string>
+    <string name="language_section_bigger_phone">കൂടുതൽ ശേഷിയുള്ള ഫോൺ വേണം</string>
+    <string name="language_section_not_yet">ഇതുവരെ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="language_badge_supported">പിന്തുണയുണ്ട്</string>
+    <string name="language_badge_experimental">പരീക്ഷണാത്മകം</string>
+    <string name="language_accurate_size">കൃത്യത: %1$s, %2$d MB ഡൗൺലോഡ്, ഒരു തവണ മാത്രം.</string>
+    <string name="language_accurate_size_large">കൃത്യത: %1$s, %2$d MB ഡൗൺലോഡ്, ഒരു തവണ മാത്രം. വലിയ ഡൗൺലോഡ്: Wi-Fi ഉപയോഗിക്കുക.</string>
+    <string name="language_fast_size">വേഗത: %1$d MB ഡൗൺലോഡ്, ഒരു തവണ മാത്രം.</string>
+    <string name="language_fast_unavailable">ഈ ഭാഷയ്ക്ക് വേഗത മോഡൽ ഇല്ല. എപ്പോഴും കൃത്യത മോഡൽ ഉപയോഗിക്കും.</string>
+    <string name="language_fast_poor">ഈ ഭാഷയ്ക്ക് വേഗത മോഡലിന് മതിയായ കൃത്യതയില്ല, അതിനാൽ എപ്പോഴും കൃത്യത മോഡൽ ഉപയോഗിക്കും.</string>
+    <string name="language_ram_smaller">ഏറ്റവും മികച്ച മോഡലിന് ആവശ്യമായ മെമ്മറി ഈ ഫോണിൽ ഇല്ല, അതിനാൽ ചെറിയ മോഡൽ ഉപയോഗിക്കുന്നു, ഫലങ്ങളുടെ കൃത്യത കുറവായിരിക്കും.</string>
+    <string name="language_ram_needs_bigger">6 GB അല്ലെങ്കിൽ അതിൽ കൂടുതൽ മെമ്മറിയുള്ള ഫോൺ ആവശ്യമാണ് (%1$s, %2$d MB). ഈ ഫോണിൽ ഇത് പ്രവർത്തിപ്പിക്കാൻ കഴിയില്ല.</string>
+    <string name="language_not_yet_closest">ഇതുവരെ പിന്തുണയില്ല: ഞങ്ങളുടെ പരിശോധനയിൽ %1$d%% പിശകുകൾ ഉണ്ടായി. ഏറ്റവും അടുത്തത്: %2$s.</string>
+    <string name="language_not_yet_none">ഇതുവരെ പിന്തുണയില്ല: ഞങ്ങളുടെ പരിശോധനയിൽ %1$d%% പിശകുകൾ ഉണ്ടായി, ഉപയോഗപ്രദമാകാൻ കഴിയാത്തത്ര കൂടുതൽ. അടുത്തുള്ളതൊന്നും ലഭ്യമല്ല.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s ഭാഷയ്ക്ക് വേഗത മോഡൽ ഇല്ല, അതിനാൽ എപ്പോഴും കൃത്യത (%2$s, %3$d MB ഡൗൺലോഡ്, ഒരു തവണ മാത്രം) ഉപയോഗിക്കും.</string>
+    <string name="settings_accurate_fast_poor">%1$s ഭാഷയ്ക്ക് വേഗത മോഡലിന് മതിയായ കൃത്യതയില്ല, അതിനാൽ എപ്പോഴും കൃത്യത (%2$s, %3$d MB ഡൗൺലോഡ്, ഒരു തവണ മാത്രം) ഉപയോഗിക്കും.</string>
+    <string name="settings_accurate_needs_bigger">%1$s ഭാഷയ്ക്ക് 6 GB അല്ലെങ്കിൽ അതിൽ കൂടുതൽ മെമ്മറിയുള്ള ഫോൺ ആവശ്യമാണ് (%2$s, %3$d MB). ഈ ഫോണിൽ ഇത് പ്രവർത്തിപ്പിക്കാൻ കഴിയില്ല.</string>
+    <string name="settings_language_experimental_note">%1$s പരീക്ഷണാത്മകമാണ്: ഞങ്ങളുടെ പരിശോധനയിൽ ഏകദേശം %2$d%% തെറ്റായി വന്നു.</string>
+    <string name="language_dialect_warning">വാർത്തകൾ, പ്രഭാഷണങ്ങൾ പോലുള്ള സാധാരണ (ഔപചാരിക) സംസാരത്തിന് %1$s നന്നായി പ്രവർത്തിക്കും. ദൈനംദിന പ്രാദേശിക സംസാരത്തിൽ ഫലം വളരെ മോശമാണ്: ഞങ്ങളുടെ ഈജിപ്ഷ്യൻ പ്രാദേശികഭാഷാ പരിശോധനയിൽ മൂന്നിൽ രണ്ട് ഭാഗം വാക്കുകളും തെറ്റായിരുന്നു.</string>
+    <string name="language_search_hint">ഭാഷകൾ തിരയുക</string>
+    <string name="language_search_no_match">നിങ്ങളുടെ തിരയലിന് യോജിക്കുന്ന ഭാഷയില്ല.</string>
+</resources>

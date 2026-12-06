@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Транскрипция на живо</string>
+    <string name="live_transcript_starting">Подготвяне...</string>
+    <string name="live_transcript_listening">Слушане...</string>
+    <string name="live_transcript_no_model">Транскрипцията на живо изисква модела Бърз. Изпълнете веднъж Бърза транскрипция, за да го изтеглите. Записът продължава.</string>
+    <string name="live_transcript_not_for_language">Думите на живо не са налични за този език. Записът ви се транскрибира, когато спрете.</string>
+    <string name="live_transcript_unavailable">Транскрипцията на живо спря. Записът продължава.</string>
+    <string name="settings_live_transcript_title">Транскрипция на живо по време на запис</string>
+    <string name="settings_live_transcript_subtitle">Показва думите, докато говорите. Използва повече батерия. Изисква модела Бърз за вашия език (Android 10 или по-нов).</string>
+</resources>
