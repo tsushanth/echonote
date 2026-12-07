@@ -16,6 +16,7 @@ import com.kreativekoala.echonote.data.repository.RecordingRepository
 import com.kreativekoala.echonote.data.repository.SettingsRepository
 import com.kreativekoala.echonote.service.AudioEditorService
 import com.kreativekoala.echonote.service.AudioPlayerService
+import com.kreativekoala.echonote.service.PlaybackPositionStore
 import com.kreativekoala.ratingkit.RatingKit
 import com.kreativekoala.echonote.service.applyParagraphEdit
 import com.kreativekoala.echonote.service.transcriptText
@@ -56,8 +57,21 @@ class PlayerViewModel @Inject constructor(
     private val transcriptionService: TranscriptionService,
     private val audioEditorService: AudioEditorService,
     private val settingsRepository: SettingsRepository,
-    private val summaryManager: SummaryManager
+    private val summaryManager: SummaryManager,
+    private val positionStore: PlaybackPositionStore
 ) : ViewModel() {
+
+    // A recording played to the end reopens at the start.
+    private val clearOnEnd: () -> Unit = { _currentRecording.value?.let { positionStore.clear(it.id) } }
+
+    init { playerService.onPlaybackEnded = clearOnEnd }
+
+    /** Remembers where the current recording is, so reopening it resumes there. */
+    private fun savePosition() {
+        val rec = _currentRecording.value ?: return
+        if (_audioMissing.value) return
+        positionStore.save(rec.id, currentPositionMs.value, durationMs.value)
+    }
 
     val isPlaying = playerService.isPlaying
     val currentPositionMs = playerService.currentPositionMs
@@ -173,6 +187,7 @@ class PlayerViewModel @Inject constructor(
     }
 
     fun loadRecording(recording: Recording, focusMs: Long? = null) {
+        savePosition() // the recording being switched away from, if any
         _audioMissing.value = !File(recording.fileUri).exists()
         _focusMs.value = focusMs
         _currentRecording.value = recording
@@ -184,7 +199,8 @@ class PlayerViewModel @Inject constructor(
         _showTrimMode.value = false
         _trimStart.value = 0f
         _trimEnd.value = 1f
-        playerService.play(recording.fileUri, startPositionMs = focusMs ?: 0L)
+        // A Find/Ask focus wins; otherwise resume where the user left off.
+        playerService.play(recording.fileUri, startPositionMs = focusMs ?: positionStore.get(recording.id) ?: 0L)
 
         viewModelScope.launch(Dispatchers.IO) {
             val waveform = playerService.generateWaveformData(recording.fileUri)
@@ -192,10 +208,16 @@ class PlayerViewModel @Inject constructor(
         }
     }
 
-    fun togglePlayPause() = playerService.togglePlayPause()
+    fun togglePlayPause() {
+        if (isPlaying.value) savePosition()
+        playerService.togglePlayPause()
+    }
 
     /** Pauses the recording's audio, e.g. when Listen starts so the two voices never overlap. */
-    fun pausePlayback() = playerService.pause()
+    fun pausePlayback() {
+        if (isPlaying.value) savePosition()
+        playerService.pause()
+    }
 
     /** Language Listen should speak when a recording carries none of its own: the transcription language setting. */
     val speechLocale: StateFlow<java.util.Locale> = settingsRepository.transcriptionLanguage
@@ -225,11 +247,13 @@ class PlayerViewModel @Inject constructor(
     }
 
     fun stop() {
+        savePosition()
         playerService.stop()
         _showPlayback.value = false
     }
 
     fun dismiss() {
+        savePosition()
         playerService.release()
         _showPlayback.value = false
         _currentRecording.value = null
@@ -246,6 +270,7 @@ class PlayerViewModel @Inject constructor(
         if (transcriptionService.isTranscribing.value) return
 
         _transcriptionError.value = null
+        savePosition() // transcription releases the player
         Funnel.transcriptionStarted()
 
         viewModelScope.launch(Dispatchers.Main) {
@@ -315,7 +340,7 @@ class PlayerViewModel @Inject constructor(
             // Transcription releases the player to free the decoder; bring it back, paused,
             // unless the user left this recording or the audio was auto-deleted.
             if (_showPlayback.value && _currentRecording.value?.id == rec.id && File(rec.fileUri).exists()) {
-                playerService.play(rec.fileUri, autoPlay = false)
+                playerService.play(rec.fileUri, autoPlay = false, startPositionMs = positionStore.get(rec.id) ?: 0L)
             }
         }
     }
@@ -550,6 +575,8 @@ class PlayerViewModel @Inject constructor(
 
     override fun onCleared() {
         super.onCleared()
+        savePosition()
+        if (playerService.onPlaybackEnded === clearOnEnd) playerService.onPlaybackEnded = null
         playerService.release()
     }
 }
