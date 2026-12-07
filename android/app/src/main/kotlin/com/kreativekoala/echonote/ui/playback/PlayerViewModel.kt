@@ -16,6 +16,7 @@ import com.kreativekoala.echonote.data.repository.RecordingRepository
 import com.kreativekoala.echonote.data.repository.SettingsRepository
 import com.kreativekoala.echonote.service.AudioEditorService
 import com.kreativekoala.echonote.service.AudioPlayerService
+import com.kreativekoala.echonote.service.WaveformCache
 import com.kreativekoala.ratingkit.RatingKit
 import com.kreativekoala.echonote.service.applyParagraphEdit
 import com.kreativekoala.echonote.service.transcriptText
@@ -195,10 +196,15 @@ class PlayerViewModel @Inject constructor(
         playerService.play(recording.fileUri, startPositionMs = focusMs ?: 0L)
 
         viewModelScope.launch(Dispatchers.IO) {
-            val waveform = playerService.generateWaveformData(recording.fileUri)
-            _waveformSamples.value = waveform
+            _waveformSamples.value = cachedWaveform(recording.id, recording.fileUri)
         }
     }
+
+    private val waveformCache by lazy { WaveformCache(File(context.cacheDir, "waveforms")) }
+
+    /** Decodes the waveform only when the audio file changed since it was last computed. Call off the main thread. */
+    private fun cachedWaveform(recordingId: String, fileUri: String): FloatArray =
+        waveformCache.getOrCompute(recordingId, File(fileUri)) { playerService.generateWaveformData(fileUri) }
 
     fun togglePlayPause() = playerService.togglePlayPause()
 
@@ -463,7 +469,7 @@ class PlayerViewModel @Inject constructor(
                 // Reload on main thread, waveform generation on IO
                 playerService.play(rec.fileUri)
                 val waveform = withContext(Dispatchers.IO) {
-                    playerService.generateWaveformData(rec.fileUri)
+                    cachedWaveform(rec.id, rec.fileUri)
                 }
                 _waveformSamples.value = waveform
             }
