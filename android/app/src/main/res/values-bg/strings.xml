@@ -140,7 +140,7 @@
     <string name="acknowledgments_back">Назад</string>
     <string name="acknowledgments_app_name">ClearVoice Recorder</string>
     <string name="acknowledgments_built_with">Създадено с Jetpack Compose, Media3, Room и Vosk.</string>
-    <string name="acknowledgments_frameworks_title">Използвани框架</string>
+    <string name="acknowledgments_frameworks_title">Използвани рамки</string>
     <string name="acknowledgments_jetpack_compose">Jetpack Compose</string>
     <string name="acknowledgments_jetpack_compose_desc">Съвременен декларативен набор за потребителски интерфейс</string>
     <string name="acknowledgments_media3">Media3 ExoPlayer</string>
