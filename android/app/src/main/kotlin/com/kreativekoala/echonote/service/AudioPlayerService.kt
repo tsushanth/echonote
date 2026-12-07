@@ -171,10 +171,12 @@ class AudioPlayerService @Inject constructor(
             // Get total duration to estimate total sample count for bucket sizing
             val durationUs = if (format.containsKey(MediaFormat.KEY_DURATION))
                 format.getLong(MediaFormat.KEY_DURATION) else 0L
-            val sourceSampleRate = if (format.containsKey(MediaFormat.KEY_SAMPLE_RATE))
+            var sourceSampleRate = if (format.containsKey(MediaFormat.KEY_SAMPLE_RATE))
                 format.getInteger(MediaFormat.KEY_SAMPLE_RATE) else 44100
-            val estimatedTotal = if (durationUs > 0)
-                (durationUs / 1_000_000.0 * sourceSampleRate).toLong() else Long.MAX_VALUE
+            var channelCount = if (format.containsKey(MediaFormat.KEY_CHANNEL_COUNT))
+                format.getInteger(MediaFormat.KEY_CHANNEL_COUNT) else 1
+            // Decoded PCM is interleaved: one 16-bit value per channel per frame
+            var estimatedTotal = estimateWaveformTotal(durationUs, sourceSampleRate, channelCount)
 
             // Online bucketing — no accumulation of all samples
             val bucketSumSq = DoubleArray(samplesCount)
@@ -208,16 +210,23 @@ class AudioPlayerService @Inject constructor(
                 }
 
                 val outputIndex = codec.dequeueOutputBuffer(bufferInfo, 10_000)
-                if (outputIndex >= 0) {
+                if (outputIndex == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
+                    // Some decoders only report the real PCM layout here
+                    val outFormat = codec.outputFormat
+                    if (outFormat.containsKey(MediaFormat.KEY_CHANNEL_COUNT))
+                        channelCount = outFormat.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
+                    if (outFormat.containsKey(MediaFormat.KEY_SAMPLE_RATE))
+                        sourceSampleRate = outFormat.getInteger(MediaFormat.KEY_SAMPLE_RATE)
+                    estimatedTotal = estimateWaveformTotal(durationUs, sourceSampleRate, channelCount)
+                } else if (outputIndex >= 0) {
                     val outputBuffer = codec.getOutputBuffer(outputIndex)!!
                     val shortBuffer = outputBuffer.order(ByteOrder.LITTLE_ENDIAN).asShortBuffer()
                     while (shortBuffer.hasRemaining()) {
                         val v = shortBuffer.get().toFloat() / 32768f
                         // Assign to bucket based on position in estimated total
-                        val bucketIdx = if (estimatedTotal > 0)
-                            ((totalSamplesDecoded * samplesCount) / estimatedTotal)
-                                .toInt().coerceIn(0, samplesCount - 1)
-                        else (totalSamplesDecoded % samplesCount).toInt()
+                        val bucketIdx = waveformBucketIndex(
+                            totalSamplesDecoded, estimatedTotal, samplesCount
+                        )
                         bucketSumSq[bucketIdx] += v * v
                         bucketCount[bucketIdx]++
                         totalSamplesDecoded++
@@ -275,3 +284,19 @@ class AudioPlayerService @Inject constructor(
         positionRunnable = null
     }
 }
+
+/**
+ * Estimated number of interleaved 16-bit PCM values the decoder will emit:
+ * frames (duration x sample rate) times channels. Long.MAX_VALUE when the
+ * duration is unknown.
+ */
+internal fun estimateWaveformTotal(durationUs: Long, sampleRate: Int, channelCount: Int): Long =
+    if (durationUs > 0)
+        (durationUs / 1_000_000.0 * sampleRate).toLong() * channelCount.coerceAtLeast(1)
+    else Long.MAX_VALUE
+
+/** Bucket for the [valueIndex]-th decoded PCM value out of [estimatedTotal]. */
+internal fun waveformBucketIndex(valueIndex: Long, estimatedTotal: Long, buckets: Int): Int =
+    if (estimatedTotal > 0)
+        ((valueIndex * buckets) / estimatedTotal).toInt().coerceIn(0, buckets - 1)
+    else (valueIndex % buckets).toInt()
