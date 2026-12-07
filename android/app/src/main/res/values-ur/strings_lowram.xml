@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">درست ماڈل کو اس فون سے زیادہ میموری درکار ہے، اس لیے %1$s کے لیے تیز ماڈل استعمال ہوتا ہے۔ اسپیکر لیبل دستیاب نہیں۔</string>
+    <string name="settings_accurate_lowram_smaller">اس فون میں بہترین ماڈل کے لیے درکار میموری سے کم میموری ہے، اس لیے درست موڈ چھوٹا ماڈل استعمال کرتا ہے (%1$d MB ڈاؤن لوڈ، صرف ایک بار)۔ یہ زیادہ میموری والے فونز کے مقابلے میں کچھ کم درست ہے۔ اسپیکر لیبل اب بھی کام کرتے ہیں۔</string>
+</resources>

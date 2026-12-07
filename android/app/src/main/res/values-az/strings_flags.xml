@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Qeyri-müəyyən sözləri işarələ</string>
+    <string name="flags_setting_desc">İkinci yoxlamanın razılaşmadığı sözlərin altından xətt çəkir. Dəqiq keyfiyyət və təxminən 45 MB həcmində birdəfəlik endirmə (Sürətli model) tələb edir, emal vaxtını artırır. Cihazınızda işləyir.</string>
+    <string name="flags_setting_unsupported">%1$s üçün əlçatan deyil, buna görə heç bir söz işarələnmir.</string>
+    <string name="flags_a11y_unsure">qeyri-müəyyən</string>
+</resources>

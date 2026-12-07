@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ਟ੍ਰਾਂਸਕ੍ਰਿਪਸ਼ਨ ਭਾਸ਼ਾ</string>
+    <string name="language_picker_close">ਬੰਦ ਕਰੋ</string>
+    <string name="language_picker_intro">ਬੈਜ ਪੜ੍ਹ ਕੇ ਬੋਲੀ ਗਈ ਆਵਾਜ਼ ਦੀਆਂ ਜਾਂਚਾਂ ਤੋਂ ਆਉਂਦੇ ਹਨ। ਸ਼ੋਰ, ਲਹਿਜ਼ਿਆਂ ਜਾਂ ਉਪਭਾਸ਼ਾਵਾਂ ਵਾਲੀਆਂ ਅਸਲ ਰਿਕਾਰਡਿੰਗਾਂ ਔਖੀਆਂ ਹੁੰਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਅੰਕੜਿਆਂ ਨਾਲੋਂ ਵੱਧ ਗਲਤੀਆਂ ਦੀ ਉਮੀਦ ਰੱਖੋ।</string>
+    <string name="language_section_supported">ਸਮਰਥਿਤ</string>
+    <string name="language_section_experimental">ਪ੍ਰਯੋਗਾਤਮਕ: ਬਹੁਤ ਗਲਤੀਆਂ ਹੋਣਗੀਆਂ</string>
+    <string name="language_section_bigger_phone">ਵੱਡੇ ਫ਼ੋਨ ਦੀ ਲੋੜ ਹੈ</string>
+    <string name="language_section_not_yet">ਹਾਲੇ ਸਮਰਥਿਤ ਨਹੀਂ</string>
+    <string name="language_badge_supported">ਸਮਰਥਿਤ</string>
+    <string name="language_badge_experimental">ਪ੍ਰਯੋਗਾਤਮਕ</string>
+    <string name="language_accurate_size">ਸਟੀਕ: %1$s, %2$d MB ਡਾਊਨਲੋਡ, ਇੱਕ ਵਾਰ।</string>
+    <string name="language_accurate_size_large">ਸਟੀਕ: %1$s, %2$d MB ਡਾਊਨਲੋਡ, ਇੱਕ ਵਾਰ। ਵੱਡਾ ਡਾਊਨਲੋਡ: Wi-Fi ਵਰਤੋ।</string>
+    <string name="language_fast_size">ਤੇਜ਼: %1$d MB ਡਾਊਨਲੋਡ, ਇੱਕ ਵਾਰ।</string>
+    <string name="language_fast_unavailable">ਇਸ ਭਾਸ਼ਾ ਲਈ ਕੋਈ ਤੇਜ਼ ਮਾਡਲ ਨਹੀਂ ਹੈ। ਹਮੇਸ਼ਾ ਸਟੀਕ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="language_fast_poor">ਇਸ ਭਾਸ਼ਾ ਲਈ ਤੇਜ਼ ਕਾਫ਼ੀ ਸਟੀਕ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਹਮੇਸ਼ਾ ਸਟੀਕ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="language_ram_smaller">ਇਸ ਫ਼ੋਨ ਵਿੱਚ ਸਭ ਤੋਂ ਵਧੀਆ ਮਾਡਲ ਲਈ ਲੋੜੀਂਦੀ ਮੈਮਰੀ ਨਾਲੋਂ ਘੱਟ ਮੈਮਰੀ ਹੈ, ਇਸ ਲਈ ਛੋਟਾ ਮਾਡਲ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਨਤੀਜੇ ਘੱਟ ਸਟੀਕ ਹੁੰਦੇ ਹਨ।</string>
+    <string name="language_ram_needs_bigger">ਇਸ ਲਈ 6 GB ਜਾਂ ਵੱਧ ਮੈਮਰੀ ਵਾਲਾ ਫ਼ੋਨ ਚਾਹੀਦਾ ਹੈ (%1$s, %2$d MB)। ਇਹ ਫ਼ੋਨ ਇਸਨੂੰ ਨਹੀਂ ਚਲਾ ਸਕਦਾ।</string>
+    <string name="language_not_yet_closest">ਅਜੇ ਸਮਰਥਿਤ ਨਹੀਂ: ਸਾਡੇ ਟੈਸਟ ਵਿੱਚ ਇਸ ਵਿੱਚ %1$d%% ਗਲਤੀਆਂ ਆਈਆਂ। ਸਭ ਤੋਂ ਨੇੜਲੀ ਉਪਲਬਧ: %2$s।</string>
+    <string name="language_not_yet_none">ਅਜੇ ਸਮਰਥਿਤ ਨਹੀਂ: ਸਾਡੇ ਟੈਸਟ ਵਿੱਚ ਇਸ ਵਿੱਚ %1$d%% ਗਲਤੀਆਂ ਆਈਆਂ, ਜੋ ਕਿ ਕੰਮ ਦੀਆਂ ਹੋਣ ਲਈ ਬਹੁਤ ਜ਼ਿਆਦਾ ਹਨ। ਕੋਈ ਨੇੜਲੀ ਭਾਸ਼ਾ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+    <string name="settings_accurate_fast_unavailable">%1$s ਲਈ ਕੋਈ ਤੇਜ਼ ਮਾਡਲ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਹਮੇਸ਼ਾ ਸਟੀਕ (%2$s, %3$d MB ਡਾਊਨਲੋਡ, ਇੱਕ ਵਾਰ) ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="settings_accurate_fast_poor">%1$s ਲਈ ਤੇਜ਼ ਕਾਫ਼ੀ ਸਟੀਕ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਹਮੇਸ਼ਾ ਸਟੀਕ (%2$s, %3$d MB ਡਾਊਨਲੋਡ, ਇੱਕ ਵਾਰ) ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="settings_accurate_needs_bigger">%1$s ਲਈ 6 GB ਜਾਂ ਵੱਧ ਮੈਮਰੀ ਵਾਲਾ ਫ਼ੋਨ ਚਾਹੀਦਾ ਹੈ (%2$s, %3$d MB)। ਇਹ ਫ਼ੋਨ ਇਸਨੂੰ ਨਹੀਂ ਚਲਾ ਸਕਦਾ।</string>
+    <string name="settings_language_experimental_note">%1$s ਪ੍ਰਯੋਗਾਤਮਕ ਹੈ: ਸਾਡੇ ਟੈਸਟ ਵਿੱਚ ਇਸਦਾ ਲਗਭਗ %2$d%% ਗਲਤ ਆਇਆ।</string>
+    <string name="language_dialect_warning">%1$s ਮਿਆਰੀ (ਰਸਮੀ) ਬੋਲਚਾਲ ਲਈ ਕੰਮ ਕਰਦੀ ਹੈ, ਜਿਵੇਂ ਖ਼ਬਰਾਂ ਅਤੇ ਲੈਕਚਰ। ਰੋਜ਼ਮਰ੍ਹਾ ਦੀ ਉਪਭਾਸ਼ਾ ਵਿੱਚ ਨਤੀਜੇ ਬਹੁਤ ਮਾੜੇ ਹਨ: ਸਾਡੇ ਮਿਸਰੀ ਉਪਭਾਸ਼ਾ ਟੈਸਟ ਵਿੱਚ ਲਗਭਗ ਦੋ ਤਿਹਾਈ ਸ਼ਬਦ ਗਲਤ ਸਨ।</string>
+    <string name="language_search_hint">ਭਾਸ਼ਾਵਾਂ ਖੋਜੋ</string>
+    <string name="language_search_no_match">ਕੋਈ ਭਾਸ਼ਾ ਤੁਹਾਡੀ ਖੋਜ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ।</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">අවිනිශ්චිත වචන සලකුණු කරන්න</string>
+    <string name="flags_setting_desc">දෙවන පරීක්ෂාවක් එකඟ නොවන වචනවලට යටි ඉරක් යොදයි. නිවැරදි (Accurate) ගුණත්වය අවශ්‍ය වන අතර, ආසන්න වශයෙන් 45 MB ක (වේගවත් ආකෘතිය) එක් වරක් බාගැනීමක් සහ අමතර සැකසුම් කාලයක් අවශ්‍ය වේ. ඔබේ උපාංගයේම ක්‍රියාත්මක වේ.</string>
+    <string name="flags_setting_unsupported">%1$s සඳහා නොමැති බැවින් කිසිදු වචනයක් සලකුණු නොකෙරේ.</string>
+    <string name="flags_a11y_unsure">විශ්වාස නැත</string>
+</resources>

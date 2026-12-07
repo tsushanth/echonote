@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Транскрыпцыя ў рэальным часе</string>
+    <string name="live_transcript_starting">Рыхтуемся...</string>
+    <string name="live_transcript_listening">Слухаем...</string>
+    <string name="live_transcript_no_model">Для транскрыпцыі ў рэальным часе патрэбна Хуткая мадэль. Адзін раз запусціце Хуткую транскрыпцыю, каб загрузіць яе. Запіс працягваецца.</string>
+    <string name="live_transcript_not_for_language">Словы ў рэальным часе недаступныя для гэтай мовы. Ваш запіс будзе транскрыбаваны пасля спынення.</string>
+    <string name="live_transcript_unavailable">Транскрыпцыя ў рэальным часе спынена. Запіс працягваецца.</string>
+    <string name="settings_live_transcript_title">Транскрыпцыя ў рэальным часе падчас запісу</string>
+    <string name="settings_live_transcript_subtitle">Паказвае словы падчас гаворкі. Расходуе больш зараду. Патрэбна Хуткая мадэль для вашай мовы (Android 10 або навейшая).</string>
+</resources>

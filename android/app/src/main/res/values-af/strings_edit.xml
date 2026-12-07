@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Wysig transkripsie</string>
+    <string name="edit_title">Wysig teks</string>
+    <string name="edit_blank">Teks mag nie leeg wees nie</string>
+    <string name="edit_save">Stoor</string>
+    <string name="edit_cancel">Kanselleer</string>
+    <string name="edit_retranscribe_title">Vervang jou wysigings?</string>
+    <string name="edit_retranscribe_body">Hertranskribering vervang die teks wat jy reggestel het.</string>
+    <string name="edit_retranscribe_confirm">Transkribeer weer</string>
+</resources>

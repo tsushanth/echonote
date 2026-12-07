@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Transkribeerimise keel</string>
+    <string name="language_picker_close">Sulge</string>
+    <string name="language_picker_intro">Märgised põhinevad ettelugemise testidel. Müra, aktsentide või murretega päris salvestused on keerulisemad, seega oodake rohkem vigu, kui numbrid viitavad.</string>
+    <string name="language_section_supported">Toetatud</string>
+    <string name="language_section_experimental">Katseline: oodake palju vigu</string>
+    <string name="language_section_bigger_phone">Vajab võimsamat telefoni</string>
+    <string name="language_section_not_yet">Veel toetamata</string>
+    <string name="language_badge_supported">Toetatud</string>
+    <string name="language_badge_experimental">Eksperimentaalne</string>
+    <string name="language_accurate_size">Täpne: %1$s, %2$d MB allalaadimine, ühekordne.</string>
+    <string name="language_accurate_size_large">Täpne: %1$s, %2$d MB allalaadimine, ühekordne. Suur allalaadimine: kasutage Wi-Fi-ühendust.</string>
+    <string name="language_fast_size">Kiire: %1$d MB allalaadimine, ühekordne.</string>
+    <string name="language_fast_unavailable">Sellele keelele pole Kiire mudelit. Alati kasutatakse Täpset.</string>
+    <string name="language_fast_poor">Kiire ei ole selle keele jaoks piisavalt täpne, seega kasutatakse alati Täpset.</string>
+    <string name="language_ram_smaller">Selle telefoni mälu on väiksem, kui parim mudel vajab, seega kasutatakse väiksemat ja tulemused on vähem täpsed.</string>
+    <string name="language_ram_needs_bigger">Vajab telefoni, mille mälu on vähemalt 6 GB (%1$s, %2$d MB). See telefon ei saa seda käitada.</string>
+    <string name="language_not_yet_closest">Pole veel toetatud: meie testis oli vigu %1$d%%. Lähim saadaolev: %2$s.</string>
+    <string name="language_not_yet_none">Pole veel toetatud: meie testis oli vigu %1$d%%, mis on kasutamiseks liiga palju. Lähedast varianti pole saadaval.</string>
+    <string name="settings_accurate_fast_unavailable">Keelel %1$s pole Kiire mudelit, seega kasutatakse alati Täpset (%2$s, %3$d MB allalaadimine, ühekordne).</string>
+    <string name="settings_accurate_fast_poor">Kiire ei ole keele %1$s jaoks piisavalt täpne, seega kasutatakse alati Täpset (%2$s, %3$d MB allalaadimine, ühekordne).</string>
+    <string name="settings_accurate_needs_bigger">Keel %1$s vajab telefoni, mille mälu on vähemalt 6 GB (%2$s, %3$d MB). See telefon ei saa seda käitada.</string>
+    <string name="settings_language_experimental_note">%1$s on eksperimentaalne: meie testis tuli sellest umbes %2$d%% valesti.</string>
+    <string name="language_dialect_warning">%1$s sobib standardse (ametliku) kõne jaoks, nagu uudised ja loengud. Igapäevane murdekeel on palju halvem: meie Egiptuse murde testis oli umbes kaks kolmandikku sõnadest valed.</string>
+    <string name="language_search_hint">Otsi keeli</string>
+    <string name="language_search_no_match">Ükski keel ei vasta teie otsingule.</string>
+</resources>

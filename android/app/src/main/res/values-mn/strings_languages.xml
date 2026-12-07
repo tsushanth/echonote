@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Бичвэр болгох хэл</string>
+    <string name="language_picker_close">Хаах</string>
+    <string name="language_picker_intro">Тэмдгүүд нь уншсан яриан дээрх туршилтаас гарсан. Шуугиантай, аялгатай эсвэл аялгууны онцлогтой бодит бичлэг илүү төвөгтэй тул тоонуудаас илүү алдаа гарахыг тооцоорой.</string>
+    <string name="language_section_supported">Дэмжигдсэн</string>
+    <string name="language_section_experimental">Туршилтын: олон алдаа гарна</string>
+    <string name="language_section_bigger_phone">Илүү хүчирхэг утас шаардлагатай</string>
+    <string name="language_section_not_yet">Одоогоор дэмжигдээгүй</string>
+    <string name="language_badge_supported">Дэмжигдсэн</string>
+    <string name="language_badge_experimental">Туршилтын</string>
+    <string name="language_accurate_size">Нарийвчлалтай: %1$s, %2$d MB татаж авалт, нэг удаа.</string>
+    <string name="language_accurate_size_large">Нарийвчлалтай: %1$s, %2$d MB татаж авалт, нэг удаа. Том татаж авалт: Wi-Fi ашиглана уу.</string>
+    <string name="language_fast_size">Хурдан: %1$d MB татаж авалт, нэг удаа.</string>
+    <string name="language_fast_unavailable">Энэ хэлэнд Хурдан загвар байхгүй. Үргэлж Нарийвчлалтай загвар ашиглана.</string>
+    <string name="language_fast_poor">Хурдан загвар энэ хэлэнд хангалттай нарийвчлалтай биш тул үргэлж Нарийвчлалтай загвар ашиглана.</string>
+    <string name="language_ram_smaller">Энэ утасны санах ой хамгийн сайн загварт хэрэгтэй хэмжээнээс бага тул жижиг загвар ашиглах бөгөөд үр дүн нь нарийвчлал багатай байна.</string>
+    <string name="language_ram_needs_bigger">6 GB буюу түүнээс их санах ойтой утас шаардлагатай (%1$s, %2$d MB). Энэ утас үүнийг ажиллуулах боломжгүй.</string>
+    <string name="language_not_yet_closest">Одоогоор дэмжигдээгүй: манай туршилтад %1$d%% алдаатай гарсан. Хамгийн ойр боломжит хэл: %2$s.</string>
+    <string name="language_not_yet_none">Одоогоор дэмжигдээгүй: манай туршилтад %1$d%% алдаатай гарсан нь ашиглахад хэтэрхий олон алдаа юм. Ойролцоо хэл байхгүй.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s хэлэнд Хурдан загвар байхгүй тул үргэлж Нарийвчлалтай загвар (%2$s, %3$d MB татаж авалт, нэг удаа) ашиглана.</string>
+    <string name="settings_accurate_fast_poor">Хурдан загвар %1$s хэлэнд хангалттай нарийвчлалтай биш тул үргэлж Нарийвчлалтай загвар (%2$s, %3$d MB татаж авалт, нэг удаа) ашиглана.</string>
+    <string name="settings_accurate_needs_bigger">%1$s хэлэнд 6 GB буюу түүнээс их санах ойтой утас шаардлагатай (%2$s, %3$d MB). Энэ утас үүнийг ажиллуулах боломжгүй.</string>
+    <string name="settings_language_experimental_note">%1$s нь туршилтын түвшинд байна: манай туршилтад ойролцоогоор %2$d%% нь буруу гарсан.</string>
+    <string name="language_dialect_warning">%1$s нь мэдээ, лекц зэрэг стандарт (албан ёсны) яриан дээр сайн ажилладаг. Өдөр тутмын аялгууны яриан дээр хамаагүй муу: манай Египетийн аялгууны туршилтад үгсийн гуравны хоёр орчим нь буруу гарсан.</string>
+    <string name="language_search_hint">Хэл хайх</string>
+    <string name="language_search_no_match">Таны хайлтад тохирох хэл олдсонгүй.</string>
+</resources>

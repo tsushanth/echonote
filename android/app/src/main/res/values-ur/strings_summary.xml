@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">خلاصہ کریں</string>
+    <string name="summary_title_key_points">اہم نکات</string>
+    <string name="summary_title_ai">خلاصہ</string>
+    <string name="summary_note_extracted">ٹرانسکرپٹ سے منتخب کیے گئے جملے</string>
+    <string name="summary_note_ai">آن ڈیوائس AI کا لکھا ہوا</string>
+    <string name="summary_working">اہم نکات تلاش کیے جا رہے ہیں…</string>
+    <string name="summary_too_short">یہ ٹرانسکرپٹ خلاصے کے لیے بہت چھوٹا ہے۔</string>
+    <string name="summary_stale">ان اہم نکات کے بننے کے بعد ٹرانسکرپٹ تبدیل ہو گیا۔</string>
+    <string name="summary_update">اپ ڈیٹ کریں</string>
+    <string name="summary_copy">اہم نکات کاپی کریں</string>
+    <string name="summary_copied">اہم نکات کاپی ہو گئے</string>
+    <string name="summary_hide">اہم نکات چھپائیں</string>
+    <string name="summary_show">اہم نکات دکھائیں</string>
+</resources>

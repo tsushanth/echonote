@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Označi nesigurne riječi</string>
+    <string name="flags_setting_desc">Podvlači riječi s kojima se druga provjera ne slaže. Zahtijeva kvalitet Tačno, jednokratno preuzimanje od oko 45 MB (model Brzo) i produžava vrijeme obrade. Radi na vašem uređaju.</string>
+    <string name="flags_setting_unsupported">Nije dostupno za jezik %1$s, pa nijedna riječ nije označena.</string>
+    <string name="flags_a11y_unsure">nesigurno</string>
+</resources>

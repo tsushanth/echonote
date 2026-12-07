@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">සජීවී පිටපත</string>
+    <string name="live_transcript_starting">සූදානම් වෙමින්...</string>
+    <string name="live_transcript_listening">සවන් දෙමින්...</string>
+    <string name="live_transcript_no_model">සජීවී පිටපතට වේගවත් ආකෘතිය අවශ්‍යයි. එය බාගැනීමට වරක් වේගවත් පිටපත් කිරීමක් කරන්න. පටිගත කිරීම දිගටම සිදු වේ.</string>
+    <string name="live_transcript_not_for_language">මෙම භාෂාව සඳහා සජීවී වචන ලබා ගත නොහැක. ඔබ නවත්වන විට ඔබේ පටිගත කිරීම පිටපත් කෙරේ.</string>
+    <string name="live_transcript_unavailable">සජීවී පිටපත නතර විය. පටිගත කිරීම දිගටම සිදු වේ.</string>
+    <string name="settings_live_transcript_title">පටිගත කරන අතරතුර සජීවී පිටපත</string>
+    <string name="settings_live_transcript_subtitle">ඔබ කථා කරන විට වචන පෙන්වයි. බැටරිය වැඩියෙන් භාවිත කරයි. ඔබේ භාෂාව සඳහා වේගවත් ආකෘතිය අවශ්‍යයි (Android 10 හෝ ඊට නව).</string>
+</resources>

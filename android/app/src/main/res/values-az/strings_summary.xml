@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Xülasə et</string>
+    <string name="summary_title_key_points">Əsas məqamlar</string>
+    <string name="summary_title_ai">Xülasə</string>
+    <string name="summary_note_extracted">Transkriptdən seçilmiş cümlələr</string>
+    <string name="summary_note_ai">Cihazdakı süni intellekt tərəfindən yazılıb</string>
+    <string name="summary_working">Əsas məqamlar tapılır…</string>
+    <string name="summary_too_short">Bu transkript xülasə üçün çox qısadır.</string>
+    <string name="summary_stale">Bu əsas məqamlar hazırlandıqdan sonra transkript dəyişib.</string>
+    <string name="summary_update">Yenilə</string>
+    <string name="summary_copy">Əsas məqamları kopyala</string>
+    <string name="summary_copied">Əsas məqamlar kopyalandı</string>
+    <string name="summary_hide">Əsas məqamları gizlət</string>
+    <string name="summary_show">Əsas məqamları göstər</string>
+</resources>

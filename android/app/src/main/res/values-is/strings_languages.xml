@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Tungumál umritunar</string>
+    <string name="language_picker_close">Loka</string>
+    <string name="language_picker_intro">Merkin byggja á prófunum á upplestri. Raunverulegar upptökur með hávaða, hreimi eða mállýskum eru erfiðari, svo búast má við fleiri villum en tölurnar gefa til kynna.</string>
+    <string name="language_section_supported">Studd</string>
+    <string name="language_section_experimental">Tilraunakennt: búast má við mörgum villum</string>
+    <string name="language_section_bigger_phone">Krefst öflugri síma</string>
+    <string name="language_section_not_yet">Ekki stutt enn</string>
+    <string name="language_badge_supported">Stutt</string>
+    <string name="language_badge_experimental">Tilraunastig</string>
+    <string name="language_accurate_size">Nákvæm: %1$s, %2$d MB niðurhal, einu sinni.</string>
+    <string name="language_accurate_size_large">Nákvæm: %1$s, %2$d MB niðurhal, einu sinni. Stórt niðurhal: notaðu Wi-Fi.</string>
+    <string name="language_fast_size">Hröð: %1$d MB niðurhal, einu sinni.</string>
+    <string name="language_fast_unavailable">Ekkert hratt líkan er til fyrir þetta tungumál. Nákvæm stilling er alltaf notuð.</string>
+    <string name="language_fast_poor">Hröð stilling er ekki nógu nákvæm fyrir þetta tungumál, því er nákvæm stilling alltaf notuð.</string>
+    <string name="language_ram_smaller">Þessi sími hefur minna minni en besta líkanið þarfnast, því er minna líkan notað og niðurstöður eru síður nákvæmar.</string>
+    <string name="language_ram_needs_bigger">Þarfnast síma með 6 GB minni eða meira (%1$s, %2$d MB). Þessi sími getur ekki keyrt það.</string>
+    <string name="language_not_yet_closest">Ekki stutt enn: villur mældust %1$d%% í prófuninni okkar. Næsta tungumál í boði: %2$s.</string>
+    <string name="language_not_yet_none">Ekki stutt enn: villur mældust %1$d%% í prófuninni okkar, of margar til að gagnast. Ekkert sambærilegt er í boði.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s hefur ekkert hratt líkan, því er nákvæm stilling (%2$s, %3$d MB niðurhal, einu sinni) alltaf notuð.</string>
+    <string name="settings_accurate_fast_poor">Hröð stilling er ekki nógu nákvæm fyrir %1$s, því er nákvæm stilling (%2$s, %3$d MB niðurhal, einu sinni) alltaf notuð.</string>
+    <string name="settings_accurate_needs_bigger">%1$s þarfnast síma með 6 GB minni eða meira (%2$s, %3$d MB). Þessi sími getur ekki keyrt það.</string>
+    <string name="settings_language_experimental_note">%1$s er á tilraunastigi: í prófuninni okkar var um %2$d%% rangt.</string>
+    <string name="language_dialect_warning">%1$s virkar fyrir staðlað (formlegt) tal, svo sem fréttir og fyrirlestra. Daglegt mállýskutal er mun verra: um tveir þriðju orðanna voru rangir í egypsku mállýskuprófuninni okkar.</string>
+    <string name="language_search_hint">Leita að tungumálum</string>
+    <string name="language_search_no_match">Ekkert tungumál passar við leitina.</string>
+</resources>

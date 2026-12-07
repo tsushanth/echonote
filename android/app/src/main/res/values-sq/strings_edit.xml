@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Redakto transkriptin</string>
+    <string name="edit_title">Redakto tekstin</string>
+    <string name="edit_blank">Teksti nuk mund të jetë bosh</string>
+    <string name="edit_save">Ruaj</string>
+    <string name="edit_cancel">Anulo</string>
+    <string name="edit_retranscribe_title">Të zëvendësohen ndryshimet?</string>
+    <string name="edit_retranscribe_body">Transkriptimi i ri zëvendëson tekstin që keni korrigjuar.</string>
+    <string name="edit_retranscribe_confirm">Transkripto përsëri</string>
+</resources>

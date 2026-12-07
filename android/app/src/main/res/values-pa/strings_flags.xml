@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">ਅਨਿਸ਼ਚਿਤ ਸ਼ਬਦ ਚਿੰਨ੍ਹਿਤ ਕਰੋ</string>
+    <string name="flags_setting_desc">ਉਨ੍ਹਾਂ ਸ਼ਬਦਾਂ ਹੇਠ ਲਕੀਰ ਲਗਾਉਂਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨਾਲ ਦੂਜੀ ਜਾਂਚ ਸਹਿਮਤ ਨਹੀਂ ਹੁੰਦੀ। ਸਟੀਕ ਕੁਆਲਿਟੀ ਅਤੇ ਲਗਭਗ 45 MB (ਤੇਜ਼ ਮਾਡਲ) ਦਾ ਇੱਕ ਵਾਰ ਦਾ ਡਾਊਨਲੋਡ ਲੋੜੀਂਦਾ ਹੈ ਅਤੇ ਪ੍ਰੋਸੈਸਿੰਗ ਦਾ ਸਮਾਂ ਵਧਦਾ ਹੈ। ਤੁਹਾਡੇ ਡਿਵਾਈਸ \'ਤੇ ਚੱਲਦਾ ਹੈ।</string>
+    <string name="flags_setting_unsupported">%1$s ਲਈ ਉਪਲਬਧ ਨਹੀਂ, ਇਸ ਲਈ ਕੋਈ ਸ਼ਬਦ ਚਿੰਨ੍ਹਿਤ ਨਹੀਂ ਹੁੰਦਾ।</string>
+    <string name="flags_a11y_unsure">ਅਨਿਸ਼ਚਿਤ</string>
+</resources>

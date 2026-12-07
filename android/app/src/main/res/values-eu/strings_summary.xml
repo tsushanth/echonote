@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Laburbildu</string>
+    <string name="summary_title_key_points">Puntu nagusiak</string>
+    <string name="summary_title_ai">Laburpena</string>
+    <string name="summary_note_extracted">Transkripziotik hautatutako esaldiak</string>
+    <string name="summary_note_ai">Gailuko AA-k idatzia</string>
+    <string name="summary_working">Puntu nagusiak bilatzen…</string>
+    <string name="summary_too_short">Transkripzio hau laburregia da laburbiltzeko.</string>
+    <string name="summary_stale">Transkripzioa aldatu da puntu nagusi hauek sortu ondoren.</string>
+    <string name="summary_update">Eguneratu</string>
+    <string name="summary_copy">Kopiatu puntu nagusiak</string>
+    <string name="summary_copied">Puntu nagusiak kopiatu dira</string>
+    <string name="summary_hide">Ezkutatu puntu nagusiak</string>
+    <string name="summary_show">Erakutsi puntu nagusiak</string>
+</resources>
