@@ -50,6 +50,7 @@ class AudioPlayerService @Inject constructor(
         player.setMediaItem(mediaItem, startPositionMs.coerceAtLeast(0L))
         _currentPositionMs.value = startPositionMs.coerceAtLeast(0L)
         player.playbackParameters = PlaybackParameters(_playbackSpeed.value)
+        player.skipSilenceEnabled = _skipSilence.value
 
         player.addListener(object : Player.Listener {
             override fun onPlaybackStateChanged(playbackState: Int) {
@@ -119,7 +120,7 @@ class AudioPlayerService @Inject constructor(
     }
 
     fun setPlaybackSpeed(speed: Float) {
-        val clamped = speed.coerceIn(0.5f, 2.0f)
+        val clamped = clampSpeed(speed)
         _playbackSpeed.value = clamped
         exoPlayer?.playbackParameters = PlaybackParameters(clamped)
     }
@@ -282,6 +283,11 @@ class AudioPlayerService @Inject constructor(
     private fun stopPositionUpdates() {
         positionRunnable?.let { handler.removeCallbacks(it) }
         positionRunnable = null
+    }
+
+    companion object {
+        /** Keeps a speed within the 0.5x to 2.0x the player offers; a stored NaN falls back to 1.0x. */
+        fun clampSpeed(speed: Float): Float = if (speed.isNaN()) 1.0f else speed.coerceIn(0.5f, 2.0f)
     }
 }
 

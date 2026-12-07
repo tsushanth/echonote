@@ -65,6 +65,14 @@ class PlayerViewModel @Inject constructor(
     val playbackSpeed = playerService.playbackSpeed
     val skipSilence = playerService.skipSilence
 
+    init {
+        // Restore the last speed and skip-silence choice; the player clamps the speed to 0.5x..2.0x.
+        viewModelScope.launch {
+            playerService.setPlaybackSpeed(settingsRepository.playbackSpeed.first())
+            playerService.setSkipSilence(settingsRepository.skipSilence.first())
+        }
+    }
+
     private val _currentRecording = MutableStateFlow<Recording?>(null)
     val currentRecording: StateFlow<Recording?> = _currentRecording
 
@@ -210,18 +218,20 @@ class PlayerViewModel @Inject constructor(
 
     fun skipBackward() = playerService.skipBackward()
 
-    fun increaseSpeed() {
-        playerService.setPlaybackSpeed(playerService.playbackSpeed.value + 0.25f)
-    }
+    fun increaseSpeed() = setSpeed(playerService.playbackSpeed.value + 0.25f)
 
-    fun decreaseSpeed() {
-        playerService.setPlaybackSpeed(playerService.playbackSpeed.value - 0.25f)
-    }
+    fun decreaseSpeed() = setSpeed(playerService.playbackSpeed.value - 0.25f)
 
-    fun setSpeed(speed: Float) = playerService.setPlaybackSpeed(speed)
+    fun setSpeed(speed: Float) {
+        playerService.setPlaybackSpeed(speed)
+        val stored = playerService.playbackSpeed.value
+        viewModelScope.launch { settingsRepository.setPlaybackSpeed(stored) }
+    }
 
     fun toggleSkipSilence() {
-        playerService.setSkipSilence(!playerService.skipSilence.value)
+        val enabled = !playerService.skipSilence.value
+        playerService.setSkipSilence(enabled)
+        viewModelScope.launch { settingsRepository.setSkipSilence(enabled) }
     }
 
     fun stop() {
