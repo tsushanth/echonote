@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s ဖြင့် စာသားပြောင်းနေသည်</string>
+    <string name="first_run_language_body">ဘာသာစကားတစ်ခုစီကို တစ်ကြိမ်ဒေါင်းလုဒ်လုပ်ပြီးနောက် အင်တာနက်မလိုဘဲ သင့်ဖုန်းပေါ်တွင် စာသားပြောင်းပေးသည်။</string>
+    <string name="first_run_language_change">ပြောင်းရန်</string>
+    <string name="first_run_language_ok">မှန်ပါသည်</string>
+    <string name="first_run_engine_hint">%1$s အတွက် Accurate သည် အမှားများစွာ ပိုနည်းသည်- ကျွန်ုပ်တို့စမ်းသပ်ချက်တွင် Fast က အမှား %2$d%% ရှိစဉ် Accurate က အမှား %3$d%% ခန့်သာရှိသည်။ %4$d MB ဒေါင်းလုဒ်ကို တစ်ကြိမ်သာ လုပ်ရသည်။</string>
+    <string name="first_run_engine_use">Accurate သုံးရန်</string>
+    <string name="first_run_engine_on">Accurate ဖွင့်ထားသည်။ ပထမဆုံး စာသားပြောင်းချိန်တွင် %1$d MB ကို တစ်ကြိမ်ဒေါင်းလုဒ်လုပ်မည်။</string>
+</resources>

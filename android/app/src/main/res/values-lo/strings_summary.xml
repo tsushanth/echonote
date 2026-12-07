@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">ສະຫຼຸບ</string>
+    <string name="summary_title_key_points">ຈຸດສຳຄັນ</string>
+    <string name="summary_title_ai">ບົດສະຫຼຸບ</string>
+    <string name="summary_note_extracted">ປະໂຫຍກທີ່ເລືອກຈາກຂໍ້ຄວາມຖອດ</string>
+    <string name="summary_note_ai">ຂຽນໂດຍ AI ໃນອຸປະກອນ</string>
+    <string name="summary_working">ກຳລັງຫາຈຸດສຳຄັນ…</string>
+    <string name="summary_too_short">ຂໍ້ຄວາມຖອດນີ້ສັ້ນເກີນໄປທີ່ຈະສະຫຼຸບ.</string>
+    <string name="summary_stale">ຂໍ້ຄວາມຖອດມີການປ່ຽນແປງຫຼັງຈາກສ້າງຈຸດສຳຄັນເຫຼົ່ານີ້.</string>
+    <string name="summary_update">ອັບເດດ</string>
+    <string name="summary_copy">ສຳເນົາຈຸດສຳຄັນ</string>
+    <string name="summary_copied">ສຳເນົາຈຸດສຳຄັນແລ້ວ</string>
+    <string name="summary_hide">ເຊື່ອງຈຸດສຳຄັນ</string>
+    <string name="summary_show">ສະແດງຈຸດສຳຄັນ</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Okunembile kudinga inkumbulo eningi kunaleyo le foni enayo, ngakho i-%1$s isebenzisa Okusheshayo. Amalebula ezikhulumi awatholakali.</string>
+    <string name="settings_accurate_lowram_smaller">Le foni inenkumbulo emincane kunaleyo edingwa imodeli engcono kakhulu, ngakho Okunembile kusebenzisa imodeli encane (ukulanda okungu-%1$d MB, kanye kuphela). Akunembile kangako kunasezifonini ezinenkumbulo eningi. Amalebula ezikhulumi asasebenza.</string>
+</resources>

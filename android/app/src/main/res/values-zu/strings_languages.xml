@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Ulimi lokubhala phansi</string>
+    <string name="language_picker_close">Vala</string>
+    <string name="language_picker_intro">Amabheji asuselwa ekuhlolweni kwenkulumo efundiwe. Okurekhodiwe kwangempela okunomsindo, ukwahlukana kwezifunda noma izilimi kunzima kakhulu, ngakho linda amaphutha amaningi kunalokho okuboniswa yizinombolo.</string>
+    <string name="language_section_supported">Kuyasekelwa</string>
+    <string name="language_section_experimental">Kuyalinywa: linda amaphutha amaningi</string>
+    <string name="language_section_bigger_phone">Kudinga ifoni enkulu</string>
+    <string name="language_section_not_yet">Akusekelwa okwamanje</string>
+    <string name="language_badge_supported">Kuyasekelwa</string>
+    <string name="language_badge_experimental">Kuyisilingo</string>
+    <string name="language_accurate_size">Okunembile: %1$s, ukulanda okungu-%2$d MB, kanye kuphela.</string>
+    <string name="language_accurate_size_large">Okunembile: %1$s, ukulanda okungu-%2$d MB, kanye kuphela. Ukulanda okukhulu: sebenzisa i-Wi-Fi.</string>
+    <string name="language_fast_size">Okusheshayo: ukulanda okungu-%1$d MB, kanye kuphela.</string>
+    <string name="language_fast_unavailable">Alikho imodeli Esheshayo yalolu limi. Okunembile kuhlale kusetshenziswa.</string>
+    <string name="language_fast_poor">Okusheshayo akunembile ngokwanele kulolu limi, ngakho Okunembile kuhlale kusetshenziswa.</string>
+    <string name="language_ram_smaller">Le foni inenkumbulo emincane kunaleyo edingwa imodeli engcono kakhulu, ngakho kusetshenziswa encane futhi imiphumela inganembile kangako.</string>
+    <string name="language_ram_needs_bigger">Idinga ifoni enenkumbulo engu-6 GB noma ngaphezulu (%1$s, %2$d MB). Le foni ayikwazi ukuyisebenzisa.</string>
+    <string name="language_not_yet_closest">Ayisekelwa okwamanje: ithole amaphutha angu-%1$d%% ekuhlolweni kwethu. Okuseduze okutholakalayo: %2$s.</string>
+    <string name="language_not_yet_none">Ayisekelwa okwamanje: ithole amaphutha angu-%1$d%% ekuhlolweni kwethu, amaningi kakhulu ukuba abe wusizo. Akukho okuseduze okutholakalayo.</string>
+    <string name="settings_accurate_fast_unavailable">I-%1$s ayinayo imodeli Esheshayo, ngakho Okunembile (%2$s, ukulanda okungu-%3$d MB, kanye kuphela) kuhlale kusetshenziswa.</string>
+    <string name="settings_accurate_fast_poor">Okusheshayo akunembile ngokwanele ku-%1$s, ngakho Okunembile (%2$s, ukulanda okungu-%3$d MB, kanye kuphela) kuhlale kusetshenziswa.</string>
+    <string name="settings_accurate_needs_bigger">I-%1$s idinga ifoni enenkumbulo engu-6 GB noma ngaphezulu (%2$s, %3$d MB). Le foni ayikwazi ukuyisebenzisa.</string>
+    <string name="settings_language_experimental_note">I-%1$s iyisilingo: ekuhlolweni kwethu cishe u-%2$d%% wayo uphume ngephutha.</string>
+    <string name="language_dialect_warning">I-%1$s isebenza kahle enkulumweni evamile (esemthethweni) njengezindaba nezinkulumo. Inkulumo yansuku zonke yesigodi imbi kakhulu: cishe amazwi amabili kwayisithathu ayephutha ekuhlolweni kwethu kwesigodi saseGibhithe.</string>
+    <string name="language_search_hint">Sesha izilimi</string>
+    <string name="language_search_no_match">Alukho ulimi oluhambisana nosesho lwakho.</string>
+</resources>

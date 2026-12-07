@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">ຖອດຄວາມສົດ</string>
+    <string name="live_transcript_starting">ກຳລັງກະກຽມ...</string>
+    <string name="live_transcript_listening">ກຳລັງຟັງ...</string>
+    <string name="live_transcript_no_model">ການຖອດຄວາມສົດຕ້ອງໃຊ້ໂມເດວແບບໄວ. ກະລຸນາຖອດຄວາມແບບໄວຄັ້ງໜຶ່ງເພື່ອດາວໂຫຼດ. ການບັນທຶກຍັງດຳເນີນຕໍ່.</string>
+    <string name="live_transcript_not_for_language">ບໍ່ມີຄຳສົດສຳລັບພາສານີ້. ການບັນທຶກຂອງທ່ານຈະຖືກຖອດຄວາມເມື່ອທ່ານຢຸດ.</string>
+    <string name="live_transcript_unavailable">ການຖອດຄວາມສົດຢຸດແລ້ວ. ການບັນທຶກຍັງດຳເນີນຕໍ່.</string>
+    <string name="settings_live_transcript_title">ຖອດຄວາມສົດໃນຂະນະບັນທຶກ</string>
+    <string name="settings_live_transcript_subtitle">ສະແດງຄຳເວົ້າໃນຂະນະທີ່ທ່ານເວົ້າ. ໃຊ້ແບັດເຕີຣີຫຼາຍຂຶ້ນ. ຕ້ອງໃຊ້ໂມເດວແບບໄວສຳລັບພາສາຂອງທ່ານ (Android 10 ຫຼືໃໝ່ກວ່າ).</string>
+</resources>
