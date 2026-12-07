@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Matnga o\'girish tili</string>
+    <string name="language_picker_close">Yopish</string>
+    <string name="language_picker_intro">Nishonlar o\'qilgan nutq sinovlariga asoslangan. Shovqinli, aksent yoki lahjali haqiqiy yozuvlar murakkabroq, shuning uchun raqamlardan ko\'ra ko\'proq xato kuting.</string>
+    <string name="language_section_supported">Qo\'llab-quvvatlanadi</string>
+    <string name="language_section_experimental">Tajribaviy: ko\'p xato kutilsin</string>
+    <string name="language_section_bigger_phone">Kuchliroq telefon kerak</string>
+    <string name="language_section_not_yet">Hozircha qo\'llab-quvvatlanmaydi</string>
+    <string name="language_badge_supported">Qo\'llab-quvvatlanadi</string>
+    <string name="language_badge_experimental">Eksperimental</string>
+    <string name="language_accurate_size">Aniq: %1$s, %2$d MB yuklab olish, bir marta.</string>
+    <string name="language_accurate_size_large">Aniq: %1$s, %2$d MB yuklab olish, bir marta. Katta hajm: Wi-Fi\'dan foydalaning.</string>
+    <string name="language_fast_size">Tezkor: %1$d MB yuklab olish, bir marta.</string>
+    <string name="language_fast_unavailable">Bu til uchun Tezkor model yo\'q. Doim Aniq model ishlatiladi.</string>
+    <string name="language_fast_poor">Tezkor model bu til uchun yetarlicha aniq emas, shuning uchun doim Aniq model ishlatiladi.</string>
+    <string name="language_ram_smaller">Bu telefonning xotirasi eng yaxshi model uchun yetarli emas, shuning uchun kichikroq model ishlatiladi va natijalar kamroq aniq bo\'ladi.</string>
+    <string name="language_ram_needs_bigger">6 GB yoki undan ko\'p xotirali telefon kerak (%1$s, %2$d MB). Bu telefon uni ishga tushira olmaydi.</string>
+    <string name="language_not_yet_closest">Hozircha qo\'llab-quvvatlanmaydi: sinovimizda %1$d%% xato qildi. Eng yaqin mavjud til: %2$s.</string>
+    <string name="language_not_yet_none">Hozircha qo\'llab-quvvatlanmaydi: sinovimizda %1$d%% xato qildi, bu foydali bo\'lishi uchun juda ko\'p. Yaqin variant mavjud emas.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s uchun Tezkor model yo\'q, shuning uchun doim Aniq model (%2$s, %3$d MB yuklab olish, bir marta) ishlatiladi.</string>
+    <string name="settings_accurate_fast_poor">Tezkor model %1$s uchun yetarlicha aniq emas, shuning uchun doim Aniq model (%2$s, %3$d MB yuklab olish, bir marta) ishlatiladi.</string>
+    <string name="settings_accurate_needs_bigger">%1$s uchun 6 GB yoki undan ko\'p xotirali telefon kerak (%2$s, %3$d MB). Bu telefon uni ishga tushira olmaydi.</string>
+    <string name="settings_language_experimental_note">%1$s eksperimental: sinovimizda uning taxminan %2$d%% noto\'g\'ri chiqdi.</string>
+    <string name="language_dialect_warning">%1$s yangiliklar va ma\'ruzalar kabi standart (rasmiy) nutq uchun ishlaydi. Kundalik sheva nutqida natija ancha yomon: Misr shevasi sinovimizda so\'zlarning taxminan uchdan ikki qismi noto\'g\'ri bo\'ldi.</string>
+    <string name="language_search_hint">Tillarni qidirish</string>
+    <string name="language_search_no_match">Qidiruvingizga mos til topilmadi.</string>
+</resources>

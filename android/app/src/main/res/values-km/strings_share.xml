@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">បម្លែងជាអត្ថបទជាមួយ ClearVoice</string>
+    <string name="share_preparing">កំពុងរៀបចំសំឡេងរបស់អ្នក…</string>
+    <string name="share_retry">ព្យាយាមម្តងទៀត</string>
+    <string name="share_close">បិទ</string>
+    <string name="share_continue">បន្ត</string>
+    <string name="share_partial">បានបន្ថែម %1$d មិនអាចបើក %2$d។</string>
+    <string name="share_added_many">ឯកសារសំឡេងដែលបានបន្ថែម៖ %1$d</string>
+    <string name="share_err_copy">ClearVoice មិនអាចអានឯកសារដែលបានចែករំលែកទេ។ សូមព្យាយាមចែករំលែកម្តងទៀត។</string>
+    <string name="share_err_no_space">ទូរសព្ទនេះមានទំហំទំនេរមិនគ្រប់គ្រាន់ដើម្បីបើកសំឡេងនេះទេ។</string>
+    <string name="share_err_too_long">សំឡេងនេះវែងពេកមិនអាចបើកបានទេ។ ClearVoice ទទួលឯកសារដល់ 2 ម៉ោង និង 300 MB។</string>
+    <string name="share_err_no_audio">មិនមានសំឡេងក្នុងឯកសារនេះទេ។</string>
+    <string name="share_err_unreadable">ClearVoice មិនអាចចាក់សំឡេងនេះបានទេ។ វាអាចខូច ឬមានទ្រង់ទ្រាយដែលទូរសព្ទនេះមិនគាំទ្រ។</string>
+</resources>

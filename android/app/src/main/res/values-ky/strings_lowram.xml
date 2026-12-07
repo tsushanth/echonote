@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Так режимге бул телефондон көбүрөөк эс тутуму керек, ошондуктан %1$s үчүн Ыкчам режим колдонулат. Спикер белгилери жеткиликтүү эмес.</string>
+    <string name="settings_accurate_lowram_smaller">Бул телефондун эс тутуму эң жакшы моделге керектүүдөн аз, ошондуктан Так режим кичирээк модель колдонот (%1$d MB жүктөө, бир жолу). Ал эс тутуму көп телефондорго караганда бир аз азыраак так. Спикер белгилери иштейт.</string>
+</resources>

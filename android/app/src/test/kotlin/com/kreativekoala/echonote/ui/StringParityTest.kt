@@ -52,7 +52,7 @@ class StringParityTest {
         "lv" -> setOf("zero", "one", "other")
         "ca" -> setOf("one", "many", "other")
         "fr", "es", "it", "pt" -> setOf("one", "many", "other")
-        "ja", "ko", "zh", "b+zh+Hant", "th", "vi", "in", "ms" -> setOf("other")
+        "ja", "ko", "zh", "b+zh+Hant", "th", "vi", "in", "ms", "km", "lo", "my" -> setOf("other")
         else -> setOf("one", "other")
     }
 
@@ -61,8 +61,8 @@ class StringParityTest {
         val base = load(File(res, "values"))
         assertTrue("default strings not found (run from android/)", base.size > 300)
         val locales = res.listFiles { f -> f.isDirectory && f.name.startsWith("values-") && File(f, "strings.xml").exists() }!!
-        // 64 languages; Traditional Chinese adds zh-rTW, zh-rHK and the b+zh+Hant script fallback.
-        assertEquals(67, locales.size)
+        // 71 languages; Traditional Chinese adds zh-rTW, zh-rHK and the b+zh+Hant script fallback.
+        assertEquals(74, locales.size)
         for (dir in locales) {
             val got = load(dir)
             assertEquals("${dir.name} missing keys", emptySet<String>(), base.keys - got.keys)

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">កំពុងបំលែងជាអត្ថបទជាភាសា %1$s</string>
+    <string name="first_run_language_body">ភាសានីមួយៗទាញយកតែម្តង បន្ទាប់មកបំលែងជាអត្ថបទនៅលើទូរសព្ទរបស់អ្នកដោយគ្មានអ៊ីនធឺណិត។</string>
+    <string name="first_run_language_change">ប្តូរ</string>
+    <string name="first_run_language_ok">ត្រឹមត្រូវហើយ</string>
+    <string name="first_run_engine_hint">សម្រាប់ %1$s ម៉ូដែលច្បាស់លាស់មានកំហុសតិចជាងច្រើន៖ ប្រហែល %3$d%% កំហុស ធៀបនឹង %2$d%% សម្រាប់ម៉ូដែលលឿនក្នុងការធ្វើតេស្តរបស់យើង។ វាត្រូវទាញយក %4$d MB តែម្តង។</string>
+    <string name="first_run_engine_use">ប្រើម៉ូដែលច្បាស់លាស់</string>
+    <string name="first_run_engine_on">ម៉ូដែលច្បាស់លាស់បានបើក។ វានឹងទាញយក %1$d MB នៅពេលអ្នកបំលែងជាអត្ថបទលើកដំបូង តែម្តងគត់។</string>
+</resources>

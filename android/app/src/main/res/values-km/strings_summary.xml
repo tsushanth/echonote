@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">សង្ខេប</string>
+    <string name="summary_title_key_points">ចំណុចសំខាន់ៗ</string>
+    <string name="summary_title_ai">សេចក្តីសង្ខេប</string>
+    <string name="summary_note_extracted">ប្រយោគដែលជ្រើសរើសពីប្រតិចារិក</string>
+    <string name="summary_note_ai">សរសេរដោយ AI នៅលើឧបករណ៍</string>
+    <string name="summary_working">កំពុងស្វែងរកចំណុចសំខាន់ៗ…</string>
+    <string name="summary_too_short">ប្រតិចារិកនេះខ្លីពេកមិនអាចសង្ខេបបានទេ។</string>
+    <string name="summary_stale">ប្រតិចារិកបានផ្លាស់ប្តូរបន្ទាប់ពីចំណុចសំខាន់ៗទាំងនេះត្រូវបានបង្កើត។</string>
+    <string name="summary_update">ធ្វើបច្ចុប្បន្នភាព</string>
+    <string name="summary_copy">ចម្លងចំណុចសំខាន់ៗ</string>
+    <string name="summary_copied">បានចម្លងចំណុចសំខាន់ៗ</string>
+    <string name="summary_hide">លាក់ចំណុចសំខាន់ៗ</string>
+    <string name="summary_show">បង្ហាញចំណុចសំខាន់ៗ</string>
+</resources>

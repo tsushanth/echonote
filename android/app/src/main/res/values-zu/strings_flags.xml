@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Maka amagama anganasiqiniseko</string>
+    <string name="flags_setting_desc">Ibhala ngaphansi amagama ukuhlola kwesibili okungavumelani nawo. Idinga ikhwalithi ye-Accurate, ukulanda kanye cishe u-45 MB (imodeli ye-Fast) futhi yengeza isikhathi sokucubungula. Isebenza kudivayisi yakho.</string>
+    <string name="flags_setting_unsupported">Akutholakali ku-%1$s, ngakho awekho amagama amakiwe.</string>
+    <string name="flags_a11y_unsure">akuqinisekile</string>
+</resources>

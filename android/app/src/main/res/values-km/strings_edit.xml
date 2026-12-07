@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">កែប្រតិចារិក</string>
+    <string name="edit_title">កែអត្ថបទ</string>
+    <string name="edit_blank">អត្ថបទមិនអាចទទេបានទេ</string>
+    <string name="edit_save">រក្សាទុក</string>
+    <string name="edit_cancel">បោះបង់</string>
+    <string name="edit_retranscribe_title">ជំនួសការកែរបស់អ្នក?</string>
+    <string name="edit_retranscribe_body">ការបំលែងជាអត្ថបទឡើងវិញនឹងជំនួសអត្ថបទដែលអ្នកបានកែ។</string>
+    <string name="edit_retranscribe_confirm">បំលែងជាអត្ថបទឡើងវិញ</string>
+</resources>

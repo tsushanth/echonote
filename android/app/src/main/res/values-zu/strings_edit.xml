@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Hlela umbhalo ophelele</string>
+    <string name="edit_title">Hlela umbhalo</string>
+    <string name="edit_blank">Umbhalo awukwazi ukungabi nalutho</string>
+    <string name="edit_save">Gcina</string>
+    <string name="edit_cancel">Khansela</string>
+    <string name="edit_retranscribe_title">Ungathatha indawo yezinguquko zakho?</string>
+    <string name="edit_retranscribe_body">Ukubhala phansi kabusha kuthatha indawo yombhalo owulungisile.</string>
+    <string name="edit_retranscribe_confirm">Bhala phansi kabusha</string>
+</resources>

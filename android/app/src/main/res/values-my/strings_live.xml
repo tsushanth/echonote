@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">တိုက်ရိုက်စာသား</string>
+    <string name="live_transcript_starting">ပြင်ဆင်နေသည်...</string>
+    <string name="live_transcript_listening">နားထောင်နေသည်...</string>
+    <string name="live_transcript_no_model">တိုက်ရိုက်စာသားအတွက် မြန်ဆန်မော်ဒယ် လိုအပ်ပါသည်။ ၎င်းကို ဒေါင်းလုဒ်လုပ်ရန် မြန်ဆန်စာသားပြောင်းခြင်း တစ်ကြိမ် လုပ်ပါ။ အသံသွင်းခြင်း ဆက်လုပ်နေပါသည်။</string>
+    <string name="live_transcript_not_for_language">ဤဘာသာစကားအတွက် တိုက်ရိုက်စကားလုံးများ မရနိုင်ပါ။ သင်၏အသံသွင်းချက်ကို ရပ်လိုက်သောအခါ စာသားပြောင်းပေးပါမည်။</string>
+    <string name="live_transcript_unavailable">တိုက်ရိုက်စာသား ရပ်သွားပါပြီ။ အသံသွင်းခြင်း ဆက်လုပ်နေပါသည်။</string>
+    <string name="settings_live_transcript_title">အသံသွင်းနေစဉ် တိုက်ရိုက်စာသား</string>
+    <string name="settings_live_transcript_subtitle">သင်ပြောသည်နှင့်အမျှ စကားလုံးများ ပြပေးသည်။ ဘက်ထရီ ပိုသုံးသည်။ သင့်ဘာသာစကားအတွက် မြန်ဆန်မော်ဒယ် လိုအပ်သည် (Android 10 သို့မဟုတ် ပိုအသစ်)။</string>
+</resources>

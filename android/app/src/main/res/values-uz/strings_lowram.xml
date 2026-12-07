@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Aniq model bu telefondagidan ko\'proq xotira talab qiladi, shuning uchun %1$s o\'rniga Tezkor model ishlatadi. Ma\'ruzachi belgilari mavjud emas.</string>
+    <string name="settings_accurate_lowram_smaller">Bu telefonning xotirasi eng yaxshi model uchun yetarli emas, shuning uchun Aniq rejim kichikroq modeldan foydalanadi (%1$d MB yuklab olish, bir marta). U xotirasi ko\'proq telefonlardagiga qaraganda biroz kamroq aniq. Ma\'ruzachi belgilari ishlayveradi.</string>
+</resources>
