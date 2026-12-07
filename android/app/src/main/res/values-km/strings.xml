@@ -104,7 +104,7 @@
     <string name="editor_trim_range">ចន្លោះកាត់</string>
     <string name="editor_processing">កំពុងដំណើរការ…</string>
     <string name="editor_trim">កាត់</string>
-    <string name="editor_enhance">ปรับปรุង</string>
+    <string name="editor_enhance">កែលម្អ</string>
     <string name="editor_vocals">សំឡេងសំដី</string>
     <string name="editor_transcribing">កំពុងបំលែងជាអត្ថបទ…</string>
     <string name="editor_transcribe">បំលែងជាអត្ថបទ</string>
@@ -119,7 +119,7 @@
     <string name="settings_title">ការកំណត់</string>
     <string name="settings_go_premium">ដំឡើងទៅ Premium</string>
     <string name="settings_premium_subtitle">ការថតគ្មានដែនកំណត់ ការបំលែងជាអត្ថបទ &amp; ច្រើនទៀត</string>
-    <string name="settings_section_recording_defaults">ค่าเริ่มต้นនៃការថត</string>
+    <string name="settings_section_recording_defaults">ការកំណត់លំនាំដើមនៃការថត</string>
     <string name="settings_default_format">ទ្រង់ទ្រាយលំនាំដើម</string>
     <string name="settings_default_quality">គុណភាពលំនាំដើម</string>
     <string name="settings_stereo_recording">ការថតស្តេរេអូ</string>
@@ -131,7 +131,7 @@
     <string name="settings_section_about">អំពី</string>
     <string name="settings_app_name">ClearVoice Recorder</string>
     <string name="settings_version_format">កំណែ %1$s</string>
-    <string name="settings_privacy_policy">นโยบាយឯកជនភាព</string>
+    <string name="settings_privacy_policy">គោលការណ៍ឯកជនភាព</string>
     <string name="settings_terms_of_service">លក្ខខណ្ឌសេវាកម្ម</string>
     <string name="settings_rate_app">វាយតម្លៃ ClearVoice</string>
     <string name="settings_send_feedback">ផ្ញើមតិកែលម្អ</string>
@@ -140,7 +140,7 @@
     <string name="acknowledgments_back">ថយក្រោយ</string>
     <string name="acknowledgments_app_name">ClearVoice Recorder</string>
     <string name="acknowledgments_built_with">បង្កើតឡើងជាមួយ Jetpack Compose, Media3, Room និង Vosk។</string>
-    <string name="acknowledgments_frameworks_title">เฟรមវើកដែលបានប្រើ</string>
+    <string name="acknowledgments_frameworks_title">ក្របខ័ណ្ឌដែលបានប្រើ</string>
     <string name="acknowledgments_jetpack_compose">Jetpack Compose</string>
     <string name="acknowledgments_jetpack_compose_desc">ឧបករណ៍ UI ទំនើបបែបប្រកាស</string>
     <string name="acknowledgments_media3">Media3 ExoPlayer</string>
@@ -148,7 +148,7 @@
     <string name="acknowledgments_room">Room</string>
     <string name="acknowledgments_room_desc">ការរក្សាទុកមូលដ្ឋានទិន្នន័យ SQLite</string>
     <string name="acknowledgments_hilt">Hilt</string>
-    <string name="acknowledgments_hilt_desc">เฟรមវើកចាក់បញ្ចូលភាពអាស្រ័យ</string>
+    <string name="acknowledgments_hilt_desc">ក្របខ័ណ្ឌចាក់បញ្ចូលភាពអាស្រ័យ</string>
     <string name="acknowledgments_datastore">DataStore</string>
     <string name="acknowledgments_datastore_desc">ការរក្សាទុកចំណូលចិត្ត</string>
     <string name="acknowledgments_vosk">Vosk</string>
@@ -161,7 +161,7 @@
     <string name="settings_zero_storage">0 B</string>
     <string name="editor_vocals_suffix">%1$s - សំឡេងសំដី</string>
     <string name="editor_error_trim_failed">កាត់ការថតមិនបានសម្រេច</string>
-    <string name="editor_error_enhance_failed">ปรับปรុងការថតមិនបានសម្រេច</string>
+    <string name="editor_error_enhance_failed">ការកែលម្អការថតបរាជ័យ</string>
     <string name="editor_error_vocals_failed">បំបែកសំឡេងសំដីមិនបានសម្រេច</string>
     <string name="nav_recordings">ការថត</string>
     <string name="nav_folders">ថត</string>
@@ -173,11 +173,11 @@
     <string name="recording_channel_name">ការថត</string>
     <string name="recording_channel_description">បង្ហាញនៅពេលកំពុងថត</string>
     <string name="battery_opt_title">ការថតនៅផ្ទៃខាងក្រោយ</string>
-    <string name="battery_opt_message">ដើម្បីឱ្យការថតបន្តដំណើរការនៅពេលបិទអេក្រង់ សូមបិទការបង្កើនประสิทธิภาพថ្មសម្រាប់ ClearVoice។ នៅលើឧបករណ៍ MIUI សូមបើក Autostart នៅក្នុងការកំណត់សុវត្ថិភាពផងដែរ។</string>
+    <string name="battery_opt_message">ដើម្បីឱ្យការថតបន្តដំណើរការនៅពេលបិទអេក្រង់ សូមបិទការបង្កើនប្រសិទ្ធភាពថ្មសម្រាប់ ClearVoice។ នៅលើឧបករណ៍ MIUI សូមបើក Autostart នៅក្នុងការកំណត់សុវត្ថិភាពផងដែរ។</string>
     <string name="battery_opt_open_settings">បើកការកំណត់</string>
     <string name="battery_opt_dismiss">ពេលក្រោយ</string>
     <string name="recording_error_permission">ត្រូវការការអនុញ្ញាតមីក្រូហ្វូនដើម្បីថតសំឡេង។</string>
-    <string name="widget_description">วิជេត ClearVoice</string>
+    <string name="widget_description">វិដជិត ClearVoice</string>
     <string name="acknowledgments_models_title">ម៉ូដែលសំឡេងនិយាយ ស្លាកអ្នកនិយាយ និងពុម្ពអក្សរ</string>
     <string name="acknowledgments_whisper_desc">ម៉ូដែលបំលែងជាអត្ថបទច្បាស់លាស់។ អាជ្ញាបណ្ណ MIT។</string>
     <string name="acknowledgments_sherpa_desc">ដំណើរការម៉ូដែលសំឡេងនិយាយ និងអ្នកនិយាយនៅលើទូរសព្ទរបស់អ្នក។ Apache 2.0 និង MIT។</string>
