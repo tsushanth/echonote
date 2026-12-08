@@ -233,4 +233,7 @@
     <string name="widget_description">ClearVoice Widget\'ı</string>
     <string name="recording_state_recovered">Kesintiden sonra kurtarıldı</string>
     <string name="recording_state_interrupted">Kesintiye uğradı: ses bozulmuş olabilir</string>
+    <!-- In-app update -->
+    <string name="update_ready">Güncelleme hazır</string>
+    <string name="update_restart">Yeniden başlat</string>
 </resources>

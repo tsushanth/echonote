@@ -188,4 +188,7 @@
     <string name="licenses_title">ওপেন-সোর্স লাইসেন্স</string>
     <string name="recording_state_recovered">বিঘ্নের পর পুনরুদ্ধার করা হয়েছে</string>
     <string name="recording_state_interrupted">বিঘ্নিত: অডিও ক্ষতিগ্রস্ত হতে পারে</string>
+    <!-- In-app update -->
+    <string name="update_ready">আপডেট প্রস্তুত</string>
+    <string name="update_restart">রিস্টার্ট করুন</string>
 </resources>

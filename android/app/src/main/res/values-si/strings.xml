@@ -188,4 +188,7 @@
     <string name="licenses_title">විවෘත මූලාශ්‍ර බලපත්‍ර</string>
     <string name="recording_state_recovered">බාධාවකින් පසු යථා තත්ත්වයට පත් කරන ලදී</string>
     <string name="recording_state_interrupted">බාධා විය: ශ්‍රව්‍ය හානි වී තිබිය හැක</string>
+    <!-- In-app update -->
+    <string name="update_ready">යාවත්කාලීනය සූදානම්</string>
+    <string name="update_restart">නැවත ආරම්භ කරන්න</string>
 </resources>

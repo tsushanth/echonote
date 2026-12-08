@@ -188,4 +188,7 @@
     <string name="licenses_title">Amalayisense e-open-source</string>
     <string name="recording_state_recovered">Kubuyiselwe ngemuva kokuphazamiseka</string>
     <string name="recording_state_interrupted">Kuphazamisekile: umsindo ungase uphahlazeke</string>
+    <!-- In-app update -->
+    <string name="update_ready">Isibuyekezo sikulungile</string>
+    <string name="update_restart">Qala kabusha</string>
 </resources>

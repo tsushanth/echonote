@@ -233,4 +233,7 @@
     <string name="widget_description">Widget ClearVoice</string>
     <string name="recording_state_recovered">Dipulihkan setelah gangguan</string>
     <string name="recording_state_interrupted">Terputus: audio mungkin rusak</string>
+    <!-- In-app update -->
+    <string name="update_ready">Pembaruan siap</string>
+    <string name="update_restart">Mulai ulang</string>
 </resources>

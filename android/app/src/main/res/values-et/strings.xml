@@ -188,4 +188,7 @@
     <string name="licenses_title">Avatud lähtekoodiga litsentsid</string>
     <string name="recording_state_recovered">Taastatud pärast katkestust</string>
     <string name="recording_state_interrupted">Katkestatud: heli võib olla kahjustatud</string>
+    <!-- In-app update -->
+    <string name="update_ready">Värskendus on valmis</string>
+    <string name="update_restart">Taaskäivita</string>
 </resources>

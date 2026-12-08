@@ -188,4 +188,7 @@
     <string name="licenses_title">ઓપન-સોર્સ લાઇસન્સ</string>
     <string name="recording_state_recovered">વિક્ષેપ પછી પુનઃપ્રાપ્ત થયું</string>
     <string name="recording_state_interrupted">વિક્ષેપિત: ઑડિયો ક્ષતિગ્રસ્ત હોઈ શકે છે</string>
+    <!-- In-app update -->
+    <string name="update_ready">અપડેટ તૈયાર છે</string>
+    <string name="update_restart">ફરી શરૂ કરો</string>
 </resources>

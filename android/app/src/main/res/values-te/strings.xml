@@ -188,4 +188,7 @@
     <string name="licenses_title">ఓపెన్-సోర్స్ లైసెన్స్‌లు</string>
     <string name="recording_state_recovered">అంతరాయం తర్వాత పునరుద్ధరించబడింది</string>
     <string name="recording_state_interrupted">అంతరాయం కలిగింది: ఆడియో దెబ్బతిని ఉండవచ్చు</string>
+    <!-- In-app update -->
+    <string name="update_ready">అప్‌డేట్ సిద్ధంగా ఉంది</string>
+    <string name="update_restart">పునఃప్రారంభించు</string>
 </resources>

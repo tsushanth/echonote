@@ -57,8 +57,8 @@ import dagger.hilt.android.EntryPointAccessors
 import dagger.hilt.components.SingletonComponent
 import kotlinx.coroutines.launch
 
-private const val CONSENT_PREFS = "consent_prefs"
-private const val KEY_CONTRIBUTION_CONSENT_SHOWN = "contribution_consent_shown"
+internal const val CONSENT_PREFS = "consent_prefs"
+internal const val KEY_CONTRIBUTION_CONSENT_SHOWN = "contribution_consent_shown"
 
 /** Asks the navigation to show something the share target added: one recording's player, or (null id) the list. */
 data class OpenRequest(val recordingId: String?)

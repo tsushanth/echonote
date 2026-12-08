@@ -188,4 +188,7 @@
     <string name="licenses_title">ໃບອະນຸຍາດໂອເພນຊອດ</string>
     <string name="recording_state_recovered">ກູ້ຄືນແລ້ວຫຼັງຈາກຖືກລົບກວນ</string>
     <string name="recording_state_interrupted">ຖືກລົບກວນ: ສຽງອາດເສຍຫາຍ</string>
+    <!-- In-app update -->
+    <string name="update_ready">ອັບເດດພ້ອມແລ້ວ</string>
+    <string name="update_restart">ເລີ່ມໃໝ່</string>
 </resources>

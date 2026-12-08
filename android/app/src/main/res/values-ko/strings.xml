@@ -233,4 +233,7 @@
     <string name="widget_description">ClearVoice 위젯</string>
     <string name="recording_state_recovered">중단 후 복구됨</string>
     <string name="recording_state_interrupted">중단됨: 오디오가 손상되었을 수 있습니다</string>
+    <!-- In-app update -->
+    <string name="update_ready">업데이트 준비 완료</string>
+    <string name="update_restart">다시 시작</string>
 </resources>

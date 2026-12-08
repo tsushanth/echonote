@@ -188,4 +188,7 @@
     <string name="licenses_title">Açıq mənbə lisenziyaları</string>
     <string name="recording_state_recovered">Fasilədən sonra bərpa olundu</string>
     <string name="recording_state_interrupted">Yarımçıq qaldı: audio zədələnmiş ola bilər</string>
+    <!-- In-app update -->
+    <string name="update_ready">Yeniləmə hazırdır</string>
+    <string name="update_restart">Yenidən başlat</string>
 </resources>

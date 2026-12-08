@@ -233,4 +233,7 @@
     <string name="widget_description">Tiện ích ClearVoice</string>
     <string name="recording_state_recovered">Đã khôi phục sau gián đoạn</string>
     <string name="recording_state_interrupted">Bị gián đoạn: âm thanh có thể bị hỏng</string>
+    <!-- In-app update -->
+    <string name="update_ready">Bản cập nhật đã sẵn sàng</string>
+    <string name="update_restart">Khởi động lại</string>
 </resources>

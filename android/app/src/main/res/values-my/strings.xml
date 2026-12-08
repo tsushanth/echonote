@@ -188,4 +188,7 @@
     <string name="licenses_title">ဖွင့်လှစ်ရင်းမြစ် လိုင်စင်များ</string>
     <string name="recording_state_recovered">အနှောင့်အယှက်ဖြစ်ပြီးနောက် ပြန်လည်ရရှိခဲ့သည်</string>
     <string name="recording_state_interrupted">ကြားဖြတ်ခံရသည်- အသံပျက်စီးနိုင်သည်</string>
+    <!-- In-app update -->
+    <string name="update_ready">အပ်ဒိတ် အဆင်သင့်ဖြစ်ပြီ</string>
+    <string name="update_restart">ပြန်စတင်ပါ</string>
 </resources>

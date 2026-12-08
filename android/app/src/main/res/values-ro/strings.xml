@@ -188,4 +188,7 @@
     <string name="licenses_title">Licențe open-source</string>
     <string name="recording_state_recovered">Recuperată după o întrerupere</string>
     <string name="recording_state_interrupted">Întrerupt: sunetul poate fi deteriorat</string>
+    <!-- In-app update -->
+    <string name="update_ready">Actualizare pregătită</string>
+    <string name="update_restart">Repornește</string>
 </resources>

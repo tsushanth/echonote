@@ -233,4 +233,7 @@
     <string name="widget_description">أداة ClearVoice</string>
     <string name="recording_state_recovered">تمت الاستعادة بعد انقطاع</string>
     <string name="recording_state_interrupted">انقطع التسجيل: قد يكون الصوت تالفًا</string>
+    <!-- In-app update -->
+    <string name="update_ready">التحديث جاهز</string>
+    <string name="update_restart">إعادة التشغيل</string>
 </resources>

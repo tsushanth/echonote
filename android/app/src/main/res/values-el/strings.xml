@@ -188,4 +188,7 @@
     <string name="licenses_title">Άδειες ανοικτού κώδικα</string>
     <string name="recording_state_recovered">Ανακτήθηκε μετά από διακοπή</string>
     <string name="recording_state_interrupted">Διακόπηκε: ο ήχος μπορεί να είναι κατεστραμμένος</string>
+    <!-- In-app update -->
+    <string name="update_ready">Η ενημέρωση είναι έτοιμη</string>
+    <string name="update_restart">Επανεκκίνηση</string>
 </resources>

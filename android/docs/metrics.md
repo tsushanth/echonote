@@ -129,3 +129,11 @@ Sent from the RatingKit listener through `Funnel.rating`: `rating_moment` (sourc
 `rating_blocked` (reason), `rating_ask` (attempt), `rating_request_failed`, `rating_flow` (elapsed_ms, likely_shown).
 Google never says whether the sheet was shown; `likely_shown` only means the call took at least a second. Experiment from
 2026-12-03: no day gate (first transcript on install day can be asked about); read after four weeks against Play ratings.
+
+## Play in-app update (flexible)
+
+Sent from `update/InAppUpdateManager` through `Funnel`; no parameters, no personal data. Only builds installed from Google
+Play can produce them (debug builds and sideloads never do). `update_prompt_shown` (the Play update dialog was started),
+`update_accepted` (the person accepted it), `update_downloaded` (the download finished, "Update ready" was offered),
+`update_completed` (the app is running the version we prompted for, logged once, on the first resume after the update).
+Never prompted while recording (also paused), playing audio or Listen, on the first launch, or on the consent screen.

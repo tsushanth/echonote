@@ -233,4 +233,7 @@
     <string name="widget_description">Widżet ClearVoice</string>
     <string name="recording_state_recovered">Odzyskano po przerwie</string>
     <string name="recording_state_interrupted">Przerwano: dźwięk może być uszkodzony</string>
+    <!-- In-app update -->
+    <string name="update_ready">Aktualizacja gotowa</string>
+    <string name="update_restart">Uruchom ponownie</string>
 </resources>

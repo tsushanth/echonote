@@ -188,4 +188,7 @@
     <string name="licenses_title">Oopbronlisensies</string>
     <string name="recording_state_recovered">Herstel ná \'n onderbreking</string>
     <string name="recording_state_interrupted">Onderbreek: klank kan beskadig wees</string>
+    <!-- In-app update -->
+    <string name="update_ready">Opdatering gereed</string>
+    <string name="update_restart">Herbegin</string>
 </resources>

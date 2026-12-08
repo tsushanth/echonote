@@ -188,4 +188,7 @@
     <string name="licenses_title">ओपन-सोर्स लाइसेन्सहरू</string>
     <string name="recording_state_recovered">अवरोधपछि पुनःप्राप्त गरियो</string>
     <string name="recording_state_interrupted">अवरोध भयो: अडियो बिग्रिएको हुन सक्छ</string>
+    <!-- In-app update -->
+    <string name="update_ready">अपडेट तयार छ</string>
+    <string name="update_restart">पुनःसुरु गर्नुहोस्</string>
 </resources>

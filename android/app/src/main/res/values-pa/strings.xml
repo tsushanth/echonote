@@ -188,4 +188,7 @@
     <string name="licenses_title">ਓਪਨ-ਸੋਰਸ ਲਾਇਸੰਸ</string>
     <string name="recording_state_recovered">ਰੁਕਾਵਟ ਤੋਂ ਬਾਅਦ ਬਹਾਲ ਕੀਤੀ ਗਈ</string>
     <string name="recording_state_interrupted">ਰੁਕਾਵਟ ਆਈ: ਆਡੀਓ ਖਰਾਬ ਹੋ ਸਕਦੀ ਹੈ</string>
+    <!-- In-app update -->
+    <string name="update_ready">ਅੱਪਡੇਟ ਤਿਆਰ ਹੈ</string>
+    <string name="update_restart">ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ</string>
 </resources>

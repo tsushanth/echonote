@@ -188,4 +188,7 @@
     <string name="licenses_title">Avoimen lähdekoodin lisenssit</string>
     <string name="recording_state_recovered">Palautettu keskeytyksen jälkeen</string>
     <string name="recording_state_interrupted">Keskeytyi: ääni voi olla vioittunut</string>
+    <!-- In-app update -->
+    <string name="update_ready">Päivitys valmis</string>
+    <string name="update_restart">Käynnistä uudelleen</string>
 </resources>

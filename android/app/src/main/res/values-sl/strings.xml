@@ -188,4 +188,7 @@
     <string name="licenses_title">Odprtokodne licence</string>
     <string name="recording_state_recovered">Obnovljeno po prekinitvi</string>
     <string name="recording_state_interrupted">Prekinjeno: zvok je morda poškodovan</string>
+    <!-- In-app update -->
+    <string name="update_ready">Posodobitev je pripravljena</string>
+    <string name="update_restart">Znova zaženi</string>
 </resources>

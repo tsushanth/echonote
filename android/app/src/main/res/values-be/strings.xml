@@ -188,4 +188,7 @@
     <string name="licenses_title">Ліцэнзіі адкрытага кода</string>
     <string name="recording_state_recovered">Адноўлена пасля перапынення</string>
     <string name="recording_state_interrupted">Перапынена: аўдыё можа быць пашкоджана</string>
+    <!-- In-app update -->
+    <string name="update_ready">Абнаўленне гатова</string>
+    <string name="update_restart">Перазапусціць</string>
 </resources>

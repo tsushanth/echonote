@@ -188,4 +188,7 @@
     <string name="licenses_title">Ашық бастапқы код лицензиялары</string>
     <string name="recording_state_recovered">Үзілістен кейін қалпына келтірілді</string>
     <string name="recording_state_interrupted">Үзілді: аудио зақымдануы мүмкін</string>
+    <!-- In-app update -->
+    <string name="update_ready">Жаңарту дайын</string>
+    <string name="update_restart">Қайта іске қосу</string>
 </resources>

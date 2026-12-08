@@ -188,4 +188,7 @@
     <string name="licenses_title">רישיונות קוד פתוח</string>
     <string name="recording_state_recovered">שוחזרה לאחר הפרעה</string>
     <string name="recording_state_interrupted">הופרעה: ייתכן שהאודיו ניזוק</string>
+    <!-- In-app update -->
+    <string name="update_ready">העדכון מוכן</string>
+    <string name="update_restart">הפעל מחדש</string>
 </resources>

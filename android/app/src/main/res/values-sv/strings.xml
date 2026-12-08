@@ -188,4 +188,7 @@
     <string name="licenses_title">Öppen källkod-licenser</string>
     <string name="recording_state_recovered">Återställd efter ett avbrott</string>
     <string name="recording_state_interrupted">Avbruten: ljudet kan vara skadat</string>
+    <!-- In-app update -->
+    <string name="update_ready">Uppdateringen är klar</string>
+    <string name="update_restart">Starta om</string>
 </resources>

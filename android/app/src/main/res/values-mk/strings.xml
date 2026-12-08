@@ -188,4 +188,7 @@
     <string name="licenses_title">Лиценци за отворен код</string>
     <string name="recording_state_recovered">Обновено по прекин</string>
     <string name="recording_state_interrupted">Прекинато: аудиото може да е оштетено</string>
+    <!-- In-app update -->
+    <string name="update_ready">Ажурирањето е готово</string>
+    <string name="update_restart">Рестартирај</string>
 </resources>

@@ -126,6 +126,15 @@ class FunnelTracker(private val sink: FunnelSink, private val once: OnceStore) {
     fun shareTranscriptionFailed(message: String) =
         sink.log("share_transcript_failed", mapOf("error_code" to errorCode(message), "first_session" to flag(once.seen(VIA_SHARE))))
 
+    /** Play in-app update (flexible). No parameters: counts only. */
+    fun updatePromptShown() = sink.log("update_prompt_shown")
+
+    fun updateAccepted() = sink.log("update_accepted")
+
+    fun updateDownloaded() = sink.log("update_downloaded")
+
+    fun updateCompleted() = sink.log("update_completed")
+
     fun premiumRowViewed() = sink.log("premium_row_viewed")
 
     fun premiumSheetOpened() = sink.log("premium_sheet_opened")
@@ -224,6 +233,10 @@ object Funnel {
     fun askQuery(input: String, resultCount: Int) { tracker?.askQuery(input, resultCount) }
     fun askResultOpened(scope: String) { tracker?.askResultOpened(scope) }
     fun mainOpened() { tracker?.mainOpened() }
+    fun updatePromptShown() { tracker?.updatePromptShown() }
+    fun updateAccepted() { tracker?.updateAccepted() }
+    fun updateDownloaded() { tracker?.updateDownloaded() }
+    fun updateCompleted() { tracker?.updateCompleted() }
     fun shareTargetOpened(source: String, fileCount: Int) { tracker?.shareTargetOpened(source, fileCount) }
     fun shareDecode(ok: Boolean, reason: String?) { tracker?.shareDecode(ok, reason) }
     fun shareCompleted(importedCount: Int, failedCount: Int, retried: Boolean) { tracker?.shareCompleted(importedCount, failedCount, retried) }
