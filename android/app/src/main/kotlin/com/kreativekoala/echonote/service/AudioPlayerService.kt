@@ -40,6 +40,9 @@ class AudioPlayerService @Inject constructor(
     private val _skipSilence = MutableStateFlow(false)
     val skipSilence: StateFlow<Boolean> = _skipSilence
 
+    /** Called on the main thread when the current file plays to its end. */
+    var onPlaybackEnded: (() -> Unit)? = null
+
     fun play(filePath: String, autoPlay: Boolean = true, startPositionMs: Long = 0L) {
         release()
 
@@ -63,6 +66,7 @@ class AudioPlayerService @Inject constructor(
                         _currentPositionMs.value = 0L
                         stopPositionUpdates()
                         player.seekTo(0)
+                        onPlaybackEnded?.invoke()
                     }
                 }
             }
