@@ -17,6 +17,7 @@ import com.kreativekoala.echonote.data.repository.SettingsRepository
 import com.kreativekoala.echonote.service.AudioEditorService
 import com.kreativekoala.echonote.service.AudioPlayerService
 import com.kreativekoala.echonote.service.PlaybackPositionStore
+import com.kreativekoala.echonote.service.WaveformCache
 import com.kreativekoala.ratingkit.RatingKit
 import com.kreativekoala.echonote.service.applyParagraphEdit
 import com.kreativekoala.echonote.service.transcriptText
@@ -78,6 +79,14 @@ class PlayerViewModel @Inject constructor(
     val durationMs = playerService.durationMs
     val playbackSpeed = playerService.playbackSpeed
     val skipSilence = playerService.skipSilence
+
+    init {
+        // Restore the last speed and skip-silence choice; the player clamps the speed to 0.5x..2.0x.
+        viewModelScope.launch {
+            playerService.setPlaybackSpeed(settingsRepository.playbackSpeed.first())
+            playerService.setSkipSilence(settingsRepository.skipSilence.first())
+        }
+    }
 
     private val _currentRecording = MutableStateFlow<Recording?>(null)
     val currentRecording: StateFlow<Recording?> = _currentRecording
@@ -203,10 +212,15 @@ class PlayerViewModel @Inject constructor(
         playerService.play(recording.fileUri, startPositionMs = focusMs ?: positionStore.get(recording.id) ?: 0L)
 
         viewModelScope.launch(Dispatchers.IO) {
-            val waveform = playerService.generateWaveformData(recording.fileUri)
-            _waveformSamples.value = waveform
+            _waveformSamples.value = cachedWaveform(recording.id, recording.fileUri)
         }
     }
+
+    private val waveformCache by lazy { WaveformCache(File(context.cacheDir, "waveforms")) }
+
+    /** Decodes the waveform only when the audio file changed since it was last computed. Call off the main thread. */
+    private fun cachedWaveform(recordingId: String, fileUri: String): FloatArray =
+        waveformCache.getOrCompute(recordingId, File(fileUri)) { playerService.generateWaveformData(fileUri) }
 
     fun togglePlayPause() {
         if (isPlaying.value) savePosition()
@@ -232,18 +246,20 @@ class PlayerViewModel @Inject constructor(
 
     fun skipBackward() = playerService.skipBackward()
 
-    fun increaseSpeed() {
-        playerService.setPlaybackSpeed(playerService.playbackSpeed.value + 0.25f)
-    }
+    fun increaseSpeed() = setSpeed(playerService.playbackSpeed.value + 0.25f)
 
-    fun decreaseSpeed() {
-        playerService.setPlaybackSpeed(playerService.playbackSpeed.value - 0.25f)
-    }
+    fun decreaseSpeed() = setSpeed(playerService.playbackSpeed.value - 0.25f)
 
-    fun setSpeed(speed: Float) = playerService.setPlaybackSpeed(speed)
+    fun setSpeed(speed: Float) {
+        playerService.setPlaybackSpeed(speed)
+        val stored = playerService.playbackSpeed.value
+        viewModelScope.launch { settingsRepository.setPlaybackSpeed(stored) }
+    }
 
     fun toggleSkipSilence() {
-        playerService.setSkipSilence(!playerService.skipSilence.value)
+        val enabled = !playerService.skipSilence.value
+        playerService.setSkipSilence(enabled)
+        viewModelScope.launch { settingsRepository.setSkipSilence(enabled) }
     }
 
     fun stop() {
@@ -478,7 +494,7 @@ class PlayerViewModel @Inject constructor(
                 // Reload on main thread, waveform generation on IO
                 playerService.play(rec.fileUri)
                 val waveform = withContext(Dispatchers.IO) {
-                    playerService.generateWaveformData(rec.fileUri)
+                    cachedWaveform(rec.id, rec.fileUri)
                 }
                 _waveformSamples.value = waveform
             }
