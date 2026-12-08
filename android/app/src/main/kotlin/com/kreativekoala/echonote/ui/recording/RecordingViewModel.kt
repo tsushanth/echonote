@@ -20,6 +20,7 @@ import com.kreativekoala.echonote.service.LiveTranscriber
 import com.kreativekoala.echonote.service.AudioRecorderService
 import com.kreativekoala.echonote.service.LocationService
 import com.kreativekoala.echonote.recovery.RecordingJournal
+import com.kreativekoala.echonote.service.ForegroundStart
 import com.kreativekoala.echonote.service.RecordingForegroundService
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
@@ -132,10 +133,13 @@ class RecordingViewModel @Inject constructor(
 
         // Start foreground service so recording survives screen lock
         val serviceIntent = RecordingForegroundService.startIntent(context)
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            context.startForegroundService(serviceIntent)
-        } else {
-            context.startService(serviceIntent)
+        // A refusal by the system (app not allowed to start a foreground service) must not crash a recording that is running.
+        ForegroundStart.attempt {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                context.startForegroundService(serviceIntent)
+            } else {
+                context.startService(serviceIntent)
+            }
         }
 
         startLiveTranscript()
