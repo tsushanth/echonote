@@ -30,6 +30,7 @@ class FakeRecordingDao : RecordingDao {
     override suspend fun delete(recording: Recording) { rows.remove(recording.id) }
     override suspend fun deleteByIds(ids: List<String>) { ids.forEach { rows.remove(it) } }
     override suspend fun getAllRecordingsOnce(): List<Recording> = visible()
+    override suspend fun countActive(): Int = visible().size
     override fun getRecordingCountForFolder(folderId: String): Flow<Int> = flowOf(rows.values.count { it.folderId == folderId })
     override fun getTotalDurationForFolder(folderId: String): Flow<Long> = flowOf(rows.values.filter { it.folderId == folderId }.sumOf { it.duration })
     override suspend fun getInProgress(): List<Recording> = rows.values.filter { it.state == RecordingState.IN_PROGRESS }
