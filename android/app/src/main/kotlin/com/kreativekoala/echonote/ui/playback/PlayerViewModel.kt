@@ -26,7 +26,9 @@ import com.kreativekoala.echonote.service.TranscriptionResult
 import com.kreativekoala.echonote.service.TranscriptionService
 import com.kreativekoala.echonote.service.summary.SummaryManager
 import com.kreativekoala.echonote.service.summary.SummaryUiState
+import com.kreativekoala.echonote.R
 import com.kreativekoala.echonote.util.ExportFormat
+import com.kreativekoala.echonote.util.exportFileName
 import com.kreativekoala.echonote.util.buildSubtitleCues
 import com.kreativekoala.echonote.util.toSrt
 import com.kreativekoala.echonote.util.toVtt
@@ -512,18 +514,14 @@ class PlayerViewModel @Inject constructor(
         val timedCues = _transcriptSegments.value.takeIf { it.isNotEmpty() }?.let { buildSubtitleCues(it) }
 
         viewModelScope.launch(Dispatchers.IO) {
-            val (fileName, content) = when (format) {
-                is ExportFormat.TXT -> Pair("transcript.txt", text)
-                is ExportFormat.SRT -> Pair(
-                    "transcript.srt",
-                    timedCues?.toSrt() ?: buildSrt(text, duration)
-                )
-                is ExportFormat.VTT -> Pair(
-                    "transcript.vtt",
-                    timedCues?.toVtt() ?: buildVtt(text, duration)
-                )
+            val (ext, content) = when (format) {
+                is ExportFormat.TXT -> Pair("txt", text)
+                is ExportFormat.SRT -> Pair("srt", timedCues?.toSrt() ?: buildSrt(text, duration))
+                is ExportFormat.VTT -> Pair("vtt", timedCues?.toVtt() ?: buildVtt(text, duration))
             }
-            val outFile = File(context.cacheDir, fileName)
+            // One folder per recording under cacheDir (covered by file_paths.xml) so names never clash.
+            val outDir = File(context.cacheDir, "exports/${rec.id}").apply { mkdirs() }
+            val outFile = File(outDir, exportFileName(rec.title, ext))
             outFile.writeText(content)
             val uri = FileProvider.getUriForFile(context, "${context.packageName}.fileprovider", outFile)
             val intent = Intent(Intent.ACTION_SEND).apply {
@@ -531,7 +529,7 @@ class PlayerViewModel @Inject constructor(
                 putExtra(Intent.EXTRA_STREAM, uri)
                 addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
             }
-            val chooser = Intent.createChooser(intent, "Export Transcript")
+            val chooser = Intent.createChooser(intent, context.getString(R.string.transcript_share_chooser))
             chooser.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             Funnel.shared("transcript")
             context.startActivity(chooser)
