@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Bantu kami membaiki masalah?</string>
+    <string name="lifecycle_consent_body">Benarkan ClearVoice menghantar maklumat penggunaan tanpa nama ke pelayan kami sendiri sekali sehari: ID rawak yang dibuat pada telefon anda, versi apl, hari anda memasangnya, model telefon dan versi Android anda, tetapan negara dan bahasa, berapa kali anda membuka apl, serta skrin terakhir atau kod ralat. Kami menggunakannya untuk mencari dan membaiki masalah. Kami tidak sekali-kali menghantar rakaman, transkrip, tajuk atau lokasi anda. Jika sesuatu tidak berjalan lancar, kami mungkin juga bertanya satu soalan ringkas yang boleh anda langkau. Anda boleh mematikannya dalam Tetapan pada bila-bila masa.</string>
+    <string name="lifecycle_consent_allow">Benarkan</string>
+    <string name="lifecycle_consent_decline">Tidak, terima kasih</string>
+    <string name="lifecycle_setting_title">Kongsi maklumat penggunaan tanpa nama</string>
+    <string name="lifecycle_setting_desc">Sekali sehari, menghantar ID rawak, versi apl, model telefon, versi Android, negara, bahasa, kekerapan anda membuka apl dan skrin terakhir atau kod ralat ke pelayan kami. Tidak sekali-kali menghantar rakaman atau transkrip anda. Turut membenarkan satu soalan ringkas selepas masalah berlaku.</string>
+    <string name="lifecycle_prompt_title">Ada sesuatu yang tidak berfungsi?</string>
+    <string name="lifecycle_prompt_q_failure">Maaf, sesuatu tidak berjalan lancar. Apakah masalah terbesar anda?</string>
+    <string name="lifecycle_prompt_q_return">Selamat kembali. Apa yang membuat anda menjauh?</string>
+    <string name="lifecycle_prompt_note_hint">Ceritakan lebih lanjut (pilihan). Sila jangan sertakan butiran peribadi.</string>
+    <string name="lifecycle_prompt_send">Hantar</string>
+    <string name="lifecycle_prompt_not_now">Bukan sekarang</string>
+    <string name="lifecycle_prompt_never">Jangan tanya lagi</string>
+    <string name="lifecycle_chip_lost">Saya kehilangan rakaman atau transkrip</string>
+    <string name="lifecycle_chip_slow">Terlalu perlahan</string>
+    <string name="lifecycle_chip_language">Bahasa saya tidak berfungsi dengan baik</string>
+    <string name="lifecycle_chip_other">Lain-lain</string>
+    <string name="lifecycle_chip_not_working">Ia tidak berfungsi dengan baik</string>
+    <string name="lifecycle_chip_other_app">Saya menggunakan apl lain</string>
+    <string name="lifecycle_chip_not_needed">Saya tidak memerlukannya</string>
+</resources>

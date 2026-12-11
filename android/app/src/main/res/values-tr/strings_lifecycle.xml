@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Sorunları gidermemize yardım eder misiniz?</string>
+    <string name="lifecycle_consent_body">ClearVoice uygulamasının günde bir kez kendi sunucumuza anonim kullanım bilgisi göndermesine izin verin: telefonunuzda oluşturulan rastgele bir kimlik, uygulama sürümü, yüklediğiniz gün, telefon modeliniz ve Android sürümü, ülke ve dil ayarlarınız, uygulamayı kaç kez açtığınız ve son ekran veya hata kodu. Bunları sorunları bulup gidermek için kullanıyoruz. Kayıtlarınızı, transkriptlerinizi, başlıklarınızı veya konumunuzu asla göndermeyiz. Bir şeyler ters giderse, atlayabileceğiniz tek bir kısa soru da sorabiliriz. Bunu istediğiniz zaman Ayarlar bölümünden kapatabilirsiniz.</string>
+    <string name="lifecycle_consent_allow">İzin ver</string>
+    <string name="lifecycle_consent_decline">Hayır, teşekkürler</string>
+    <string name="lifecycle_setting_title">Anonim kullanım bilgilerini paylaş</string>
+    <string name="lifecycle_setting_desc">Günde bir kez sunucumuza rastgele bir kimlik, uygulama sürümü, telefon modeli, Android sürümü, ülke, dil, uygulamayı ne sıklıkla açtığınız ve son ekran veya hata kodunu gönderir. Kayıtlarınızı veya transkriptlerinizi asla göndermez. Ayrıca bir sorundan sonra tek bir kısa soruya izin verir.</string>
+    <string name="lifecycle_prompt_title">Bir şey mi çalışmıyor?</string>
+    <string name="lifecycle_prompt_q_failure">Üzgünüz, bir şeyler ters gitti. Sizin için en büyük sorun nedir?</string>
+    <string name="lifecycle_prompt_q_return">Tekrar hoş geldiniz. Sizi uzak tutan neydi?</string>
+    <string name="lifecycle_prompt_note_hint">Bize daha fazlasını anlatın (isteğe bağlı). Lütfen kişisel bilgi eklemeyin.</string>
+    <string name="lifecycle_prompt_send">Gönder</string>
+    <string name="lifecycle_prompt_not_now">Şimdi değil</string>
+    <string name="lifecycle_prompt_never">Bir daha sorma</string>
+    <string name="lifecycle_chip_lost">Bir kaydımı veya transkriptimi kaybettim</string>
+    <string name="lifecycle_chip_slow">Çok yavaş</string>
+    <string name="lifecycle_chip_language">Dilim iyi çalışmıyor</string>
+    <string name="lifecycle_chip_other">Başka bir şey</string>
+    <string name="lifecycle_chip_not_working">İyi çalışmıyordu</string>
+    <string name="lifecycle_chip_other_app">Başka bir uygulama kullanıyorum</string>
+    <string name="lifecycle_chip_not_needed">İhtiyacım yoktu</string>
+</resources>

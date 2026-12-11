@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">समस्या सोडवण्यासाठी आम्हाला मदत कराल का?</string>
+    <string name="lifecycle_consent_body">ClearVoice ला दिवसातून एकदा आमच्या स्वतःच्या सर्व्हरवर अनामिक वापर माहिती पाठवण्याची परवानगी द्या: तुमच्या फोनवर तयार केलेला यादृच्छिक ID, ॲपची आवृत्ती, तुम्ही ते इंस्टॉल केलेला दिवस, तुमच्या फोनचे मॉडेल आणि Android आवृत्ती, देश आणि भाषा सेटिंग्ज, तुम्ही ॲप किती वेळा उघडले, आणि शेवटची स्क्रीन किंवा एरर कोड. समस्या शोधून त्या सोडवण्यासाठी आम्ही याचा वापर करतो. आम्ही तुमची रेकॉर्डिंग, ट्रान्स्क्रिप्ट, शीर्षके किंवा स्थान कधीही पाठवत नाही. काही चूक झाल्यास, आम्ही तुम्हाला एक छोटा प्रश्नही विचारू शकतो, जो तुम्ही वगळू शकता. तुम्ही हे कधीही सेटिंग्जमध्ये बंद करू शकता.</string>
+    <string name="lifecycle_consent_allow">परवानगी द्या</string>
+    <string name="lifecycle_consent_decline">नको, धन्यवाद</string>
+    <string name="lifecycle_setting_title">अनामिक वापर माहिती शेअर करा</string>
+    <string name="lifecycle_setting_desc">दिवसातून एकदा आमच्या सर्व्हरवर यादृच्छिक ID, ॲपची आवृत्ती, फोन मॉडेल, Android आवृत्ती, देश, भाषा, तुम्ही ॲप किती वेळा उघडता आणि शेवटची स्क्रीन किंवा एरर कोड पाठवते. तुमची रेकॉर्डिंग किंवा ट्रान्स्क्रिप्ट कधीही पाठवत नाही. समस्येनंतर एक छोटा प्रश्न विचारण्याची परवानगीही देते.</string>
+    <string name="lifecycle_prompt_title">काही काम करत नाहीये का?</string>
+    <string name="lifecycle_prompt_q_failure">क्षमस्व, काहीतरी चुकले. तुमची सर्वात मोठी समस्या कोणती आहे?</string>
+    <string name="lifecycle_prompt_q_return">पुन्हा स्वागत आहे. तुम्हाला कशामुळे दूर ठेवले?</string>
+    <string name="lifecycle_prompt_note_hint">अधिक सांगा (ऐच्छिक). कृपया वैयक्तिक तपशील देऊ नका.</string>
+    <string name="lifecycle_prompt_send">पाठवा</string>
+    <string name="lifecycle_prompt_not_now">आत्ता नको</string>
+    <string name="lifecycle_prompt_never">पुन्हा विचारू नका</string>
+    <string name="lifecycle_chip_lost">माझे रेकॉर्डिंग किंवा ट्रान्स्क्रिप्ट हरवले</string>
+    <string name="lifecycle_chip_slow">हे खूप संथ आहे</string>
+    <string name="lifecycle_chip_language">माझी भाषा नीट काम करत नाही</string>
+    <string name="lifecycle_chip_other">दुसरे काहीतरी</string>
+    <string name="lifecycle_chip_not_working">ते नीट काम करत नव्हते</string>
+    <string name="lifecycle_chip_other_app">मी दुसरे ॲप वापरतो</string>
+    <string name="lifecycle_chip_not_needed">मला त्याची गरज नव्हती</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">ችግሮችን እንድናስተካክል ይረዱን?</string>
+    <string name="lifecycle_consent_body">ClearVoice በቀን አንድ ጊዜ ስም-አልባ የአጠቃቀም መረጃን ወደ እኛ ራሳችን አገልጋይ እንዲልክ ይፍቀዱ፦ በስልክዎ ላይ የተፈጠረ የዘፈቀደ መታወቂያ፣ የመተግበሪያው ስሪት፣ የጫኑበት ቀን፣ የስልክዎ ሞዴል እና የAndroid ስሪት፣ የአገርዎ እና የቋንቋዎ ቅንብሮች፣ መተግበሪያውን ስንት ጊዜ እንደከፈቱ፣ እና የመጨረሻው ማያ ገጽ ወይም የስህተት ኮድ። ችግሮችን ለማግኘት እና ለማስተካከል እንጠቀምበታለን። ቅጂዎችዎን፣ ጽሁፍ ግልባጮችዎን፣ ርዕሶችዎን ወይም አካባቢዎን ፈጽሞ አንልክም። የሆነ ነገር ከተበላሸ፣ መዝለል የሚችሉትን አንድ አጭር ጥያቄ ልንጠይቅዎ እንችላለን። ይህንን በማንኛውም ጊዜ በቅንብሮች ውስጥ ማጥፋት ይችላሉ።</string>
+    <string name="lifecycle_consent_allow">ፍቀድ</string>
+    <string name="lifecycle_consent_decline">አይ፣ አመሰግናለሁ</string>
+    <string name="lifecycle_setting_title">ስም-አልባ የአጠቃቀም መረጃ አጋራ</string>
+    <string name="lifecycle_setting_desc">በቀን አንድ ጊዜ የዘፈቀደ መታወቂያ፣ የመተግበሪያ ስሪት፣ የስልክ ሞዴል፣ የAndroid ስሪት፣ አገር፣ ቋንቋ፣ መተግበሪያውን ምን ያህል ጊዜ እንደሚከፍቱ እና የመጨረሻውን ማያ ገጽ ወይም የስህተት ኮድ ወደ አገልጋያችን ይልካል። ቅጂዎችዎን ወይም ጽሁፍ ግልባጮችዎን ፈጽሞ አይልክም። ከችግር በኋላ አንድ አጭር ጥያቄም ይፈቅዳል።</string>
+    <string name="lifecycle_prompt_title">የሆነ ነገር እየሰራ አይደለም?</string>
+    <string name="lifecycle_prompt_q_failure">ይቅርታ፣ የሆነ ችግር ተፈጥሯል። ለእርስዎ ትልቁ ችግር ምንድን ነው?</string>
+    <string name="lifecycle_prompt_q_return">እንኳን ደህና ተመለሱ። ምን አራቀዎት?</string>
+    <string name="lifecycle_prompt_note_hint">ተጨማሪ ይንገሩን (አማራጭ)። እባክዎ የግል ዝርዝሮችን አያካትቱ።</string>
+    <string name="lifecycle_prompt_send">ላክ</string>
+    <string name="lifecycle_prompt_not_now">አሁን አይደለም</string>
+    <string name="lifecycle_prompt_never">ዳግም አትጠይቅ</string>
+    <string name="lifecycle_chip_lost">ቅጂ ወይም ጽሁፍ ግልባጭ አጥቻለሁ</string>
+    <string name="lifecycle_chip_slow">በጣም ቀርፋፋ ነው</string>
+    <string name="lifecycle_chip_language">ቋንቋዬ በደንብ አይሰራም</string>
+    <string name="lifecycle_chip_other">ሌላ ነገር</string>
+    <string name="lifecycle_chip_not_working">በደንብ አልሰራም ነበር</string>
+    <string name="lifecycle_chip_other_app">ሌላ መተግበሪያ እጠቀማለሁ</string>
+    <string name="lifecycle_chip_not_needed">አያስፈልገኝም ነበር</string>
+</resources>

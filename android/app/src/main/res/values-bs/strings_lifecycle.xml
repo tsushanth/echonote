@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Želite li nam pomoći da popravimo probleme?</string>
+    <string name="lifecycle_consent_body">Dozvolite aplikaciji ClearVoice da jednom dnevno šalje anonimne podatke o korištenju na naš vlastiti server: nasumični ID napravljen na vašem telefonu, verziju aplikacije, dan instalacije, model telefona i verziju sistema Android, postavke zemlje i jezika, koliko ste puta otvorili aplikaciju te posljednji ekran ili šifru greške. Koristimo ih za pronalaženje i popravljanje problema. Nikada ne šaljemo vaše snimke, transkripte, naslove niti lokaciju. Ako nešto pođe po zlu, možemo vam postaviti i jedno kratko pitanje koje možete preskočiti. Ovo možete isključiti u Postavkama u bilo kojem trenutku.</string>
+    <string name="lifecycle_consent_allow">Dozvoli</string>
+    <string name="lifecycle_consent_decline">Ne, hvala</string>
+    <string name="lifecycle_setting_title">Dijeli anonimne podatke o korištenju</string>
+    <string name="lifecycle_setting_desc">Jednom dnevno šalje na naš server nasumični ID, verziju aplikacije, model telefona, verziju sistema Android, zemlju, jezik, koliko često otvarate aplikaciju te posljednji ekran ili šifru greške. Nikada vaše snimke ili transkripte. Također dozvoljava jedno kratko pitanje nakon problema.</string>
+    <string name="lifecycle_prompt_title">Nešto ne radi?</string>
+    <string name="lifecycle_prompt_q_failure">Žao nam je, nešto je pošlo po zlu. Koji vam je najveći problem?</string>
+    <string name="lifecycle_prompt_q_return">Dobro došli nazad. Šta vas je držalo podalje?</string>
+    <string name="lifecycle_prompt_note_hint">Recite nam više (neobavezno). Molimo ne uključujte lične podatke.</string>
+    <string name="lifecycle_prompt_send">Pošalji</string>
+    <string name="lifecycle_prompt_not_now">Ne sada</string>
+    <string name="lifecycle_prompt_never">Ne pitaj ponovo</string>
+    <string name="lifecycle_chip_lost">Izgubio/la sam snimak ili transkript</string>
+    <string name="lifecycle_chip_slow">Presporo je</string>
+    <string name="lifecycle_chip_language">Moj jezik ne radi dobro</string>
+    <string name="lifecycle_chip_other">Nešto drugo</string>
+    <string name="lifecycle_chip_not_working">Nije dobro radilo</string>
+    <string name="lifecycle_chip_other_app">Koristim drugu aplikaciju</string>
+    <string name="lifecycle_chip_not_needed">Nije mi trebalo</string>
+</resources>

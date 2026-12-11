@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Autatko meitä korjaamaan ongelmia?</string>
+    <string name="lifecycle_consent_body">Salli, että ClearVoice lähettää anonyymeja käyttötietoja omalle palvelimellemme kerran päivässä: puhelimellasi luotu satunnainen tunnus, sovelluksen versio, asennuspäivä, puhelimen malli ja Android-versio, maa- ja kieliasetukset, kuinka monta kertaa olet avannut sovelluksen sekä viimeisin näkymä tai virhekoodi. Käytämme tietoja ongelmien löytämiseen ja korjaamiseen. Emme koskaan lähetä tallenteitasi, litteraattejasi, otsikoitasi emmekä sijaintiasi. Jos jokin menee pieleen, saatamme esittää sinulle myös yhden lyhyen kysymyksen, jonka voit ohittaa. Voit poistaa tämän käytöstä milloin tahansa Asetuksissa.</string>
+    <string name="lifecycle_consent_allow">Salli</string>
+    <string name="lifecycle_consent_decline">Ei kiitos</string>
+    <string name="lifecycle_setting_title">Jaa anonyymit käyttötiedot</string>
+    <string name="lifecycle_setting_desc">Kerran päivässä lähettää palvelimellemme satunnaisen tunnuksen, sovelluksen version, puhelimen mallin, Android-version, maan, kielen, kuinka usein avaat sovelluksen sekä viimeisimmän näkymän tai virhekoodin. Ei koskaan tallenteitasi tai litteraattejasi. Sallii myös yhden lyhyen kysymyksen ongelman jälkeen.</string>
+    <string name="lifecycle_prompt_title">Eikö jokin toimi?</string>
+    <string name="lifecycle_prompt_q_failure">Pahoittelemme, jokin meni pieleen. Mikä on suurin ongelma sinulle?</string>
+    <string name="lifecycle_prompt_q_return">Tervetuloa takaisin. Mikä piti sinut poissa?</string>
+    <string name="lifecycle_prompt_note_hint">Kerro meille lisää (valinnainen). Älä sisällytä henkilötietoja.</string>
+    <string name="lifecycle_prompt_send">Lähetä</string>
+    <string name="lifecycle_prompt_not_now">Ei nyt</string>
+    <string name="lifecycle_prompt_never">Älä kysy uudelleen</string>
+    <string name="lifecycle_chip_lost">Kadotin tallenteen tai litteraatin</string>
+    <string name="lifecycle_chip_slow">Se on liian hidas</string>
+    <string name="lifecycle_chip_language">Kieleni ei toimi hyvin</string>
+    <string name="lifecycle_chip_other">Jotain muuta</string>
+    <string name="lifecycle_chip_not_working">Se ei toiminut hyvin</string>
+    <string name="lifecycle_chip_other_app">Käytän toista sovellusta</string>
+    <string name="lifecycle_chip_not_needed">En tarvinnut sitä</string>
+</resources>

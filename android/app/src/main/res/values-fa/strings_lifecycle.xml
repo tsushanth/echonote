@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">به ما در رفع مشکلات کمک می‌کنید؟</string>
+    <string name="lifecycle_consent_body">به ClearVoice اجازه دهید روزی یک بار اطلاعات استفادهٔ ناشناس را به سرور خودمان ارسال کند: یک شناسهٔ تصادفی که روی تلفن شما ساخته شده، نسخهٔ برنامه، روز نصب، مدل تلفن و نسخهٔ Android، تنظیمات کشور و زبان، تعداد دفعاتی که برنامه را باز کرده‌اید، و آخرین صفحه یا کد خطا. از این اطلاعات برای پیدا کردن و رفع مشکلات استفاده می‌کنیم. ما هرگز ضبط‌ها، رونوشت‌ها، عنوان‌ها یا موقعیت مکانی شما را ارسال نمی‌کنیم. اگر مشکلی پیش بیاید، ممکن است یک سؤال کوتاه هم از شما بپرسیم که می‌توانید از آن بگذرید. می‌توانید هر زمان این گزینه را در تنظیمات خاموش کنید.</string>
+    <string name="lifecycle_consent_allow">اجازه دادن</string>
+    <string name="lifecycle_consent_decline">نه، متشکرم</string>
+    <string name="lifecycle_setting_title">اشتراک‌گذاری اطلاعات استفادهٔ ناشناس</string>
+    <string name="lifecycle_setting_desc">روزی یک بار، یک شناسهٔ تصادفی، نسخهٔ برنامه، مدل تلفن، نسخهٔ Android، کشور، زبان، تعداد دفعات باز کردن برنامه و آخرین صفحه یا کد خطا را به سرور ما ارسال می‌کند. هرگز ضبط‌ها یا رونوشت‌های شما را ارسال نمی‌کند. همچنین پس از بروز مشکل، یک سؤال کوتاه را مجاز می‌کند.</string>
+    <string name="lifecycle_prompt_title">چیزی کار نمی‌کند؟</string>
+    <string name="lifecycle_prompt_q_failure">متأسفیم، مشکلی پیش آمد. بزرگ‌ترین مشکل شما چیست؟</string>
+    <string name="lifecycle_prompt_q_return">خوش آمدید. چه چیزی شما را دور نگه داشت؟</string>
+    <string name="lifecycle_prompt_note_hint">بیشتر به ما بگویید (اختیاری). لطفاً اطلاعات شخصی وارد نکنید.</string>
+    <string name="lifecycle_prompt_send">ارسال</string>
+    <string name="lifecycle_prompt_not_now">حالا نه</string>
+    <string name="lifecycle_prompt_never">دیگر نپرس</string>
+    <string name="lifecycle_chip_lost">یک ضبط یا رونوشت را از دست دادم</string>
+    <string name="lifecycle_chip_slow">خیلی کند است</string>
+    <string name="lifecycle_chip_language">زبان من خوب کار نمی‌کند</string>
+    <string name="lifecycle_chip_other">مورد دیگر</string>
+    <string name="lifecycle_chip_not_working">خوب کار نمی‌کرد</string>
+    <string name="lifecycle_chip_other_app">از برنامهٔ دیگری استفاده می‌کنم</string>
+    <string name="lifecycle_chip_not_needed">به آن نیازی نداشتم</string>
+</resources>

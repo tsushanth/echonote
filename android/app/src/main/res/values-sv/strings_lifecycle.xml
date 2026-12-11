@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Hjälp oss att åtgärda problem?</string>
+    <string name="lifecycle_consent_body">Låt ClearVoice skicka anonym användningsinformation till vår egen server en gång om dagen: ett slumpmässigt ID som skapas på din telefon, appversionen, dagen du installerade den, din telefonmodell och Android-version, dina land- och språkinställningar, hur många gånger du har öppnat appen samt den senaste skärmen eller felkoden. Vi använder informationen för att hitta och åtgärda problem. Vi skickar aldrig dina inspelningar, transkriptioner, titlar eller din plats. Om något går fel kan vi också ställa en kort fråga som du kan hoppa över. Du kan stänga av detta i Inställningar när som helst.</string>
+    <string name="lifecycle_consent_allow">Tillåt</string>
+    <string name="lifecycle_consent_decline">Nej tack</string>
+    <string name="lifecycle_setting_title">Dela anonym användningsinformation</string>
+    <string name="lifecycle_setting_desc">En gång om dagen skickas ett slumpmässigt ID, appversion, telefonmodell, Android-version, land, språk, hur ofta du öppnar appen samt den senaste skärmen eller felkoden till vår server. Aldrig dina inspelningar eller transkriptioner. Tillåter också en kort fråga efter ett problem.</string>
+    <string name="lifecycle_prompt_title">Fungerar något inte?</string>
+    <string name="lifecycle_prompt_q_failure">Tyvärr gick något fel. Vad är det största problemet för dig?</string>
+    <string name="lifecycle_prompt_q_return">Välkommen tillbaka. Vad höll dig borta?</string>
+    <string name="lifecycle_prompt_note_hint">Berätta mer (valfritt). Ta inte med personuppgifter.</string>
+    <string name="lifecycle_prompt_send">Skicka</string>
+    <string name="lifecycle_prompt_not_now">Inte nu</string>
+    <string name="lifecycle_prompt_never">Fråga inte igen</string>
+    <string name="lifecycle_chip_lost">Jag förlorade en inspelning eller transkription</string>
+    <string name="lifecycle_chip_slow">Den är för långsam</string>
+    <string name="lifecycle_chip_language">Mitt språk fungerar inte bra</string>
+    <string name="lifecycle_chip_other">Något annat</string>
+    <string name="lifecycle_chip_not_working">Det fungerade inte bra</string>
+    <string name="lifecycle_chip_other_app">Jag använder en annan app</string>
+    <string name="lifecycle_chip_not_needed">Jag behövde den inte</string>
+</resources>

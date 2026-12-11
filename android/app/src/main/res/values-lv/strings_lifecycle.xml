@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Palīdziet mums labot problēmas?</string>
+    <string name="lifecycle_consent_body">Atļaujiet ClearVoice reizi dienā nosūtīt anonīmu lietošanas informāciju uz mūsu pašu serveri: tālrunī izveidotu nejaušu ID, lietotnes versiju, instalēšanas dienu, tālruņa modeli un Android versiju, valsts un valodas iestatījumus, cik reižu esat atvēris lietotni, kā arī pēdējo ekrānu vai kļūdas kodu. Mēs to izmantojam, lai atrastu un novērstu problēmas. Mēs nekad nesūtām jūsu ierakstus, transkriptus, nosaukumus vai atrašanās vietu. Ja kaut kas noiet greizi, mēs varam jums uzdot arī vienu īsu jautājumu, uz kuru varat neatbildēt. Šo opciju varat jebkurā brīdī izslēgt iestatījumos.</string>
+    <string name="lifecycle_consent_allow">Atļaut</string>
+    <string name="lifecycle_consent_decline">Nē, paldies</string>
+    <string name="lifecycle_setting_title">Kopīgot anonīmu lietošanas informāciju</string>
+    <string name="lifecycle_setting_desc">Reizi dienā uz mūsu serveri nosūta nejaušu ID, lietotnes versiju, tālruņa modeli, Android versiju, valsti, valodu, cik bieži atverat lietotni, un pēdējo ekrānu vai kļūdas kodu. Nekad nesūta jūsu ierakstus vai transkriptus. Ļauj arī pēc problēmas uzdot vienu īsu jautājumu.</string>
+    <string name="lifecycle_prompt_title">Kaut kas nedarbojas?</string>
+    <string name="lifecycle_prompt_q_failure">Atvainojiet, radās kļūda. Kāda ir jūsu lielākā problēma?</string>
+    <string name="lifecycle_prompt_q_return">Laipni lūdzam atpakaļ. Kāpēc kādu laiku nelietojāt lietotni?</string>
+    <string name="lifecycle_prompt_note_hint">Pastāstiet vairāk (neobligāti). Lūdzu, neiekļaujiet personas datus.</string>
+    <string name="lifecycle_prompt_send">Sūtīt</string>
+    <string name="lifecycle_prompt_not_now">Ne tagad</string>
+    <string name="lifecycle_prompt_never">Vairs nejautāt</string>
+    <string name="lifecycle_chip_lost">Pazaudēju ierakstu vai transkriptu</string>
+    <string name="lifecycle_chip_slow">Tas ir pārāk lēni</string>
+    <string name="lifecycle_chip_language">Mana valoda darbojas slikti</string>
+    <string name="lifecycle_chip_other">Kas cits</string>
+    <string name="lifecycle_chip_not_working">Tas darbojās slikti</string>
+    <string name="lifecycle_chip_other_app">Es lietoju citu lietotni</string>
+    <string name="lifecycle_chip_not_needed">Man tas nebija vajadzīgs</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">பிரச்சினைகளைச் சரிசெய்ய உதவுவீர்களா?</string>
+    <string name="lifecycle_consent_body">ClearVoice ஒரு நாளுக்கு ஒருமுறை அநாமதேய பயன்பாட்டுத் தகவலை எங்கள் சொந்த சேவையகத்திற்கு அனுப்ப அனுமதியுங்கள்: உங்கள் தொலைபேசியில் உருவாக்கப்பட்ட சீரற்ற ஐடி, செயலியின் பதிப்பு, நீங்கள் நிறுவிய நாள், உங்கள் தொலைபேசி மாடல் மற்றும் Android பதிப்பு, நாடு மற்றும் மொழி அமைப்புகள், செயலியை எத்தனை முறை திறந்தீர்கள், கடைசித் திரை அல்லது பிழைக் குறியீடு. பிரச்சினைகளைக் கண்டறிந்து சரிசெய்ய இதைப் பயன்படுத்துகிறோம். உங்கள் பதிவுகள், எழுத்துப்படிகள், தலைப்புகள் அல்லது இருப்பிடத்தை ஒருபோதும் அனுப்பமாட்டோம். ஏதேனும் தவறு நடந்தால், நீங்கள் தவிர்க்கக்கூடிய ஒரு சிறிய கேள்வியையும் கேட்கலாம். இதை எப்போது வேண்டுமானாலும் அமைப்புகளில் அணைக்கலாம்.</string>
+    <string name="lifecycle_consent_allow">அனுமதி</string>
+    <string name="lifecycle_consent_decline">வேண்டாம், நன்றி</string>
+    <string name="lifecycle_setting_title">அநாமதேய பயன்பாட்டுத் தகவலைப் பகிர்</string>
+    <string name="lifecycle_setting_desc">ஒரு நாளுக்கு ஒருமுறை சீரற்ற ஐடி, செயலிப் பதிப்பு, தொலைபேசி மாடல், Android பதிப்பு, நாடு, மொழி, செயலியை எத்தனை முறை திறக்கிறீர்கள், கடைசித் திரை அல்லது பிழைக் குறியீடு ஆகியவற்றை எங்கள் சேவையகத்திற்கு அனுப்பும். உங்கள் பதிவுகளையோ எழுத்துப்படிகளையோ ஒருபோதும் அனுப்பாது. ஒரு பிரச்சினைக்குப் பிறகு ஒரு சிறிய கேள்வியையும் அனுமதிக்கிறது.</string>
+    <string name="lifecycle_prompt_title">ஏதேனும் வேலை செய்யவில்லையா?</string>
+    <string name="lifecycle_prompt_q_failure">மன்னிக்கவும், ஏதோ தவறு நடந்துவிட்டது. உங்களுக்கு மிகப்பெரிய பிரச்சினை எது?</string>
+    <string name="lifecycle_prompt_q_return">மீண்டும் வருக. உங்களைத் தடுத்தது என்ன?</string>
+    <string name="lifecycle_prompt_note_hint">மேலும் சொல்லுங்கள் (விருப்பத்திற்குரியது). தனிப்பட்ட விவரங்களைச் சேர்க்க வேண்டாம்.</string>
+    <string name="lifecycle_prompt_send">அனுப்பு</string>
+    <string name="lifecycle_prompt_not_now">இப்போது வேண்டாம்</string>
+    <string name="lifecycle_prompt_never">மீண்டும் கேட்காதே</string>
+    <string name="lifecycle_chip_lost">ஒரு பதிவு அல்லது எழுத்துப்படியை இழந்துவிட்டேன்</string>
+    <string name="lifecycle_chip_slow">இது மிகவும் மெதுவாக உள்ளது</string>
+    <string name="lifecycle_chip_language">என் மொழி சரியாக வேலை செய்யவில்லை</string>
+    <string name="lifecycle_chip_other">வேறு ஏதோ</string>
+    <string name="lifecycle_chip_not_working">இது சரியாக வேலை செய்யவில்லை</string>
+    <string name="lifecycle_chip_other_app">நான் வேறொரு செயலியைப் பயன்படுத்துகிறேன்</string>
+    <string name="lifecycle_chip_not_needed">எனக்குத் தேவைப்படவில்லை</string>
+</resources>

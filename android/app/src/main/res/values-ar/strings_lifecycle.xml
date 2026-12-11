@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">هل تساعدنا في إصلاح المشكلات؟</string>
+    <string name="lifecycle_consent_body">اسمح لتطبيق ClearVoice بإرسال معلومات استخدام مجهولة الهوية إلى خادمنا الخاص مرة واحدة يوميًا: معرّف عشوائي يُنشأ على هاتفك، وإصدار التطبيق، ويوم تثبيته، وطراز هاتفك وإصدار Android، وإعدادات بلدك ولغتك، وعدد مرات فتح التطبيق، وآخر شاشة أو رمز خطأ. نستخدمها لاكتشاف المشكلات وإصلاحها. لا نرسل أبدًا تسجيلاتك أو نصوصك المفرغة أو عناوينها أو موقعك. وإذا حدث خطأ ما، فقد نطرح عليك سؤالًا قصيرًا واحدًا يمكنك تخطيه. يمكنك إيقاف هذا في أي وقت من الإعدادات.</string>
+    <string name="lifecycle_consent_allow">السماح</string>
+    <string name="lifecycle_consent_decline">لا، شكرًا</string>
+    <string name="lifecycle_setting_title">مشاركة معلومات الاستخدام المجهولة</string>
+    <string name="lifecycle_setting_desc">مرة واحدة يوميًا، يرسل إلى خادمنا معرّفًا عشوائيًا وإصدار التطبيق وطراز الهاتف وإصدار Android والبلد واللغة وعدد مرات فتح التطبيق وآخر شاشة أو رمز خطأ. لا يرسل أبدًا تسجيلاتك أو نصوصك المفرغة. ويتيح أيضًا سؤالًا قصيرًا واحدًا بعد حدوث مشكلة.</string>
+    <string name="lifecycle_prompt_title">هل هناك شيء لا يعمل؟</string>
+    <string name="lifecycle_prompt_q_failure">عذرًا، حدث خطأ ما. ما أكبر مشكلة تواجهك؟</string>
+    <string name="lifecycle_prompt_q_return">مرحبًا بعودتك. ما الذي أبعدك؟</string>
+    <string name="lifecycle_prompt_note_hint">أخبرنا بالمزيد (اختياري). يُرجى عدم تضمين بيانات شخصية.</string>
+    <string name="lifecycle_prompt_send">إرسال</string>
+    <string name="lifecycle_prompt_not_now">ليس الآن</string>
+    <string name="lifecycle_prompt_never">لا تسأل مرة أخرى</string>
+    <string name="lifecycle_chip_lost">فقدت تسجيلًا أو نصًا مفرغًا</string>
+    <string name="lifecycle_chip_slow">بطيء جدًا</string>
+    <string name="lifecycle_chip_language">لغتي لا تعمل جيدًا</string>
+    <string name="lifecycle_chip_other">شيء آخر</string>
+    <string name="lifecycle_chip_not_working">لم يكن يعمل جيدًا</string>
+    <string name="lifecycle_chip_other_app">أستخدم تطبيقًا آخر</string>
+    <string name="lifecycle_chip_not_needed">لم أكن بحاجة إليه</string>
+</resources>

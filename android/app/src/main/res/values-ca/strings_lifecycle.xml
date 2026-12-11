@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Ens ajudes a corregir problemes?</string>
+    <string name="lifecycle_consent_body">Permet que ClearVoice enviï informació d\'ús anònima al nostre propi servidor un cop al dia: un identificador aleatori creat al teu telèfon, la versió de l\'aplicació, el dia d\'instal·lació, el model del teu telèfon i la versió d\'Android, la configuració de país i d\'idioma, quantes vegades has obert l\'aplicació i l\'última pantalla o codi d\'error. La fem servir per detectar i corregir problemes. Mai no enviem els teus enregistraments, transcripcions, títols ni ubicació. Si alguna cosa surt malament, també et podem fer una pregunta breu que pots ometre. Pots desactivar-ho en qualsevol moment a Configuració.</string>
+    <string name="lifecycle_consent_allow">Permet</string>
+    <string name="lifecycle_consent_decline">No, gràcies</string>
+    <string name="lifecycle_setting_title">Comparteix informació d\'ús anònima</string>
+    <string name="lifecycle_setting_desc">Un cop al dia, envia al nostre servidor un identificador aleatori, la versió de l\'aplicació, el model del telèfon, la versió d\'Android, el país, l\'idioma, la freqüència amb què obres l\'aplicació i l\'última pantalla o codi d\'error. Mai els teus enregistraments ni transcripcions. També permet una pregunta breu després d\'un problema.</string>
+    <string name="lifecycle_prompt_title">Hi ha alguna cosa que no funciona?</string>
+    <string name="lifecycle_prompt_q_failure">Ho sentim, alguna cosa ha anat malament. Quin és el problema més gran per a tu?</string>
+    <string name="lifecycle_prompt_q_return">Et donem la benvinguda de nou. Què t\'ha allunyat?</string>
+    <string name="lifecycle_prompt_note_hint">Explica\'ns més (opcional). No hi incloguis dades personals.</string>
+    <string name="lifecycle_prompt_send">Envia</string>
+    <string name="lifecycle_prompt_not_now">Ara no</string>
+    <string name="lifecycle_prompt_never">No ho tornis a preguntar</string>
+    <string name="lifecycle_chip_lost">He perdut un enregistrament o una transcripció</string>
+    <string name="lifecycle_chip_slow">Va massa lent</string>
+    <string name="lifecycle_chip_language">El meu idioma no funciona bé</string>
+    <string name="lifecycle_chip_other">Una altra cosa</string>
+    <string name="lifecycle_chip_not_working">No funcionava bé</string>
+    <string name="lifecycle_chip_other_app">Faig servir una altra aplicació</string>
+    <string name="lifecycle_chip_not_needed">No ho necessitava</string>
+</resources>

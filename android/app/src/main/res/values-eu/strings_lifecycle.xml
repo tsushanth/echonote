@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Arazoak konpontzen lagunduko diguzu?</string>
+    <string name="lifecycle_consent_body">Baimendu ClearVoice-k erabilera-informazio anonimoa gure zerbitzarira egunean behin bidaltzea: zure telefonoan sortutako ausazko ID bat, aplikazioaren bertsioa, instalatu zenuen eguna, telefonoaren eredua eta Android bertsioa, herrialde- eta hizkuntza-ezarpenak, aplikazioa zenbat aldiz ireki duzun eta azken pantaila edo errore-kodea. Arazoak aurkitzeko eta konpontzeko erabiltzen dugu. Ez dugu inoiz bidaltzen zure grabaketarik, transkripziorik, izenbururik edo kokapenik. Zerbait gaizki ateratzen bada, saltatu dezakezun galdera labur bat ere egin diezazukegu. Edonoiz desaktiba dezakezu Ezarpenak atalean.</string>
+    <string name="lifecycle_consent_allow">Baimendu</string>
+    <string name="lifecycle_consent_decline">Ez, eskerrik asko</string>
+    <string name="lifecycle_setting_title">Partekatu erabilera-informazio anonimoa</string>
+    <string name="lifecycle_setting_desc">Egunean behin, ausazko ID bat, aplikazioaren bertsioa, telefonoaren eredua, Android bertsioa, herrialdea, hizkuntza, aplikazioa zenbatetan irekitzen duzun eta azken pantaila edo errore-kodea bidaltzen ditu gure zerbitzarira. Inoiz ez zure grabaketak edo transkripzioak. Arazo baten ondoren galdera labur bat egitea ere baimentzen du.</string>
+    <string name="lifecycle_prompt_title">Zerbait ez dabil?</string>
+    <string name="lifecycle_prompt_q_failure">Barkatu, zerbait gaizki atera da. Zein da zuretzako arazorik handiena?</string>
+    <string name="lifecycle_prompt_q_return">Ongi etorri berriro. Zerk eduki zaitu urrun?</string>
+    <string name="lifecycle_prompt_note_hint">Kontatu gehiago (aukerakoa). Ez sartu datu pertsonalik.</string>
+    <string name="lifecycle_prompt_send">Bidali</string>
+    <string name="lifecycle_prompt_not_now">Orain ez</string>
+    <string name="lifecycle_prompt_never">Ez galdetu berriro</string>
+    <string name="lifecycle_chip_lost">Grabaketa edo transkripzio bat galdu dut</string>
+    <string name="lifecycle_chip_slow">Motelegia da</string>
+    <string name="lifecycle_chip_language">Nire hizkuntzak ez du ondo funtzionatzen</string>
+    <string name="lifecycle_chip_other">Beste zerbait</string>
+    <string name="lifecycle_chip_not_working">Ez zebilen ondo</string>
+    <string name="lifecycle_chip_other_app">Beste aplikazio bat erabiltzen dut</string>
+    <string name="lifecycle_chip_not_needed">Ez nuen behar</string>
+</resources>

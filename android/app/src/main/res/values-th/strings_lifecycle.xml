@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">ช่วยเราแก้ไขปัญหาไหม</string>
+    <string name="lifecycle_consent_body">อนุญาตให้ ClearVoice ส่งข้อมูลการใช้งานแบบไม่ระบุตัวตนไปยังเซิร์ฟเวอร์ของเราเองวันละครั้ง ได้แก่ รหัสสุ่มที่สร้างขึ้นบนโทรศัพท์ของคุณ เวอร์ชันของแอป วันที่ติดตั้ง รุ่นโทรศัพท์และเวอร์ชัน Android การตั้งค่าประเทศและภาษา จำนวนครั้งที่คุณเปิดแอป และหน้าจอสุดท้ายหรือรหัสข้อผิดพลาด เราใช้ข้อมูลนี้เพื่อค้นหาและแก้ไขปัญหา เราจะไม่ส่งการบันทึกเสียง ข้อความถอดเสียง ชื่อ หรือตำแหน่งที่ตั้งของคุณเด็ดขาด หากมีบางอย่างผิดพลาด เราอาจถามคำถามสั้น ๆ หนึ่งข้อ ซึ่งคุณข้ามได้ คุณปิดสิ่งนี้ได้ในการตั้งค่าทุกเมื่อ</string>
+    <string name="lifecycle_consent_allow">อนุญาต</string>
+    <string name="lifecycle_consent_decline">ไม่เป็นไร ขอบคุณ</string>
+    <string name="lifecycle_setting_title">แชร์ข้อมูลการใช้งานแบบไม่ระบุตัวตน</string>
+    <string name="lifecycle_setting_desc">วันละครั้ง จะส่งรหัสสุ่ม เวอร์ชันแอป รุ่นโทรศัพท์ เวอร์ชัน Android ประเทศ ภาษา ความถี่ที่คุณเปิดแอป และหน้าจอสุดท้ายหรือรหัสข้อผิดพลาดไปยังเซิร์ฟเวอร์ของเรา จะไม่ส่งการบันทึกเสียงหรือข้อความถอดเสียงของคุณเด็ดขาด และอนุญาตให้ถามคำถามสั้น ๆ หนึ่งข้อหลังเกิดปัญหาด้วย</string>
+    <string name="lifecycle_prompt_title">มีอะไรใช้งานไม่ได้หรือไม่</string>
+    <string name="lifecycle_prompt_q_failure">ขออภัย เกิดข้อผิดพลาดบางอย่าง ปัญหาที่ใหญ่ที่สุดสำหรับคุณคืออะไร</string>
+    <string name="lifecycle_prompt_q_return">ยินดีต้อนรับกลับมา อะไรทำให้คุณห่างหายไป</string>
+    <string name="lifecycle_prompt_note_hint">บอกเราเพิ่มเติม (ไม่บังคับ) โปรดอย่าใส่ข้อมูลส่วนบุคคล</string>
+    <string name="lifecycle_prompt_send">ส่ง</string>
+    <string name="lifecycle_prompt_not_now">ไว้ภายหลัง</string>
+    <string name="lifecycle_prompt_never">อย่าถามอีก</string>
+    <string name="lifecycle_chip_lost">การบันทึกเสียงหรือข้อความถอดเสียงของฉันหายไป</string>
+    <string name="lifecycle_chip_slow">ช้าเกินไป</string>
+    <string name="lifecycle_chip_language">ภาษาของฉันใช้งานได้ไม่ดี</string>
+    <string name="lifecycle_chip_other">อย่างอื่น</string>
+    <string name="lifecycle_chip_not_working">ใช้งานได้ไม่ดี</string>
+    <string name="lifecycle_chip_other_app">ฉันใช้แอปอื่น</string>
+    <string name="lifecycle_chip_not_needed">ฉันไม่ได้ต้องการใช้</string>
+</resources>

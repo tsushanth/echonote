@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Ще ни помогнете ли да поправяме проблеми?</string>
+    <string name="lifecycle_consent_body">Разрешете на ClearVoice да изпраща веднъж дневно анонимна информация за използването до собствения ни сървър: случаен идентификатор, създаден на вашия телефон, версията на приложението, деня на инсталиране, модела на телефона и версията на Android, настройките за държава и език, колко пъти сте отваряли приложението и последния екран или код на грешка. Използваме я, за да откриваме и поправяме проблеми. Никога не изпращаме вашите записи, преписи, заглавия или местоположение. Ако нещо се обърка, може да ви зададем и един кратък въпрос, който можете да пропуснете. Можете да изключите това по всяко време от Настройки.</string>
+    <string name="lifecycle_consent_allow">Разрешаване</string>
+    <string name="lifecycle_consent_decline">Не, благодаря</string>
+    <string name="lifecycle_setting_title">Споделяне на анонимна информация за използването</string>
+    <string name="lifecycle_setting_desc">Веднъж дневно изпраща до нашия сървър случаен идентификатор, версия на приложението, модел на телефона, версия на Android, държава, език, колко често отваряте приложението и последния екран или код на грешка. Никога вашите записи или преписи. Позволява и един кратък въпрос след проблем.</string>
+    <string name="lifecycle_prompt_title">Нещо не работи ли?</string>
+    <string name="lifecycle_prompt_q_failure">Съжаляваме, нещо се обърка. Кой е най-големият проблем за вас?</string>
+    <string name="lifecycle_prompt_q_return">Добре дошли отново. Какво ви държеше настрана?</string>
+    <string name="lifecycle_prompt_note_hint">Разкажете ни повече (по избор). Моля, не включвайте лични данни.</string>
+    <string name="lifecycle_prompt_send">Изпращане</string>
+    <string name="lifecycle_prompt_not_now">Не сега</string>
+    <string name="lifecycle_prompt_never">Не питай отново</string>
+    <string name="lifecycle_chip_lost">Изгубих запис или препис</string>
+    <string name="lifecycle_chip_slow">Твърде бавно е</string>
+    <string name="lifecycle_chip_language">Езикът ми не работи добре</string>
+    <string name="lifecycle_chip_other">Нещо друго</string>
+    <string name="lifecycle_chip_not_working">Не работеше добре</string>
+    <string name="lifecycle_chip_other_app">Използвам друго приложение</string>
+    <string name="lifecycle_chip_not_needed">Не ми трябваше</string>
+</resources>

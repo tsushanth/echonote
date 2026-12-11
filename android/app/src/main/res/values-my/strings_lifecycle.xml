@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">ပြဿနာများကို ပြင်ရန် ကူညီပေးမလား။</string>
+    <string name="lifecycle_consent_body">ကျွန်ုပ်တို့၏ ကိုယ်ပိုင်ဆာဗာသို့ တစ်ရက်လျှင်တစ်ကြိမ် အမည်မဖော်ထားသော အသုံးပြုမှုအချက်အလက်များ ပို့ရန် ClearVoice ကို ခွင့်ပြုပါ။ ပို့မည့်အချက်များမှာ သင့်ဖုန်းတွင် ဖန်တီးထားသော ကျပန်း ID၊ အက်ပ်ဗားရှင်း၊ ထည့်သွင်းခဲ့သည့်ရက်၊ ဖုန်းမော်ဒယ်နှင့် Android ဗားရှင်း၊ နိုင်ငံနှင့် ဘာသာစကားဆက်တင်များ၊ အက်ပ်ကို ဖွင့်ခဲ့သည့်အကြိမ်အရေအတွက်၊ နောက်ဆုံးမျက်နှာပြင် သို့မဟုတ် အမှားကုဒ် တို့ဖြစ်သည်။ ပြဿနာများကို ရှာဖွေပြင်ဆင်ရန် ၎င်းကို အသုံးပြုပါသည်။ သင့်အသံမှတ်တမ်းများ၊ စာသားမှတ်တမ်းများ၊ ခေါင်းစဉ်များ သို့မဟုတ် တည်နေရာကို ဘယ်တော့မှ မပို့ပါ။ တစ်စုံတစ်ရာမှားယွင်းပါက ကျော်သွားနိုင်သော တိုတောင်းသည့်မေးခွန်းတစ်ခုကိုလည်း မေးနိုင်ပါသည်။ ဆက်တင်များတွင် မည်သည့်အချိန်တွင်မဆို ဤအရာကို ပိတ်နိုင်ပါသည်။</string>
+    <string name="lifecycle_consent_allow">ခွင့်ပြုပါ</string>
+    <string name="lifecycle_consent_decline">မလိုပါ၊ ကျေးဇူးတင်ပါတယ်</string>
+    <string name="lifecycle_setting_title">အမည်မဖော်ထားသော အသုံးပြုမှုအချက်အလက် မျှဝေရန်</string>
+    <string name="lifecycle_setting_desc">တစ်ရက်လျှင်တစ်ကြိမ် ကျပန်း ID၊ အက်ပ်ဗားရှင်း၊ ဖုန်းမော်ဒယ်၊ Android ဗားရှင်း၊ နိုင်ငံ၊ ဘာသာစကား၊ အက်ပ်ကို ဖွင့်သည့်အကြိမ်အရေအတွက်နှင့် နောက်ဆုံးမျက်နှာပြင် သို့မဟုတ် အမှားကုဒ်ကို ကျွန်ုပ်တို့၏ ဆာဗာသို့ ပို့ပါသည်။ သင့်အသံမှတ်တမ်းများ သို့မဟုတ် စာသားမှတ်တမ်းများကို ဘယ်တော့မှ မပို့ပါ။ ပြဿနာတစ်ခုနောက်တွင် တိုတောင်းသည့်မေးခွန်းတစ်ခု မေးခြင်းကိုလည်း ခွင့်ပြုပါသည်။</string>
+    <string name="lifecycle_prompt_title">တစ်ခုခု အလုပ်မလုပ်ဘူးလား။</string>
+    <string name="lifecycle_prompt_q_failure">စိတ်မကောင်းပါ၊ တစ်ခုခု မှားယွင်းသွားသည်။ သင့်အတွက် အကြီးဆုံးပြဿနာက ဘာလဲ။</string>
+    <string name="lifecycle_prompt_q_return">ပြန်လည်ကြိုဆိုပါသည်။ ဘာကြောင့် ကြာကြာမသုံးဖြစ်ခဲ့တာလဲ။</string>
+    <string name="lifecycle_prompt_note_hint">ပိုမိုပြောပြပါ (မဖြည့်လည်းရသည်)။ ကျေးဇူးပြု၍ ကိုယ်ရေးကိုယ်တာအချက်အလက်များ မထည့်ပါနှင့်။</string>
+    <string name="lifecycle_prompt_send">ပို့ရန်</string>
+    <string name="lifecycle_prompt_not_now">ယခုမလုပ်သေးပါ</string>
+    <string name="lifecycle_prompt_never">ထပ်မမေးပါနှင့်</string>
+    <string name="lifecycle_chip_lost">အသံမှတ်တမ်း သို့မဟုတ် စာသားမှတ်တမ်း ပျောက်သွားသည်</string>
+    <string name="lifecycle_chip_slow">အရမ်းနှေးသည်</string>
+    <string name="lifecycle_chip_language">ကျွန်ုပ်၏ဘာသာစကားက ကောင်းကောင်းအလုပ်မလုပ်ပါ</string>
+    <string name="lifecycle_chip_other">တခြားတစ်ခု</string>
+    <string name="lifecycle_chip_not_working">ကောင်းကောင်း အလုပ်မလုပ်ခဲ့ပါ</string>
+    <string name="lifecycle_chip_other_app">တခြားအက်ပ်ကို သုံးနေပါသည်</string>
+    <string name="lifecycle_chip_not_needed">မလိုအပ်ခဲ့ပါ</string>
+</resources>

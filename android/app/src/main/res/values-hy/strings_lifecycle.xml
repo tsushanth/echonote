@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Օգնո՞ւմ եք մեզ շտկել խնդիրները</string>
+    <string name="lifecycle_consent_body">Թույլ տվեք ClearVoice-ին օրը մեկ անգամ անանուն օգտագործման տվյալներ ուղարկել մեր սեփական սերվերին՝ ձեր հեռախոսում ստեղծված պատահական ID, հավելվածի տարբերակ, տեղադրման օր, հեռախոսի մոդել և Android-ի տարբերակ, երկրի և լեզվի կարգավորումներ, հավելվածը բացելու քանակը, վերջին էկրանը կամ սխալի կոդը։ Մենք դրանք օգտագործում ենք խնդիրները գտնելու և շտկելու համար։ Մենք երբեք չենք ուղարկում ձեր ձայնագրությունները, տառադարձությունները, վերնագրերը կամ գտնվելու վայրը։ Եթե ինչ-որ բան սխալ ընթանա, մենք կարող ենք նաև տալ մեկ կարճ հարց, որը կարող եք բաց թողնել։ Դուք կարող եք այն անջատել ցանկացած պահի՝ Կարգավորումներում։</string>
+    <string name="lifecycle_consent_allow">Թույլատրել</string>
+    <string name="lifecycle_consent_decline">Ոչ, շնորհակալություն</string>
+    <string name="lifecycle_setting_title">Կիսվել անանուն օգտագործման տվյալներով</string>
+    <string name="lifecycle_setting_desc">Օրը մեկ անգամ մեր սերվերին է ուղարկում պատահական ID, հավելվածի տարբերակ, հեռախոսի մոդել, Android-ի տարբերակ, երկիր, լեզու, հավելվածը բացելու հաճախականությունը և վերջին էկրանը կամ սխալի կոդը։ Երբեք ձեր ձայնագրությունները կամ տառադարձությունները։ Թույլ է տալիս նաև մեկ կարճ հարց խնդրից հետո։</string>
+    <string name="lifecycle_prompt_title">Ինչ-որ բան չի՞ աշխատում</string>
+    <string name="lifecycle_prompt_q_failure">Կներեք, ինչ-որ բան սխալ ընթացավ։ Ո՞րն է ձեզ համար ամենամեծ խնդիրը։</string>
+    <string name="lifecycle_prompt_q_return">Բարի վերադարձ։ Ի՞նչն էր ձեզ հեռու պահում։</string>
+    <string name="lifecycle_prompt_note_hint">Պատմեք ավելին (ըստ ցանկության)։ Խնդրում ենք անձնական տվյալներ չնշել։</string>
+    <string name="lifecycle_prompt_send">Ուղարկել</string>
+    <string name="lifecycle_prompt_not_now">Հիմա ոչ</string>
+    <string name="lifecycle_prompt_never">Այլևս չհարցնել</string>
+    <string name="lifecycle_chip_lost">Ես կորցրել եմ ձայնագրություն կամ տառադարձություն</string>
+    <string name="lifecycle_chip_slow">Շատ դանդաղ է</string>
+    <string name="lifecycle_chip_language">Իմ լեզվով լավ չի աշխատում</string>
+    <string name="lifecycle_chip_other">Ուրիշ բան</string>
+    <string name="lifecycle_chip_not_working">Լավ չէր աշխատում</string>
+    <string name="lifecycle_chip_other_app">Ես օգտագործում եմ այլ հավելված</string>
+    <string name="lifecycle_chip_not_needed">Ինձ դա պետք չէր</string>
+</resources>

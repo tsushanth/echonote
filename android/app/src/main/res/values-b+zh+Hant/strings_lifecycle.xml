@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">協助我們修正問題嗎？</string>
+    <string name="lifecycle_consent_body">允許 ClearVoice 每天一次將匿名使用資訊傳送到我們自己的伺服器：在您手機上產生的隨機 ID、應用程式版本、安裝日期、手機型號與 Android 版本、國家/地區與語言設定、開啟應用程式的次數，以及最後一個畫面或錯誤代碼。我們用這些資訊來找出並修正問題。我們絕不會傳送您的錄音、逐字稿、標題或位置資訊。如果發生問題，我們也可能詢問您一個可以略過的簡短問題。您隨時可以在「設定」中關閉此功能。</string>
+    <string name="lifecycle_consent_allow">允許</string>
+    <string name="lifecycle_consent_decline">不用了</string>
+    <string name="lifecycle_setting_title">分享匿名使用資訊</string>
+    <string name="lifecycle_setting_desc">每天一次，將隨機 ID、應用程式版本、手機型號、Android 版本、國家/地區、語言、開啟應用程式的頻率，以及最後一個畫面或錯誤代碼傳送到我們的伺服器。絕不包含您的錄音或逐字稿。同時允許在發生問題後詢問一個簡短問題。</string>
+    <string name="lifecycle_prompt_title">有什麼地方不正常嗎？</string>
+    <string name="lifecycle_prompt_q_failure">抱歉，發生了問題。對您來說最大的問題是什麼？</string>
+    <string name="lifecycle_prompt_q_return">歡迎回來。是什麼讓您離開了？</string>
+    <string name="lifecycle_prompt_note_hint">告訴我們更多（選填）。請勿包含個人資料。</string>
+    <string name="lifecycle_prompt_send">傳送</string>
+    <string name="lifecycle_prompt_not_now">稍後再說</string>
+    <string name="lifecycle_prompt_never">不要再詢問</string>
+    <string name="lifecycle_chip_lost">我遺失了錄音或逐字稿</string>
+    <string name="lifecycle_chip_slow">速度太慢</string>
+    <string name="lifecycle_chip_language">我的語言支援不佳</string>
+    <string name="lifecycle_chip_other">其他</string>
+    <string name="lifecycle_chip_not_working">運作不太正常</string>
+    <string name="lifecycle_chip_other_app">我使用其他應用程式</string>
+    <string name="lifecycle_chip_not_needed">我不需要它</string>
+</resources>

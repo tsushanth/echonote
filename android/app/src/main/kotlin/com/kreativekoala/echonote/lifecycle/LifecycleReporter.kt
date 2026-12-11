@@ -1,0 +1,319 @@
+package com.kreativekoala.echonote.lifecycle
+
+import android.content.Context
+import android.content.pm.PackageManager
+import android.os.Build
+import android.util.Log
+import androidx.work.BackoffPolicy
+import androidx.work.Constraints
+import androidx.work.Data
+import androidx.work.ExistingPeriodicWorkPolicy
+import androidx.work.ExistingWorkPolicy
+import androidx.work.NetworkType
+import androidx.work.OneTimeWorkRequestBuilder
+import androidx.work.PeriodicWorkRequestBuilder
+import androidx.work.WorkManager
+import androidx.work.Worker
+import androidx.work.WorkerParameters
+import com.kreativekoala.echonote.BuildConfig
+import com.kreativekoala.echonote.diagnostics.FailureReporter
+import com.kreativekoala.echonote.diagnostics.ReportFlow
+import com.kreativekoala.echonote.measurement.KeyValueStore
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import java.io.File
+import java.util.Locale
+import java.util.concurrent.ExecutorService
+import java.util.concurrent.LinkedBlockingQueue
+import java.util.concurrent.ThreadPoolExecutor
+import java.util.concurrent.TimeUnit
+
+/**
+ * Entry point of the optional "anonymous usage information" feature (docs/lifecycle-capture.md): a heartbeat sent at most once
+ * per UTC day by WorkManager, and at most one short question after a real problem or a long absence.
+ *
+ * Why it exists: Android never tells an app it is being removed, so "probably uninstalled" can only be inferred from a heartbeat
+ * that stopped, and the person can only be asked while still in the app.
+ *
+ * Off unless every condition of [LifecycleGate] holds. With the default build (no endpoint, no key) [init] returns at once:
+ * no thread, no WorkManager call, no stored value, no request. With an endpoint compiled in but the switch off or the question
+ * unanswered, the only things that happen are reading two small preferences files on a short-lived background thread and
+ * showing nothing. All work runs on one background thread; the hooks only submit a task, so the UI never waits on this.
+ */
+object LifecycleReporter {
+    private const val TAG = "Lifecycle"
+    private const val CONSENT_PREFS = "lifecycle_consent_v1"
+    /** AppFlags (the language funnel's shared fetch of app-flags.json) stores its answers here. */
+    private const val FLAG_PREFS = "language_funnel_v1"
+    private const val WORK_DAILY = "lifecycle_heartbeat"
+    private const val WORK_NOW = "lifecycle_heartbeat_now"
+    private const val TAG_SIGNAL = "lifecycle_signal"
+
+    /** What the dialogs need: is the feature switched on, and what did the person answer. */
+    data class UiState(val featureOn: Boolean, val consent: ConsentChoice)
+
+    private val _ui = MutableStateFlow(UiState(false, ConsentChoice.UNSET))
+    val ui: StateFlow<UiState> = _ui.asStateFlow()
+
+    private val _prompt = MutableStateFlow<PromptRequest?>(null)
+    /** The one question waiting for a screen to show it on, or null. */
+    val prompt: StateFlow<PromptRequest?> = _prompt.asStateFlow()
+
+    @Volatile private var appCtx: Context? = null
+    @Volatile private var exec: ExecutorService? = null
+    @Volatile private var on = false
+    private var recorder: LifecycleRecorder? = null      // exec thread only
+    private var controller: RiskPromptController? = null // exec thread only
+
+    /** Call once from Application.onCreate. Does nothing at all without an endpoint and a key in the build. Never throws. */
+    fun init(context: Context) {
+        try {
+            if (LifecycleGate.baseUrl(BuildConfig.LIFECYCLE_BASE_URL) == null || BuildConfig.LIFECYCLE_APP_KEY.isBlank()) return
+            if (exec != null) return
+            appCtx = context.applicationContext
+            exec = ThreadPoolExecutor(0, 1, 20, TimeUnit.SECONDS, LinkedBlockingQueue()) { r ->
+                Thread(r, "lifecycle").apply { isDaemon = true; priority = Thread.MIN_PRIORITY }
+            }
+            submit { refreshNow() }
+        } catch (t: Throwable) {
+            Log.d(TAG, "lifecycle off: ${t.message}")
+        }
+    }
+
+    /** The shared flag fetch finished (see LanguageFunnel): look at the switch again. */
+    fun onFlagsRefreshed() { submit { refreshNow() } }
+
+    // ---- hooks: all are no-ops (a volatile read) when the feature is not initialised -------------------------------------
+
+    /** Once per user-visible app start (MainActivity, not a rotation). */
+    fun onSessionStart() = submit { sessionStartNow() }
+
+    fun onScreen(route: String?) = submit { if (on) rec().onScreen(route) }
+
+    /** Every handled failure of the app's failure reporter passes here. Sets the last error code; a real loss may queue the one question. */
+    fun onFailure(flow: ReportFlow) = submit {
+        if (!on) return@submit
+        rec().onError(LifecycleVocabulary.errorOf(flow))
+        PromptKind.forFlow(flow)?.let { askNow(it) }
+    }
+
+    /** RecordingRecovery put [count] recordings back after an interruption. */
+    fun onRecordingsRecovered(count: Int) = submit {
+        if (!on || count <= 0) return@submit
+        rec().onError(LifecycleVocabulary.ERROR_RECOVERED)
+        askNow(PromptKind.RECORDING_RECOVERED)
+    }
+
+    // ---- consent (called from the dialogs) ---------------------------------------------------------------------------------
+
+    fun grantConsent() = submit {
+        val c = appCtx ?: return@submit
+        LifecycleConsent(kv(c, CONSENT_PREFS)).grant()
+        refreshNow()
+        if (on) sessionStartNow() // the app is open right now: that is the first session of this record
+    }
+
+    /** "No thanks" and switching the Settings row off: nothing more is sent, the on-phone record is deleted. */
+    fun declineConsent() = submit {
+        val c = appCtx ?: return@submit
+        LifecycleConsent(kv(c, CONSENT_PREFS)).decline()
+        wipeLocal(c)
+        try { cancelWork(c) } catch (_: Throwable) { }
+        refreshNow()
+    }
+
+    // ---- the one question -------------------------------------------------------------------------------------------------
+
+    fun promptShown(req: PromptRequest) = submit {
+        val body = controller?.shown(req, System.currentTimeMillis()) ?: run { if (_prompt.value === req) _prompt.value = null; return@submit }
+        enqueueSignals(listOf(body))
+    }
+
+    fun promptAnswered(req: PromptRequest, chip: String, note: String?) = submit {
+        _prompt.value = null
+        val bodies = controller?.answer(req, chip, note, System.currentTimeMillis(), BuildConfig.VERSION_NAME, Build.VERSION.SDK_INT, Locale.getDefault().language).orEmpty()
+        if (on) enqueueSignals(bodies)
+    }
+
+    fun promptDismissed(req: PromptRequest) = submit {
+        _prompt.value = null
+        controller?.dismiss(req, System.currentTimeMillis())?.let { if (on) enqueueSignals(listOf(it)) }
+    }
+
+    fun promptNever(req: PromptRequest) = submit {
+        _prompt.value = null
+        controller?.never(req)?.let { if (on) enqueueSignals(listOf(it)) }
+    }
+
+    // ---- work (exec thread) -----------------------------------------------------------------------------------------------
+
+    private fun submit(block: () -> Unit) {
+        val e = exec ?: return
+        try {
+            e.execute { try { block() } catch (t: Throwable) { Log.d(TAG, "lifecycle task failed: ${t.message}") } }
+        } catch (_: Throwable) {
+        }
+    }
+
+    private fun refreshNow() {
+        val c = appCtx ?: return
+        val remote = LifecycleGate.remoteValue(kv(c, FLAG_PREFS).getString(LifecycleGate.FLAG_PREF_KEY))
+        val featureOn = LifecycleGate.featureOn(
+            BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY, BuildConfig.DEBUG,
+            testEnvironment = FailureReporter.isTestEnvironment(c), remote = remote, buildDefault = BuildConfig.LIFECYCLE_DEFAULT,
+        )
+        val choice = LifecycleConsent(kv(c, CONSENT_PREFS)).choice()
+        on = LifecycleGate.active(featureOn, choice)
+        _ui.value = UiState(featureOn, choice)
+        try {
+            if (on) {
+                WorkManager.getInstance(c).enqueueUniquePeriodicWork(
+                    WORK_DAILY, ExistingPeriodicWorkPolicy.KEEP,
+                    // 24 h period with a 6 h flex window: the phones of one day do not all call in the same minute.
+                    PeriodicWorkRequestBuilder<HeartbeatWorker>(24, TimeUnit.HOURS, 6, TimeUnit.HOURS).setConstraints(constraints()).build()
+                )
+            } else {
+                _prompt.value = null
+                controller?.clear()
+                // Only a phone that said Allow can have anything scheduled; WorkManager is not touched on any other phone.
+                if (choice == ConsentChoice.GRANTED) cancelWork(c)
+            }
+        } catch (t: Throwable) {
+            Log.d(TAG, "scheduling failed: ${t.message}")
+        }
+    }
+
+    private fun cancelWork(c: Context) {
+        val wm = WorkManager.getInstance(c)
+        wm.cancelUniqueWork(WORK_DAILY)
+        wm.cancelUniqueWork(WORK_NOW)
+        wm.cancelAllWorkByTag(TAG_SIGNAL)
+    }
+
+    private fun sessionStartNow() {
+        if (!on) return
+        val c = appCtx ?: return
+        val now = System.currentTimeMillis()
+        val r = rec()
+        val gap = r.onSessionStart(now)
+        if (r.heartbeatDue(now)) {
+            // WorkManager's daily slot can be delayed for days by battery buckets, and the first one is 18 to 24 h away.
+            WorkManager.getInstance(c).enqueueUniqueWork(
+                WORK_NOW, ExistingWorkPolicy.KEEP, OneTimeWorkRequestBuilder<HeartbeatWorker>().setConstraints(constraints()).build()
+            )
+        }
+        if (gap != null && gap >= RiskPromptPolicy.RETURN_AFTER_DAYS) askNow(PromptKind.RETURN_AFTER_ABSENCE)
+    }
+
+    private fun askNow(kind: PromptKind) {
+        val ctl = controller ?: return
+        if (ctl.request(kind, System.currentTimeMillis())) _prompt.value = ctl.pending.value
+    }
+
+    private fun rec(): LifecycleRecorder {
+        recorder?.let { return it }
+        val r = LifecycleRecorder(FileLifecycleStore(recorderFile(appCtx!!)))
+        recorder = r
+        controller = RiskPromptController(r)
+        return r
+    }
+
+    private fun wipeLocal(c: Context) {
+        recorder?.wipe() ?: FileLifecycleStore(recorderFile(c)).clear()
+        recorder = null
+        controller?.clear()
+        controller = null
+        _prompt.value = null
+    }
+
+    /** Called by [HeartbeatWorker] on a WorkManager thread: runs on the lifecycle thread and waits for it. Never throws. */
+    internal fun runHeartbeat() {
+        val e = exec ?: return
+        try { e.submit { heartbeatNow() }.get(60, TimeUnit.SECONDS) } catch (_: Throwable) { }
+    }
+
+    private fun heartbeatNow() {
+        if (!on) return
+        val c = appCtx ?: return
+        val r = rec()
+        val now = System.currentTimeMillis()
+        if (!r.heartbeatDue(now)) return
+        val sender = LifecycleSender(BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY)
+        if (!sender.configured) return
+        when (sender.heartbeat(HeartbeatPayload.build(r.snapshot(), facts(c)))) {
+            SendOutcome.SENT -> r.markHeartbeatSent(now)
+            SendOutcome.RETRY_LATER, SendOutcome.REJECTED -> r.markHeartbeatFailed(now)
+        }
+    }
+
+    /** Called by [SignalWorker]. The gate is checked again here, so withdrawing consent also stops answers that were queued. */
+    internal fun sendSignal(body: String): SendOutcome {
+        val e = exec ?: return SendOutcome.REJECTED
+        return try {
+            e.submit<SendOutcome> {
+                if (!on) SendOutcome.REJECTED
+                else LifecycleSender(BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY).signal(body)
+            }.get(60, TimeUnit.SECONDS)
+        } catch (_: Throwable) {
+            SendOutcome.RETRY_LATER
+        }
+    }
+
+    private fun enqueueSignals(bodies: List<String>) {
+        val c = appCtx ?: return
+        if (!on) return
+        val wm = WorkManager.getInstance(c)
+        for (b in bodies) {
+            wm.enqueue(
+                OneTimeWorkRequestBuilder<SignalWorker>()
+                    .setInputData(Data.Builder().putString(SignalWorker.KEY_BODY, b).build())
+                    .setConstraints(constraints()).addTag(TAG_SIGNAL)
+                    .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 30, TimeUnit.MINUTES).build()
+            )
+        }
+    }
+
+    private fun facts(c: Context): DeviceFacts {
+        val info = try { c.packageManager.getPackageInfo(c.packageName, 0) } catch (e: PackageManager.NameNotFoundException) { null }
+        val locale = Locale.getDefault()
+        return DeviceFacts(
+            appVersion = BuildConfig.VERSION_NAME, versionCode = BuildConfig.VERSION_CODE, osSdk = Build.VERSION.SDK_INT,
+            model = Build.MODEL ?: "", country = locale.country.takeIf { it.length == 2 }, lang = locale.language.takeIf { it.length in 2..3 },
+            installedDay = info?.firstInstallTime?.takeIf { it > 0 }?.let { epochDay(it) },
+        )
+    }
+
+    /** noBackupFilesDir: not part of Auto Backup (the app has allowBackup=true), so a restore onto a new phone starts a new install id. */
+    private fun recorderFile(c: Context) = File(c.noBackupFilesDir, "lifecycle_v1.json")
+    private fun constraints() = Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).setRequiresBatteryNotLow(true).build()
+
+    private fun kv(c: Context, name: String): KeyValueStore {
+        val p = c.applicationContext.getSharedPreferences(name, Context.MODE_PRIVATE)
+        return object : KeyValueStore {
+            override fun getString(key: String) = p.getString(key, null)
+            override fun putString(key: String, value: String) { p.edit().putString(key, value).apply() }
+        }
+    }
+}
+
+/** Runs [LifecycleReporter.runHeartbeat]. Always reports success: a failed heartbeat is retried by the recorder's own back-off. */
+class HeartbeatWorker(context: Context, params: WorkerParameters) : Worker(context, params) {
+    override fun doWork(): Result {
+        try { LifecycleReporter.runHeartbeat() } catch (_: Throwable) {}
+        return Result.success()
+    }
+}
+
+/** Sends one queued question answer or counter. Retries network trouble up to 3 times, then drops it. Never fails loudly. */
+class SignalWorker(context: Context, params: WorkerParameters) : Worker(context, params) {
+    override fun doWork(): Result {
+        val body = inputData.getString(KEY_BODY) ?: return Result.success()
+        return when (try { LifecycleReporter.sendSignal(body) } catch (_: Throwable) { SendOutcome.RETRY_LATER }) {
+            SendOutcome.RETRY_LATER -> if (runAttemptCount < 3) Result.retry() else Result.success()
+            SendOutcome.SENT, SendOutcome.REJECTED -> Result.success()
+        }
+    }
+
+    companion object { const val KEY_BODY = "body" }
+}

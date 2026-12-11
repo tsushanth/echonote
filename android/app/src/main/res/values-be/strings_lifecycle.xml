@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Дапамажыце нам выпраўляць праблемы?</string>
+    <string name="lifecycle_consent_body">Дазвольце ClearVoice адзін раз на дзень адпраўляць ананімныя звесткі пра выкарыстанне на наш уласны сервер: выпадковы ідэнтыфікатар, створаны на вашым тэлефоне, версію праграмы, дзень усталёўкі, мадэль тэлефона і версію Android, налады краіны і мовы, колькі разоў вы адкрывалі праграму, а таксама апошні экран або код памылкі. Мы выкарыстоўваем іх, каб знаходзіць і выпраўляць праблемы. Мы ніколі не адпраўляем вашы запісы, транскрыпцыі, назвы або месцазнаходжанне. Калі нешта пойдзе не так, мы можам таксама задаць вам адно кароткае пытанне, якое можна прапусціць. Вы можаце выключыць гэта ў Наладах у любы час.</string>
+    <string name="lifecycle_consent_allow">Дазволіць</string>
+    <string name="lifecycle_consent_decline">Не, дзякуй</string>
+    <string name="lifecycle_setting_title">Абагуляць ананімныя звесткі пра выкарыстанне</string>
+    <string name="lifecycle_setting_desc">Адзін раз на дзень на наш сервер адпраўляюцца выпадковы ідэнтыфікатар, версія праграмы, мадэль тэлефона, версія Android, краіна, мова, як часта вы адкрываеце праграму, а таксама апошні экран або код памылкі. Ніколі вашы запісы або транскрыпцыі. Таксама дазваляе адно кароткае пытанне пасля праблемы.</string>
+    <string name="lifecycle_prompt_title">Нешта не працуе?</string>
+    <string name="lifecycle_prompt_q_failure">Прабачце, нешта пайшло не так. Якая для вас самая вялікая праблема?</string>
+    <string name="lifecycle_prompt_q_return">З вяртаннем. Што трымала вас воддаль?</string>
+    <string name="lifecycle_prompt_note_hint">Раскажыце больш (неабавязкова). Калі ласка, не ўказвайце асабістыя даныя.</string>
+    <string name="lifecycle_prompt_send">Адправіць</string>
+    <string name="lifecycle_prompt_not_now">Не зараз</string>
+    <string name="lifecycle_prompt_never">Больш не пытацца</string>
+    <string name="lifecycle_chip_lost">Я згубіў(-ла) запіс або транскрыпцыю</string>
+    <string name="lifecycle_chip_slow">Занадта марудна</string>
+    <string name="lifecycle_chip_language">Мая мова працуе дрэнна</string>
+    <string name="lifecycle_chip_other">Нешта іншае</string>
+    <string name="lifecycle_chip_not_working">Працавала дрэнна</string>
+    <string name="lifecycle_chip_other_app">Я карыстаюся іншай праграмай</string>
+    <string name="lifecycle_chip_not_needed">Мне гэта не спатрэбілася</string>
+</resources>

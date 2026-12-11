@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Ne ajutați să remediem problemele?</string>
+    <string name="lifecycle_consent_body">Permiteți ca ClearVoice să trimită o dată pe zi informații anonime de utilizare către propriul nostru server: un ID aleatoriu creat pe telefonul dvs., versiunea aplicației, ziua în care ați instalat-o, modelul telefonului și versiunea Android, setările de țară și limbă, de câte ori ați deschis aplicația și ultimul ecran sau cod de eroare. Folosim aceste informații pentru a găsi și remedia problemele. Nu trimitem niciodată înregistrările, transcrierile, titlurile sau locația dvs. Dacă ceva nu merge bine, vă putem pune și o întrebare scurtă, la care puteți să nu răspundeți. Puteți dezactiva această opțiune oricând din Setări.</string>
+    <string name="lifecycle_consent_allow">Permite</string>
+    <string name="lifecycle_consent_decline">Nu, mulțumesc</string>
+    <string name="lifecycle_setting_title">Trimite informații anonime de utilizare</string>
+    <string name="lifecycle_setting_desc">O dată pe zi, trimite serverului nostru un ID aleatoriu, versiunea aplicației, modelul telefonului, versiunea Android, țara, limba, cât de des deschideți aplicația și ultimul ecran sau cod de eroare. Niciodată înregistrările sau transcrierile dvs. Permite și o întrebare scurtă după o problemă.</string>
+    <string name="lifecycle_prompt_title">Ceva nu funcționează?</string>
+    <string name="lifecycle_prompt_q_failure">Ne cerem scuze, ceva nu a mers bine. Care este cea mai mare problemă pentru dvs.?</string>
+    <string name="lifecycle_prompt_q_return">Bine ați revenit. Ce v-a ținut departe?</string>
+    <string name="lifecycle_prompt_note_hint">Spuneți-ne mai multe (opțional). Vă rugăm să nu includeți date personale.</string>
+    <string name="lifecycle_prompt_send">Trimite</string>
+    <string name="lifecycle_prompt_not_now">Nu acum</string>
+    <string name="lifecycle_prompt_never">Nu mai întreba</string>
+    <string name="lifecycle_chip_lost">Am pierdut o înregistrare sau o transcriere</string>
+    <string name="lifecycle_chip_slow">Este prea lent</string>
+    <string name="lifecycle_chip_language">Limba mea nu funcționează bine</string>
+    <string name="lifecycle_chip_other">Altceva</string>
+    <string name="lifecycle_chip_not_working">Nu funcționa bine</string>
+    <string name="lifecycle_chip_other_app">Folosesc altă aplicație</string>
+    <string name="lifecycle_chip_not_needed">Nu am avut nevoie de ea</string>
+</resources>

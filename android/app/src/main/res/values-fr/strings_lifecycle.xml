@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Aidez-nous à résoudre les problèmes ?</string>
+    <string name="lifecycle_consent_body">Autorisez ClearVoice à envoyer des informations d\'utilisation anonymes à notre propre serveur une fois par jour : un identifiant aléatoire créé sur votre téléphone, la version de l\'application, le jour de l\'installation, le modèle de votre téléphone et la version d\'Android, vos paramètres de pays et de langue, le nombre de fois où vous avez ouvert l\'application, ainsi que le dernier écran ou code d\'erreur. Nous les utilisons pour trouver et corriger les problèmes. Nous n\'envoyons jamais vos enregistrements, transcriptions, titres ni votre position. En cas de problème, nous pouvons aussi vous poser une courte question à laquelle vous pouvez ne pas répondre. Vous pouvez désactiver cette option à tout moment dans les Paramètres.</string>
+    <string name="lifecycle_consent_allow">Autoriser</string>
+    <string name="lifecycle_consent_decline">Non merci</string>
+    <string name="lifecycle_setting_title">Partager des informations d\'utilisation anonymes</string>
+    <string name="lifecycle_setting_desc">Une fois par jour, envoie à notre serveur un identifiant aléatoire, la version de l\'application, le modèle du téléphone, la version d\'Android, le pays, la langue, la fréquence d\'ouverture de l\'application et le dernier écran ou code d\'erreur. Jamais vos enregistrements ni vos transcriptions. Autorise aussi une courte question après un problème.</string>
+    <string name="lifecycle_prompt_title">Quelque chose ne fonctionne pas ?</string>
+    <string name="lifecycle_prompt_q_failure">Désolé, une erreur s\'est produite. Quel est pour vous le plus gros problème ?</string>
+    <string name="lifecycle_prompt_q_return">Bon retour. Qu\'est-ce qui vous a tenu éloigné ?</string>
+    <string name="lifecycle_prompt_note_hint">Dites-nous-en plus (facultatif). N\'indiquez pas d\'informations personnelles.</string>
+    <string name="lifecycle_prompt_send">Envoyer</string>
+    <string name="lifecycle_prompt_not_now">Pas maintenant</string>
+    <string name="lifecycle_prompt_never">Ne plus demander</string>
+    <string name="lifecycle_chip_lost">J\'ai perdu un enregistrement ou une transcription</string>
+    <string name="lifecycle_chip_slow">C\'est trop lent</string>
+    <string name="lifecycle_chip_language">Ma langue ne fonctionne pas bien</string>
+    <string name="lifecycle_chip_other">Autre chose</string>
+    <string name="lifecycle_chip_not_working">Cela ne fonctionnait pas bien</string>
+    <string name="lifecycle_chip_other_app">J\'utilise une autre application</string>
+    <string name="lifecycle_chip_not_needed">Je n\'en avais pas besoin</string>
+</resources>

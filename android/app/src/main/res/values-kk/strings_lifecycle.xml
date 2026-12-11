@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Мәселелерді түзетуге көмектесесіз бе?</string>
+    <string name="lifecycle_consent_body">ClearVoice қолданбасына күніне бір рет өзіміздің серверімізге анонимді пайдалану ақпаратын жіберуге рұқсат беріңіз: телефоныңызда жасалған кездейсоқ ID, қолданба нұсқасы, орнатылған күн, телефон үлгісі мен Android нұсқасы, ел мен тіл параметрлері, қолданбаны неше рет ашқаныңыз, соңғы экран немесе қате коды. Біз мұны мәселелерді табу және түзету үшін пайдаланамыз. Жазбаларыңызды, транскрипттеріңізді, атауларыңызды немесе орналасқан жеріңізді ешқашан жібермейміз. Бірдеңе дұрыс болмаса, өткізіп жіберуге болатын бір қысқа сұрақ қоюымыз мүмкін. Мұны кез келген уақытта Параметрлерде өшіре аласыз.</string>
+    <string name="lifecycle_consent_allow">Рұқсат беру</string>
+    <string name="lifecycle_consent_decline">Жоқ, рахмет</string>
+    <string name="lifecycle_setting_title">Анонимді пайдалану ақпаратымен бөлісу</string>
+    <string name="lifecycle_setting_desc">Күніне бір рет серверімізге кездейсоқ ID, қолданба нұсқасы, телефон үлгісі, Android нұсқасы, ел, тіл, қолданбаны қаншалықты жиі ашатыныңыз және соңғы экран немесе қате коды жіберіледі. Жазбаларыңыз бен транскрипттеріңіз ешқашан жіберілмейді. Мәселе туындағаннан кейін бір қысқа сұраққа да рұқсат береді.</string>
+    <string name="lifecycle_prompt_title">Бірдеңе жұмыс істемей тұр ма?</string>
+    <string name="lifecycle_prompt_q_failure">Кешіріңіз, бірдеңе дұрыс болмады. Сіз үшін ең үлкен мәселе қандай?</string>
+    <string name="lifecycle_prompt_q_return">Қош келдіңіз. Сізді не алшақ ұстады?</string>
+    <string name="lifecycle_prompt_note_hint">Толығырақ айтып беріңіз (міндетті емес). Жеке деректерді енгізбеуіңізді сұраймыз.</string>
+    <string name="lifecycle_prompt_send">Жіберу</string>
+    <string name="lifecycle_prompt_not_now">Қазір емес</string>
+    <string name="lifecycle_prompt_never">Қайта сұрамау</string>
+    <string name="lifecycle_chip_lost">Жазбамды немесе транскриптімді жоғалттым</string>
+    <string name="lifecycle_chip_slow">Тым баяу</string>
+    <string name="lifecycle_chip_language">Менің тілімде жақсы жұмыс істемейді</string>
+    <string name="lifecycle_chip_other">Басқа нәрсе</string>
+    <string name="lifecycle_chip_not_working">Жақсы жұмыс істемеді</string>
+    <string name="lifecycle_chip_other_app">Басқа қолданбаны пайдаланамын</string>
+    <string name="lifecycle_chip_not_needed">Маған керек болмады</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Segít a hibák javításában?</string>
+    <string name="lifecycle_consent_body">Engedélyezze, hogy a ClearVoice naponta egyszer névtelen használati adatokat küldjön a saját szerverünkre: egy véletlenszerű azonosítót, amelyet a telefonja hozott létre, az alkalmazás verzióját, a telepítés napját, a telefon típusát és az Android verzióját, az ország- és nyelvbeállításait, azt, hogy hányszor nyitotta meg az alkalmazást, valamint az utolsó képernyőt vagy hibakódot. Ezeket a hibák megtalálására és javítására használjuk. A felvételeit, átiratait, címeit és tartózkodási helyét soha nem küldjük el. Ha valami nem működik, feltehetünk Önnek egy rövid kérdést is, amelyet átugorhat. Ezt a Beállításokban bármikor kikapcsolhatja.</string>
+    <string name="lifecycle_consent_allow">Engedélyezés</string>
+    <string name="lifecycle_consent_decline">Köszönöm, nem</string>
+    <string name="lifecycle_setting_title">Névtelen használati adatok megosztása</string>
+    <string name="lifecycle_setting_desc">Naponta egyszer elküld a szerverünkre egy véletlenszerű azonosítót, az alkalmazás verzióját, a telefon típusát, az Android verzióját, az országot, a nyelvet, azt, hogy milyen gyakran nyitja meg az alkalmazást, valamint az utolsó képernyőt vagy hibakódot. A felvételeit és átiratait soha. Egy rövid kérdést is lehetővé tesz egy hiba után.</string>
+    <string name="lifecycle_prompt_title">Valami nem működik?</string>
+    <string name="lifecycle_prompt_q_failure">Sajnáljuk, valami hiba történt. Mi a legnagyobb problémája?</string>
+    <string name="lifecycle_prompt_q_return">Üdvözöljük újra. Mi tartotta távol?</string>
+    <string name="lifecycle_prompt_note_hint">Mondjon el többet (nem kötelező). Kérjük, ne adjon meg személyes adatokat.</string>
+    <string name="lifecycle_prompt_send">Küldés</string>
+    <string name="lifecycle_prompt_not_now">Most nem</string>
+    <string name="lifecycle_prompt_never">Ne kérdezzen többször</string>
+    <string name="lifecycle_chip_lost">Elveszett egy felvételem vagy átiratom</string>
+    <string name="lifecycle_chip_slow">Túl lassú</string>
+    <string name="lifecycle_chip_language">A nyelvem nem működik jól</string>
+    <string name="lifecycle_chip_other">Valami más</string>
+    <string name="lifecycle_chip_not_working">Nem működött jól</string>
+    <string name="lifecycle_chip_other_app">Másik alkalmazást használok</string>
+    <string name="lifecycle_chip_not_needed">Nem volt rá szükségem</string>
+</resources>

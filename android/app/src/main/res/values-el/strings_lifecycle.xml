@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Θα μας βοηθήσετε να διορθώσουμε προβλήματα;</string>
+    <string name="lifecycle_consent_body">Επιτρέψτε στο ClearVoice να στέλνει ανώνυμες πληροφορίες χρήσης στον δικό μας διακομιστή μία φορά την ημέρα: ένα τυχαίο αναγνωριστικό που δημιουργείται στο τηλέφωνό σας, την έκδοση της εφαρμογής, την ημέρα εγκατάστασης, το μοντέλο του τηλεφώνου σας και την έκδοση Android, τις ρυθμίσεις χώρας και γλώσσας, πόσες φορές ανοίξατε την εφαρμογή και την τελευταία οθόνη ή τον τελευταίο κωδικό σφάλματος. Τις χρησιμοποιούμε για να εντοπίζουμε και να διορθώνουμε προβλήματα. Δεν στέλνουμε ποτέ τις ηχογραφήσεις, τις απομαγνητοφωνήσεις, τους τίτλους ή την τοποθεσία σας. Αν κάτι πάει στραβά, ενδέχεται επίσης να σας κάνουμε μία σύντομη ερώτηση, την οποία μπορείτε να παραλείψετε. Μπορείτε να το απενεργοποιήσετε οποτεδήποτε από τις Ρυθμίσεις.</string>
+    <string name="lifecycle_consent_allow">Να επιτρέπεται</string>
+    <string name="lifecycle_consent_decline">Όχι, ευχαριστώ</string>
+    <string name="lifecycle_setting_title">Κοινοποίηση ανώνυμων πληροφοριών χρήσης</string>
+    <string name="lifecycle_setting_desc">Μία φορά την ημέρα στέλνει στον διακομιστή μας ένα τυχαίο αναγνωριστικό, την έκδοση της εφαρμογής, το μοντέλο τηλεφώνου, την έκδοση Android, τη χώρα, τη γλώσσα, πόσο συχνά ανοίγετε την εφαρμογή και την τελευταία οθόνη ή τον τελευταίο κωδικό σφάλματος. Ποτέ τις ηχογραφήσεις ή τις απομαγνητοφωνήσεις σας. Επιτρέπει επίσης μία σύντομη ερώτηση μετά από ένα πρόβλημα.</string>
+    <string name="lifecycle_prompt_title">Κάτι δεν λειτουργεί;</string>
+    <string name="lifecycle_prompt_q_failure">Λυπούμαστε, κάτι πήγε στραβά. Ποιο είναι το μεγαλύτερο πρόβλημα για εσάς;</string>
+    <string name="lifecycle_prompt_q_return">Καλώς ήρθατε ξανά. Τι σας κράτησε μακριά;</string>
+    <string name="lifecycle_prompt_note_hint">Πείτε μας περισσότερα (προαιρετικό). Παρακαλούμε μην συμπεριλάβετε προσωπικά στοιχεία.</string>
+    <string name="lifecycle_prompt_send">Αποστολή</string>
+    <string name="lifecycle_prompt_not_now">Όχι τώρα</string>
+    <string name="lifecycle_prompt_never">Να μην ερωτηθώ ξανά</string>
+    <string name="lifecycle_chip_lost">Έχασα μια ηχογράφηση ή απομαγνητοφώνηση</string>
+    <string name="lifecycle_chip_slow">Είναι πολύ αργό</string>
+    <string name="lifecycle_chip_language">Η γλώσσα μου δεν λειτουργεί καλά</string>
+    <string name="lifecycle_chip_other">Κάτι άλλο</string>
+    <string name="lifecycle_chip_not_working">Δεν λειτουργούσε καλά</string>
+    <string name="lifecycle_chip_other_app">Χρησιμοποιώ άλλη εφαρμογή</string>
+    <string name="lifecycle_chip_not_needed">Δεν το χρειαζόμουν</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Help ons om probleme reg te stel?</string>
+    <string name="lifecycle_consent_body">Laat ClearVoice toe om een keer per dag anonieme gebruiksinligting na ons eie bediener te stuur: \'n ewekansige ID wat op jou foon gemaak is, die toepweergawe, die dag waarop jy dit geïnstalleer het, jou foonmodel en Android-weergawe, jou land- en taalinstellings, hoeveel keer jy die toep geopen het, en die laaste skerm of foutkode. Ons gebruik dit om probleme te vind en reg te stel. Ons stuur nooit jou opnames, transkripsies, titels of ligging nie. As iets skeefloop, kan ons jou ook een kort vraag vra wat jy mag oorslaan. Jy kan dit enige tyd in Instellings afskakel.</string>
+    <string name="lifecycle_consent_allow">Laat toe</string>
+    <string name="lifecycle_consent_decline">Nee dankie</string>
+    <string name="lifecycle_setting_title">Deel anonieme gebruiksinligting</string>
+    <string name="lifecycle_setting_desc">Een keer per dag word \'n ewekansige ID, toepweergawe, foonmodel, Android-weergawe, land, taal, hoe gereeld jy die toep oopmaak en die laaste skerm of foutkode na ons bediener gestuur. Nooit jou opnames of transkripsies nie. Laat ook een kort vraag toe ná \'n probleem.</string>
+    <string name="lifecycle_prompt_title">Werk iets nie?</string>
+    <string name="lifecycle_prompt_q_failure">Jammer, iets het skeefgeloop. Wat is die grootste probleem vir jou?</string>
+    <string name="lifecycle_prompt_q_return">Welkom terug. Wat het jou weggehou?</string>
+    <string name="lifecycle_prompt_note_hint">Vertel ons meer (opsioneel). Moet asseblief nie persoonlike besonderhede insluit nie.</string>
+    <string name="lifecycle_prompt_send">Stuur</string>
+    <string name="lifecycle_prompt_not_now">Nie nou nie</string>
+    <string name="lifecycle_prompt_never">Moenie weer vra nie</string>
+    <string name="lifecycle_chip_lost">Ek het \'n opname of transkripsie verloor</string>
+    <string name="lifecycle_chip_slow">Dit is te stadig</string>
+    <string name="lifecycle_chip_language">My taal werk nie goed nie</string>
+    <string name="lifecycle_chip_other">Iets anders</string>
+    <string name="lifecycle_chip_not_working">Dit het nie goed gewerk nie</string>
+    <string name="lifecycle_chip_other_app">Ek gebruik \'n ander toep</string>
+    <string name="lifecycle_chip_not_needed">Ek het dit nie nodig gehad nie</string>
+</resources>

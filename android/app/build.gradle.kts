@@ -67,6 +67,12 @@ android {
         // Per-language funnel (measurement/LanguageFunnel). Address of the remote flag file, https only. Blank = the funnel code
         // returns at once and does nothing, not even a network request. Never committed (local.properties).
         buildConfigField("String", "FUNNEL_FLAG_URL", "\"${ingestProp("clearvoice.funnelFlagUrl")}\"")
+        // Optional anonymous usage information: daily heartbeat + one short question after a real problem (lifecycle/, docs/lifecycle-capture.md).
+        // Address and key come from local.properties and are blank by default: with either blank the whole feature is inert (no thread,
+        // no work, no request). The default switch is OFF; `-PlifecycleDefault=true` is for test builds only.
+        buildConfigField("String", "LIFECYCLE_BASE_URL", "\"${ingestProp("clearvoice.lifecycleUrl")}\"")
+        buildConfigField("String", "LIFECYCLE_APP_KEY", "\"${ingestProp("clearvoice.lifecycleKey")}\"")
+        buildConfigField("boolean", "LIFECYCLE_DEFAULT", (providers.gradleProperty("lifecycleDefault").orNull == "true").toString())
     }
 
     signingConfigs {

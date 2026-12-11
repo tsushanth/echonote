@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">ගැටලු විසඳීමට අපට උදව් කරන්න පුළුවන්ද?</string>
+    <string name="lifecycle_consent_body">දිනකට වරක් අපගේම සේවාදායකයට නිර්නාමික භාවිත තොරතුරු යැවීමට ClearVoice හට ඉඩ දෙන්න: ඔබගේ දුරකථනයේ සාදන ලද අහඹු ID එකක්, යෙදුමේ අනුවාදය, ඔබ එය ස්ථාපනය කළ දිනය, ඔබගේ දුරකථන ආකෘතිය සහ Android අනුවාදය, රට සහ භාෂා සැකසුම්, ඔබ යෙදුම විවෘත කළ වාර ගණන, සහ අවසන් තිරය හෝ දෝෂ කේතය. ගැටලු සොයා විසඳීමට අපි මෙය භාවිත කරමු. ඔබගේ පටිගත කිරීම්, පිටපත්, මාතෘකා හෝ ස්ථානය අපි කිසි විටෙක නොයවමු. යමක් වැරදුණහොත්, ඔබට මග හැරිය හැකි කෙටි ප්‍රශ්නයක් අපි අසන්නටද හැකිය. ඔබට ඕනෑම වේලාවක සැකසුම් තුළ මෙය ක්‍රියාවිරහිත කළ හැක.</string>
+    <string name="lifecycle_consent_allow">ඉඩ දෙන්න</string>
+    <string name="lifecycle_consent_decline">එපා, ස්තුතියි</string>
+    <string name="lifecycle_setting_title">නිර්නාමික භාවිත තොරතුරු බෙදාගන්න</string>
+    <string name="lifecycle_setting_desc">දිනකට වරක් අපගේ සේවාදායකයට අහඹු ID එකක්, යෙදුමේ අනුවාදය, දුරකථන ආකෘතිය, Android අනුවාදය, රට, භාෂාව, ඔබ යෙදුම විවෘත කරන වාර ගණන සහ අවසන් තිරය හෝ දෝෂ කේතය යවයි. ඔබගේ පටිගත කිරීම් හෝ පිටපත් කිසි විටෙක නොයවයි. ගැටලුවකින් පසු කෙටි ප්‍රශ්නයක් ඇසීමට ද ඉඩ දෙයි.</string>
+    <string name="lifecycle_prompt_title">යමක් ක්‍රියා කරන්නේ නැද්ද?</string>
+    <string name="lifecycle_prompt_q_failure">සමාවෙන්න, යමක් වැරදුණා. ඔබට ඇති ලොකුම ගැටලුව කුමක්ද?</string>
+    <string name="lifecycle_prompt_q_return">නැවත සාදරයෙන් පිළිගනිමු. ඔබව දුරින් තැබුවේ කුමක්ද?</string>
+    <string name="lifecycle_prompt_note_hint">තවත් කියන්න (විකල්ප). කරුණාකර පුද්ගලික තොරතුරු ඇතුළත් නොකරන්න.</string>
+    <string name="lifecycle_prompt_send">යවන්න</string>
+    <string name="lifecycle_prompt_not_now">දැන් නොවේ</string>
+    <string name="lifecycle_prompt_never">නැවත අසන්න එපා</string>
+    <string name="lifecycle_chip_lost">මට පටිගත කිරීමක් හෝ පිටපතක් නැති වුණා</string>
+    <string name="lifecycle_chip_slow">එය ඉතා මන්දගාමී යි</string>
+    <string name="lifecycle_chip_language">මගේ භාෂාව හොඳින් ක්‍රියා කරන්නේ නැහැ</string>
+    <string name="lifecycle_chip_other">වෙනත් දෙයක්</string>
+    <string name="lifecycle_chip_not_working">එය හොඳින් ක්‍රියා කළේ නැහැ</string>
+    <string name="lifecycle_chip_other_app">මම වෙනත් යෙදුමක් භාවිත කරමි</string>
+    <string name="lifecycle_chip_not_needed">මට එය අවශ්‍ය නොවීය</string>
+</resources>

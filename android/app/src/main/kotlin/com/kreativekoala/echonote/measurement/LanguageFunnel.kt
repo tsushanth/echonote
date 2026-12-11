@@ -53,9 +53,11 @@ object LanguageFunnel : FunnelGate {
             },
             fetch = { fetch(flagUrl) },
             nowMs = System::currentTimeMillis,
-            keys = listOf(FLAG, InstallReferrerParser.FLAG)
+            keys = listOf(FLAG, InstallReferrerParser.FLAG, com.kreativekoala.echonote.lifecycle.LifecycleGate.FLAG)
         )
         flags.refreshIfStale()
+        // The same file also carries the switch of the optional usage information (lifecycle/): no second request.
+        com.kreativekoala.echonote.lifecycle.LifecycleReporter.onFlagsRefreshed()
         if (!flags.cached(FLAG)) return
         enabled = true
         val installedAt = try { app.packageManager.getPackageInfo(app.packageName, 0).firstInstallTime } catch (_: Throwable) { 0L }

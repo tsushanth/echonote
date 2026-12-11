@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">Асуудлыг засахад тусална уу?</string>
+    <string name="lifecycle_consent_body">ClearVoice-д өдөрт нэг удаа манай өөрийн серверт нэргүй хэрэглээний мэдээлэл илгээхийг зөвшөөрнө үү: таны утсанд үүсгэсэн санамсаргүй ID, аппын хувилбар, суулгасан өдөр, утасны загвар болон Android хувилбар, улс болон хэлний тохиргоо, аппыг хэдэн удаа нээсэн тоо, сүүлийн дэлгэц эсвэл алдааны код. Бид үүнийг асуудлыг олж засахад ашигладаг. Бид таны бичлэг, текст хөрвүүлэг, гарчиг, байршлыг хэзээ ч илгээдэггүй. Хэрэв ямар нэг зүйл буруу болбол бид танаас алгасаж болох нэг богино асуулт асууж магадгүй. Та үүнийг Тохиргоо хэсгээс хүссэн үедээ унтрааж болно.</string>
+    <string name="lifecycle_consent_allow">Зөвшөөрөх</string>
+    <string name="lifecycle_consent_decline">Үгүй, баярлалаа</string>
+    <string name="lifecycle_setting_title">Нэргүй хэрэглээний мэдээлэл хуваалцах</string>
+    <string name="lifecycle_setting_desc">Өдөрт нэг удаа манай сервер рүү санамсаргүй ID, аппын хувилбар, утасны загвар, Android хувилбар, улс, хэл, аппыг хэр олон нээсэн тоо, сүүлийн дэлгэц эсвэл алдааны кодыг илгээнэ. Таны бичлэг, текст хөрвүүлгийг хэзээ ч илгээхгүй. Мөн асуудлын дараа нэг богино асуулт асуухыг зөвшөөрнө.</string>
+    <string name="lifecycle_prompt_title">Ямар нэг зүйл ажиллахгүй байна уу?</string>
+    <string name="lifecycle_prompt_q_failure">Уучлаарай, ямар нэг зүйл буруу боллоо. Танд хамгийн том асуудал юу вэ?</string>
+    <string name="lifecycle_prompt_q_return">Тавтай морилно уу. Таныг юу холдуулсан бэ?</string>
+    <string name="lifecycle_prompt_note_hint">Илүү ихийг хэлнэ үү (заавал биш). Хувийн мэдээлэл оруулахгүй байхыг хүсье.</string>
+    <string name="lifecycle_prompt_send">Илгээх</string>
+    <string name="lifecycle_prompt_not_now">Одоохондоо биш</string>
+    <string name="lifecycle_prompt_never">Дахин битгий асуу</string>
+    <string name="lifecycle_chip_lost">Би бичлэг эсвэл текст хөрвүүлгээ алдсан</string>
+    <string name="lifecycle_chip_slow">Хэтэрхий удаан байна</string>
+    <string name="lifecycle_chip_language">Миний хэл сайн ажилладаггүй</string>
+    <string name="lifecycle_chip_other">Өөр зүйл</string>
+    <string name="lifecycle_chip_not_working">Сайн ажиллаагүй</string>
+    <string name="lifecycle_chip_other_app">Би өөр апп ашигладаг</string>
+    <string name="lifecycle_chip_not_needed">Надад хэрэггүй байсан</string>
+</resources>

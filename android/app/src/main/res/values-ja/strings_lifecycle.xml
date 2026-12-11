@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">問題の改善にご協力いただけますか？</string>
+    <string name="lifecycle_consent_body">ClearVoiceが、匿名の利用情報を1日に1回、当社独自のサーバーに送信することを許可してください。送信するのは、お使いのスマートフォンで生成されたランダムなID、アプリのバージョン、インストールした日、機種名とAndroidのバージョン、国と言語の設定、アプリを開いた回数、最後の画面またはエラーコードです。これらは問題の発見と修正のために使用します。録音、文字起こし、タイトル、位置情報は一切送信しません。問題が発生した場合は、スキップできる短い質問を1つお尋ねすることがあります。この設定は、いつでも設定画面からオフにできます。</string>
+    <string name="lifecycle_consent_allow">許可</string>
+    <string name="lifecycle_consent_decline">許可しない</string>
+    <string name="lifecycle_setting_title">匿名の利用情報を共有</string>
+    <string name="lifecycle_setting_desc">1日に1回、ランダムなID、アプリのバージョン、機種名、Androidのバージョン、国、言語、アプリを開く頻度、最後の画面またはエラーコードを当社のサーバーに送信します。録音や文字起こしは一切送信されません。問題の発生後に短い質問を1つ表示することも許可します。</string>
+    <string name="lifecycle_prompt_title">うまく動かない点はありますか？</string>
+    <string name="lifecycle_prompt_q_failure">申し訳ありません、問題が発生しました。一番お困りの点は何ですか？</string>
+    <string name="lifecycle_prompt_q_return">おかえりなさい。しばらくお使いにならなかった理由を教えてください。</string>
+    <string name="lifecycle_prompt_note_hint">詳しくお聞かせください（任意）。個人情報は入力しないでください。</string>
+    <string name="lifecycle_prompt_send">送信</string>
+    <string name="lifecycle_prompt_not_now">今はしない</string>
+    <string name="lifecycle_prompt_never">今後は表示しない</string>
+    <string name="lifecycle_chip_lost">録音または文字起こしが消えた</string>
+    <string name="lifecycle_chip_slow">動作が遅すぎる</string>
+    <string name="lifecycle_chip_language">自分の言語の精度が低い</string>
+    <string name="lifecycle_chip_other">その他</string>
+    <string name="lifecycle_chip_not_working">うまく動かなかった</string>
+    <string name="lifecycle_chip_other_app">他のアプリを使っている</string>
+    <string name="lifecycle_chip_not_needed">必要なかった</string>
+</resources>

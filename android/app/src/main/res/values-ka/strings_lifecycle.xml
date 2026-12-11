@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_title">დაგვეხმარებით პრობლემების გამოსწორებაში?</string>
+    <string name="lifecycle_consent_body">ნება დართეთ ClearVoice-ს, დღეში ერთხელ გაგზავნოს ანონიმური გამოყენების ინფორმაცია ჩვენს საკუთარ სერვერზე: თქვენს ტელეფონზე შექმნილი შემთხვევითი ID, აპის ვერსია, ინსტალაციის დღე, ტელეფონის მოდელი და Android-ის ვერსია, ქვეყნისა და ენის პარამეტრები, რამდენჯერ გახსენით აპი და ბოლო ეკრანი ან შეცდომის კოდი. ამას ვიყენებთ პრობლემების მოსაძებნად და გამოსასწორებლად. ჩვენ არასოდეს გამოგიგზავნით თქვენს ჩანაწერებს, ტრანსკრიპტებს, სათაურებს ან მდებარეობას. თუ რამე არასწორად წავიდა, შეიძლება ერთი მოკლე კითხვაც დაგისვათ, რომელზეც შეგიძლიათ არ უპასუხოთ. ამის გამორთვა ნებისმიერ დროს შეგიძლიათ პარამეტრებში.</string>
+    <string name="lifecycle_consent_allow">დაშვება</string>
+    <string name="lifecycle_consent_decline">არა, მადლობა</string>
+    <string name="lifecycle_setting_title">ანონიმური გამოყენების ინფორმაციის გაზიარება</string>
+    <string name="lifecycle_setting_desc">დღეში ერთხელ ჩვენს სერვერზე აგზავნის შემთხვევით ID-ს, აპის ვერსიას, ტელეფონის მოდელს, Android-ის ვერსიას, ქვეყანას, ენას, რამდენად ხშირად ხსნით აპს და ბოლო ეკრანს ან შეცდომის კოდს. არასოდეს თქვენს ჩანაწერებს ან ტრანსკრიპტებს. ასევე უშვებს ერთ მოკლე კითხვას პრობლემის შემდეგ.</string>
+    <string name="lifecycle_prompt_title">რამე არ მუშაობს?</string>
+    <string name="lifecycle_prompt_q_failure">ბოდიში, რაღაც არასწორად წავიდა. რა არის თქვენთვის ყველაზე დიდი პრობლემა?</string>
+    <string name="lifecycle_prompt_q_return">კეთილი იყოს თქვენი დაბრუნება. რამ გაგაშორათ?</string>
+    <string name="lifecycle_prompt_note_hint">მოგვიყევით მეტი (არასავალდებულო). გთხოვთ, პირადი მონაცემები არ მიუთითოთ.</string>
+    <string name="lifecycle_prompt_send">გაგზავნა</string>
+    <string name="lifecycle_prompt_not_now">ახლა არა</string>
+    <string name="lifecycle_prompt_never">აღარ მკითხოთ</string>
+    <string name="lifecycle_chip_lost">დამეკარგა ჩანაწერი ან ტრანსკრიპტი</string>
+    <string name="lifecycle_chip_slow">ძალიან ნელია</string>
+    <string name="lifecycle_chip_language">ჩემს ენაზე კარგად არ მუშაობს</string>
+    <string name="lifecycle_chip_other">სხვა რამ</string>
+    <string name="lifecycle_chip_not_working">კარგად არ მუშაობდა</string>
+    <string name="lifecycle_chip_other_app">სხვა აპს ვიყენებ</string>
+    <string name="lifecycle_chip_not_needed">არ მჭირდებოდა</string>
+</resources>
