@@ -290,4 +290,8 @@ object Funnel {
     fun premiumRowViewed() { tracker?.premiumRowViewed() }
     fun premiumSheetOpened() { tracker?.premiumSheetOpened() }
     fun rating(name: String, params: Map<String, String>) { tracker?.rating(name, params) }
+
+    fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T = tracker?.trackModelDownload(info, block) ?: block()
+    fun firstLaunch() { tracker?.firstLaunch() }
+    fun languageProperties() { tracker?.languageProperties() }
 }
