@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice দিয়ে ট্রান্সক্রাইব করুন</string>
+    <string name="share_preparing">আপনার অডিও প্রস্তুত হচ্ছে…</string>
+    <string name="share_retry">আবার চেষ্টা করুন</string>
+    <string name="share_close">বন্ধ করুন</string>
+    <string name="share_continue">চালিয়ে যান</string>
+    <string name="share_partial">%1$d টি যোগ হয়েছে, %2$d টি খোলা যায়নি।</string>
+    <string name="share_added_many">যোগ করা অডিও ফাইল: %1$d</string>
+    <string name="share_err_copy">ClearVoice শেয়ার করা ফাইলটি পড়তে পারেনি। আবার শেয়ার করে দেখুন।</string>
+    <string name="share_err_no_space">এই অডিও খোলার জন্য এই ফোনে যথেষ্ট খালি জায়গা নেই।</string>
+    <string name="share_err_too_long">এই অডিওটি খোলার জন্য খুব দীর্ঘ। ClearVoice সর্বোচ্চ ২ ঘণ্টা এবং 300 MB পর্যন্ত ফাইল নেয়।</string>
+    <string name="share_err_no_audio">এই ফাইলে কোনো অডিও নেই।</string>
+    <string name="share_err_unreadable">ClearVoice এই অডিও চালাতে পারেনি। এটি নষ্ট হতে পারে অথবা এই ফোনে অসমর্থিত ফরম্যাটে থাকতে পারে।</string>
+</resources>

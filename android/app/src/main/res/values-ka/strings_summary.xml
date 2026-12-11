@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">შეჯამება</string>
+    <string name="summary_title_key_points">მთავარი პუნქტები</string>
+    <string name="summary_title_ai">რეზიუმე</string>
+    <string name="summary_note_extracted">ტრანსკრიპტიდან ამოღებული წინადადებები</string>
+    <string name="summary_note_ai">დაწერილია მოწყობილობაზე არსებული ხელოვნური ინტელექტით</string>
+    <string name="summary_working">მთავარი პუნქტები იძებნება…</string>
+    <string name="summary_too_short">ეს ტრანსკრიპტი შესაჯამებლად ძალიან მოკლეა.</string>
+    <string name="summary_stale">ტრანსკრიპტი შეიცვალა ამ მთავარი პუნქტების შექმნის შემდეგ.</string>
+    <string name="summary_update">განახლება</string>
+    <string name="summary_copy">მთავარი პუნქტების kopირება</string>
+    <string name="summary_copied">მთავარი პუნქტები დაკოპირდა</string>
+    <string name="summary_hide">მთავარი პუნქტების დამალვა</string>
+    <string name="summary_show">მთავარი პუნქტების ჩვენება</string>
+</resources>

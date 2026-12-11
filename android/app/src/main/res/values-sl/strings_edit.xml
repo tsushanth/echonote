@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Uredi prepis</string>
+    <string name="edit_title">Uredi besedilo</string>
+    <string name="edit_blank">Besedilo ne sme biti prazno</string>
+    <string name="edit_save">Shrani</string>
+    <string name="edit_cancel">Prekliči</string>
+    <string name="edit_retranscribe_title">Želite zamenjati svoje popravke?</string>
+    <string name="edit_retranscribe_body">Ponovni prepis zamenja besedilo, ki ste ga popravili.</string>
+    <string name="edit_retranscribe_confirm">Ponovno prepiši</string>
+</resources>

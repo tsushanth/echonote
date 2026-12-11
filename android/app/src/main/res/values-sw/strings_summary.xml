@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Fupisha</string>
+    <string name="summary_title_key_points">Hoja kuu</string>
+    <string name="summary_title_ai">Muhtasari</string>
+    <string name="summary_note_extracted">Sentensi zilizochaguliwa kutoka kwenye manukuu</string>
+    <string name="summary_note_ai">Imeandikwa na AI iliyo kwenye kifaa</string>
+    <string name="summary_working">Inatafuta hoja kuu…</string>
+    <string name="summary_too_short">Manukuu haya ni mafupi mno kufupishwa.</string>
+    <string name="summary_stale">Manukuu yalibadilika baada ya hoja hizi kuu kutengenezwa.</string>
+    <string name="summary_update">Sasisha</string>
+    <string name="summary_copy">Nakili hoja kuu</string>
+    <string name="summary_copied">Hoja kuu zimenakiliwa</string>
+    <string name="summary_hide">Ficha hoja kuu</string>
+    <string name="summary_show">Onyesha hoja kuu</string>
+</resources>

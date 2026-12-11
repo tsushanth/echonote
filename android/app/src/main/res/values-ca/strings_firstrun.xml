@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Transcripció en %1$s</string>
+    <string name="first_run_language_body">Cada idioma es baixa una sola vegada i després es transcriu al telèfon sense internet.</string>
+    <string name="first_run_language_change">Canvia</string>
+    <string name="first_run_language_ok">Correcte</string>
+    <string name="first_run_engine_hint">Per a %1$s, el mode Precís comet molts menys errors: aproximadament un %3$d%% d\'errors davant del %2$d%% del mode Ràpid a la nostra prova. És una baixada de %4$d MB, una sola vegada.</string>
+    <string name="first_run_engine_use">Utilitza Precís</string>
+    <string name="first_run_engine_on">El mode Precís està activat. Baixa %1$d MB la primera vegada que transcriviu, una sola vegada.</string>
+</resources>

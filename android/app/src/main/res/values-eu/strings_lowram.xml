@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Zehatza ereduak telefono honek baino memoria gehiago behar du, beraz %1$s hizkuntzak Azkarra erabiltzen du. Hizlarien etiketak ez daude erabilgarri.</string>
+    <string name="settings_accurate_lowram_smaller">Telefono honek eredurik onenak behar duena baino memoria gutxiago du, beraz Zehatza eredu txikiago bat erabiltzen du (%1$d MB deskargatu, behin bakarrik). Memoria gehiago duten telefonoetan baino apur bat zehatzagoa da. Hizlarien etiketek funtzionatzen dute oraindik.</string>
+</resources>

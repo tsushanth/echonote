@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Bein umritun</string>
+    <string name="live_transcript_starting">Undirbý...</string>
+    <string name="live_transcript_listening">Hlusta...</string>
+    <string name="live_transcript_no_model">Bein umritun þarfnast hraða líkansins. Keyrðu hraða umritun einu sinni til að sækja það. Upptakan heldur áfram.</string>
+    <string name="live_transcript_not_for_language">Bein orð eru ekki í boði fyrir þetta tungumál. Upptakan er umrituð þegar þú stöðvar hana.</string>
+    <string name="live_transcript_unavailable">Bein umritun stöðvaðist. Upptakan heldur áfram.</string>
+    <string name="settings_live_transcript_title">Bein umritun við upptöku</string>
+    <string name="settings_live_transcript_subtitle">Sýnir orðin um leið og þú talar. Notar meiri rafhlöðu. Þarfnast hraða líkansins fyrir tungumálið þitt (Android 10 eða nýrra).</string>
+</resources>

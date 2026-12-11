@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">உறுதியற்ற சொற்களைக் குறி</string>
+    <string name="flags_setting_desc">இரண்டாவது சரிபார்ப்பு ஒத்துக்கொள்ளாத சொற்களுக்கு அடிக்கோடிடும். துல்லியத் தரம் தேவை; சுமார் 45 MB (வேகம் மாதிரி) ஒருமுறை பதிவிறக்கம் ஆகும், மேலும் செயலாக்க நேரம் கூடும். உங்கள் சாதனத்திலேயே இயங்கும்.</string>
+    <string name="flags_setting_unsupported">%1$s மொழிக்குக் கிடைக்காது, எனவே சொற்கள் குறிக்கப்படாது.</string>
+    <string name="flags_a11y_unsure">உறுதியில்லை</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Транскриптті өңдеу</string>
+    <string name="edit_title">Мәтінді өңдеу</string>
+    <string name="edit_blank">Мәтін бос болмауы керек</string>
+    <string name="edit_save">Сақтау</string>
+    <string name="edit_cancel">Бас тарту</string>
+    <string name="edit_retranscribe_title">Түзетулеріңіз ауыстырылсын ба?</string>
+    <string name="edit_retranscribe_body">Қайта транскрипциялау түзетілген мәтінді ауыстырады.</string>
+    <string name="edit_retranscribe_confirm">Қайта транскрипциялау</string>
+</resources>

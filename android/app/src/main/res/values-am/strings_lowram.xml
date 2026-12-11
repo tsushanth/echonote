@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">ትክክለኛው ይህ ስልክ ካለው የበለጠ ማህደረ ትውስታ ያስፈልገዋል፣ ስለዚህ %1$s በምትኩ ፈጣንን ይጠቀማል። የተናጋሪ መሰየሚያዎች አይገኙም።</string>
+    <string name="settings_accurate_lowram_smaller">ይህ ስልክ ለምርጡ ሞዴል ከሚያስፈልገው ያነሰ ማህደረ ትውስታ አለው፣ ስለዚህ ትክክለኛው ያነሰ ሞዴል ይጠቀማል (%1$d MB ማውረድ፣ አንድ ጊዜ ብቻ)። ብዙ ማህደረ ትውስታ ካላቸው ስልኮች ይልቅ በትንሹ ያነሰ ትክክለኛ ነው። የተናጋሪ መሰየሚያዎች አሁንም ይሠራሉ።</string>
+</resources>

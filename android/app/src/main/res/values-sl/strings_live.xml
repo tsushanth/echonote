@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Prepis v živo</string>
+    <string name="live_transcript_starting">Priprava ...</string>
+    <string name="live_transcript_listening">Poslušam ...</string>
+    <string name="live_transcript_no_model">Prepis v živo potrebuje model Hitro. Enkrat zaženite hitri prepis, da ga prenesete. Snemanje se nadaljuje.</string>
+    <string name="live_transcript_not_for_language">Besede v živo za ta jezik niso na voljo. Posnetek bo prepisan, ko ustavite snemanje.</string>
+    <string name="live_transcript_unavailable">Prepis v živo se je ustavil. Snemanje se nadaljuje.</string>
+    <string name="settings_live_transcript_title">Prepis v živo med snemanjem</string>
+    <string name="settings_live_transcript_subtitle">Prikaže besede med govorjenjem. Porabi več baterije. Potrebuje model Hitro za vaš jezik (Android 10 ali novejši).</string>
+</resources>

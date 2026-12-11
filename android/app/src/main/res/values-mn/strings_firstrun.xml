@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s хэлээр бичвэр болгож байна</string>
+    <string name="first_run_language_body">Хэл бүр нэг удаа татагдаж, дараа нь интернетгүйгээр утсан дээр бичвэр болгоно.</string>
+    <string name="first_run_language_change">Өөрчлөх</string>
+    <string name="first_run_language_ok">Зөв байна</string>
+    <string name="first_run_engine_hint">%1$s хэлний хувьд Нарийвчлалтай горим хамаагүй цөөн алдаа гаргадаг: манай туршилтад Хурдан горимын %2$d%% алдаатай харьцуулахад ойролцоогоор %3$d%% алдаатай. Энэ нь %4$d MB-ын нэг удаагийн татаалт юм.</string>
+    <string name="first_run_engine_use">Нарийвчлалтайг ашиглах</string>
+    <string name="first_run_engine_on">Нарийвчлалтай горим асаалттай. Анх бичвэр болгохдоо %1$d MB татна, нэг удаа.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">ប្រតិចារិកផ្ទាល់</string>
+    <string name="live_transcript_starting">កំពុងរៀបចំ...</string>
+    <string name="live_transcript_listening">កំពុងស្តាប់...</string>
+    <string name="live_transcript_no_model">ប្រតិចារិកផ្ទាល់ត្រូវការម៉ូដែលរហ័ស។ សូមដំណើរការការបម្លែងជាអត្ថបទដោយរហ័សម្តង ដើម្បីទាញយកវា។ ការថតនៅបន្ត។</string>
+    <string name="live_transcript_not_for_language">ពាក្យផ្ទាល់មិនមានសម្រាប់ភាសានេះទេ។ ការថតរបស់អ្នកនឹងត្រូវបម្លែងជាអត្ថបទនៅពេលអ្នកបញ្ឈប់។</string>
+    <string name="live_transcript_unavailable">ប្រតិចារិកផ្ទាល់បានឈប់។ ការថតនៅបន្ត។</string>
+    <string name="settings_live_transcript_title">ប្រតិចារិកផ្ទាល់ពេលកំពុងថត</string>
+    <string name="settings_live_transcript_subtitle">បង្ហាញពាក្យនៅពេលអ្នកនិយាយ។ ប្រើថ្មច្រើនជាង។ ត្រូវការម៉ូដែលរហ័សសម្រាប់ភាសារបស់អ្នក (Android 10 ឬថ្មីជាងនេះ)។</string>
+</resources>

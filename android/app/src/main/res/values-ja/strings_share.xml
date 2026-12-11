@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">ClearVoiceで文字起こし</string>
+    <string name="share_preparing">音声を準備しています…</string>
+    <string name="share_retry">もう一度試す</string>
+    <string name="share_close">閉じる</string>
+    <string name="share_continue">続ける</string>
+    <string name="share_partial">%1$d件を追加しました。%2$d件は開けませんでした。</string>
+    <string name="share_added_many">追加した音声ファイル:%1$d件</string>
+    <string name="share_err_copy">ClearVoiceは共有されたファイルを読み込めませんでした。もう一度共有してください。</string>
+    <string name="share_err_no_space">この音声を開くための空き容量がスマートフォンに足りません。</string>
+    <string name="share_err_too_long">この音声は長すぎて開けません。ClearVoiceでは2時間、300 MBまでのファイルを扱えます。</string>
+    <string name="share_err_no_audio">このファイルには音声が含まれていません。</string>
+    <string name="share_err_unreadable">ClearVoiceはこの音声を再生できませんでした。破損しているか、このスマートフォンが対応していない形式の可能性があります。</string>
+</resources>

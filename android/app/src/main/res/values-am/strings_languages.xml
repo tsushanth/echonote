@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">የመገልበጥ ቋንቋ</string>
+    <string name="language_picker_close">ዝጋ</string>
+    <string name="language_picker_intro">ባጆቹ የተገኙት በንባብ ንግግር ላይ ከተደረጉ ሙከራዎች ነው። ጫጫታ፣ ዘዬ ወይም ቀበሌኛ ያላቸው እውነተኛ ቀረጻዎች የበለጠ ከባድ ናቸው፣ ስለዚህ ከቁጥሮቹ ከሚታሰበው በላይ ስህተቶችን ይጠብቁ።</string>
+    <string name="language_section_supported">የሚደገፉ</string>
+    <string name="language_section_experimental">ሙከራዊ፦ ብዙ ስህተቶችን ይጠብቁ</string>
+    <string name="language_section_bigger_phone">ትልቅ አቅም ያለው ስልክ ያስፈልጋል</string>
+    <string name="language_section_not_yet">እስካሁን አይደገፍም</string>
+    <string name="language_badge_supported">የሚደገፍ</string>
+    <string name="language_badge_experimental">ሙከራዊ</string>
+    <string name="language_accurate_size">ትክክለኛ፦ %1$s፣ %2$d MB ማውረድ፣ አንድ ጊዜ ብቻ።</string>
+    <string name="language_accurate_size_large">ትክክለኛ፦ %1$s፣ %2$d MB ማውረድ፣ አንድ ጊዜ ብቻ። ትልቅ ማውረድ፦ Wi-Fi ይጠቀሙ።</string>
+    <string name="language_fast_size">ፈጣን፦ %1$d MB ማውረድ፣ አንድ ጊዜ ብቻ።</string>
+    <string name="language_fast_unavailable">ለዚህ ቋንቋ ፈጣን ሞዴል የለም። ሁልጊዜ ትክክለኛው ጥቅም ላይ ይውላል።</string>
+    <string name="language_fast_poor">ፈጣን ለዚህ ቋንቋ በቂ ትክክለኛ አይደለም፣ ስለዚህ ሁልጊዜ ትክክለኛው ጥቅም ላይ ይውላል።</string>
+    <string name="language_ram_smaller">ይህ ስልክ ለምርጡ ሞዴል ከሚያስፈልገው ያነሰ ማህደረ ትውስታ አለው፣ ስለዚህ ያነሰ ሞዴል ጥቅም ላይ ይውላል፣ ውጤቱም ያነሰ ትክክለኛ ነው።</string>
+    <string name="language_ram_needs_bigger">6 GB ወይም ከዚያ በላይ ማህደረ ትውስታ ያለው ስልክ ያስፈልገዋል (%1$s፣ %2$d MB)። ይህ ስልክ ሊያሄደው አይችልም።</string>
+    <string name="language_not_yet_closest">እስካሁን አይደገፍም፦ በሙከራችን %1$d%% ስህተት አስመዝግቧል። በጣም የቀረበው ያለው፦ %2$s።</string>
+    <string name="language_not_yet_none">እስካሁን አይደገፍም፦ በሙከራችን %1$d%% ስህተት አስመዝግቧል፣ ለመጠቀም በጣም ብዙ ነው። የቀረበ ምንም የለም።</string>
+    <string name="settings_accurate_fast_unavailable">%1$s ፈጣን ሞዴል የለውም፣ ስለዚህ ሁልጊዜ ትክክለኛው (%2$s፣ %3$d MB ማውረድ፣ አንድ ጊዜ ብቻ) ጥቅም ላይ ይውላል።</string>
+    <string name="settings_accurate_fast_poor">ፈጣን ለ%1$s በቂ ትክክለኛ አይደለም፣ ስለዚህ ሁልጊዜ ትክክለኛው (%2$s፣ %3$d MB ማውረድ፣ አንድ ጊዜ ብቻ) ጥቅም ላይ ይውላል።</string>
+    <string name="settings_accurate_needs_bigger">%1$s 6 GB ወይም ከዚያ በላይ ማህደረ ትውስታ ያለው ስልክ ያስፈልገዋል (%2$s፣ %3$d MB)። ይህ ስልክ ሊያሄደው አይችልም።</string>
+    <string name="settings_language_experimental_note">%1$s ሙከራዊ ነው፦ በሙከራችን ወደ %2$d%% የሚሆነው ስህተት ነበር።</string>
+    <string name="language_dialect_warning">%1$s እንደ ዜና እና ንግግር ላሉ መደበኛ (ሥርዓታዊ) ንግግሮች ይሠራል። የዕለት ተዕለት የዘዬ ንግግር በጣም የከፋ ነው፦ በግብፅ ዘዬ ሙከራችን ከቃላቱ ሁለት ሦስተኛው ያህል ስህተት ነበር።</string>
+    <string name="language_search_hint">ቋንቋዎችን ይፈልጉ</string>
+    <string name="language_search_no_match">ከፍለጋዎ ጋር የሚዛመድ ቋንቋ የለም።</string>
+</resources>

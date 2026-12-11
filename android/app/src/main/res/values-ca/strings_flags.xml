@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Marca les paraules dubtoses</string>
+    <string name="flags_setting_desc">Subratlla les paraules amb què una segona comprovació no coincideix. Requereix la qualitat Precisa, una baixada única d\'uns 45 MB (el model Ràpid) i afegeix temps de processament. S\'executa al dispositiu.</string>
+    <string name="flags_setting_unsupported">No està disponible per a %1$s, per tant no es marca cap paraula.</string>
+    <string name="flags_a11y_unsure">dubtós</string>
+</resources>

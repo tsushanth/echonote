@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">የቀጥታ ቅጂ ጽሑፍ</string>
+    <string name="live_transcript_starting">በማዘጋጀት ላይ...</string>
+    <string name="live_transcript_listening">በማዳመጥ ላይ...</string>
+    <string name="live_transcript_no_model">የቀጥታ ቅጂ ጽሑፍ ፈጣን ሞዴል ያስፈልገዋል። ለማውረድ አንድ ጊዜ የፈጣን ጽሑፍ ቅጂ ያሂዱ። ቀረጻው ይቀጥላል።</string>
+    <string name="live_transcript_not_for_language">የቀጥታ ቃላት ለዚህ ቋንቋ አይገኙም። ቀረጻዎ ሲያቆሙ ወደ ጽሑፍ ይቀየራል።</string>
+    <string name="live_transcript_unavailable">የቀጥታ ቅጂ ጽሑፍ ቆሟል። ቀረጻው ይቀጥላል።</string>
+    <string name="settings_live_transcript_title">በሚቀዱበት ጊዜ የቀጥታ ቅጂ ጽሑፍ</string>
+    <string name="settings_live_transcript_subtitle">በሚናገሩበት ጊዜ ቃላትን ያሳያል። ብዙ ባትሪ ይጠቀማል። ለቋንቋዎ ፈጣን ሞዴል ያስፈልገዋል (Android 10 ወይም አዲስ)።</string>
+</resources>

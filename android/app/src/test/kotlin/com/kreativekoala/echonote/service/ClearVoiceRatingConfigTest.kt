@@ -18,7 +18,7 @@ class ClearVoiceRatingConfigTest {
     fun onlyTheMomentAndDayGatesAreLoosened() {
         val default = RatingPolicy.Config()
         assertEquals(1, config.minMoments)
-        assertEquals(1, config.minDaysSinceFirstOpen)
+        assertEquals(0, config.minDaysSinceFirstOpen)
         assertEquals(default.maxAttempts, config.maxAttempts)
         assertEquals(listOf(60, 120), config.gapsDays)
         assertEquals(default.errorQuietHours, config.errorQuietHours)
@@ -27,12 +27,17 @@ class ClearVoiceRatingConfigTest {
     }
 
     @Test
-    fun asksAfterTheFirstMomentOnDayOneButNotOnDayZero() {
+    fun asksAfterTheFirstMomentOnInstallDay() {
         val state = RatingPolicy.State(firstOpenAt = t0, moments = 1)
-        assertEquals(Decision.Wait("too_early"), RatingPolicy.decide(state, t0 + day - 1, config, Trigger.MOMENT))
-        assertEquals(Decision.Ask, RatingPolicy.decide(state, t0 + day, config, Trigger.MOMENT))
+        assertEquals(Decision.Ask, RatingPolicy.decide(state, t0 + 60_000, config, Trigger.MOMENT))
         // the shared defaults would still be waiting here
         assertTrue(RatingPolicy.decide(state, t0 + day, RatingPolicy.Config(), Trigger.MOMENT) is Decision.Wait)
+    }
+
+    @Test
+    fun noMomentNoAsk() {
+        val state = RatingPolicy.State(firstOpenAt = t0, moments = 0)
+        assertEquals(Decision.Wait("not_enough_moments"), RatingPolicy.decide(state, t0 + day, config, Trigger.MOMENT))
     }
 
     @Test

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Tikslus modelis reikalauja daugiau atminties, nei turi šis telefonas, todėl kalbai %1$s naudojamas Greitas. Kalbėtojų žymos nepasiekiamos.</string>
+    <string name="settings_accurate_lowram_smaller">Šiame telefone yra mažiau atminties, nei reikia geriausiam modeliui, todėl Tikslus naudoja mažesnį modelį (%1$d MB atsisiuntimas, vieną kartą). Jis šiek tiek mažiau tikslus nei telefonuose su daugiau atminties. Kalbėtojų žymos vis tiek veikia.</string>
+</resources>

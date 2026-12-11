@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">લાઇવ ટ્રાન્સ્ક્રિપ્ટ</string>
+    <string name="live_transcript_starting">તૈયાર થઈ રહ્યું છે...</string>
+    <string name="live_transcript_listening">સાંભળી રહ્યું છે...</string>
+    <string name="live_transcript_no_model">લાઇવ ટ્રાન્સ્ક્રિપ્ટ માટે ઝડપી મોડેલ જોઈએ. તેને ડાઉનલોડ કરવા એક વાર ઝડપી ટ્રાન્સ્ક્રિપ્શન ચલાવો. રેકોર્ડિંગ ચાલુ રહે છે.</string>
+    <string name="live_transcript_not_for_language">આ ભાષા માટે લાઇવ શબ્દો ઉપલબ્ધ નથી. તમે રોકો ત્યારે તમારા રેકોર્ડિંગનું ટ્રાન્સ્ક્રિપ્શન થાય છે.</string>
+    <string name="live_transcript_unavailable">લાઇવ ટ્રાન્સ્ક્રિપ્ટ બંધ થઈ. રેકોર્ડિંગ ચાલુ રહે છે.</string>
+    <string name="settings_live_transcript_title">રેકોર્ડિંગ દરમિયાન લાઇવ ટ્રાન્સ્ક્રિપ્ટ</string>
+    <string name="settings_live_transcript_subtitle">તમે બોલો તેમ શબ્દો બતાવે છે. વધુ બેટરી વાપરે છે. તમારી ભાષા માટે ઝડપી મોડેલ જોઈએ (Android 10 કે નવું).</string>
+</resources>

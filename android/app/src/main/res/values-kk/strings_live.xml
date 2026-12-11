@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Тікелей транскрипт</string>
+    <string name="live_transcript_starting">Дайындалуда...</string>
+    <string name="live_transcript_listening">Тыңдауда...</string>
+    <string name="live_transcript_no_model">Тікелей транскрипт үшін Жылдам модель қажет. Оны жүктеу үшін Жылдам транскрипцияны бір рет іске қосыңыз. Жазба жалғасады.</string>
+    <string name="live_transcript_not_for_language">Бұл тіл үшін тікелей сөздер қолжетімсіз. Жазбаңыз тоқтатқанда транскрипцияланады.</string>
+    <string name="live_transcript_unavailable">Тікелей транскрипт тоқтады. Жазба жалғасады.</string>
+    <string name="settings_live_transcript_title">Жазу кезіндегі тікелей транскрипт</string>
+    <string name="settings_live_transcript_subtitle">Сөйлегенде сөздерді көрсетеді. Батареяны көбірек пайдаланады. Тіліңіз үшін Жылдам модель қажет (Android 10 немесе жаңарақ).</string>
+</resources>

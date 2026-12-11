@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Транскрыпцыя на мове: %1$s</string>
+    <string name="first_run_language_body">Кожная мова спампоўваецца адзін раз, потым транскрыбуецца на вашым тэлефоне без інтэрнэту.</string>
+    <string name="first_run_language_change">Змяніць</string>
+    <string name="first_run_language_ok">Усё правільна</string>
+    <string name="first_run_engine_hint">Для мовы %1$s рэжым «Дакладна» памыляецца значна радзей: каля %3$d%% памылак супраць %2$d%% у рэжыме «Хутка» ў нашым тэсце. Гэта загрузка %4$d MB, адзін раз.</string>
+    <string name="first_run_engine_use">Выкарыстоўваць «Дакладна»</string>
+    <string name="first_run_engine_on">Рэжым «Дакладна» ўключаны. Пры першай транскрыпцыі ён спампуе %1$d MB, адзін раз.</string>
+</resources>

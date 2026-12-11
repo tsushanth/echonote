@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Weka alama maneno yasiyo na uhakika</string>
+    <string name="flags_setting_desc">Huweka mstari chini ya maneno ambayo ukaguzi wa pili haukubaliani nayo. Inahitaji ubora wa Accurate, upakuaji wa mara moja wa takriban MB 45 (muundo wa Fast) na huongeza muda wa uchakataji. Huendeshwa kwenye kifaa chako.</string>
+    <string name="flags_setting_unsupported">Haipatikani kwa %1$s, kwa hivyo hakuna maneno yanayowekwa alama.</string>
+    <string name="flags_a11y_unsure">haina uhakika</string>
+</resources>

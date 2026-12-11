@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Marcar palabras incertas</string>
+    <string name="flags_setting_desc">Subliña as palabras coas que non concorda unha segunda comprobación. Require a calidade Accurate, unha descarga única duns 45 MB (o modelo Fast) e aumenta o tempo de procesamento. Execútase no teu dispositivo.</string>
+    <string name="flags_setting_unsupported">Non está dispoñible para %1$s, así que non se marca ningunha palabra.</string>
+    <string name="flags_a11y_unsure">incerto</string>
+</resources>

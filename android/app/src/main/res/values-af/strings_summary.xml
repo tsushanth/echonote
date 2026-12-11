@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Som op</string>
+    <string name="summary_title_key_points">Hoofpunte</string>
+    <string name="summary_title_ai">Opsomming</string>
+    <string name="summary_note_extracted">Sinne uit die transkripsie gekies</string>
+    <string name="summary_note_ai">Geskryf deur KI op die toestel</string>
+    <string name="summary_working">Soek hoofpunte…</string>
+    <string name="summary_too_short">Hierdie transkripsie is te kort om op te som.</string>
+    <string name="summary_stale">Die transkripsie het verander nadat hierdie hoofpunte gemaak is.</string>
+    <string name="summary_update">Dateer op</string>
+    <string name="summary_copy">Kopieer hoofpunte</string>
+    <string name="summary_copied">Hoofpunte gekopieer</string>
+    <string name="summary_hide">Versteek hoofpunte</string>
+    <string name="summary_show">Wys hoofpunte</string>
+</resources>

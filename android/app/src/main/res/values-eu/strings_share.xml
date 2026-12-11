@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Transkribatu ClearVoice-rekin</string>
+    <string name="share_preparing">Zure audioa prestatzen…</string>
+    <string name="share_retry">Saiatu berriro</string>
+    <string name="share_close">Itxi</string>
+    <string name="share_continue">Jarraitu</string>
+    <string name="share_partial">%1$d gehitu dira, %2$d ezin izan dira ireki.</string>
+    <string name="share_added_many">Gehitutako audio-fitxategiak: %1$d</string>
+    <string name="share_err_copy">ClearVoice-k ezin izan du partekatutako fitxategia irakurri. Saiatu berriro partekatzen.</string>
+    <string name="share_err_no_space">Ez dago nahikoa toki libre telefono honetan audio hau irekitzeko.</string>
+    <string name="share_err_too_long">Audio hau luzeegia da irekitzeko. ClearVoice-k 2 ordura eta 300 MB-ra arteko fitxategiak onartzen ditu.</string>
+    <string name="share_err_no_audio">Fitxategi honetan ez dago audiorik.</string>
+    <string name="share_err_unreadable">ClearVoice-k ezin izan du audio hau erreproduzitu. Baliteke hondatuta egotea edo telefono honek onartzen ez duen formatuan egotea.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Taka saman</string>
+    <string name="summary_title_key_points">Lykilatriði</string>
+    <string name="summary_title_ai">Samantekt</string>
+    <string name="summary_note_extracted">Setningar valdar úr umrituninni</string>
+    <string name="summary_note_ai">Skrifað af gervigreind í tækinu</string>
+    <string name="summary_working">Finn lykilatriði…</string>
+    <string name="summary_too_short">Þessi umritun er of stutt til að taka saman.</string>
+    <string name="summary_stale">Umritunin breyttist eftir að þessi lykilatriði voru búin til.</string>
+    <string name="summary_update">Uppfæra</string>
+    <string name="summary_copy">Afrita lykilatriði</string>
+    <string name="summary_copied">Lykilatriði afrituð</string>
+    <string name="summary_hide">Fela lykilatriði</string>
+    <string name="summary_show">Sýna lykilatriði</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">ტრანსკრიფცია: %1$s</string>
+    <string name="first_run_language_body">თითოეული ენა ერთხელ ჩამოიტვირთება, შემდეგ კი ტრანსკრიფცია თქვენს ტელეფონზე ინტერნეტის გარეშე მოხდება.</string>
+    <string name="first_run_language_change">შეცვლა</string>
+    <string name="first_run_language_ok">სწორია</string>
+    <string name="first_run_engine_hint">%1$s-ისთვის „ზუსტი“ რეჟიმი გაცილებით ნაკლებ შეცდომას უშვებს: ჩვენს ტესტში დაახლოებით %3$d%% შეცდომა, „სწრაფი“ რეჟიმის %2$d%%-ის წინააღმდეგ. ჩამოსატვირთია %4$d MB, ერთხელ.</string>
+    <string name="first_run_engine_use">„ზუსტის“ გამოყენება</string>
+    <string name="first_run_engine_on">„ზუსტი“ ჩართულია. პირველი ტრანსკრიფციისას ჩამოიტვირთება %1$d MB, ერთხელ.</string>
+</resources>

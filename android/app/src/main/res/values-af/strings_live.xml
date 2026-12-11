@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Lewendige transkripsie</string>
+    <string name="live_transcript_starting">Maak gereed...</string>
+    <string name="live_transcript_listening">Luister...</string>
+    <string name="live_transcript_no_model">Lewendige transkripsie vereis die Vinnig-model. Voer een keer \'n Vinnig-transkripsie uit om dit af te laai. Opname gaan voort.</string>
+    <string name="live_transcript_not_for_language">Lewendige woorde is nie vir hierdie taal beskikbaar nie. Jou opname word getranskribeer wanneer jy stop.</string>
+    <string name="live_transcript_unavailable">Lewendige transkripsie het gestop. Opname gaan voort.</string>
+    <string name="settings_live_transcript_title">Lewendige transkripsie tydens opname</string>
+    <string name="settings_live_transcript_subtitle">Wys woorde terwyl jy praat. Gebruik meer battery. Vereis die Vinnig-model vir jou taal (Android 10 of nuwer).</string>
+</resources>

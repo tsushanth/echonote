@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">පිටපත් කිරීමේ භාෂාව</string>
+    <string name="language_picker_close">වසන්න</string>
+    <string name="language_picker_intro">ලකුණු ලැබෙන්නේ කියවූ කථනය මත කළ පරීක්ෂණවලින්. ඝෝෂාව, උච්චාරණ හෝ උපභාෂා සහිත සැබෑ පටිගත කිරීම් වඩා අපහසු බැවින්, සංඛ්‍යාවලින් පෙනෙනවාට වඩා වැරදි බලාපොරොත්තු වන්න.</string>
+    <string name="language_section_supported">සහාය දක්වයි</string>
+    <string name="language_section_experimental">පරීක්ෂණාත්මක: බොහෝ වැරදි බලාපොරොත්තු වන්න</string>
+    <string name="language_section_bigger_phone">විශාල දුරකථනයක් අවශ්‍යයි</string>
+    <string name="language_section_not_yet">තවම සහාය නොදක්වයි</string>
+    <string name="language_badge_supported">සහාය දක්වයි</string>
+    <string name="language_badge_experimental">පර්යේෂණාත්මක</string>
+    <string name="language_accurate_size">නිවැරදි: %1$s, %2$d MB බාගැනීමක්, එක් වරක් පමණි.</string>
+    <string name="language_accurate_size_large">නිවැරදි: %1$s, %2$d MB බාගැනීමක්, එක් වරක් පමණි. විශාල බාගැනීමකි: Wi-Fi භාවිත කරන්න.</string>
+    <string name="language_fast_size">වේගවත්: %1$d MB බාගැනීමක්, එක් වරක් පමණි.</string>
+    <string name="language_fast_unavailable">මෙම භාෂාවට වේගවත් ආකෘතියක් නැත. සෑම විටම නිවැරදි ආකෘතිය භාවිත වේ.</string>
+    <string name="language_fast_poor">මෙම භාෂාව සඳහා වේගවත් ආකෘතිය ප්‍රමාණවත් තරම් නිවැරදි නැත, එබැවින් සෑම විටම නිවැරදි ආකෘතිය භාවිත වේ.</string>
+    <string name="language_ram_smaller">හොඳම ආකෘතියට අවශ්‍ය මතකයට වඩා මෙම දුරකථනයේ මතකය අඩුය, එබැවින් කුඩා ආකෘතියක් භාවිත කෙරේ, ප්‍රතිඵල එතරම් නිවැරදි නොවේ.</string>
+    <string name="language_ram_needs_bigger">මතකය 6 GB හෝ ඊට වැඩි දුරකථනයක් අවශ්‍යයි (%1$s, %2$d MB). මෙම දුරකථනයට එය ක්‍රියාත්මක කළ නොහැක.</string>
+    <string name="language_not_yet_closest">තවම සහාය නොදක්වයි: අපගේ පරීක්ෂණයේදී එය %1$d%% වැරදි ප්‍රමාණයක් ලබා ගත්තේය. ලබා ගත හැකි ළඟම භාෂාව: %2$s.</string>
+    <string name="language_not_yet_none">තවම සහාය නොදක්වයි: අපගේ පරීක්ෂණයේදී එය %1$d%% වැරදි ප්‍රමාණයක් ලබා ගත්තේය, ප්‍රයෝජනවත් වීමට නම් එය බොහෝ වැඩිය. ළඟම ඇති භාෂාවක් නැත.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s සඳහා වේගවත් ආකෘතියක් නැත, එබැවින් සෑම විටම නිවැරදි ආකෘතිය (%2$s, %3$d MB බාගැනීමක්, එක් වරක් පමණි) භාවිත වේ.</string>
+    <string name="settings_accurate_fast_poor">%1$s සඳහා වේගවත් ආකෘතිය ප්‍රමාණවත් තරම් නිවැරදි නැත, එබැවින් සෑම විටම නිවැරදි ආකෘතිය (%2$s, %3$d MB බාගැනීමක්, එක් වරක් පමණි) භාවිත වේ.</string>
+    <string name="settings_accurate_needs_bigger">%1$s සඳහා මතකය 6 GB හෝ ඊට වැඩි දුරකථනයක් අවශ්‍යයි (%2$s, %3$d MB). මෙම දුරකථනයට එය ක්‍රියාත්මක කළ නොහැක.</string>
+    <string name="settings_language_experimental_note">%1$s පර්යේෂණාත්මකයි: අපගේ පරීක්ෂණයේදී එයින් ආසන්න වශයෙන් %2$d%% ක් වැරදි විය.</string>
+    <string name="language_dialect_warning">%1$s ප්‍රවෘත්ති සහ දේශන වැනි සම්මත (විධිමත්) කථනය සඳහා හොඳින් ක්‍රියා කරයි. එදිනෙදා උපභාෂා කථනය සඳහා එය බොහෝ අඩුය: අපගේ ඊජිප්තු උපභාෂා පරීක්ෂණයේදී වචනවලින් තුනෙන් දෙකක් පමණ වැරදි විය.</string>
+    <string name="language_search_hint">භාෂා සොයන්න</string>
+    <string name="language_search_no_match">ඔබේ සෙවුමට ගැළපෙන භාෂාවක් නැත.</string>
+</resources>

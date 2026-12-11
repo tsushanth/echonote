@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">Later</string>
     <string name="recording_error_permission">Toestemming voor de microfoon is nodig om audio op te nemen.</string>
     <string name="widget_description">ClearVoice-widget</string>
+    <string name="recording_state_recovered">Hersteld na een onderbreking</string>
+    <string name="recording_state_interrupted">Onderbroken: audio kan beschadigd zijn</string>
 </resources>

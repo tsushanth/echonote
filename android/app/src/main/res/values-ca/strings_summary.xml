@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Resumeix</string>
+    <string name="summary_title_key_points">Punts clau</string>
+    <string name="summary_title_ai">Resum</string>
+    <string name="summary_note_extracted">Frases triades de la transcripció</string>
+    <string name="summary_note_ai">Escrit per IA al dispositiu</string>
+    <string name="summary_working">Cercant els punts clau…</string>
+    <string name="summary_too_short">Aquesta transcripció és massa curta per resumir-la.</string>
+    <string name="summary_stale">La transcripció ha canviat després de crear aquests punts clau.</string>
+    <string name="summary_update">Actualitza</string>
+    <string name="summary_copy">Copia els punts clau</string>
+    <string name="summary_copied">Punts clau copiats</string>
+    <string name="summary_hide">Amaga els punts clau</string>
+    <string name="summary_show">Mostra els punts clau</string>
+</resources>

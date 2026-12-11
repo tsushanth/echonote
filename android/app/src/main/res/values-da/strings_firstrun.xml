@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Transskriberer på %1$s</string>
+    <string name="first_run_language_body">Hvert sprog downloades én gang og transskriberes derefter på din telefon uden internet.</string>
+    <string name="first_run_language_change">Skift</string>
+    <string name="first_run_language_ok">Det er rigtigt</string>
+    <string name="first_run_engine_hint">For %1$s giver Nøjagtig langt færre fejl: ca. %3$d%% fejl mod %2$d%% for Hurtig i vores test. Det er en download på %4$d MB, én gang.</string>
+    <string name="first_run_engine_use">Brug Nøjagtig</string>
+    <string name="first_run_engine_on">Nøjagtig er slået til. Den downloader %1$d MB, første gang du transskriberer, én gang.</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Транскрипция тілі</string>
+    <string name="language_picker_close">Жабу</string>
+    <string name="language_picker_intro">Белгілер оқылған сөйлеуді тексеру нәтижелерінен алынған. Шу, акцент немесе диалекті бар нақты жазбалар қиынырақ, сондықтан қателер сандар көрсеткеннен көп болуы мүмкін.</string>
+    <string name="language_section_supported">Қолдау көрсетіледі</string>
+    <string name="language_section_experimental">Эксперименттік: қателер көп болады</string>
+    <string name="language_section_bigger_phone">Қуаттырақ телефон қажет</string>
+    <string name="language_section_not_yet">Әзірге қолдау көрсетілмейді</string>
+    <string name="language_badge_supported">Қолдау бар</string>
+    <string name="language_badge_experimental">Эксперименттік</string>
+    <string name="language_accurate_size">Дәл: %1$s, %2$d MB жүктеу, бір рет.</string>
+    <string name="language_accurate_size_large">Дәл: %1$s, %2$d MB жүктеу, бір рет. Үлкен жүктеме: Wi-Fi пайдаланыңыз.</string>
+    <string name="language_fast_size">Жылдам: %1$d MB жүктеу, бір рет.</string>
+    <string name="language_fast_unavailable">Бұл тіл үшін Жылдам модель жоқ. Әрдайым Дәл модель қолданылады.</string>
+    <string name="language_fast_poor">Жылдам модель бұл тіл үшін жеткілікті дәл емес, сондықтан әрдайым Дәл модель қолданылады.</string>
+    <string name="language_ram_smaller">Бұл телефонның жады ең жақсы модельге қажет жадтан аз, сондықтан кішірек модель қолданылады және нәтиже азырақ дәл болады.</string>
+    <string name="language_ram_needs_bigger">Жады 6 GB немесе одан көп телефон қажет (%1$s, %2$d MB). Бұл телефон оны іске қоса алмайды.</string>
+    <string name="language_not_yet_closest">Әзірге қолдау жоқ: біздің сынақта қате үлесі %1$d%% болды. Ең жақын қолжетімді тіл: %2$s.</string>
+    <string name="language_not_yet_none">Әзірге қолдау жоқ: біздің сынақта қате үлесі %1$d%% болды, бұл пайдалануға тым көп. Жақын қолжетімді тіл жоқ.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s тілі үшін Жылдам модель жоқ, сондықтан әрдайым Дәл модель (%2$s, %3$d MB жүктеу, бір рет) қолданылады.</string>
+    <string name="settings_accurate_fast_poor">Жылдам модель %1$s тілі үшін жеткілікті дәл емес, сондықтан әрдайым Дәл модель (%2$s, %3$d MB жүктеу, бір рет) қолданылады.</string>
+    <string name="settings_accurate_needs_bigger">%1$s тілі үшін жады 6 GB немесе одан көп телефон қажет (%2$s, %3$d MB). Бұл телефон оны іске қоса алмайды.</string>
+    <string name="settings_language_experimental_note">%1$s тілі эксперименттік: біздің сынақта оның шамамен %2$d%% қате шықты.</string>
+    <string name="language_dialect_warning">%1$s тілі стандартты (ресми) сөйлеуге, мысалы, жаңалықтар мен дәрістерге жарайды. Күнделікті диалектті сөйлеуде нәтиже әлдеқайда нашар: біздің мысыр диалектісі сынағында сөздердің шамамен үштен екісі қате болды.</string>
+    <string name="language_search_hint">Тілдерді іздеу</string>
+    <string name="language_search_no_match">Іздеуіңізге сәйкес тіл жоқ.</string>
+</resources>

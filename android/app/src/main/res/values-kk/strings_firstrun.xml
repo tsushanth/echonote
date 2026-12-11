@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Транскрипция тілі: %1$s</string>
+    <string name="first_run_language_body">Әр тіл бір рет жүктеледі, содан кейін телефонда интернетсіз транскрипцияланады.</string>
+    <string name="first_run_language_change">Өзгерту</string>
+    <string name="first_run_language_ok">Дұрыс</string>
+    <string name="first_run_engine_hint">%1$s үшін Accurate қателерді айтарлықтай аз жібереді: біздің сынақта қателер шамамен %3$d%%, ал Fast үшін %2$d%%. Жүктеу көлемі - %4$d MB, бір рет.</string>
+    <string name="first_run_engine_use">Accurate қолдану</string>
+    <string name="first_run_engine_on">Accurate қосулы. Алғаш транскрипциялағанда %1$d MB жүктеледі, бір рет.</string>
+</resources>

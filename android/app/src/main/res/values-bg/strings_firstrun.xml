@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Транскрибиране на %1$s</string>
+    <string name="first_run_language_body">Всеки език се изтегля веднъж, след което се транскрибира на телефона ви без интернет.</string>
+    <string name="first_run_language_change">Промени</string>
+    <string name="first_run_language_ok">Изглежда правилно</string>
+    <string name="first_run_engine_hint">За %1$s режимът Точно прави далеч по-малко грешки: около %3$d%% грешки срещу %2$d%% за Бързо в нашия тест. Изтеглянето е %4$d MB, еднократно.</string>
+    <string name="first_run_engine_use">Използвай Точно</string>
+    <string name="first_run_engine_on">Точно е включено. Изтегля %1$d MB при първото транскрибиране, еднократно.</string>
+</resources>

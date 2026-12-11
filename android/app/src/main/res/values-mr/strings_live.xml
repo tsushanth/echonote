@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">थेट ट्रान्सक्रिप्ट</string>
+    <string name="live_transcript_starting">तयारी सुरू आहे...</string>
+    <string name="live_transcript_listening">ऐकत आहे...</string>
+    <string name="live_transcript_no_model">थेट ट्रान्सक्रिप्टसाठी जलद मॉडेल लागते. ते डाउनलोड करण्यासाठी एकदा जलद ट्रान्सक्रिप्शन चालवा. रेकॉर्डिंग सुरू राहते.</string>
+    <string name="live_transcript_not_for_language">या भाषेसाठी थेट शब्द उपलब्ध नाहीत. तुम्ही थांबवल्यावर तुमच्या रेकॉर्डिंगचे ट्रान्सक्रिप्शन केले जाते.</string>
+    <string name="live_transcript_unavailable">थेट ट्रान्सक्रिप्ट थांबले. रेकॉर्डिंग सुरू आहे.</string>
+    <string name="settings_live_transcript_title">रेकॉर्डिंग करताना थेट ट्रान्सक्रिप्ट</string>
+    <string name="settings_live_transcript_subtitle">तुम्ही बोलताना शब्द दाखवते. जास्त बॅटरी वापरते. तुमच्या भाषेसाठी जलद मॉडेल लागते (Android 10 किंवा नवीन).</string>
+</resources>

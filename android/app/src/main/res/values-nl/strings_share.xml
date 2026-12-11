@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Transcribeer met ClearVoice</string>
+    <string name="share_preparing">Je audio wordt voorbereid…</string>
+    <string name="share_retry">Opnieuw proberen</string>
+    <string name="share_close">Sluiten</string>
+    <string name="share_continue">Doorgaan</string>
+    <string name="share_partial">%1$d toegevoegd, %2$d kon niet worden geopend.</string>
+    <string name="share_added_many">Audiobestanden toegevoegd: %1$d</string>
+    <string name="share_err_copy">ClearVoice kan het gedeelde bestand niet lezen. Probeer het opnieuw te delen.</string>
+    <string name="share_err_no_space">Er is niet genoeg vrije ruimte op deze telefoon om deze audio te openen.</string>
+    <string name="share_err_too_long">Deze audio is te lang om te openen. ClearVoice accepteert bestanden tot 2 uur en 300 MB.</string>
+    <string name="share_err_no_audio">Dit bestand bevat geen audio.</string>
+    <string name="share_err_unreadable">ClearVoice kan deze audio niet afspelen. Het bestand is mogelijk beschadigd of heeft een indeling die deze telefoon niet ondersteunt.</string>
+</resources>

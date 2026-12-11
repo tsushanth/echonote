@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">សម្គាល់ពាក្យមិនច្បាស់</string>
+    <string name="flags_setting_desc">គូសបន្ទាត់ក្រោមពាក្យដែលការត្រួតពិនិត្យលើកទីពីរមិនយល់ស្រប។ ត្រូវការគុណភាពច្បាស់លាស់ ការទាញយកម្តងប្រហែល 45 MB (ម៉ូដែលលឿន) ហើយបន្ថែមពេលដំណើរការ។ ដំណើរការលើឧបករណ៍របស់អ្នក។</string>
+    <string name="flags_setting_unsupported">មិនមានសម្រាប់ %1$s ដូច្នេះមិនមានពាក្យណាត្រូវបានសម្គាល់ទេ។</string>
+    <string name="flags_a11y_unsure">មិនច្បាស់</string>
+</resources>

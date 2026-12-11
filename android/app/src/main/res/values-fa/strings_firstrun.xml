@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">تبدیل گفتار به متن به زبان %1$s</string>
+    <string name="first_run_language_body">هر زبان یک بار دانلود می‌شود و سپس بدون اینترنت روی گوشی شما به متن تبدیل می‌شود.</string>
+    <string name="first_run_language_change">تغییر</string>
+    <string name="first_run_language_ok">درست است</string>
+    <string name="first_run_engine_hint">برای %1$s، حالت دقیق اشتباهات بسیار کمتری دارد: در آزمایش ما حدود %3$d%% خطا در برابر %2$d%% برای حالت سریع. حجم دانلود آن %4$d MB است و فقط یک بار انجام می‌شود.</string>
+    <string name="first_run_engine_use">استفاده از حالت دقیق</string>
+    <string name="first_run_engine_on">حالت دقیق روشن است. اولین بار که تبدیل به متن را انجام دهید، %1$d MB دانلود می‌شود و فقط یک بار انجام می‌شود.</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Transkripsietaal</string>
+    <string name="language_picker_close">Maak toe</string>
+    <string name="language_picker_intro">Die kentekens kom van toetse op voorgelese spraak. Regte opnames met geraas, aksente of dialekte is moeiliker, so verwag meer foute as wat die syfers aandui.</string>
+    <string name="language_section_supported">Ondersteun</string>
+    <string name="language_section_experimental">Eksperimenteel: verwag baie foute</string>
+    <string name="language_section_bigger_phone">Vereis \'n kragtiger foon</string>
+    <string name="language_section_not_yet">Nog nie ondersteun nie</string>
+    <string name="language_badge_supported">Ondersteun</string>
+    <string name="language_badge_experimental">Eksperimenteel</string>
+    <string name="language_accurate_size">Akkuraat: %1$s, %2$d MB-aflaai, eenmalig.</string>
+    <string name="language_accurate_size_large">Akkuraat: %1$s, %2$d MB-aflaai, eenmalig. Groot aflaai: gebruik Wi-Fi.</string>
+    <string name="language_fast_size">Vinnig: %1$d MB-aflaai, eenmalig.</string>
+    <string name="language_fast_unavailable">Geen Vinnig-model vir hierdie taal nie. Akkuraat word altyd gebruik.</string>
+    <string name="language_fast_poor">Vinnig is nie akkuraat genoeg vir hierdie taal nie, so Akkuraat word altyd gebruik.</string>
+    <string name="language_ram_smaller">Hierdie foon het minder geheue as wat die beste model nodig het, so \'n kleiner een word gebruik en die resultate is minder akkuraat.</string>
+    <string name="language_ram_needs_bigger">Vereis \'n foon met 6 GB geheue of meer (%1$s, %2$d MB). Hierdie foon kan dit nie laat loop nie.</string>
+    <string name="language_not_yet_closest">Nog nie ondersteun nie: dit het %1$d%% foute in ons toets behaal. Naaste beskikbare: %2$s.</string>
+    <string name="language_not_yet_none">Nog nie ondersteun nie: dit het %1$d%% foute in ons toets behaal, te veel om nuttig te wees. Niks naby is beskikbaar nie.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s het geen Vinnig-model nie, so Akkuraat (%2$s, %3$d MB-aflaai, eenmalig) word altyd gebruik.</string>
+    <string name="settings_accurate_fast_poor">Vinnig is nie akkuraat genoeg vir %1$s nie, so Akkuraat (%2$s, %3$d MB-aflaai, eenmalig) word altyd gebruik.</string>
+    <string name="settings_accurate_needs_bigger">%1$s vereis \'n foon met 6 GB geheue of meer (%2$s, %3$d MB). Hierdie foon kan dit nie laat loop nie.</string>
+    <string name="settings_language_experimental_note">%1$s is eksperimenteel: in ons toets was ongeveer %2$d%% daarvan verkeerd.</string>
+    <string name="language_dialect_warning">%1$s werk vir standaard (formele) spraak soos nuus en lesings. Alledaagse dialekspraak is baie slegter: ongeveer twee derdes van die woorde was verkeerd in ons Egiptiese dialektoets.</string>
+    <string name="language_search_hint">Soek tale</string>
+    <string name="language_search_no_match">Geen taal pas by jou soektog nie.</string>
+</resources>

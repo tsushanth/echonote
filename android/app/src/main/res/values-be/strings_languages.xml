@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Мова транскрыпцыі</string>
+    <string name="language_picker_close">Закрыць</string>
+    <string name="language_picker_intro">Значкі атрыманы з тэстаў на чытаным маўленні. Рэальныя запісы з шумам, акцэнтамі або дыялектамі складаней, таму памылак будзе больш, чым паказваюць лічбы.</string>
+    <string name="language_section_supported">Падтрымліваюцца</string>
+    <string name="language_section_experimental">Эксперыментальна: чакайце шмат памылак</string>
+    <string name="language_section_bigger_phone">Патрэбны магутнейшы тэлефон</string>
+    <string name="language_section_not_yet">Пакуль не падтрымліваюцца</string>
+    <string name="language_badge_supported">Падтрымліваецца</string>
+    <string name="language_badge_experimental">Эксперыментальна</string>
+    <string name="language_accurate_size">Дакладны: %1$s, загрузка %2$d MB, адзін раз.</string>
+    <string name="language_accurate_size_large">Дакладны: %1$s, загрузка %2$d MB, адзін раз. Вялікая загрузка: выкарыстоўвайце Wi-Fi.</string>
+    <string name="language_fast_size">Хуткі: загрузка %1$d MB, адзін раз.</string>
+    <string name="language_fast_unavailable">Для гэтай мовы няма Хуткай мадэлі. Заўсёды выкарыстоўваецца Дакладны.</string>
+    <string name="language_fast_poor">Хуткі недастаткова дакладны для гэтай мовы, таму заўсёды выкарыстоўваецца Дакладны.</string>
+    <string name="language_ram_smaller">У гэтым тэлефоне менш памяці, чым патрэбна лепшай мадэлі, таму выкарыстоўваецца меншая, а вынікі менш дакладныя.</string>
+    <string name="language_ram_needs_bigger">Патрэбны тэлефон з 6 GB памяці або больш (%1$s, %2$d MB). Гэты тэлефон не можа яе запусціць.</string>
+    <string name="language_not_yet_closest">Пакуль не падтрымліваецца: у нашым тэсце памылак было %1$d%%. Бліжэйшая даступная: %2$s.</string>
+    <string name="language_not_yet_none">Пакуль не падтрымліваецца: у нашым тэсце памылак было %1$d%%, гэта занадта шмат, каб быць карыснай. Падобных моў няма.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s: няма Хуткай мадэлі, таму заўсёды выкарыстоўваецца Дакладны (%2$s, загрузка %3$d MB, адзін раз).</string>
+    <string name="settings_accurate_fast_poor">Хуткі недастаткова дакладны для мовы %1$s, таму заўсёды выкарыстоўваецца Дакладны (%2$s, загрузка %3$d MB, адзін раз).</string>
+    <string name="settings_accurate_needs_bigger">%1$s: патрэбны тэлефон з 6 GB памяці або больш (%2$s, %3$d MB). Гэты тэлефон не можа яе запусціць.</string>
+    <string name="settings_language_experimental_note">%1$s: эксперыментальная мова, у нашым тэсце каля %2$d%% тэксту атрымалася памылковым.</string>
+    <string name="language_dialect_warning">%1$s працуе для стандартнай (літаратурнай) мовы, напрыклад навін і лекцый. Размоўная дыялектная мова распазнаецца значна горш: у нашым тэсце егіпецкага дыялекту каля двух трэціх слоў былі памылковыя.</string>
+    <string name="language_search_hint">Пошук моў</string>
+    <string name="language_search_no_match">Няма моў, якія адпавядаюць вашаму запыту.</string>
+</resources>

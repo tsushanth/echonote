@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Език на транскрибиране</string>
+    <string name="language_picker_close">Затвори</string>
+    <string name="language_picker_intro">Значките се основават на тестове с четена реч. Истинските записи с шум, акценти или диалекти са по-трудни, затова очаквайте повече грешки, отколкото показват числата.</string>
+    <string name="language_section_supported">Поддържани</string>
+    <string name="language_section_experimental">Експериментални: очаквайте много грешки</string>
+    <string name="language_section_bigger_phone">Изисква по-мощен телефон</string>
+    <string name="language_section_not_yet">Все още не се поддържат</string>
+    <string name="language_badge_supported">Поддържан</string>
+    <string name="language_badge_experimental">Експериментален</string>
+    <string name="language_accurate_size">Точен: %1$s, изтегляне на %2$d MB, еднократно.</string>
+    <string name="language_accurate_size_large">Точен: %1$s, изтегляне на %2$d MB, еднократно. Голямо изтегляне: използвайте Wi-Fi.</string>
+    <string name="language_fast_size">Бърз: изтегляне на %1$d MB, еднократно.</string>
+    <string name="language_fast_unavailable">Няма модел Бърз за този език. Винаги се използва Точен.</string>
+    <string name="language_fast_poor">Бърз не е достатъчно точен за този език, затова винаги се използва Точен.</string>
+    <string name="language_ram_smaller">Този телефон има по-малко памет, отколкото е нужна за най-добрия модел, затова се използва по-малък и резултатите са по-неточни.</string>
+    <string name="language_ram_needs_bigger">Нужен е телефон с 6 GB памет или повече (%1$s, %2$d MB). Този телефон не може да го изпълнява.</string>
+    <string name="language_not_yet_closest">Все още не се поддържа: в нашия тест са отчетени %1$d%% грешки. Най-близък наличен: %2$s.</string>
+    <string name="language_not_yet_none">Все още не се поддържа: в нашия тест са отчетени %1$d%% грешки, твърде много, за да е полезен. Няма наличен близък език.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s няма модел Бърз, затова винаги се използва Точен (%2$s, изтегляне на %3$d MB, еднократно).</string>
+    <string name="settings_accurate_fast_poor">Бърз не е достатъчно точен за %1$s, затова винаги се използва Точен (%2$s, изтегляне на %3$d MB, еднократно).</string>
+    <string name="settings_accurate_needs_bigger">%1$s изисква телефон с 6 GB памет или повече (%2$s, %3$d MB). Този телефон не може да го изпълнява.</string>
+    <string name="settings_language_experimental_note">%1$s е експериментален: в нашия тест около %2$d%% от него са грешни.</string>
+    <string name="language_dialect_warning">%1$s работи за стандартна (официална) реч, като новини и лекции. Ежедневната диалектна реч е много по-лоша: около две трети от думите бяха грешни в нашия тест с египетски диалект.</string>
+    <string name="language_search_hint">Търсене на езици</string>
+    <string name="language_search_no_match">Няма език, който отговаря на търсенето ви.</string>
+</resources>

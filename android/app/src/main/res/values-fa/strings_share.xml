@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">رونویسی با ClearVoice</string>
+    <string name="share_preparing">در حال آماده‌سازی صدای شما…</string>
+    <string name="share_retry">تلاش دوباره</string>
+    <string name="share_close">بستن</string>
+    <string name="share_continue">ادامه</string>
+    <string name="share_partial">%1$d مورد اضافه شد، %2$d مورد باز نشد.</string>
+    <string name="share_added_many">فایل‌های صوتی اضافه‌شده: %1$d</string>
+    <string name="share_err_copy">ClearVoice نتوانست فایل به‌اشتراک‌گذاشته‌شده را بخواند. دوباره آن را به اشتراک بگذارید.</string>
+    <string name="share_err_no_space">فضای خالی کافی برای باز کردن این صدا در این گوشی وجود ندارد.</string>
+    <string name="share_err_too_long">این صدا برای باز کردن بیش از حد طولانی است. ClearVoice فایل‌ها را تا ۲ ساعت و 300 MB می‌پذیرد.</string>
+    <string name="share_err_no_audio">این فایل صدایی ندارد.</string>
+    <string name="share_err_unreadable">ClearVoice نتوانست این صدا را پخش کند. ممکن است خراب باشد یا قالب آن را این گوشی پشتیبانی نکند.</string>
+</resources>

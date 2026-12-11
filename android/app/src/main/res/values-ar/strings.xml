@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">لاحقًا</string>
     <string name="recording_error_permission">إذن الميكروفون مطلوب لتسجيل الصوت.</string>
     <string name="widget_description">أداة ClearVoice</string>
+    <string name="recording_state_recovered">تمت الاستعادة بعد انقطاع</string>
+    <string name="recording_state_interrupted">انقطع التسجيل: قد يكون الصوت تالفًا</string>
 </resources>

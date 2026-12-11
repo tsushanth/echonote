@@ -5,6 +5,7 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import com.kreativekoala.echonote.data.model.AudioFormat
@@ -38,6 +39,25 @@ class SettingsRepository @Inject constructor(
         val HAPTIC_FEEDBACK = booleanPreferencesKey("haptic_feedback")
         val CONTRIBUTE_VOICE_DATA = booleanPreferencesKey("contribute_voice_data")
         val LANGUAGE_PROMPT_DONE = booleanPreferencesKey("language_prompt_done")
+        val PLAYBACK_SPEED = floatPreferencesKey("playback_speed")
+        val SKIP_SILENCE = booleanPreferencesKey("skip_silence")
+    }
+
+    /** Last playback speed the user chose, applied to every recording; clamped by the player when applied. */
+    val playbackSpeed: Flow<Float> = context.dataStore.data.map { prefs ->
+        prefs[Keys.PLAYBACK_SPEED] ?: 1.0f
+    }
+
+    val skipSilence: Flow<Boolean> = context.dataStore.data.map { prefs ->
+        prefs[Keys.SKIP_SILENCE] ?: false
+    }
+
+    suspend fun setPlaybackSpeed(speed: Float) {
+        context.dataStore.edit { it[Keys.PLAYBACK_SPEED] = speed }
+    }
+
+    suspend fun setSkipSilence(enabled: Boolean) {
+        context.dataStore.edit { it[Keys.SKIP_SILENCE] = enabled }
     }
 
     val defaultFormat: Flow<AudioFormat> = context.dataStore.data.map { prefs ->

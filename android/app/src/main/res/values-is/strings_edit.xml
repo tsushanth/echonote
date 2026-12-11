@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Breyta uppskrift</string>
+    <string name="edit_title">Breyta texta</string>
+    <string name="edit_blank">Textinn má ekki vera tómur</string>
+    <string name="edit_save">Vista</string>
+    <string name="edit_cancel">Hætta við</string>
+    <string name="edit_retranscribe_title">Skipta út breytingunum þínum?</string>
+    <string name="edit_retranscribe_body">Ný umritun kemur í stað textans sem þú leiðréttir.</string>
+    <string name="edit_retranscribe_confirm">Umrita aftur</string>
+</resources>

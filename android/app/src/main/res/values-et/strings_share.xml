@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Transkribeeri ClearVoice\'iga</string>
+    <string name="share_preparing">Valmistan teie heli ette…</string>
+    <string name="share_retry">Proovi uuesti</string>
+    <string name="share_close">Sule</string>
+    <string name="share_continue">Jätka</string>
+    <string name="share_partial">%1$d lisatud, %2$d avamine ebaõnnestus.</string>
+    <string name="share_added_many">Lisatud helifaile: %1$d</string>
+    <string name="share_err_copy">ClearVoice ei saanud jagatud faili lugeda. Proovige seda uuesti jagada.</string>
+    <string name="share_err_no_space">Sellel telefonil pole selle heli avamiseks piisavalt vaba ruumi.</string>
+    <string name="share_err_too_long">See heli on avamiseks liiga pikk. ClearVoice võtab vastu faile kuni 2 tundi ja 300 MB.</string>
+    <string name="share_err_no_audio">Selles failis pole heli.</string>
+    <string name="share_err_unreadable">ClearVoice ei saanud seda heli esitada. See võib olla kahjustatud või formaadis, mida see telefon ei toeta.</string>
+</resources>

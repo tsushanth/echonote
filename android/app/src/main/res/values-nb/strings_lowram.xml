@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Nøyaktig krever mer minne enn denne telefonen har, så %1$s bruker Rask i stedet. Talermerking er ikke tilgjengelig.</string>
+    <string name="settings_accurate_lowram_smaller">Denne telefonen har mindre minne enn den beste modellen krever, så Nøyaktig bruker en mindre modell (%1$d MB nedlasting, én gang). Den er litt mindre nøyaktig enn på telefoner med mer minne. Talermerking fungerer fortsatt.</string>
+</resources>

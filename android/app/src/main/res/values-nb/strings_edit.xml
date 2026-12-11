@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Rediger transkripsjon</string>
+    <string name="edit_title">Rediger tekst</string>
+    <string name="edit_blank">Teksten kan ikke være tom</string>
+    <string name="edit_save">Lagre</string>
+    <string name="edit_cancel">Avbryt</string>
+    <string name="edit_retranscribe_title">Erstatte endringene dine?</string>
+    <string name="edit_retranscribe_body">Ny transkribering erstatter teksten du har rettet.</string>
+    <string name="edit_retranscribe_confirm">Transkriber på nytt</string>
+</resources>

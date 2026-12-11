@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">ਸਟੀਕ ਲਈ ਇਸ ਫ਼ੋਨ ਤੋਂ ਵੱਧ ਮੈਮਰੀ ਚਾਹੀਦੀ ਹੈ, ਇਸ ਲਈ %1$s ਦੀ ਥਾਂ ਤੇਜ਼ ਵਰਤਦਾ ਹੈ। ਸਪੀਕਰ ਲੇਬਲ ਉਪਲਬਧ ਨਹੀਂ ਹਨ।</string>
+    <string name="settings_accurate_lowram_smaller">ਇਸ ਫ਼ੋਨ ਵਿੱਚ ਸਭ ਤੋਂ ਵਧੀਆ ਮਾਡਲ ਲਈ ਲੋੜੀਂਦੀ ਮੈਮਰੀ ਨਾਲੋਂ ਘੱਟ ਮੈਮਰੀ ਹੈ, ਇਸ ਲਈ ਸਟੀਕ ਛੋਟਾ ਮਾਡਲ ਵਰਤਦਾ ਹੈ (%1$d MB ਡਾਊਨਲੋਡ, ਇੱਕ ਵਾਰ)। ਇਹ ਵੱਧ ਮੈਮਰੀ ਵਾਲੇ ਫ਼ੋਨਾਂ ਨਾਲੋਂ ਥੋੜ੍ਹਾ ਘੱਟ ਸਟੀਕ ਹੈ। ਸਪੀਕਰ ਲੇਬਲ ਫਿਰ ਵੀ ਕੰਮ ਕਰਦੇ ਹਨ।</string>
+</resources>

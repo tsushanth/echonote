@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Տառադարձել ClearVoice-ով</string>
+    <string name="share_preparing">Ձեր աուդիոն պատրաստվում է…</string>
+    <string name="share_retry">Կրկին փորձել</string>
+    <string name="share_close">Փակել</string>
+    <string name="share_continue">Շարունակել</string>
+    <string name="share_partial">%1$d ավելացվեց, %2$d հնարավոր չեղավ բացել։</string>
+    <string name="share_added_many">Ավելացված աուդիո ֆայլեր՝ %1$d</string>
+    <string name="share_err_copy">ClearVoice-ը չկարողացավ կարդալ ուղարկված ֆայլը։ Փորձեք կրկին կիսվել այն։</string>
+    <string name="share_err_no_space">Այս հեռախոսում բավարար ազատ տարածք չկա այս աուդիոն բացելու համար։</string>
+    <string name="share_err_too_long">Այս աուդիոն չափազանց երկար է բացելու համար։ ClearVoice-ն ընդունում է մինչև 2 ժամ և 300 MB ֆայլեր։</string>
+    <string name="share_err_no_audio">Այս ֆայլում աուդիո չկա։</string>
+    <string name="share_err_unreadable">ClearVoice-ը չկարողացավ նվագարկել այս աուդիոն։ Այն կարող է վնասված լինել կամ այնպիսի ձևաչափով, որն այս հեռախոսը չի աջակցում։</string>
+</resources>

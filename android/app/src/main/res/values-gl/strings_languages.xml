@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Idioma de transcrición</string>
+    <string name="language_picker_close">Pechar</string>
+    <string name="language_picker_intro">As insignias proceden de probas con fala lida. As gravacións reais con ruído, acentos ou dialectos son máis difíciles, así que agarda máis erros do que indican os números.</string>
+    <string name="language_section_supported">Compatibles</string>
+    <string name="language_section_experimental">Experimental: agarda moitos erros</string>
+    <string name="language_section_bigger_phone">Require un teléfono máis potente</string>
+    <string name="language_section_not_yet">Aínda non compatibles</string>
+    <string name="language_badge_supported">Compatible</string>
+    <string name="language_badge_experimental">Experimental</string>
+    <string name="language_accurate_size">Preciso: %1$s, descarga de %2$d MB, só unha vez.</string>
+    <string name="language_accurate_size_large">Preciso: %1$s, descarga de %2$d MB, só unha vez. Descarga grande: usa a Wi-Fi.</string>
+    <string name="language_fast_size">Rápido: descarga de %1$d MB, só unha vez.</string>
+    <string name="language_fast_unavailable">Non hai modelo Rápido para este idioma. Sempre se usa o Preciso.</string>
+    <string name="language_fast_poor">O modo Rápido non é o bastante preciso para este idioma, así que sempre se usa o Preciso.</string>
+    <string name="language_ram_smaller">Este teléfono ten menos memoria da que necesita o mellor modelo, así que se usa un máis pequeno e os resultados son menos precisos.</string>
+    <string name="language_ram_needs_bigger">Necesita un teléfono con 6 GB de memoria ou máis (%1$s, %2$d MB). Este teléfono non o pode executar.</string>
+    <string name="language_not_yet_closest">Aínda non é compatible: obtivo un %1$d%% de erros na nosa proba. O máis próximo dispoñible: %2$s.</string>
+    <string name="language_not_yet_none">Aínda non é compatible: obtivo un %1$d%% de erros na nosa proba, demasiados para ser útil. Non hai ningún idioma próximo dispoñible.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s non ten modelo Rápido, así que sempre se usa o Preciso (%2$s, descarga de %3$d MB, só unha vez).</string>
+    <string name="settings_accurate_fast_poor">O modo Rápido non é o bastante preciso para %1$s, así que sempre se usa o Preciso (%2$s, descarga de %3$d MB, só unha vez).</string>
+    <string name="settings_accurate_needs_bigger">%1$s necesita un teléfono con 6 GB de memoria ou máis (%2$s, %3$d MB). Este teléfono non o pode executar.</string>
+    <string name="settings_language_experimental_note">%1$s é experimental: na nosa proba, arredor dun %2$d%% saíu mal.</string>
+    <string name="language_dialect_warning">%1$s funciona coa fala estándar (formal), como noticias e conferencias. A fala dialectal do día a día é moito peor: preto de dous terzos das palabras foron incorrectas na nosa proba de dialecto exipcio.</string>
+    <string name="language_search_hint">Buscar idiomas</string>
+    <string name="language_search_no_match">Ningún idioma coincide coa túa busca.</string>
+</resources>

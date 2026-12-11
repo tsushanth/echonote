@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ट्रान्सक्रिप्ट संपादित करा</string>
+    <string name="edit_title">मजकूर संपादित करा</string>
+    <string name="edit_blank">मजकूर रिकामा असू शकत नाही</string>
+    <string name="edit_save">जतन करा</string>
+    <string name="edit_cancel">रद्द करा</string>
+    <string name="edit_retranscribe_title">तुमचे बदल बदलायचे?</string>
+    <string name="edit_retranscribe_body">पुन्हा ट्रान्सक्राइब केल्याने तुम्ही दुरुस्त केलेला मजकूर बदलला जातो.</string>
+    <string name="edit_retranscribe_confirm">पुन्हा ट्रान्सक्राइब करा</string>
+</resources>

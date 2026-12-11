@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">እርግጠኛ ያልሆኑ ቃላትን ምልክት አድርግ</string>
+    <string name="flags_setting_desc">ሁለተኛ ፍተሻ የማይስማማባቸውን ቃላት ከስር ያስምራል። ትክክለኛ ጥራት ያስፈልገዋል፣ ወደ 45 MB የሚሆን (ፈጣን ሞዴል) የአንድ ጊዜ ማውረድ ሲሆን የማስኬድ ጊዜንም ይጨምራል። በመሣሪያዎ ላይ ይሰራል።</string>
+    <string name="flags_setting_unsupported">ለ%1$s አይገኝም፣ ስለዚህ ምንም ቃል ምልክት አይደረግም።</string>
+    <string name="flags_a11y_unsure">እርግጠኛ አይደለም</string>
+</resources>

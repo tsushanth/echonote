@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Direkte transkripsjon</string>
+    <string name="live_transcript_starting">Gjør klar...</string>
+    <string name="live_transcript_listening">Lytter...</string>
+    <string name="live_transcript_no_model">Direkte transkripsjon krever Rask-modellen. Kjør en Rask-transkripsjon én gang for å laste den ned. Opptaket fortsetter.</string>
+    <string name="live_transcript_not_for_language">Direkte ord er ikke tilgjengelig for dette språket. Opptaket ditt transkriberes når du stopper.</string>
+    <string name="live_transcript_unavailable">Direkte transkripsjon stoppet. Opptaket fortsetter.</string>
+    <string name="settings_live_transcript_title">Direkte transkripsjon under opptak</string>
+    <string name="settings_live_transcript_subtitle">Viser ord mens du snakker. Bruker mer batteri. Krever Rask-modellen for språket ditt (Android 10 eller nyere).</string>
+</resources>

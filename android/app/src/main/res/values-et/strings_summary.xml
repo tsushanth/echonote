@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Tee kokkuvõte</string>
+    <string name="summary_title_key_points">Põhipunktid</string>
+    <string name="summary_title_ai">Kokkuvõte</string>
+    <string name="summary_note_extracted">Transkriptsioonist valitud laused</string>
+    <string name="summary_note_ai">Kirjutanud seadmesisene tehisintellekt</string>
+    <string name="summary_working">Leian põhipunkte…</string>
+    <string name="summary_too_short">See transkriptsioon on kokkuvõtte tegemiseks liiga lühike.</string>
+    <string name="summary_stale">Transkriptsiooni muudeti pärast nende põhipunktide koostamist.</string>
+    <string name="summary_update">Värskenda</string>
+    <string name="summary_copy">Kopeeri põhipunktid</string>
+    <string name="summary_copied">Põhipunktid kopeeritud</string>
+    <string name="summary_hide">Peida põhipunktid</string>
+    <string name="summary_show">Näita põhipunkte</string>
+</resources>

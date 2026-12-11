@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Transkripcijas valoda</string>
+    <string name="language_picker_close">Aizvērt</string>
+    <string name="language_picker_intro">Nozīmītes balstās uz testiem ar nolasītu runu. Īsti ieraksti ar troksni, akcentiem vai dialektiem ir sarežģītāki, tāpēc gaidiet vairāk kļūdu, nekā liecina skaitļi.</string>
+    <string name="language_section_supported">Atbalstītas</string>
+    <string name="language_section_experimental">Eksperimentālas: gaidiet daudz kļūdu</string>
+    <string name="language_section_bigger_phone">Nepieciešams jaudīgāks tālrunis</string>
+    <string name="language_section_not_yet">Vēl neatbalstītas</string>
+    <string name="language_badge_supported">Atbalstīta</string>
+    <string name="language_badge_experimental">Eksperimentāla</string>
+    <string name="language_accurate_size">Precīzais: %1$s, %2$d MB lejupielāde, vienreiz.</string>
+    <string name="language_accurate_size_large">Precīzais: %1$s, %2$d MB lejupielāde, vienreiz. Liela lejupielāde: izmantojiet Wi-Fi.</string>
+    <string name="language_fast_size">Ātrais: %1$d MB lejupielāde, vienreiz.</string>
+    <string name="language_fast_unavailable">Šai valodai nav Ātrā modeļa. Vienmēr tiek izmantots Precīzais.</string>
+    <string name="language_fast_poor">Ātrais nav pietiekami precīzs šai valodai, tāpēc vienmēr tiek izmantots Precīzais.</string>
+    <string name="language_ram_smaller">Šajā tālrunī ir mazāk atmiņas, nekā vajag labākajam modelim, tāpēc tiek izmantots mazāks, un rezultāti ir mazāk precīzi.</string>
+    <string name="language_ram_needs_bigger">Nepieciešams tālrunis ar 6 GB atmiņas vai vairāk (%1$s, %2$d MB). Šis tālrunis to nevar palaist.</string>
+    <string name="language_not_yet_closest">Vēl neatbalstīta: mūsu testā kļūdu īpatsvars bija %1$d%%. Tuvākā pieejamā: %2$s.</string>
+    <string name="language_not_yet_none">Vēl neatbalstīta: mūsu testā kļūdu īpatsvars bija %1$d%%, par daudz, lai tā būtu noderīga. Nav pieejams nekas tuvu.</string>
+    <string name="settings_accurate_fast_unavailable">Valodai %1$s nav Ātrā modeļa, tāpēc vienmēr tiek izmantots Precīzais (%2$s, %3$d MB lejupielāde, vienreiz).</string>
+    <string name="settings_accurate_fast_poor">Ātrais nav pietiekami precīzs valodai %1$s, tāpēc vienmēr tiek izmantots Precīzais (%2$s, %3$d MB lejupielāde, vienreiz).</string>
+    <string name="settings_accurate_needs_bigger">Valodai %1$s nepieciešams tālrunis ar 6 GB atmiņas vai vairāk (%2$s, %3$d MB). Šis tālrunis to nevar palaist.</string>
+    <string name="settings_language_experimental_note">Valoda %1$s ir eksperimentāla: mūsu testā aptuveni %2$d%% bija nepareizi.</string>
+    <string name="language_dialect_warning">%1$s darbojas standarta (oficiālai) runai, piemēram, ziņām un lekcijām. Ikdienas dialekta runa tiek atpazīta daudz sliktāk: mūsu Ēģiptes dialekta testā aptuveni divas trešdaļas vārdu bija nepareizi.</string>
+    <string name="language_search_hint">Meklēt valodas</string>
+    <string name="language_search_no_match">Neviena valoda neatbilst jūsu meklēšanai.</string>
+</resources>

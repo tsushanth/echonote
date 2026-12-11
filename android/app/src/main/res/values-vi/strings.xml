@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">Để sau</string>
     <string name="recording_error_permission">Cần quyền micrô để ghi âm.</string>
     <string name="widget_description">Tiện ích ClearVoice</string>
+    <string name="recording_state_recovered">Đã khôi phục sau gián đoạn</string>
+    <string name="recording_state_interrupted">Bị gián đoạn: âm thanh có thể bị hỏng</string>
 </resources>

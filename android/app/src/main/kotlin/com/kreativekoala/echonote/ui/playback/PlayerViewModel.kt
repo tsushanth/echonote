@@ -16,9 +16,12 @@ import com.kreativekoala.echonote.data.repository.RecordingRepository
 import com.kreativekoala.echonote.data.repository.SettingsRepository
 import com.kreativekoala.echonote.service.AudioEditorService
 import com.kreativekoala.echonote.service.AudioPlayerService
+import com.kreativekoala.echonote.service.PlaybackPositionStore
+import com.kreativekoala.echonote.service.WaveformCache
 import com.kreativekoala.ratingkit.RatingKit
 import com.kreativekoala.echonote.service.applyParagraphEdit
 import com.kreativekoala.echonote.service.transcriptText
+import com.kreativekoala.echonote.share.SharedAudio
 import com.kreativekoala.echonote.service.TranscriptionResult
 import com.kreativekoala.echonote.service.TranscriptionService
 import com.kreativekoala.echonote.service.summary.SummaryManager
@@ -36,9 +39,7 @@ import androidx.work.WorkManager
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
@@ -57,14 +58,35 @@ class PlayerViewModel @Inject constructor(
     private val transcriptionService: TranscriptionService,
     private val audioEditorService: AudioEditorService,
     private val settingsRepository: SettingsRepository,
-    private val summaryManager: SummaryManager
+    private val summaryManager: SummaryManager,
+    private val positionStore: PlaybackPositionStore
 ) : ViewModel() {
+
+    // A recording played to the end reopens at the start.
+    private val clearOnEnd: () -> Unit = { _currentRecording.value?.let { positionStore.clear(it.id) } }
+
+    init { playerService.onPlaybackEnded = clearOnEnd }
+
+    /** Remembers where the current recording is, so reopening it resumes there. */
+    private fun savePosition() {
+        val rec = _currentRecording.value ?: return
+        if (_audioMissing.value) return
+        positionStore.save(rec.id, currentPositionMs.value, durationMs.value)
+    }
 
     val isPlaying = playerService.isPlaying
     val currentPositionMs = playerService.currentPositionMs
     val durationMs = playerService.durationMs
     val playbackSpeed = playerService.playbackSpeed
     val skipSilence = playerService.skipSilence
+
+    init {
+        // Restore the last speed and skip-silence choice; the player clamps the speed to 0.5x..2.0x.
+        viewModelScope.launch {
+            playerService.setPlaybackSpeed(settingsRepository.playbackSpeed.first())
+            playerService.setSkipSilence(settingsRepository.skipSilence.first())
+        }
+    }
 
     private val _currentRecording = MutableStateFlow<Recording?>(null)
     val currentRecording: StateFlow<Recording?> = _currentRecording
@@ -106,8 +128,9 @@ class PlayerViewModel @Inject constructor(
         active
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), -1)
 
-    private val _triggerReview = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
-    val triggerReview: SharedFlow<Unit> = _triggerReview
+    // Counts transcripts finished while this view model lives, so a screen that is already up can re-check for a rating ask.
+    private val _finishedTranscripts = MutableStateFlow(0)
+    val finishedTranscripts: StateFlow<Int> = _finishedTranscripts
 
     // Trim state
     private val _isTrimming = MutableStateFlow(false)
@@ -173,6 +196,7 @@ class PlayerViewModel @Inject constructor(
     }
 
     fun loadRecording(recording: Recording, focusMs: Long? = null) {
+        savePosition() // the recording being switched away from, if any
         _audioMissing.value = !File(recording.fileUri).exists()
         _focusMs.value = focusMs
         _currentRecording.value = recording
@@ -184,18 +208,30 @@ class PlayerViewModel @Inject constructor(
         _showTrimMode.value = false
         _trimStart.value = 0f
         _trimEnd.value = 1f
-        playerService.play(recording.fileUri, startPositionMs = focusMs ?: 0L)
+        // A Find/Ask focus wins; otherwise resume where the user left off.
+        playerService.play(recording.fileUri, startPositionMs = focusMs ?: positionStore.get(recording.id) ?: 0L)
 
         viewModelScope.launch(Dispatchers.IO) {
-            val waveform = playerService.generateWaveformData(recording.fileUri)
-            _waveformSamples.value = waveform
+            _waveformSamples.value = cachedWaveform(recording.id, recording.fileUri)
         }
     }
 
-    fun togglePlayPause() = playerService.togglePlayPause()
+    private val waveformCache by lazy { WaveformCache(File(context.cacheDir, "waveforms")) }
+
+    /** Decodes the waveform only when the audio file changed since it was last computed. Call off the main thread. */
+    private fun cachedWaveform(recordingId: String, fileUri: String): FloatArray =
+        waveformCache.getOrCompute(recordingId, File(fileUri)) { playerService.generateWaveformData(fileUri) }
+
+    fun togglePlayPause() {
+        if (isPlaying.value) savePosition()
+        playerService.togglePlayPause()
+    }
 
     /** Pauses the recording's audio, e.g. when Listen starts so the two voices never overlap. */
-    fun pausePlayback() = playerService.pause()
+    fun pausePlayback() {
+        if (isPlaying.value) savePosition()
+        playerService.pause()
+    }
 
     /** Language Listen should speak when a recording carries none of its own: the transcription language setting. */
     val speechLocale: StateFlow<java.util.Locale> = settingsRepository.transcriptionLanguage
@@ -210,26 +246,30 @@ class PlayerViewModel @Inject constructor(
 
     fun skipBackward() = playerService.skipBackward()
 
-    fun increaseSpeed() {
-        playerService.setPlaybackSpeed(playerService.playbackSpeed.value + 0.25f)
-    }
+    fun increaseSpeed() = setSpeed(playerService.playbackSpeed.value + 0.25f)
 
-    fun decreaseSpeed() {
-        playerService.setPlaybackSpeed(playerService.playbackSpeed.value - 0.25f)
-    }
+    fun decreaseSpeed() = setSpeed(playerService.playbackSpeed.value - 0.25f)
 
-    fun setSpeed(speed: Float) = playerService.setPlaybackSpeed(speed)
+    fun setSpeed(speed: Float) {
+        playerService.setPlaybackSpeed(speed)
+        val stored = playerService.playbackSpeed.value
+        viewModelScope.launch { settingsRepository.setPlaybackSpeed(stored) }
+    }
 
     fun toggleSkipSilence() {
-        playerService.setSkipSilence(!playerService.skipSilence.value)
+        val enabled = !playerService.skipSilence.value
+        playerService.setSkipSilence(enabled)
+        viewModelScope.launch { settingsRepository.setSkipSilence(enabled) }
     }
 
     fun stop() {
+        savePosition()
         playerService.stop()
         _showPlayback.value = false
     }
 
     fun dismiss() {
+        savePosition()
         playerService.release()
         _showPlayback.value = false
         _currentRecording.value = null
@@ -246,12 +286,14 @@ class PlayerViewModel @Inject constructor(
         if (transcriptionService.isTranscribing.value) return
 
         _transcriptionError.value = null
+        savePosition() // transcription releases the player
         Funnel.transcriptionStarted()
 
         viewModelScope.launch(Dispatchers.Main) {
             when (val result = transcriptionService.transcribe(rec.fileUri)) {
                 is TranscriptionResult.Success -> {
                     Funnel.transcriptionCompleted(result.engine, rec.duration)
+                    if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscribed()
                     _transcriptionResult.value = result.text
                     _transcriptSegments.value = result.segments
                     _transcriptionError.value = null
@@ -268,9 +310,12 @@ class PlayerViewModel @Inject constructor(
                     recordingRepository.updateRecording(updatedRec)
                     _currentRecording.value = updatedRec
                     loadStoredSummary(updatedRec) // marks an existing summary as out of date
-                    // Magic moment: the user now has their finished transcript. RatingKit decides whether to ask (it
-                    // needs several moments and a few days of use first); the screen calls it once this is visible.
-                    _triggerReview.tryEmit(Unit)
+                    // Magic moment: the user now has their finished transcript. The user may be anywhere by now, so the
+                    // success is remembered and the ask happens on the next screen that shows it (AskForRatingWhenSettled).
+                    if (result.text.isNotBlank()) {
+                        RatingKit.recordSuccess(context)
+                        _finishedTranscripts.value++
+                    }
                     val contributeVoiceData = settingsRepository.contributeVoiceData.first()
                     enqueueContributionUpload(updatedRec.id)
                     // Auto-copy transcript
@@ -303,6 +348,7 @@ class PlayerViewModel @Inject constructor(
                 }
                 is TranscriptionResult.Error -> {
                     Funnel.transcriptionFailed(result.message)
+                    if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscriptionFailed(result.message)
                     RatingKit.reportError() // stay quiet for a while after a visible failure
                     _transcriptionError.value = result.message
                 }
@@ -310,7 +356,7 @@ class PlayerViewModel @Inject constructor(
             // Transcription releases the player to free the decoder; bring it back, paused,
             // unless the user left this recording or the audio was auto-deleted.
             if (_showPlayback.value && _currentRecording.value?.id == rec.id && File(rec.fileUri).exists()) {
-                playerService.play(rec.fileUri, autoPlay = false)
+                playerService.play(rec.fileUri, autoPlay = false, startPositionMs = positionStore.get(rec.id) ?: 0L)
             }
         }
     }
@@ -448,7 +494,7 @@ class PlayerViewModel @Inject constructor(
                 // Reload on main thread, waveform generation on IO
                 playerService.play(rec.fileUri)
                 val waveform = withContext(Dispatchers.IO) {
-                    playerService.generateWaveformData(rec.fileUri)
+                    cachedWaveform(rec.id, rec.fileUri)
                 }
                 _waveformSamples.value = waveform
             }
@@ -545,6 +591,8 @@ class PlayerViewModel @Inject constructor(
 
     override fun onCleared() {
         super.onCleared()
+        savePosition()
+        if (playerService.onPlaybackEnded === clearOnEnd) playerService.onPlaybackEnded = null
         playerService.release()
     }
 }

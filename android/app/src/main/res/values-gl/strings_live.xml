@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Transcrición en directo</string>
+    <string name="live_transcript_starting">Preparando...</string>
+    <string name="live_transcript_listening">Escoitando...</string>
+    <string name="live_transcript_no_model">A transcrición en directo necesita o modelo Rápido. Fai unha transcrición Rápida unha vez para descargalo. A gravación continúa.</string>
+    <string name="live_transcript_not_for_language">As palabras en directo non están dispoñibles para este idioma. A túa gravación transcríbese cando a detés.</string>
+    <string name="live_transcript_unavailable">A transcrición en directo detívose. A gravación continúa.</string>
+    <string name="settings_live_transcript_title">Transcrición en directo durante a gravación</string>
+    <string name="settings_live_transcript_subtitle">Mostra as palabras mentres falas. Usa máis batería. Necesita o modelo Rápido para o teu idioma (Android 10 ou posterior).</string>
+</resources>

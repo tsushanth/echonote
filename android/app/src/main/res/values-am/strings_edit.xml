@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ቅጂ ጽሑፍ አርትዕ</string>
+    <string name="edit_title">ጽሑፍ አርትዕ</string>
+    <string name="edit_blank">ጽሑፉ ባዶ መሆን አይችልም</string>
+    <string name="edit_save">አስቀምጥ</string>
+    <string name="edit_cancel">ተወው</string>
+    <string name="edit_retranscribe_title">አርትዖቶችዎ ይተኩ?</string>
+    <string name="edit_retranscribe_body">እንደገና መገልበጥ ያረሙትን ጽሑፍ ይተካዋል።</string>
+    <string name="edit_retranscribe_confirm">እንደገና ገልብጥ</string>
+</resources>

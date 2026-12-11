@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">ກຳລັງຖອດຄວາມເປັນພາສາ %1$s</string>
+    <string name="first_run_language_body">ແຕ່ລະພາສາດາວໂຫຼດຄັ້ງດຽວ, ຈາກນັ້ນຖອດຄວາມໃນໂທລະສັບຂອງທ່ານໂດຍບໍ່ຕ້ອງໃຊ້ອິນເຕີເນັດ.</string>
+    <string name="first_run_language_change">ປ່ຽນ</string>
+    <string name="first_run_language_ok">ຖືກຕ້ອງ</string>
+    <string name="first_run_engine_hint">ສຳລັບ %1$s, ໂໝດແມ່ນຍຳຜິດພາດໜ້ອຍກວ່າຫຼາຍ: ປະມານ %3$d%% ເມື່ອທຽບກັບ %2$d%% ຂອງໂໝດໄວ ໃນການທົດສອບຂອງພວກເຮົາ. ດາວໂຫຼດ %4$d MB ຄັ້ງດຽວ.</string>
+    <string name="first_run_engine_use">ໃຊ້ໂໝດແມ່ນຍຳ</string>
+    <string name="first_run_engine_on">ເປີດໂໝດແມ່ນຍຳແລ້ວ. ຈະດາວໂຫຼດ %1$d MB ໃນຄັ້ງທຳອິດທີ່ທ່ານຖອດຄວາມ, ຄັ້ງດຽວ.</string>
+</resources>

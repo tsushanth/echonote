@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">稍后</string>
     <string name="recording_error_permission">录制音频需要麦克风权限。</string>
     <string name="widget_description">ClearVoice 小组件</string>
+    <string name="recording_state_recovered">中断后已恢复</string>
+    <string name="recording_state_interrupted">已中断：音频可能已损坏</string>
 </resources>

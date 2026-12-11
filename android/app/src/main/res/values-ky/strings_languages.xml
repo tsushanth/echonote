@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Транскрипция тили</string>
+    <string name="language_picker_close">Жабуу</string>
+    <string name="language_picker_intro">Белгилер окулган сүйлөө боюнча сыноолордон алынган. Ызы-чуу, акцент же диалекти бар чыныгы жазуулар татаалыраак, ошондуктан сандар көрсөткөндөн көбүрөөк ката болушу мүмкүн.</string>
+    <string name="language_section_supported">Колдоого алынат</string>
+    <string name="language_section_experimental">Эксперименталдык: көп ката болот</string>
+    <string name="language_section_bigger_phone">Кубаттуураак телефон керек</string>
+    <string name="language_section_not_yet">Азырынча колдоого алынбайт</string>
+    <string name="language_badge_supported">Колдоого алынат</string>
+    <string name="language_badge_experimental">Эксперименталдык</string>
+    <string name="language_accurate_size">Так: %1$s, %2$d MB жүктөө, бир жолу.</string>
+    <string name="language_accurate_size_large">Так: %1$s, %2$d MB жүктөө, бир жолу. Чоң жүктөө: Wi-Fi колдонуңуз.</string>
+    <string name="language_fast_size">Ыкчам: %1$d MB жүктөө, бир жолу.</string>
+    <string name="language_fast_unavailable">Бул тил үчүн Ыкчам модель жок. Дайыма Так модель колдонулат.</string>
+    <string name="language_fast_poor">Ыкчам режим бул тил үчүн жетиштүү так эмес, ошондуктан дайыма Так режим колдонулат.</string>
+    <string name="language_ram_smaller">Бул телефондун эс тутуму эң жакшы моделге керектүүдөн аз, ошондуктан кичирээк модель колдонулат жана натыйжалар азыраак так болот.</string>
+    <string name="language_ram_needs_bigger">6 GB же андан көп эс тутуму бар телефон керек (%1$s, %2$d MB). Бул телефон аны иштете албайт.</string>
+    <string name="language_not_yet_closest">Азырынча колдоого алынбайт: сыноодо %1$d%% ката кетти. Эң жакын жеткиликтүү тил: %2$s.</string>
+    <string name="language_not_yet_none">Азырынча колдоого алынбайт: сыноодо %1$d%% ката кетти, бул пайдалуу болушу үчүн өтө көп. Жакын тил жеткиликтүү эмес.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s тилинде Ыкчам модель жок, ошондуктан дайыма Так (%2$s, %3$d MB жүктөө, бир жолу) колдонулат.</string>
+    <string name="settings_accurate_fast_poor">Ыкчам режим %1$s тили үчүн жетиштүү так эмес, ошондуктан дайыма Так (%2$s, %3$d MB жүктөө, бир жолу) колдонулат.</string>
+    <string name="settings_accurate_needs_bigger">%1$s үчүн 6 GB же андан көп эс тутуму бар телефон керек (%2$s, %3$d MB). Бул телефон аны иштете албайт.</string>
+    <string name="settings_language_experimental_note">%1$s эксперименталдык: сыноодо анын болжол менен %2$d%% туура эмес чыкты.</string>
+    <string name="language_dialect_warning">%1$s жаңылыктар жана лекциялар сыяктуу стандарттуу (расмий) сүйлөө үчүн иштейт. Күнүмдүк диалектте сүйлөө алда канча начар: египет диалектин сыноодо сөздөрдүн үчтөн экиси туура эмес болду.</string>
+    <string name="language_search_hint">Тилдерди издөө</string>
+    <string name="language_search_no_match">Издөөңүзгө туура келген тил жок.</string>
+</resources>

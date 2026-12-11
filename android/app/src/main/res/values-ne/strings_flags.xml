@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">अनिश्चित शब्दहरू चिन्ह लगाउनुहोस्</string>
+    <string name="flags_setting_desc">दोस्रो जाँचले सहमत नभएका शब्दहरूमा रेखा तान्छ। Accurate गुणस्तर चाहिन्छ, करिब 45 MB (Fast मोडेल) को एकपटकको डाउनलोड हुन्छ र प्रशोधन समय बढ्छ। तपाईंको डिभाइसमै चल्छ।</string>
+    <string name="flags_setting_unsupported">%1$s का लागि उपलब्ध छैन, त्यसैले कुनै शब्दमा चिन्ह लगाइँदैन।</string>
+    <string name="flags_a11y_unsure">अनिश्चित</string>
+</resources>

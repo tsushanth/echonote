@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">ถอดเสียงด้วย ClearVoice</string>
+    <string name="share_preparing">กำลังเตรียมไฟล์เสียง…</string>
+    <string name="share_retry">ลองอีกครั้ง</string>
+    <string name="share_close">ปิด</string>
+    <string name="share_continue">ต่อไป</string>
+    <string name="share_partial">เพิ่มแล้ว %1$d ไฟล์ เปิดไม่ได้ %2$d ไฟล์</string>
+    <string name="share_added_many">เพิ่มไฟล์เสียงแล้ว: %1$d</string>
+    <string name="share_err_copy">ClearVoice อ่านไฟล์ที่แชร์ไม่ได้ ลองแชร์อีกครั้ง</string>
+    <string name="share_err_no_space">พื้นที่ว่างในโทรศัพท์เครื่องนี้ไม่พอที่จะเปิดไฟล์เสียงนี้</string>
+    <string name="share_err_too_long">ไฟล์เสียงนี้ยาวเกินกว่าจะเปิดได้ ClearVoice รองรับไฟล์ที่ยาวไม่เกิน 2 ชั่วโมงและขนาดไม่เกิน 300 MB</string>
+    <string name="share_err_no_audio">ไม่มีเสียงในไฟล์นี้</string>
+    <string name="share_err_unreadable">ClearVoice เล่นไฟล์เสียงนี้ไม่ได้ ไฟล์อาจเสียหายหรืออยู่ในรูปแบบที่โทรศัพท์เครื่องนี้ไม่รองรับ</string>
+</resources>

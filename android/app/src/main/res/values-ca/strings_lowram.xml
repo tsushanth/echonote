@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">El model Precís necessita més memòria de la que té aquest telèfon, així que %1$s usa el Ràpid. Les etiquetes de parlant no estan disponibles.</string>
+    <string name="settings_accurate_lowram_smaller">Aquest telèfon té menys memòria de la que necessita el millor model, així que el Precís usa un model més petit (descàrrega de %1$d MB, una sola vegada). És una mica menys precís que en telèfons amb més memòria. Les etiquetes de parlant continuen funcionant.</string>
+</resources>

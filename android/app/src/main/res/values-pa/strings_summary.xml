@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">ਸਾਰ ਬਣਾਓ</string>
+    <string name="summary_title_key_points">ਮੁੱਖ ਨੁਕਤੇ</string>
+    <string name="summary_title_ai">ਸਾਰ</string>
+    <string name="summary_note_extracted">ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਵਿੱਚੋਂ ਚੁਣੇ ਵਾਕ</string>
+    <string name="summary_note_ai">ਡਿਵਾਈਸ \'ਤੇ ਚੱਲਣ ਵਾਲੇ AI ਦੁਆਰਾ ਲਿਖਿਆ ਗਿਆ</string>
+    <string name="summary_working">ਮੁੱਖ ਨੁਕਤੇ ਲੱਭੇ ਜਾ ਰਹੇ ਹਨ…</string>
+    <string name="summary_too_short">ਇਹ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਸਾਰ ਬਣਾਉਣ ਲਈ ਬਹੁਤ ਛੋਟੀ ਹੈ।</string>
+    <string name="summary_stale">ਇਹ ਮੁੱਖ ਨੁਕਤੇ ਬਣਨ ਤੋਂ ਬਾਅਦ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਬਦਲ ਗਈ ਹੈ।</string>
+    <string name="summary_update">ਅੱਪਡੇਟ ਕਰੋ</string>
+    <string name="summary_copy">ਮੁੱਖ ਨੁਕਤੇ ਕਾਪੀ ਕਰੋ</string>
+    <string name="summary_copied">ਮੁੱਖ ਨੁਕਤੇ ਕਾਪੀ ਕੀਤੇ ਗਏ</string>
+    <string name="summary_hide">ਮੁੱਖ ਨੁਕਤੇ ਲੁਕਾਓ</string>
+    <string name="summary_show">ਮੁੱਖ ਨੁਕਤੇ ਦਿਖਾਓ</string>
+</resources>

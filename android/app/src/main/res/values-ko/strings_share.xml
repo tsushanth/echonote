@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">ClearVoice로 텍스트 변환</string>
+    <string name="share_preparing">오디오를 준비하는 중…</string>
+    <string name="share_retry">다시 시도</string>
+    <string name="share_close">닫기</string>
+    <string name="share_continue">계속</string>
+    <string name="share_partial">%1$d개를 추가했고 %2$d개는 열 수 없습니다.</string>
+    <string name="share_added_many">추가된 오디오 파일: %1$d개</string>
+    <string name="share_err_copy">ClearVoice에서 공유된 파일을 읽을 수 없습니다. 다시 공유해 보세요.</string>
+    <string name="share_err_no_space">이 오디오를 열기에는 휴대전화의 저장 공간이 부족합니다.</string>
+    <string name="share_err_too_long">이 오디오는 너무 길어서 열 수 없습니다. ClearVoice는 2시간, 300 MB까지의 파일을 지원합니다.</string>
+    <string name="share_err_no_audio">이 파일에는 오디오가 없습니다.</string>
+    <string name="share_err_unreadable">ClearVoice에서 이 오디오를 재생할 수 없습니다. 파일이 손상되었거나 이 휴대전화에서 지원하지 않는 형식일 수 있습니다.</string>
+</resources>

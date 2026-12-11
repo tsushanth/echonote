@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Қысқаша мазмұндау</string>
+    <string name="summary_title_key_points">Негізгі тұстар</string>
+    <string name="summary_title_ai">Қысқаша мазмұн</string>
+    <string name="summary_note_extracted">Транскрипттен таңдалған сөйлемдер</string>
+    <string name="summary_note_ai">Құрылғыдағы AI жазған</string>
+    <string name="summary_working">Негізгі тұстар ізделуде…</string>
+    <string name="summary_too_short">Бұл транскрипт қысқаша мазмұндауға тым қысқа.</string>
+    <string name="summary_stale">Бұл негізгі тұстар жасалғаннан кейін транскрипт өзгерді.</string>
+    <string name="summary_update">Жаңарту</string>
+    <string name="summary_copy">Негізгі тұстарды көшіру</string>
+    <string name="summary_copied">Негізгі тұстар көшірілді</string>
+    <string name="summary_hide">Негізгі тұстарды жасыру</string>
+    <string name="summary_show">Негізгі тұстарды көрсету</string>
+</resources>

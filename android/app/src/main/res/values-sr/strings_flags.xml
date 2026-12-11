@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Означи несигурне речи</string>
+    <string name="flags_setting_desc">Подвлачи речи са којима се друга провера не слаже. Потребан је квалитет Accurate, једнократно преузимање од око 45 MB (модел Fast) и траје дуже. Ради на вашем уређају.</string>
+    <string name="flags_setting_unsupported">Није доступно за језик %1$s, па се речи не означавају.</string>
+    <string name="flags_a11y_unsure">несигурно</string>
+</resources>

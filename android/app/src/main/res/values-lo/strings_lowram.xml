@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">ແບບແມ່ນຍຳຕ້ອງໃຊ້ໜ່ວຍຄວາມຈຳຫຼາຍກວ່າທີ່ໂທລະສັບເຄື່ອງນີ້ມີ, ດັ່ງນັ້ນ %1$s ຈຶ່ງໃຊ້ແບບໄວແທນ. ບໍ່ມີປ້າຍຊື່ຜູ້ເວົ້າ.</string>
+    <string name="settings_accurate_lowram_smaller">ໂທລະສັບເຄື່ອງນີ້ມີໜ່ວຍຄວາມຈຳໜ້ອຍກວ່າທີ່ໂມເດວທີ່ດີທີ່ສຸດຕ້ອງການ, ດັ່ງນັ້ນແບບແມ່ນຍຳຈຶ່ງໃຊ້ໂມເດວທີ່ນ້ອຍກວ່າ (ດາວໂຫຼດ %1$d MB, ຄັ້ງດຽວ). ຈະແມ່ນຍຳໜ້ອຍກວ່າໂທລະສັບທີ່ມີໜ່ວຍຄວາມຈຳຫຼາຍກວ່າເລັກນ້ອຍ. ປ້າຍຊື່ຜູ້ເວົ້າຍັງໃຊ້ໄດ້.</string>
+</resources>

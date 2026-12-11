@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ტრანსკრიპტის რედაქტირება</string>
+    <string name="edit_title">ტექსტის რედაქტირება</string>
+    <string name="edit_blank">ტექსტი არ შეიძლება ცარიელი იყოს</string>
+    <string name="edit_save">შენახვა</string>
+    <string name="edit_cancel">გაუქმება</string>
+    <string name="edit_retranscribe_title">შეასწორებული ტექსტი ჩანაცვლდეს?</string>
+    <string name="edit_retranscribe_body">ხელახალი ტრანსკრიფცია ჩაანაცვლებს თქვენ მიერ შესწორებულ ტექსტს.</string>
+    <string name="edit_retranscribe_confirm">ხელახალი ტრანსკრიფცია</string>
+</resources>

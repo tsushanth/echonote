@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice ဖြင့် စာသားပြောင်းရန်</string>
+    <string name="share_preparing">သင့်အသံကို ပြင်ဆင်နေသည်…</string>
+    <string name="share_retry">ထပ်စမ်းရန်</string>
+    <string name="share_close">ပိတ်ရန်</string>
+    <string name="share_continue">ဆက်လက်ရန်</string>
+    <string name="share_partial">%1$d ခု ထည့်ပြီးပါပြီ၊ %2$d ခု ဖွင့်၍မရပါ။</string>
+    <string name="share_added_many">ထည့်ထားသော အသံဖိုင်များ: %1$d</string>
+    <string name="share_err_copy">ClearVoice သည် မျှဝေထားသောဖိုင်ကို မဖတ်နိုင်ပါ။ ထပ်မံမျှဝေကြည့်ပါ။</string>
+    <string name="share_err_no_space">ဤအသံကို ဖွင့်ရန် ဤဖုန်းတွင် နေရာလွတ် မလုံလောက်ပါ။</string>
+    <string name="share_err_too_long">ဤအသံသည် ဖွင့်ရန် ရှည်လွန်းပါသည်။ ClearVoice သည် ၂ နာရီနှင့် 300 MB အထိ ဖိုင်များကို လက်ခံပါသည်။</string>
+    <string name="share_err_no_audio">ဤဖိုင်တွင် အသံ မရှိပါ။</string>
+    <string name="share_err_unreadable">ClearVoice သည် ဤအသံကို မဖွင့်နိုင်ပါ။ ပျက်စီးနေခြင်း သို့မဟုတ် ဤဖုန်းမပံ့ပိုးသော ဖော်မတ်ဖြစ်နိုင်ပါသည်။</string>
+</resources>

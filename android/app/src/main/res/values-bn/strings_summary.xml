@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">সারাংশ করুন</string>
+    <string name="summary_title_key_points">মূল বিষয়</string>
+    <string name="summary_title_ai">সারাংশ</string>
+    <string name="summary_note_extracted">ট্রান্সক্রিপ্ট থেকে বেছে নেওয়া বাক্য</string>
+    <string name="summary_note_ai">ডিভাইসের এআই দিয়ে লেখা</string>
+    <string name="summary_working">মূল বিষয় খোঁজা হচ্ছে…</string>
+    <string name="summary_too_short">সারাংশ করার জন্য এই ট্রান্সক্রিপ্ট খুব ছোট।</string>
+    <string name="summary_stale">এই মূল বিষয়গুলো তৈরির পর ট্রান্সক্রিপ্ট বদলেছে।</string>
+    <string name="summary_update">আপডেট করুন</string>
+    <string name="summary_copy">মূল বিষয় কপি করুন</string>
+    <string name="summary_copied">মূল বিষয় কপি হয়েছে</string>
+    <string name="summary_hide">মূল বিষয় লুকান</string>
+    <string name="summary_show">মূল বিষয় দেখান</string>
+</resources>

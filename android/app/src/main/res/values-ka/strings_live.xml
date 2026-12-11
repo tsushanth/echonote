@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">პირდაპირი ტრანსკრიპტი</string>
+    <string name="live_transcript_starting">მზადდება...</string>
+    <string name="live_transcript_listening">გვესმის...</string>
+    <string name="live_transcript_no_model">პირდაპირ ტრანსკრიპტს სწრაფი მოდელი სჭირდება. ჩასატვირთად ერთხელ გაუშვით სწრაფი ტრანსკრიფცია. ჩაწერა გრძელდება.</string>
+    <string name="live_transcript_not_for_language">პირდაპირი სიტყვები ამ ენისთვის ხელმისაწვდომი არ არის. თქვენი ჩანაწერი დაიტრანსკრიბირდება გაჩერებისას.</string>
+    <string name="live_transcript_unavailable">პირდაპირი ტრანსკრიპტი შეჩერდა. ჩაწერა გრძელდება.</string>
+    <string name="settings_live_transcript_title">პირდაპირი ტრანსკრიპტი ჩაწერისას</string>
+    <string name="settings_live_transcript_subtitle">აჩვენებს სიტყვებს საუბრისას. ხარჯავს მეტ ბატარეას. საჭიროა თქვენი ენის სწრაფი მოდელი (Android 10 ან უფრო new ახალი).</string>
+</resources>

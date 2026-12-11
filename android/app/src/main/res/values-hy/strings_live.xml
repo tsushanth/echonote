@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Կենդանի տառադարձություն</string>
+    <string name="live_transcript_starting">Պատրաստվում է...</string>
+    <string name="live_transcript_listening">Լսում է...</string>
+    <string name="live_transcript_no_model">Կենդանի տառադարձության համար անհրաժեշտ է Արագ մոդելը։ Մեկ անգամ կատարեք Արագ տառադարձում՝ այն ներբեռնելու համար։ Ձայնագրությունը շարունակվում է։</string>
+    <string name="live_transcript_not_for_language">Կենդանի բառերը հասանելի չեն այս լեզվի համար։ Ձեր ձայնագրությունը տառադարձվում է կանգնեցնելուց հետո։</string>
+    <string name="live_transcript_unavailable">Կենդանի տառադարձությունը կանգ առավ։ Ձայնագրությունը շարունակվում է։</string>
+    <string name="settings_live_transcript_title">Կենդանի տառադարձություն ձայնագրելիս</string>
+    <string name="settings_live_transcript_subtitle">Ցույց է տալիս բառերը, երբ խոսում եք։ Ավելի շատ մարտկոց է սպառում։ Անհրաժեշտ է ձեր լեզվի Արագ մոդելը (Android 10 կամ ավելի նոր)։</string>
+</resources>

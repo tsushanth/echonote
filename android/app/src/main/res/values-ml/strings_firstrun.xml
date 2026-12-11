@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s-ൽ ട്രാൻസ്ക്രൈബ് ചെയ്യുന്നു</string>
+    <string name="first_run_language_body">ഓരോ ഭാഷയും ഒരിക്കൽ ഡൗൺലോഡ് ചെയ്യും, പിന്നീട് ഇന്റർനെറ്റ് ഇല്ലാതെ നിങ്ങളുടെ ഫോണിൽ ട്രാൻസ്ക്രൈബ് ചെയ്യും.</string>
+    <string name="first_run_language_change">മാറ്റുക</string>
+    <string name="first_run_language_ok">ശരിയാണ്</string>
+    <string name="first_run_engine_hint">%1$s-ന്, കൃത്യത (Accurate) വളരെ കുറച്ച് തെറ്റുകളേ വരുത്തൂ: ഞങ്ങളുടെ പരിശോധനയിൽ വേഗത (Fast) മോഡിന്റെ %2$d%% എന്നതിനെതിരെ ഏകദേശം %3$d%% പിശകുകൾ. ഇത് ഒരിക്കൽ മാത്രമുള്ള %4$d MB ഡൗൺലോഡ് ആണ്.</string>
+    <string name="first_run_engine_use">കൃത്യത ഉപയോഗിക്കുക</string>
+    <string name="first_run_engine_on">കൃത്യത ഓണാണ്. ആദ്യമായി ട്രാൻസ്ക്രൈബ് ചെയ്യുമ്പോൾ ഇത് %1$d MB ഡൗൺലോഡ് ചെയ്യും, ഒരിക്കൽ മാത്രം.</string>
+</resources>

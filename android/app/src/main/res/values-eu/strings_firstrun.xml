@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s hizkuntzan transkribatzen</string>
+    <string name="first_run_language_body">Hizkuntza bakoitza behin deskargatzen da, eta gero telefonoan transkribatzen da internetik gabe.</string>
+    <string name="first_run_language_change">Aldatu</string>
+    <string name="first_run_language_ok">Zuzena da</string>
+    <string name="first_run_engine_hint">%1$s hizkuntzan, Zehatzak akats askoz gutxiago egiten ditu: %3$d%% inguruko erroreak, Azkarraren %2$d%%ren aldean, gure probetan. %4$d MB-ko deskarga da, behin bakarrik.</string>
+    <string name="first_run_engine_use">Erabili Zehatza</string>
+    <string name="first_run_engine_on">Zehatza aktibatuta dago. %1$d MB deskargatuko ditu lehen aldiz transkribatzean, behin bakarrik.</string>
+</resources>

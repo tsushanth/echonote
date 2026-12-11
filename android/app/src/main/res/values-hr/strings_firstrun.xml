@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Transkripcija na jeziku: %1$s</string>
+    <string name="first_run_language_body">Svaki se jezik preuzima jednom, a zatim se transkribira na vašem telefonu bez interneta.</string>
+    <string name="first_run_language_change">Promijeni</string>
+    <string name="first_run_language_ok">Izgleda dobro</string>
+    <string name="first_run_engine_hint">Za jezik %1$s Točno čini znatno manje pogrešaka: oko %3$d%% pogrešaka naspram %2$d%% za Brzo u našem testu. Preuzimanje je %4$d MB, jednokratno.</string>
+    <string name="first_run_engine_use">Koristi Točno</string>
+    <string name="first_run_engine_on">Točno je uključeno. Pri prvoj transkripciji preuzima %1$d MB, jednokratno.</string>
+</resources>

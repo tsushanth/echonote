@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Otsetranskriptsioon</string>
+    <string name="live_transcript_starting">Valmistun ette...</string>
+    <string name="live_transcript_listening">Kuulan...</string>
+    <string name="live_transcript_no_model">Otsetranskriptsioon vajab Kiiret mudelit. Selle allalaadimiseks tehke üks Kiire transkribeerimine. Salvestamine jätkub.</string>
+    <string name="live_transcript_not_for_language">Otsesõnad pole selle keele jaoks saadaval. Teie salvestus transkribeeritakse, kui selle peatate.</string>
+    <string name="live_transcript_unavailable">Otsetranskriptsioon peatus. Salvestamine jätkub.</string>
+    <string name="settings_live_transcript_title">Otsetranskriptsioon salvestamise ajal</string>
+    <string name="settings_live_transcript_subtitle">Näitab sõnu rääkimise ajal. Kasutab rohkem akut. Vajab teie keele Kiiret mudelit (Android 10 või uuem).</string>
+</resources>

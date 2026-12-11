@@ -13,6 +13,9 @@ import androidx.annotation.RequiresApi
 import androidx.core.app.NotificationCompat
 import com.kreativekoala.echonote.MainActivity
 import com.kreativekoala.echonote.R
+import com.kreativekoala.echonote.diagnostics.FailureReporter
+import com.kreativekoala.echonote.diagnostics.ReportFlow
+import com.kreativekoala.echonote.diagnostics.ReportReason
 
 class RecordingForegroundService : Service() {
 
@@ -40,8 +43,19 @@ class RecordingForegroundService : Service() {
             return START_NOT_STICKY
         }
 
-        startForeground(NOTIFICATION_ID, buildNotification())
+        val allowed = ForegroundStart.attempt(onRefused = { reportRefused(it) }) {
+            startForeground(NOTIFICATION_ID, buildNotification())
+        }
+        if (!allowed) {
+            // The recorder keeps running without the service; do not crash the app and do not ask to be restarted.
+            stopSelf()
+            return START_NOT_STICKY
+        }
         return START_STICKY
+    }
+
+    private fun reportRefused(e: Exception) {
+        FailureReporter.failure(ReportFlow.RECORDING_START, e, ReportReason.EXCEPTION, mapOf("stage" to "start"))
     }
 
     override fun onBind(intent: Intent?): IBinder? = null
