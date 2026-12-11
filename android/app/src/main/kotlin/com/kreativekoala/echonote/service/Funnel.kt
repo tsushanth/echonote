@@ -304,4 +304,8 @@ object Funnel {
     fun installReferrer(src: String, cmp: String) { tracker?.installReferrer(src, cmp) }
     fun languageProperties() { tracker?.languageProperties() }
     fun rating(name: String, params: Map<String, String>) { tracker?.rating(name, params) }
+
+    fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T = tracker?.trackModelDownload(info, block) ?: block()
+    fun firstLaunch() { tracker?.firstLaunch() }
+    fun languageProperties() { tracker?.languageProperties() }
 }
