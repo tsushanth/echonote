@@ -9,6 +9,7 @@ import com.kreativekoala.echonote.data.repository.RecordingRepository
 import com.kreativekoala.echonote.service.AudioEditorService
 import com.kreativekoala.echonote.service.TranscriptionResult
 import com.kreativekoala.echonote.service.TranscriptionService
+import com.kreativekoala.ratingkit.RatingKit
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
@@ -209,6 +210,8 @@ class EditorViewModel @Inject constructor(
                     val updated = rec.copy(transcript = result.text)
                     recordingRepository.updateRecording(updated)
                     _recording.value = updated
+                    // Remembered; asked about on the next screen that shows transcripts.
+                    if (result.text.isNotBlank()) RatingKit.recordSuccess(context)
                 }
                 is TranscriptionResult.Error -> {
                     _transcriptionError.value = result.message

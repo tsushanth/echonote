@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Lugha ya unukuzi</string>
+    <string name="language_picker_close">Funga</string>
+    <string name="language_picker_intro">Alama hutokana na majaribio ya usemi uliosomwa. Rekodi halisi zenye kelele, lafudhi au lahaja ni ngumu zaidi, kwa hivyo tarajia makosa mengi kuliko namba zinavyoonyesha.</string>
+    <string name="language_section_supported">Zinazotumika</string>
+    <string name="language_section_experimental">Majaribio: tarajia makosa mengi</string>
+    <string name="language_section_bigger_phone">Inahitaji simu kubwa zaidi</string>
+    <string name="language_section_not_yet">Haitumiki bado</string>
+    <string name="language_badge_supported">Inaungwa mkono</string>
+    <string name="language_badge_experimental">Ya majaribio</string>
+    <string name="language_accurate_size">Sahihi: %1$s, upakuaji wa MB %2$d, mara moja.</string>
+    <string name="language_accurate_size_large">Sahihi: %1$s, upakuaji wa MB %2$d, mara moja. Upakuaji mkubwa: tumia Wi-Fi.</string>
+    <string name="language_fast_size">Haraka: upakuaji wa MB %1$d, mara moja.</string>
+    <string name="language_fast_unavailable">Hakuna modeli ya Haraka kwa lugha hii. Sahihi hutumiwa kila wakati.</string>
+    <string name="language_fast_poor">Haraka si sahihi vya kutosha kwa lugha hii, kwa hivyo Sahihi hutumiwa kila wakati.</string>
+    <string name="language_ram_smaller">Simu hii ina kumbukumbu ndogo kuliko modeli bora inavyohitaji, kwa hivyo modeli ndogo zaidi hutumiwa na matokeo ni hafifu kidogo.</string>
+    <string name="language_ram_needs_bigger">Inahitaji simu yenye kumbukumbu ya GB 6 au zaidi (%1$s, MB %2$d). Simu hii haiwezi kuiendesha.</string>
+    <string name="language_not_yet_closest">Bado haiungwi mkono: ilipata makosa %1$d%% katika jaribio letu. Iliyo karibu zaidi inayopatikana: %2$s.</string>
+    <string name="language_not_yet_none">Bado haiungwi mkono: ilipata makosa %1$d%% katika jaribio letu, mengi mno kuwa na manufaa. Hakuna iliyo karibu inayopatikana.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s haina modeli ya Haraka, kwa hivyo Sahihi (%2$s, upakuaji wa MB %3$d, mara moja) hutumiwa kila wakati.</string>
+    <string name="settings_accurate_fast_poor">Haraka si sahihi vya kutosha kwa %1$s, kwa hivyo Sahihi (%2$s, upakuaji wa MB %3$d, mara moja) hutumiwa kila wakati.</string>
+    <string name="settings_accurate_needs_bigger">%1$s inahitaji simu yenye kumbukumbu ya GB 6 au zaidi (%2$s, MB %3$d). Simu hii haiwezi kuiendesha.</string>
+    <string name="settings_language_experimental_note">%1$s ni ya majaribio: katika jaribio letu takriban %2$d%% yake ilitoka vibaya.</string>
+    <string name="language_dialect_warning">%1$s hufanya kazi kwa hotuba sanifu (rasmi) kama habari na mihadhara. Hotuba ya kila siku ya lahaja ni mbaya zaidi: karibu theluthi mbili ya maneno yalikuwa makosa katika jaribio letu la lahaja ya Kimisri.</string>
+    <string name="language_search_hint">Tafuta lugha</string>
+    <string name="language_search_no_match">Hakuna lugha inayolingana na utafutaji wako.</string>
+</resources>

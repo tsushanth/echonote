@@ -24,14 +24,17 @@ import com.google.firebase.ktx.Firebase
 interface FunnelSink {
     fun log(name: String, params: Map<String, String> = emptyMap())
 
-    /** Only used by the language funnel (flag `language_funnel`); a sink that does not support it ignores it. */
-    fun setUserProperty(name: String, value: String?) {}
+    /** A user property (one fixed value per install) so existing events can be segmented. Optional. */
+    fun setUserProperty(name: String, value: String) {}
 }
 
 /** Remembers which one-time ("first_*") events were already sent, across launches. */
 interface OnceStore {
     /** True exactly once per [key]: the first call records it and returns true. */
     fun firstTime(key: String): Boolean
+
+    /** True when [firstTime] was already called for [key]. Does not record anything. */
+    fun seen(key: String): Boolean = false
 }
 
 class FunnelTracker(
@@ -115,6 +118,9 @@ class FunnelTracker(
         sink.log("share", mapOf("what" to what))
     }
 
+    /** Play review ask (RatingKit.setEventListener): fixed names, reasons, counters and timings; no user data. */
+    fun rating(name: String, params: Map<String, String>) = sink.log(name, params)
+
     // --- Listen / Find / Ask. Params are whitelisted below, so text can never reach analytics. ---
 
     /** [source] is one of "summary", "segment", "transcript", "passage". */
@@ -134,6 +140,48 @@ class FunnelTracker(
 
     fun askResultOpened(scope: String) = sink.log("ask_result_opened", mapOf("scope" to oneOf(scope, SCOPES)))
 
+    // --- Share target (audio shared into ClearVoice, mostly WhatsApp voice notes). Params are fixed codes only. ---
+
+    /** The normal launcher opened the app. Anyone who has done this is no longer a "came in through a share" first session. */
+    fun mainOpened() { once.firstTime(MAIN_OPENED) }
+
+    /**
+     * Someone chose ClearVoice in the share sheet. [source] is a [com.kreativekoala.echonote.share.ShareSource] code,
+     * [fileCount] becomes a bucket. The first share before the app was ever opened from the launcher marks the install as
+     * "via share" for good (user property `via_share`), so every later event can be split by it.
+     */
+    fun shareTargetOpened(source: String, fileCount: Int) {
+        val firstSession = !once.seen(MAIN_OPENED) && !once.seen(SHARE_OPENED)
+        once.firstTime(SHARE_OPENED)
+        if (firstSession && once.firstTime(VIA_SHARE)) sink.setUserProperty("via_share", "1")
+        sink.log(
+            "share_target_opened",
+            mapOf("source" to oneOf(source, SHARE_SOURCES), "files" to countBucket(fileCount), "first_session" to flag(firstSession))
+        )
+    }
+
+    /** One file was copied and decoded ([ok]) or could not be ([reason] is a fixed code). */
+    fun shareDecode(ok: Boolean, reason: String?) {
+        if (ok) sink.log("share_decode_ok")
+        else sink.log("share_decode_fail", mapOf("reason" to oneOf(reason.orEmpty(), SHARE_REASONS)))
+    }
+
+    /** The shared audio is in the list and the person landed on it (or on the list for several files). */
+    fun shareCompleted(importedCount: Int, failedCount: Int, retried: Boolean) =
+        sink.log(
+            "share_completed",
+            mapOf("files" to countBucket(importedCount), "failed" to countBucket(failedCount), "retried" to flag(retried), "first_session" to flag(once.seen(VIA_SHARE)))
+        )
+
+    /** The person tapped Try again after a failure. */
+    fun shareRetried() = sink.log("share_retry")
+
+    /** Transcription of shared-in audio finished. [first_session] is true for installs that arrived through a share. */
+    fun shareTranscribed() = sink.log("share_transcript_completed", mapOf("first_session" to flag(once.seen(VIA_SHARE))))
+
+    fun shareTranscriptionFailed(message: String) =
+        sink.log("share_transcript_failed", mapOf("error_code" to errorCode(message), "first_session" to flag(once.seen(VIA_SHARE))))
+
     fun premiumRowViewed() = sink.log("premium_row_viewed")
 
     fun premiumSheetOpened() = sink.log("premium_sheet_opened")
@@ -142,6 +190,13 @@ class FunnelTracker(
         private val LISTEN_SOURCES = setOf("summary", "segment", "transcript", "passage")
         private val INPUTS = setOf("typed", "voice")
         private val SCOPES = setOf("all", "recording")
+        private val SHARE_SOURCES = setOf("whatsapp", "whatsapp_business", "telegram", "other", "unknown")
+        private val SHARE_REASONS = setOf("copy_failed", "no_space", "too_long", "no_audio", "unreadable")
+        private const val MAIN_OPENED = "main_opened"
+        private const val SHARE_OPENED = "share_opened"
+        private const val VIA_SHARE = "via_share_first_session"
+
+        private fun flag(b: Boolean) = if (b) "1" else "0"
 
         private fun oneOf(value: String, allowed: Set<String>) = if (value in allowed) value else "other"
 
@@ -179,16 +234,17 @@ class FunnelTracker(
 
 private class FirebaseSink : FunnelSink {
     private val analytics: FirebaseAnalytics? = try { Firebase.analytics } catch (_: Exception) { null }
-    override fun setUserProperty(name: String, value: String?) {
-        try { analytics?.setUserProperty(name, value) } catch (_: Exception) { /* analytics must never break the app */ }
-    }
-
     override fun log(name: String, params: Map<String, String>) {
         if (BuildConfig.DEBUG) Log.d("Funnel", "$name $params")
         try {
             val bundle = if (params.isEmpty()) null else Bundle().apply { params.forEach { (k, v) -> putString(k, v) } }
             analytics?.logEvent(name, bundle)
         } catch (_: Exception) { /* analytics must never break the app */ }
+    }
+
+    override fun setUserProperty(name: String, value: String) {
+        if (BuildConfig.DEBUG) Log.d("Funnel", "user_property $name=$value")
+        try { analytics?.setUserProperty(name, value) } catch (_: Exception) { /* analytics must never break the app */ }
     }
 }
 
@@ -200,6 +256,7 @@ private class PrefsOnceStore(context: Context) : OnceStore {
         prefs.edit().putBoolean(key, true).apply()
         return true
     }
+    override fun seen(key: String): Boolean = prefs.getBoolean(key, false)
 }
 
 /** Process-wide tracker; a no-op until [init] runs so tests and previews never touch Firebase. */
@@ -223,10 +280,14 @@ object Funnel {
     fun findResultOpened(scope: String) { tracker?.findResultOpened(scope) }
     fun askQuery(input: String, resultCount: Int) { tracker?.askQuery(input, resultCount) }
     fun askResultOpened(scope: String) { tracker?.askResultOpened(scope) }
+    fun mainOpened() { tracker?.mainOpened() }
+    fun shareTargetOpened(source: String, fileCount: Int) { tracker?.shareTargetOpened(source, fileCount) }
+    fun shareDecode(ok: Boolean, reason: String?) { tracker?.shareDecode(ok, reason) }
+    fun shareCompleted(importedCount: Int, failedCount: Int, retried: Boolean) { tracker?.shareCompleted(importedCount, failedCount, retried) }
+    fun shareRetried() { tracker?.shareRetried() }
+    fun shareTranscribed() { tracker?.shareTranscribed() }
+    fun shareTranscriptionFailed(message: String) { tracker?.shareTranscriptionFailed(message) }
     fun premiumRowViewed() { tracker?.premiumRowViewed() }
     fun premiumSheetOpened() { tracker?.premiumSheetOpened() }
-
-    fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T = tracker?.trackModelDownload(info, block) ?: block()
-    fun firstLaunch() { tracker?.firstLaunch() }
-    fun languageProperties() { tracker?.languageProperties() }
+    fun rating(name: String, params: Map<String, String>) { tracker?.rating(name, params) }
 }

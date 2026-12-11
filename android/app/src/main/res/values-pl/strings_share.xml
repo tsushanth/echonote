@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Transkrybuj w ClearVoice</string>
+    <string name="share_preparing">Przygotowywanie nagrania…</string>
+    <string name="share_retry">Spróbuj ponownie</string>
+    <string name="share_close">Zamknij</string>
+    <string name="share_continue">Dalej</string>
+    <string name="share_partial">Dodano: %1$d, nie udało się otworzyć: %2$d.</string>
+    <string name="share_added_many">Dodane pliki audio: %1$d</string>
+    <string name="share_err_copy">ClearVoice nie może odczytać udostępnionego pliku. Spróbuj udostępnić go ponownie.</string>
+    <string name="share_err_no_space">Na tym telefonie brak wystarczającej ilości wolnego miejsca, aby otworzyć to nagranie.</string>
+    <string name="share_err_too_long">To nagranie jest zbyt długie, aby je otworzyć. ClearVoice obsługuje pliki do 2 godzin i 300 MB.</string>
+    <string name="share_err_no_audio">W tym pliku nie ma dźwięku.</string>
+    <string name="share_err_unreadable">ClearVoice nie może odtworzyć tego nagrania. Może być uszkodzone lub mieć format nieobsługiwany przez ten telefon.</string>
+</resources>

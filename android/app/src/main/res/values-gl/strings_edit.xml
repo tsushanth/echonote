@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Editar a transcrición</string>
+    <string name="edit_title">Editar o texto</string>
+    <string name="edit_blank">O texto non pode estar baleiro</string>
+    <string name="edit_save">Gardar</string>
+    <string name="edit_cancel">Cancelar</string>
+    <string name="edit_retranscribe_title">Substituír as túas edicións?</string>
+    <string name="edit_retranscribe_body">Ao transcribir de novo substitúese o texto que corrixiches.</string>
+    <string name="edit_retranscribe_confirm">Transcribir de novo</string>
+</resources>

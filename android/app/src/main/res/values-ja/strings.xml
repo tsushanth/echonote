@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">後で</string>
     <string name="recording_error_permission">音声を録音するにはマイクの許可が必要です。</string>
     <string name="widget_description">ClearVoiceウィジェット</string>
+    <string name="recording_state_recovered">中断後に復元されました</string>
+    <string name="recording_state_interrupted">中断されました：音声が破損している可能性があります</string>
 </resources>

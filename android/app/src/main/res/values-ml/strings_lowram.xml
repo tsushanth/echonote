@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">കൃത്യത മോഡലിന് ഈ ഫോണിലുള്ളതിനേക്കാൾ കൂടുതൽ മെമ്മറി വേണം, അതിനാൽ %1$s പകരം വേഗത ഉപയോഗിക്കുന്നു. സ്പീക്കർ ലേബലുകൾ ലഭ്യമല്ല.</string>
+    <string name="settings_accurate_lowram_smaller">ഏറ്റവും മികച്ച മോഡലിന് ആവശ്യമായ മെമ്മറി ഈ ഫോണിൽ ഇല്ല, അതിനാൽ കൃത്യത ചെറിയ മോഡൽ ഉപയോഗിക്കുന്നു (%1$d MB ഡൗൺലോഡ്, ഒരു തവണ മാത്രം). കൂടുതൽ മെമ്മറിയുള്ള ഫോണുകളെ അപേക്ഷിച്ച് കൃത്യത അല്പം കുറവാണ്. സ്പീക്കർ ലേബലുകൾ ഇപ്പോഴും പ്രവർത്തിക്കും.</string>
+</resources>

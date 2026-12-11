@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Transkripto me ClearVoice</string>
+    <string name="share_preparing">Po përgatitet audioja juaj…</string>
+    <string name="share_retry">Provo përsëri</string>
+    <string name="share_close">Mbyll</string>
+    <string name="share_continue">Vazhdo</string>
+    <string name="share_partial">%1$d u shtuan, %2$d nuk u hapën.</string>
+    <string name="share_added_many">Skedarë audio të shtuar: %1$d</string>
+    <string name="share_err_copy">ClearVoice nuk mundi ta lexojë skedarin e ndarë. Provoni ta ndani përsëri.</string>
+    <string name="share_err_no_space">Nuk ka hapësirë të lirë të mjaftueshme në këtë telefon për ta hapur këtë audio.</string>
+    <string name="share_err_too_long">Kjo audio është shumë e gjatë për t\'u hapur. ClearVoice pranon skedarë deri në 2 orë dhe 300 MB.</string>
+    <string name="share_err_no_audio">Në këtë skedar nuk ka audio.</string>
+    <string name="share_err_unreadable">ClearVoice nuk mundi ta luajë këtë audio. Mund të jetë e dëmtuar ose në një format që ky telefon nuk e mbështet.</string>
+</resources>

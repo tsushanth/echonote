@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice ਨਾਲ ਟ੍ਰਾਂਸਕ੍ਰਾਈਬ ਕਰੋ</string>
+    <string name="share_preparing">ਤੁਹਾਡੀ ਆਡੀਓ ਤਿਆਰ ਹੋ ਰਹੀ ਹੈ…</string>
+    <string name="share_retry">ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+    <string name="share_close">ਬੰਦ ਕਰੋ</string>
+    <string name="share_continue">ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="share_partial">%1$d ਜੋੜੀਆਂ ਗਈਆਂ, %2$d ਖੋਲ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ।</string>
+    <string name="share_added_many">ਜੋੜੀਆਂ ਆਡੀਓ ਫ਼ਾਈਲਾਂ: %1$d</string>
+    <string name="share_err_copy">ClearVoice ਸਾਂਝੀ ਕੀਤੀ ਫ਼ਾਈਲ ਨੂੰ ਪੜ੍ਹ ਨਹੀਂ ਸਕਿਆ। ਇਸਨੂੰ ਦੁਬਾਰਾ ਸਾਂਝਾ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="share_err_no_space">ਇਸ ਆਡੀਓ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ ਇਸ ਫ਼ੋਨ ਵਿੱਚ ਲੋੜੀਂਦੀ ਖਾਲੀ ਥਾਂ ਨਹੀਂ ਹੈ।</string>
+    <string name="share_err_too_long">ਇਹ ਆਡੀਓ ਖੋਲ੍ਹਣ ਲਈ ਬਹੁਤ ਲੰਮੀ ਹੈ। ClearVoice 2 ਘੰਟੇ ਅਤੇ 300 MB ਤੱਕ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਲੈਂਦਾ ਹੈ।</string>
+    <string name="share_err_no_audio">ਇਸ ਫ਼ਾਈਲ ਵਿੱਚ ਕੋਈ ਆਡੀਓ ਨਹੀਂ ਹੈ।</string>
+    <string name="share_err_unreadable">ClearVoice ਇਹ ਆਡੀਓ ਨਹੀਂ ਚਲਾ ਸਕਿਆ। ਇਹ ਖਰਾਬ ਹੋ ਸਕਦੀ ਹੈ ਜਾਂ ਇਸ ਫ਼ੋਨ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਾ ਹੋਣ ਵਾਲੇ ਫਾਰਮੈਟ ਵਿੱਚ ਹੋ ਸਕਦੀ ਹੈ।</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Tiešraides atšifrējums</string>
+    <string name="live_transcript_starting">Gatavojas...</string>
+    <string name="live_transcript_listening">Klausās...</string>
+    <string name="live_transcript_no_model">Tiešraides atšifrējumam nepieciešams Ātrais modelis. Vienreiz veiciet Ātro atšifrēšanu, lai to lejupielādētu. Ieraksts turpinās.</string>
+    <string name="live_transcript_not_for_language">Tiešraides vārdi šai valodai nav pieejami. Ieraksts tiek atšifrēts, kad to apturat.</string>
+    <string name="live_transcript_unavailable">Tiešraides atšifrējums apstājās. Ieraksts turpinās.</string>
+    <string name="settings_live_transcript_title">Tiešraides atšifrējums ierakstīšanas laikā</string>
+    <string name="settings_live_transcript_subtitle">Rāda vārdus, kamēr runājat. Izmanto vairāk akumulatora. Nepieciešams Ātrais modelis jūsu valodai (Android 10 vai jaunāks).</string>
+</resources>

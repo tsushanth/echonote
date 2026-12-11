@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ტრანსკრიფციის ენა</string>
+    <string name="language_picker_close">დახურვა</string>
+    <string name="language_picker_intro">ნიშნები მიღებულია წაკითხული მეტყველების ტესტებზე. ხმაურიანი, აქცენტიანი ან დიალექტიანი რეალური ჩანაწერები უფრო რთულია, ამიტომ მოსალოდნელია, რომ რიცხვებზე მეტი შეცდომა იქნება.</string>
+    <string name="language_section_supported">მხარდაჭერილია</string>
+    <string name="language_section_experimental">ექსპერიმენტული: მოსალოდნელია ბევრი შეცდომა</string>
+    <string name="language_section_bigger_phone">საჭიროა უფრო ძლიერი ტელეფონი</string>
+    <string name="language_section_not_yet">ჯერ არ არის მხარდაჭერილი</string>
+    <string name="language_badge_supported">მხარდაჭერილია</string>
+    <string name="language_badge_experimental">ექსპერიმენტული</string>
+    <string name="language_accurate_size">ზუსტი: %1$s, %2$d MB ჩამოტვირთვა, ერთხელ.</string>
+    <string name="language_accurate_size_large">ზუსტი: %1$s, %2$d MB ჩამოტვირთვა, ერთხელ. დიდი ჩამოტვირთვაა: გამოიყენეთ Wi-Fi.</string>
+    <string name="language_fast_size">სწრაფი: %1$d MB ჩამოტვირთვა, ერთხელ.</string>
+    <string name="language_fast_unavailable">ამ ენისთვის სწრაფი მოდელი არ არის. ყოველთვის გამოიყენება ზუსტი.</string>
+    <string name="language_fast_poor">სწრაფი რეჟიმი ამ ენისთვის საკმარისად ზუსტი არ არის, ამიტომ ყოველთვის გამოიყენება ზუსტი.</string>
+    <string name="language_ram_smaller">ამ ტელეფონს ნაკლები მეხსიერება აქვს, ვიდრე საუკეთესო მოდელს სჭირდება, ამიტომ გამოიყენება უფრო მცირე მოდელი და შედეგები ნაკლებად ზუსტია.</string>
+    <string name="language_ram_needs_bigger">საჭიროა ტელეფონი 6 GB ან მეტი მეხსიერებით (%1$s, %2$d MB). ეს ტელეფონი მას ვერ გაუშვებს.</string>
+    <string name="language_not_yet_closest">ჯერ არ არის მხარდაჭერილი: ჩვენს ტესტში შეცდომების წილი იყო %1$d%%. უახლოესი ხელმისაწვდომი: %2$s.</string>
+    <string name="language_not_yet_none">ჯერ არ არის მხარდაჭერილი: ჩვენს ტესტში შეცდომების წილი იყო %1$d%%, რაც სასარგებლოდ გამოსაყენებლად ძალიან ბევრია. მსგავსი ენა ხელმისაწვდომი არ არის.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s-ისთვის სწრაფი მოდელი არ არის, ამიტომ ყოველთვის გამოიყენება ზუსტი (%2$s, %3$d MB ჩამოტვირთვა, ერთხელ).</string>
+    <string name="settings_accurate_fast_poor">სწრაფი რეჟიმი %1$s-ისთვის საკმარისად ზუსტი არ არის, ამიტომ ყოველთვის გამოიყენება ზუსტი (%2$s, %3$d MB ჩამოტვირთვა, ერთხელ).</string>
+    <string name="settings_accurate_needs_bigger">%1$s-ისთვის საჭიროა ტელეფონი 6 GB ან მეტი მეხსიერებით (%2$s, %3$d MB). ეს ტელეფონი მას ვერ გაუშვებს.</string>
+    <string name="settings_language_experimental_note">%1$s ექსპერიმენტულია: ჩვენს ტესტში მისი დაახლოებით %2$d%% არასწორი იყო.</string>
+    <string name="language_dialect_warning">%1$s მუშაობს სტანდარტული (ფორმალური) მეტყველებისთვის, მაგალითად, ახალი ამბებისა და ლექციებისთვის. ყოველდღიური დიალექტური მეტყველება გაცილებით უარესია: ეგვიპტური დიალექტის ტესტში სიტყვების დაახლოებით ორი მესამედი არასწორი იყო.</string>
+    <string name="language_search_hint">ენების ძიება</string>
+    <string name="language_search_no_match">თქვენი ძიების შესაბამისი ენა არ მოიძებნა.</string>
+</resources>

@@ -186,4 +186,6 @@
     <string name="acknowledgments_view_licenses">Προβολή πλήρων κειμένων αδειών</string>
     <string name="acknowledgments_nemo_desc">Ακριβής μεταγραφή για γερμανικά, ισπανικά και γαλλικά. CC BY 4.0 ή Apache 2.0.</string>
     <string name="licenses_title">Άδειες ανοικτού κώδικα</string>
+    <string name="recording_state_recovered">Ανακτήθηκε μετά από διακοπή</string>
+    <string name="recording_state_interrupted">Διακόπηκε: ο ήχος μπορεί να είναι κατεστραμμένος</string>
 </resources>

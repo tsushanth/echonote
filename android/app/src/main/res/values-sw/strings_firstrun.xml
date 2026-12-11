@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Inanukuu kwa %1$s</string>
+    <string name="first_run_language_body">Kila lugha hupakuliwa mara moja, kisha hunukuu kwenye simu yako bila intaneti.</string>
+    <string name="first_run_language_change">Badilisha</string>
+    <string name="first_run_language_ok">Iko sawa</string>
+    <string name="first_run_engine_hint">Kwa %1$s, Accurate hufanya makosa machache zaidi: takriban %3$d%% ya makosa dhidi ya %2$d%% kwa Fast katika jaribio letu. Ni upakuaji wa MB %4$d, mara moja.</string>
+    <string name="first_run_engine_use">Tumia Accurate</string>
+    <string name="first_run_engine_on">Accurate imewashwa. Hupakua MB %1$d mara ya kwanza unaponukuu, mara moja.</string>
+</resources>

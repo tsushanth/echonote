@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">प्रत्यक्ष ट्रान्सक्रिप्ट</string>
+    <string name="live_transcript_starting">तयार हुँदैछ...</string>
+    <string name="live_transcript_listening">सुन्दैछ...</string>
+    <string name="live_transcript_no_model">प्रत्यक्ष ट्रान्सक्रिप्टलाई छिटो मोडेल चाहिन्छ। यसलाई डाउनलोड गर्न एक पटक छिटो ट्रान्सक्रिप्शन चलाउनुहोस्। रेकर्डिङ जारी रहन्छ।</string>
+    <string name="live_transcript_not_for_language">यो भाषाका लागि प्रत्यक्ष शब्दहरू उपलब्ध छैनन्। तपाईंले रोकेपछि रेकर्डिङ ट्रान्सक्राइब गरिन्छ।</string>
+    <string name="live_transcript_unavailable">प्रत्यक्ष ट्रान्सक्रिप्ट रोकियो। रेकर्डिङ जारी रहन्छ।</string>
+    <string name="settings_live_transcript_title">रेकर्डिङका बेला प्रत्यक्ष ट्रान्सक्रिप्ट</string>
+    <string name="settings_live_transcript_subtitle">तपाईं बोल्दै गर्दा शब्दहरू देखाउँछ। बढी ब्याट्री खर्च हुन्छ। तपाईंको भाषाका लागि छिटो मोडेल चाहिन्छ (Android 10 वा नयाँ)।</string>
+</resources>

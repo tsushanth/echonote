@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Transkripsikan dengan ClearVoice</string>
+    <string name="share_preparing">Menyiapkan audio Anda…</string>
+    <string name="share_retry">Coba lagi</string>
+    <string name="share_close">Tutup</string>
+    <string name="share_continue">Lanjutkan</string>
+    <string name="share_partial">%1$d ditambahkan, %2$d tidak dapat dibuka.</string>
+    <string name="share_added_many">File audio ditambahkan: %1$d</string>
+    <string name="share_err_copy">ClearVoice tidak dapat membaca file yang dibagikan. Coba bagikan lagi.</string>
+    <string name="share_err_no_space">Ruang kosong di ponsel ini tidak cukup untuk membuka audio ini.</string>
+    <string name="share_err_too_long">Audio ini terlalu panjang untuk dibuka. ClearVoice menerima file hingga 2 jam dan 300 MB.</string>
+    <string name="share_err_no_audio">Tidak ada audio di file ini.</string>
+    <string name="share_err_unreadable">ClearVoice tidak dapat memutar audio ini. Mungkin rusak atau dalam format yang tidak didukung ponsel ini.</string>
+</resources>

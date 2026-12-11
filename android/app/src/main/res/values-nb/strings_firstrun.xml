@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Transkriberer på %1$s</string>
+    <string name="first_run_language_body">Hvert språk lastes ned én gang og transkriberes deretter på telefonen din uten internett.</string>
+    <string name="first_run_language_change">Endre</string>
+    <string name="first_run_language_ok">Ser riktig ut</string>
+    <string name="first_run_engine_hint">For %1$s gjør Nøyaktig langt færre feil: omtrent %3$d%% feil mot %2$d%% for Rask i testen vår. Det er en nedlasting på %4$d MB, én gang.</string>
+    <string name="first_run_engine_use">Bruk Nøyaktig</string>
+    <string name="first_run_engine_on">Nøyaktig er på. Det laster ned %1$d MB første gang du transkriberer, én gang.</string>
+</resources>

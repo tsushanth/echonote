@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">Mamaya</string>
     <string name="recording_error_permission">Kailangan ang pahintulot sa mikropono para mag-record ng audio.</string>
     <string name="widget_description">Widget ng ClearVoice</string>
+    <string name="recording_state_recovered">Naibalik pagkatapos ng pagkaantala</string>
+    <string name="recording_state_interrupted">Naantala: maaaring nasira ang audio</string>
 </resources>

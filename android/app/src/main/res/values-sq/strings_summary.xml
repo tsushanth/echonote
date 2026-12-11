@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Përmbledh</string>
+    <string name="summary_title_key_points">Pikat kryesore</string>
+    <string name="summary_title_ai">Përmbledhje</string>
+    <string name="summary_note_extracted">Fjali të zgjedhura nga transkriptimi</string>
+    <string name="summary_note_ai">Shkruar nga inteligjenca artificiale në pajisje</string>
+    <string name="summary_working">Po gjenden pikat kryesore…</string>
+    <string name="summary_too_short">Ky transkriptim është shumë i shkurtër për t\'u përmbledhur.</string>
+    <string name="summary_stale">Transkriptimi ndryshoi pasi u krijuan këto pika kryesore.</string>
+    <string name="summary_update">Përditëso</string>
+    <string name="summary_copy">Kopjo pikat kryesore</string>
+    <string name="summary_copied">Pikat kryesore u kopjuan</string>
+    <string name="summary_hide">Fshih pikat kryesore</string>
+    <string name="summary_show">Shfaq pikat kryesore</string>
+</resources>

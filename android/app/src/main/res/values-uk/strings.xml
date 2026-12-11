@@ -186,4 +186,6 @@
     <string name="acknowledgments_view_licenses">Переглянути повні тексти ліцензій</string>
     <string name="acknowledgments_nemo_desc">Точне розшифрування для німецької, іспанської та французької. CC BY 4.0 або Apache 2.0.</string>
     <string name="licenses_title">Ліцензії відкритого коду</string>
+    <string name="recording_state_recovered">Відновлено після переривання</string>
+    <string name="recording_state_interrupted">Перервано: аудіо може бути пошкоджене</string>
 </resources>

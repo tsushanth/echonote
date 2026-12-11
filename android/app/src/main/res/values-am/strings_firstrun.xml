@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">በ%1$s በመገልበጥ ላይ</string>
+    <string name="first_run_language_body">እያንዳንዱ ቋንቋ አንድ ጊዜ ይወርዳል፣ ከዚያ ያለ ኢንተርኔት በስልክዎ ላይ ይገለብጣል።</string>
+    <string name="first_run_language_change">ቀይር</string>
+    <string name="first_run_language_ok">ትክክል ነው</string>
+    <string name="first_run_engine_hint">ለ%1$s፣ ትክክለኛ ጥራት በጣም ያነሱ ስህተቶችን ያደርጋል፦ በእኛ ሙከራ ውስጥ ፈጣን %2$d%% ሲሆን ትክክለኛ ወደ %3$d%% ስህተት አለው። %4$d MB ማውረድ ነው፣ አንድ ጊዜ ብቻ።</string>
+    <string name="first_run_engine_use">ትክክለኛን ተጠቀም</string>
+    <string name="first_run_engine_on">ትክክለኛ በርቷል። ለመጀመሪያ ጊዜ ሲገለብጡ %1$d MB ያወርዳል፣ አንድ ጊዜ ብቻ።</string>
+</resources>

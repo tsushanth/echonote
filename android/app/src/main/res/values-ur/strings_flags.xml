@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">غیر یقینی الفاظ کی نشاندہی کریں</string>
+    <string name="flags_setting_desc">ان الفاظ کے نیچے لکیر لگاتا ہے جن سے دوسری جانچ متفق نہیں ہوتی۔ درست کوالٹی درکار ہے، تقریباً 45 MB کا ایک بار ڈاؤن لوڈ (تیز ماڈل) اور پروسیسنگ میں زیادہ وقت لگتا ہے۔ آپ کی ڈیوائس پر چلتا ہے۔</string>
+    <string name="flags_setting_unsupported">%1$s کے لیے دستیاب نہیں، اس لیے کوئی لفظ نشان زد نہیں ہوگا۔</string>
+    <string name="flags_a11y_unsure">غیر یقینی</string>
+</resources>

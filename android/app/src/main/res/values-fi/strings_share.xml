@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Litteroi ClearVoicella</string>
+    <string name="share_preparing">Valmistellaan ääntä…</string>
+    <string name="share_retry">Yritä uudelleen</string>
+    <string name="share_close">Sulje</string>
+    <string name="share_continue">Jatka</string>
+    <string name="share_partial">%1$d lisätty, %2$d avaaminen epäonnistui.</string>
+    <string name="share_added_many">Lisätyt äänitiedostot: %1$d</string>
+    <string name="share_err_copy">ClearVoice ei voinut lukea jaettua tiedostoa. Yritä jakaa se uudelleen.</string>
+    <string name="share_err_no_space">Puhelimessa ei ole tarpeeksi vapaata tilaa tämän äänen avaamiseen.</string>
+    <string name="share_err_too_long">Tämä ääni on liian pitkä avattavaksi. ClearVoice hyväksyy enintään 2 tunnin ja 300 Mt:n tiedostot.</string>
+    <string name="share_err_no_audio">Tässä tiedostossa ei ole ääntä.</string>
+    <string name="share_err_unreadable">ClearVoice ei voinut toistaa tätä ääntä. Se voi olla vahingoittunut tai puhelin ei tue sen muotoa.</string>
+</resources>

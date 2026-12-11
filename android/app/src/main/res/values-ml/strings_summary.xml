@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">സംഗ്രഹിക്കുക</string>
+    <string name="summary_title_key_points">പ്രധാന കാര്യങ്ങൾ</string>
+    <string name="summary_title_ai">സംഗ്രഹം</string>
+    <string name="summary_note_extracted">ട്രാൻസ്ക്രിപ്റ്റിൽ നിന്ന് തിരഞ്ഞെടുത്ത വാക്യങ്ങൾ</string>
+    <string name="summary_note_ai">ഉപകരണത്തിലെ AI എഴുതിയത്</string>
+    <string name="summary_working">പ്രധാന കാര്യങ്ങൾ കണ്ടെത്തുന്നു…</string>
+    <string name="summary_too_short">സംഗ്രഹിക്കാൻ ഈ ട്രാൻസ്ക്രിപ്റ്റ് വളരെ ചെറുതാണ്.</string>
+    <string name="summary_stale">ഈ പ്രധാന കാര്യങ്ങൾ തയ്യാറാക്കിയ ശേഷം ട്രാൻസ്ക്രിപ്റ്റ് മാറി.</string>
+    <string name="summary_update">അപ്ഡേറ്റ് ചെയ്യുക</string>
+    <string name="summary_copy">പ്രധാന കാര്യങ്ങൾ പകർത്തുക</string>
+    <string name="summary_copied">പ്രധാന കാര്യങ്ങൾ പകർത്തി</string>
+    <string name="summary_hide">പ്രധാന കാര്യങ്ങൾ മറയ്ക്കുക</string>
+    <string name="summary_show">പ്രധാന കാര്യങ്ങൾ കാണിക്കുക</string>
+</resources>

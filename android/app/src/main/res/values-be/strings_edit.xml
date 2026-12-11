@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Рэдагаваць транскрыпцыю</string>
+    <string name="edit_title">Рэдагаваць тэкст</string>
+    <string name="edit_blank">Тэкст не можа быць пустым</string>
+    <string name="edit_save">Захаваць</string>
+    <string name="edit_cancel">Скасаваць</string>
+    <string name="edit_retranscribe_title">Замяніць вашы праўкі?</string>
+    <string name="edit_retranscribe_body">Паўторная транскрыпцыя заменіць тэкст, які вы выправілі.</string>
+    <string name="edit_retranscribe_confirm">Транскрыбаваць зноў</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Prepiši s ClearVoice</string>
+    <string name="share_preparing">Priprava zvoka …</string>
+    <string name="share_retry">Poskusi znova</string>
+    <string name="share_close">Zapri</string>
+    <string name="share_continue">Naprej</string>
+    <string name="share_partial">Dodanih: %1$d, ni bilo mogoče odpreti: %2$d.</string>
+    <string name="share_added_many">Dodane zvočne datoteke: %1$d</string>
+    <string name="share_err_copy">ClearVoice ni mogel prebrati deljene datoteke. Poskusite jo znova deliti.</string>
+    <string name="share_err_no_space">V tem telefonu ni dovolj prostora za odprtje tega zvoka.</string>
+    <string name="share_err_too_long">Ta zvok je predolg za odprtje. ClearVoice sprejme datoteke do 2 uri in 300 MB.</string>
+    <string name="share_err_no_audio">V tej datoteki ni zvoka.</string>
+    <string name="share_err_unreadable">ClearVoice ni mogel predvajati tega zvoka. Morda je poškodovan ali v obliki, ki je ta telefon ne podpira.</string>
+</resources>

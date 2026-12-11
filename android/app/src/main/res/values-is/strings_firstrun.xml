@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Umritun á %1$s</string>
+    <string name="first_run_language_body">Hvert tungumál er sótt einu sinni og umritar svo í símanum án nettengingar.</string>
+    <string name="first_run_language_change">Breyta</string>
+    <string name="first_run_language_ok">Lítur rétt út</string>
+    <string name="first_run_engine_hint">Fyrir %1$s gerir Nákvæm umritun mun færri villur: um %3$d%% villur á móti %2$d%% hjá Hraðri í prófuninni okkar. Þetta er %4$d MB niðurhal, einu sinni.</string>
+    <string name="first_run_engine_use">Nota Nákvæm</string>
+    <string name="first_run_engine_on">Nákvæm er virk. Hún sækir %1$d MB í fyrsta skipti sem þú umritar, einu sinni.</string>
+</resources>

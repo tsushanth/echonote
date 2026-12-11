@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">המודל המדויק דורש יותר זיכרון ממה שיש בטלפון זה, ולכן %1$s משתמשת במודל המהיר. תוויות דוברים אינן זמינות.</string>
+    <string name="settings_accurate_lowram_smaller">בטלפון זה יש פחות זיכרון ממה שהמודל הטוב ביותר דורש, ולכן המודל המדויק משתמש במודל קטן יותר (הורדה של %1$d MB, פעם אחת). הוא מעט פחות מדויק מאשר בטלפונים עם יותר זיכרון. תוויות דוברים ממשיכות לפעול.</string>
+</resources>

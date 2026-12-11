@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Live-transskription</string>
+    <string name="live_transcript_starting">Gør klar...</string>
+    <string name="live_transcript_listening">Lytter...</string>
+    <string name="live_transcript_no_model">Live-transskription kræver Hurtig-modellen. Kør en Hurtig-transskription én gang for at downloade den. Optagelsen fortsætter.</string>
+    <string name="live_transcript_not_for_language">Live-ord er ikke tilgængelige for dette sprog. Din optagelse transskriberes, når du stopper.</string>
+    <string name="live_transcript_unavailable">Live-transskription er stoppet. Optagelsen fortsætter.</string>
+    <string name="settings_live_transcript_title">Live-transskription under optagelse</string>
+    <string name="settings_live_transcript_subtitle">Viser ord, mens du taler. Bruger mere batteri. Kræver Hurtig-modellen for dit sprog (Android 10 eller nyere).</string>
+</resources>

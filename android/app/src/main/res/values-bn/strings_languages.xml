@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ট্রান্সক্রিপশনের ভাষা</string>
+    <string name="language_picker_close">বন্ধ করুন</string>
+    <string name="language_picker_intro">ব্যাজগুলো পড়ে শোনানো কথার পরীক্ষা থেকে এসেছে। গোলমাল, উচ্চারণভঙ্গি বা আঞ্চলিক ভাষার বাস্তব রেকর্ডিং আরও কঠিন, তাই সংখ্যাগুলো যা দেখায় তার চেয়ে বেশি ভুল আশা করুন।</string>
+    <string name="language_section_supported">সমর্থিত</string>
+    <string name="language_section_experimental">পরীক্ষামূলক: অনেক ভুল হতে পারে</string>
+    <string name="language_section_bigger_phone">বড় ফোন প্রয়োজন</string>
+    <string name="language_section_not_yet">এখনো সমর্থিত নয়</string>
+    <string name="language_badge_supported">সমর্থিত</string>
+    <string name="language_badge_experimental">পরীক্ষামূলক</string>
+    <string name="language_accurate_size">নির্ভুল: %1$s, %2$d MB ডাউনলোড, একবারই।</string>
+    <string name="language_accurate_size_large">নির্ভুল: %1$s, %2$d MB ডাউনলোড, একবারই। বড় ডাউনলোড: Wi-Fi ব্যবহার করুন।</string>
+    <string name="language_fast_size">দ্রুত: %1$d MB ডাউনলোড, একবারই।</string>
+    <string name="language_fast_unavailable">এই ভাষার জন্য দ্রুত মডেল নেই। সবসময় নির্ভুল মডেল ব্যবহার করা হয়।</string>
+    <string name="language_fast_poor">এই ভাষার জন্য দ্রুত মডেল যথেষ্ট নির্ভুল নয়, তাই সবসময় নির্ভুল মডেল ব্যবহার করা হয়।</string>
+    <string name="language_ram_smaller">সেরা মডেলের জন্য যতটা মেমরি দরকার, এই ফোনে তা নেই। তাই একটি ছোট মডেল ব্যবহার করা হয় এবং ফলাফল কম নির্ভুল হয়।</string>
+    <string name="language_ram_needs_bigger">৬ GB বা তার বেশি মেমরির ফোন দরকার (%1$s, %2$d MB)। এই ফোনে এটি চালানো যাবে না।</string>
+    <string name="language_not_yet_closest">এখনো সমর্থিত নয়: আমাদের পরীক্ষায় এতে %1$d%% ভুল হয়েছে। সবচেয়ে কাছের উপলব্ধ ভাষা: %2$s।</string>
+    <string name="language_not_yet_none">এখনো সমর্থিত নয়: আমাদের পরীক্ষায় এতে %1$d%% ভুল হয়েছে, যা কাজে লাগার জন্য অনেক বেশি। কাছাকাছি কিছু উপলব্ধ নেই।</string>
+    <string name="settings_accurate_fast_unavailable">%1$s-এর জন্য দ্রুত মডেল নেই, তাই সবসময় নির্ভুল (%2$s, %3$d MB ডাউনলোড, একবারই) ব্যবহার করা হয়।</string>
+    <string name="settings_accurate_fast_poor">%1$s-এর জন্য দ্রুত মডেল যথেষ্ট নির্ভুল নয়, তাই সবসময় নির্ভুল (%2$s, %3$d MB ডাউনলোড, একবারই) ব্যবহার করা হয়।</string>
+    <string name="settings_accurate_needs_bigger">%1$s-এর জন্য ৬ GB বা তার বেশি মেমরির ফোন দরকার (%2$s, %3$d MB)। এই ফোনে এটি চালানো যাবে না।</string>
+    <string name="settings_language_experimental_note">%1$s পরীক্ষামূলক: আমাদের পরীক্ষায় এর প্রায় %2$d%% ভুল হয়েছে।</string>
+    <string name="language_dialect_warning">%1$s প্রমিত (আনুষ্ঠানিক) বক্তব্য, যেমন সংবাদ ও বক্তৃতার জন্য ভালো কাজ করে। দৈনন্দিন আঞ্চলিক ভাষায় ফলাফল অনেক খারাপ: আমাদের মিশরীয় আঞ্চলিক ভাষার পরীক্ষায় প্রায় দুই-তৃতীয়াংশ শব্দ ভুল হয়েছে।</string>
+    <string name="language_search_hint">ভাষা খুঁজুন</string>
+    <string name="language_search_no_match">আপনার খোঁজের সঙ্গে কোনো ভাষা মেলেনি।</string>
+</resources>

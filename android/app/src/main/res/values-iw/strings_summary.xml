@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">סיכום</string>
+    <string name="summary_title_key_points">נקודות עיקריות</string>
+    <string name="summary_title_ai">סיכום</string>
+    <string name="summary_note_extracted">משפטים שנבחרו מהתמלול</string>
+    <string name="summary_note_ai">נכתב על ידי בינה מלאכותית במכשיר</string>
+    <string name="summary_working">מחפשים נקודות עיקריות…</string>
+    <string name="summary_too_short">התמלול הזה קצר מדי לסיכום.</string>
+    <string name="summary_stale">התמלול השתנה לאחר יצירת הנקודות העיקריות.</string>
+    <string name="summary_update">עדכון</string>
+    <string name="summary_copy">העתקת נקודות עיקריות</string>
+    <string name="summary_copied">הנקודות העיקריות הועתקו</string>
+    <string name="summary_hide">הסתרת נקודות עיקריות</string>
+    <string name="summary_show">הצגת נקודות עיקריות</string>
+</resources>

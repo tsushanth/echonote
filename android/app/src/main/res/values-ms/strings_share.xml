@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">Transkripsi dengan ClearVoice</string>
+    <string name="share_preparing">Menyediakan audio anda…</string>
+    <string name="share_retry">Cuba lagi</string>
+    <string name="share_close">Tutup</string>
+    <string name="share_continue">Teruskan</string>
+    <string name="share_partial">%1$d ditambah, %2$d tidak dapat dibuka.</string>
+    <string name="share_added_many">Fail audio ditambah: %1$d</string>
+    <string name="share_err_copy">ClearVoice tidak dapat membaca fail yang dikongsi. Cuba kongsi sekali lagi.</string>
+    <string name="share_err_no_space">Ruang kosong pada telefon ini tidak mencukupi untuk membuka audio ini.</string>
+    <string name="share_err_too_long">Audio ini terlalu panjang untuk dibuka. ClearVoice menerima fail sehingga 2 jam dan 300 MB.</string>
+    <string name="share_err_no_audio">Tiada audio dalam fail ini.</string>
+    <string name="share_err_unreadable">ClearVoice tidak dapat memainkan audio ini. Ia mungkin rosak atau dalam format yang tidak disokong oleh telefon ini.</string>
+</resources>

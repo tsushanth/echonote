@@ -26,6 +26,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.hilt.navigation.compose.hiltViewModel
+import com.kreativekoala.echonote.ui.components.AskForRatingWhenSettled
 import com.kreativekoala.echonote.R
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.NavGraph.Companion.findStartDestination
@@ -59,6 +60,9 @@ import kotlinx.coroutines.launch
 private const val CONSENT_PREFS = "consent_prefs"
 private const val KEY_CONTRIBUTION_CONSENT_SHOWN = "contribution_consent_shown"
 
+/** Asks the navigation to show something the share target added: one recording's player, or (null id) the list. */
+data class OpenRequest(val recordingId: String?)
+
 @EntryPoint
 @InstallIn(SingletonComponent::class)
 interface NavigationEntryPoint {
@@ -75,7 +79,11 @@ sealed class BottomNavItem(val route: String, val labelResId: Int, val icon: Ima
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun EchoNoteNavigation() {
+fun EchoNoteNavigation(
+    /** What to show as soon as nothing is being recorded (set when audio is shared into the app). */
+    openRequest: OpenRequest? = null,
+    onOpenRequestHandled: () -> Unit = {}
+) {
     val context = LocalContext.current
     val entryPoint = remember {
         EntryPointAccessors.fromApplication(
@@ -125,6 +133,27 @@ fun EchoNoteNavigation() {
         findRecordingId = recordingId; findRecordingTitle = title; findAsk = ask
         findViewModel.open(FindScope(recordingId, title), if (ask) FindMode.ASK else FindMode.FIND, fresh = true)
         showFind = true
+    }
+
+    // Audio shared into the app: open it in the player. A recording in progress is never interrupted; this waits for it.
+    LaunchedEffect(openRequest, showRecordingSheet) {
+        val request = openRequest
+        if (request != null && !showRecordingSheet) {
+            showRecycleBin = false; showFind = false; showFolderDetail = false
+            val id = request.recordingId
+            if (id != null) {
+                playerViewModel.openRecordingAt(id, null) { showPlaybackScreen = true }
+            } else {
+                // Several files arrived: show the list they were added to.
+                showPlaybackScreen = false
+                navController.navigate(BottomNavItem.Recordings.route) {
+                    popUpTo(navController.graph.findStartDestination().id) { saveState = true }
+                    launchSingleTop = true
+                    restoreState = true
+                }
+            }
+            onOpenRequestHandled()
+        }
     }
 
     val folders by folderViewModel.folders.collectAsState()
@@ -223,6 +252,10 @@ fun EchoNoteNavigation() {
                 modifier = Modifier.padding(innerPadding)
             ) {
                 composable(BottomNavItem.Recordings.route) {
+                    // A transcript that finished while the user was not on it (they left the player) is asked about here.
+                    val finishedTranscripts by playerViewModel.finishedTranscripts.collectAsState()
+                    val playing by playerViewModel.isPlaying.collectAsState()
+                    AskForRatingWhenSettled(successes = finishedTranscripts, ready = !showConsentScreen && !playing)
                     RecordingsListScreen(
                         onRecordClick = { showRecordingSheet = true },
                         onRecordingClick = { recording ->

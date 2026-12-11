@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">စာသားပြောင်းမည့် ဘာသာစကား</string>
+    <string name="language_picker_close">ပိတ်ရန်</string>
+    <string name="language_picker_intro">ဘက်ျများသည် ဖတ်ပြသောစကားကို စမ်းသပ်ထားသည့် ရလဒ်များမှ ဖြစ်သည်။ ဆူညံသံ၊ လေယူလေသိမ်း သို့မဟုတ် ဒေသိယစကားပါသော တကယ့်အသံသွင်းမှုများသည် ပိုခက်ခဲသဖြင့် ကိန်းဂဏန်းများထက် အမှားပိုများနိုင်သည်။</string>
+    <string name="language_section_supported">ပံ့ပိုးထားသည်</string>
+    <string name="language_section_experimental">စမ်းသပ်ဆဲ- အမှားများစွာ ရှိနိုင်သည်</string>
+    <string name="language_section_bigger_phone">ပိုကြီးသော ဖုန်း လိုအပ်သည်</string>
+    <string name="language_section_not_yet">မပံ့ပိုးသေးပါ</string>
+    <string name="language_badge_supported">ပံ့ပိုးထားသည်</string>
+    <string name="language_badge_experimental">စမ်းသပ်ဆဲ</string>
+    <string name="language_accurate_size">တိကျမှု: %1$s၊ %2$d MB ဒေါင်းလုဒ်၊ တစ်ကြိမ်သာ။</string>
+    <string name="language_accurate_size_large">တိကျမှု: %1$s၊ %2$d MB ဒေါင်းလုဒ်၊ တစ်ကြိမ်သာ။ ဒေါင်းလုဒ်ကြီးသည်၊ Wi-Fi သုံးပါ။</string>
+    <string name="language_fast_size">မြန်ဆန်: %1$d MB ဒေါင်းလုဒ်၊ တစ်ကြိမ်သာ။</string>
+    <string name="language_fast_unavailable">ဤဘာသာစကားအတွက် မြန်ဆန်မော်ဒယ် မရှိပါ။ တိကျမှုမော်ဒယ်ကို အမြဲသုံးပါသည်။</string>
+    <string name="language_fast_poor">မြန်ဆန်မော်ဒယ်သည် ဤဘာသာစကားအတွက် မတိကျလှသဖြင့် တိကျမှုမော်ဒယ်ကို အမြဲသုံးပါသည်။</string>
+    <string name="language_ram_smaller">ဤဖုန်းတွင် အကောင်းဆုံးမော်ဒယ်လိုအပ်သည်ထက် မမ်မိုရီနည်းသဖြင့် ပိုသေးသောမော်ဒယ်ကို သုံးပြီး ရလဒ်များ တိကျမှု လျော့နည်းပါသည်။</string>
+    <string name="language_ram_needs_bigger">မမ်မိုရီ 6 GB သို့မဟုတ် ပိုများသော ဖုန်း လိုအပ်ပါသည် (%1$s၊ %2$d MB)။ ဤဖုန်းတွင် မchạy နိုင်ပါ။</string>
+    <string name="language_not_yet_closest">မပံ့ပိုးရသေးပါ။ ကျွန်ုပ်တို့၏စမ်းသပ်မှုတွင် အမှား %1$d%% ရခဲ့သည်။ အနီးစပ်ဆုံး ရနိုင်သည်မှာ %2$s။</string>
+    <string name="language_not_yet_none">မပံ့ပိုးရသေးပါ။ ကျွန်ုပ်တို့၏စမ်းသပ်မှုတွင် အမှား %1$d%% ရခဲ့ပြီး အသုံးမဝင်လောက်အောင် များလွန်းပါသည်။ အနီးစပ်ဆုံး ရနိုင်သည်မှာ မရှိပါ။</string>
+    <string name="settings_accurate_fast_unavailable">%1$s တွင် မြန်ဆန်မော်ဒယ် မရှိသဖြင့် တိကျမှုမော်ဒယ် (%2$s၊ %3$d MB ဒေါင်းလုဒ်၊ တစ်ကြိမ်သာ) ကို အမြဲသုံးပါသည်။</string>
+    <string name="settings_accurate_fast_poor">မြန်ဆန်မော်ဒယ်သည် %1$s အတွက် မတိကျလှသဖြင့် တိကျမှုမော်ဒယ် (%2$s၊ %3$d MB ဒေါင်းလုဒ်၊ တစ်ကြိမ်သာ) ကို အမြဲသုံးပါသည်။</string>
+    <string name="settings_accurate_needs_bigger">%1$s အတွက် မမ်မိုရီ 6 GB သို့မဟုတ် ပိုများသော ဖုန်း လိုအပ်ပါသည် (%2$s၊ %3$d MB)။ ဤဖုန်းတွင် မchạy နိုင်ပါ။</string>
+    <string name="settings_language_experimental_note">%1$s သည် စမ်းသပ်ဆဲဖြစ်သည်။ ကျွန်ုပ်တို့၏စမ်းသပ်မှုတွင် ၎င်း၏ %2$d%% ခန့် မှားယွင်းခဲ့သည်။</string>
+    <string name="language_dialect_warning">%1$s သည် သတင်းနှင့် ဟောပြောပွဲကဲ့သို့ စံ (တရားဝင်) စကားပြောအတွက် အလုပ်လုပ်ပါသည်။ နေ့စဉ်သုံး ဒေသိယစကားပြောမှာ ပိုဆိုးပါသည်။ ကျွန်ုပ်တို့၏ အီဂျစ်ဒေသိယစကား စမ်းသပ်မှုတွင် စကားလုံး သုံးပုံနှစ်ပုံခန့် မှားခဲ့သည်။</string>
+    <string name="language_search_hint">ဘာသာစကားများ ရှာရန်</string>
+    <string name="language_search_no_match">သင်ရှာသော ဘာသာစကား မတွေ့ပါ။</string>
+</resources>

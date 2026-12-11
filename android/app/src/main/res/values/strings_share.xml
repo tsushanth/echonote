@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Share sheet entry and the screen shown while audio shared from another app (for example a WhatsApp voice note) is read -->
+    <string name="share_target_label">Transcribe with ClearVoice</string>
+    <string name="share_preparing">Getting your audio ready…</string>
+    <string name="share_retry">Try again</string>
+    <string name="share_close">Close</string>
+    <string name="share_continue">Continue</string>
+    <string name="share_partial">%1$d added, %2$d could not be opened.</string>
+    <string name="share_added_many">Audio files added: %1$d</string>
+    <string name="share_err_copy">ClearVoice could not read the shared file. Try sharing it again.</string>
+    <string name="share_err_no_space">There is not enough free space on this phone to open this audio.</string>
+    <string name="share_err_too_long">This audio is too long to open. ClearVoice takes files up to 2 hours and 300 MB.</string>
+    <string name="share_err_no_audio">There is no audio in this file.</string>
+    <string name="share_err_unreadable">ClearVoice could not play this audio. It may be damaged or in a format this phone does not support.</string>
+</resources>

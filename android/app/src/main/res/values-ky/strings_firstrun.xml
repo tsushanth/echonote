@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s тилинде транскрипциялоо</string>
+    <string name="first_run_language_body">Ар бир тил бир жолу жүктөлүп алынат, андан соң телефонуңузда интернетсиз транскрипцияланат.</string>
+    <string name="first_run_language_change">Өзгөртүү</string>
+    <string name="first_run_language_ok">Туура</string>
+    <string name="first_run_engine_hint">%1$s үчүн Так режими бир кыйла аз ката кетирет: биздин сыноодо Тез режиминдеги %2$d%% каталарга каршы болжол менен %3$d%% ката. Бул %4$d MB жүктөө, бир жолу.</string>
+    <string name="first_run_engine_use">Так режимин колдонуу</string>
+    <string name="first_run_engine_on">Так режими күйүк. Биринчи транскрипциялоодо %1$d MB жүктөлөт, бир жолу.</string>
+</resources>

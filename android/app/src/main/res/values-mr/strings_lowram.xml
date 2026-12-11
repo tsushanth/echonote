@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">अचूक मॉडेलला या फोनपेक्षा जास्त मेमरी लागते, म्हणून %1$s साठी त्याऐवजी जलद मॉडेल वापरले जाते. स्पीकर लेबल उपलब्ध नाहीत.</string>
+    <string name="settings_accurate_lowram_smaller">सर्वोत्तम मॉडेलला लागते त्यापेक्षा या फोनमध्ये कमी मेमरी आहे, म्हणून अचूक पर्याय लहान मॉडेल वापरतो (%1$d MB डाउनलोड, एकदाच). जास्त मेमरी असलेल्या फोनपेक्षा तो थोडा कमी अचूक आहे. स्पीकर लेबल अजूनही काम करतात.</string>
+</resources>

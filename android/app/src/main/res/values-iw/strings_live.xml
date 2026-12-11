@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">תמלול חי</string>
+    <string name="live_transcript_starting">מתכוננים...</string>
+    <string name="live_transcript_listening">מאזינים...</string>
+    <string name="live_transcript_no_model">תמלול חי דורש את המודל המהיר. הפעילו תמלול מהיר פעם אחת כדי להוריד אותו. ההקלטה נמשכת.</string>
+    <string name="live_transcript_not_for_language">מילים חיות אינן זמינות בשפה זו. ההקלטה תתומלל כשתעצרו אותה.</string>
+    <string name="live_transcript_unavailable">התמלול החי הופסק. ההקלטה נמשכת.</string>
+    <string name="settings_live_transcript_title">תמלול חי בזמן הקלטה</string>
+    <string name="settings_live_transcript_subtitle">מציג מילים בזמן שאתם מדברים. צורך יותר סוללה. דורש את המודל המהיר לשפה שלכם (Android 10 ומעלה).</string>
+</resources>

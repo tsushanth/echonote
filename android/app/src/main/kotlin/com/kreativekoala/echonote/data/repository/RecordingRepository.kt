@@ -4,6 +4,7 @@ import com.kreativekoala.echonote.data.local.BookmarkDao
 import com.kreativekoala.echonote.data.local.RecordingDao
 import com.kreativekoala.echonote.data.model.Bookmark
 import com.kreativekoala.echonote.data.model.Recording
+import com.kreativekoala.echonote.service.PlaybackPositionStore
 import com.kreativekoala.echonote.service.summary.SummaryStore
 import kotlinx.coroutines.flow.Flow
 import java.io.File
@@ -14,7 +15,8 @@ import javax.inject.Singleton
 class RecordingRepository @Inject constructor(
     private val recordingDao: RecordingDao,
     private val bookmarkDao: BookmarkDao,
-    private val summaryStore: SummaryStore
+    private val summaryStore: SummaryStore,
+    private val positionStore: PlaybackPositionStore
 ) {
     fun getAllRecordings(): Flow<List<Recording>> = recordingDao.getAllRecordings()
 
@@ -53,6 +55,7 @@ class RecordingRepository @Inject constructor(
     suspend fun permanentlyDelete(recording: Recording) {
         try { File(recording.fileUri).delete() } catch (_: Exception) {}
         summaryStore.delete(recording.id)
+        positionStore.clear(recording.id)
         recordingDao.delete(recording)
     }
 
@@ -61,6 +64,7 @@ class RecordingRepository @Inject constructor(
         deletedSnapshot.forEach { rec ->
             try { File(rec.fileUri).delete() } catch (_: Exception) {}
             summaryStore.delete(rec.id)
+            positionStore.clear(rec.id)
         }
         recordingDao.purgeOldDeleted(Long.MAX_VALUE)
     }

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Transskriptionssprog</string>
+    <string name="language_picker_close">Luk</string>
+    <string name="language_picker_intro">Mærkaterne stammer fra tests med oplæst tale. Rigtige optagelser med støj, accenter eller dialekter er sværere, så forvent flere fejl, end tallene antyder.</string>
+    <string name="language_section_supported">Understøttet</string>
+    <string name="language_section_experimental">Eksperimentelt: forvent mange fejl</string>
+    <string name="language_section_bigger_phone">Kræver en kraftigere telefon</string>
+    <string name="language_section_not_yet">Understøttes ikke endnu</string>
+    <string name="language_badge_supported">Understøttet</string>
+    <string name="language_badge_experimental">Eksperimentel</string>
+    <string name="language_accurate_size">Nøjagtig: %1$s, %2$d MB download, kun én gang.</string>
+    <string name="language_accurate_size_large">Nøjagtig: %1$s, %2$d MB download, kun én gang. Stor download: brug Wi-Fi.</string>
+    <string name="language_fast_size">Hurtig: %1$d MB download, kun én gang.</string>
+    <string name="language_fast_unavailable">Ingen Hurtig-model til dette sprog. Nøjagtig bruges altid.</string>
+    <string name="language_fast_poor">Hurtig er ikke nøjagtig nok til dette sprog, så Nøjagtig bruges altid.</string>
+    <string name="language_ram_smaller">Denne telefon har mindre hukommelse, end den bedste model kræver, så der bruges en mindre model, og resultaterne er mindre nøjagtige.</string>
+    <string name="language_ram_needs_bigger">Kræver en telefon med 6 GB hukommelse eller mere (%1$s, %2$d MB). Denne telefon kan ikke køre den.</string>
+    <string name="language_not_yet_closest">Understøttes endnu ikke: der var %1$d%% fejl i vores test. Tættest tilgængelige: %2$s.</string>
+    <string name="language_not_yet_none">Understøttes endnu ikke: der var %1$d%% fejl i vores test, hvilket er for mange til at være brugbart. Intet tæt på er tilgængeligt.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s har ingen Hurtig-model, så Nøjagtig (%2$s, %3$d MB download, kun én gang) bruges altid.</string>
+    <string name="settings_accurate_fast_poor">Hurtig er ikke nøjagtig nok til %1$s, så Nøjagtig (%2$s, %3$d MB download, kun én gang) bruges altid.</string>
+    <string name="settings_accurate_needs_bigger">%1$s kræver en telefon med 6 GB hukommelse eller mere (%2$s, %3$d MB). Denne telefon kan ikke køre den.</string>
+    <string name="settings_language_experimental_note">%1$s er eksperimentel: i vores test blev ca. %2$d%% forkert.</string>
+    <string name="language_dialect_warning">%1$s fungerer til standardtale (formelt sprog) som nyheder og forelæsninger. Dagligdags dialekttale er meget dårligere: omkring to tredjedele af ordene var forkerte i vores test med egyptisk dialekt.</string>
+    <string name="language_search_hint">Søg efter sprog</string>
+    <string name="language_search_no_match">Intet sprog matcher din søgning.</string>
+</resources>

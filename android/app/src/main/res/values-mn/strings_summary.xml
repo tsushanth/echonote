@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Хураангуйлах</string>
+    <string name="summary_title_key_points">Гол санаанууд</string>
+    <string name="summary_title_ai">Хураангуй</string>
+    <string name="summary_note_extracted">Бичвэрээс сонгосон өгүүлбэрүүд</string>
+    <string name="summary_note_ai">Төхөөрөмж дээрх AI бичсэн</string>
+    <string name="summary_working">Гол санааг хайж байна…</string>
+    <string name="summary_too_short">Энэ бичвэр хураангуйлахад хэт богино байна.</string>
+    <string name="summary_stale">Эдгээр гол санааг гаргасны дараа бичвэр өөрчлөгдсөн.</string>
+    <string name="summary_update">Шинэчлэх</string>
+    <string name="summary_copy">Гол санааг хуулах</string>
+    <string name="summary_copied">Гол санааг хууллаа</string>
+    <string name="summary_hide">Гол санааг нуух</string>
+    <string name="summary_show">Гол санааг харуулах</string>
+</resources>

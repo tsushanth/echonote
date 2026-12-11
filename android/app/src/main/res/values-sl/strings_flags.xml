@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Označi negotove besede</string>
+    <string name="flags_setting_desc">Podčrta besede, s katerimi se drugo preverjanje ne strinja. Zahteva kakovost Natančno, enkratni prenos približno 45 MB (model Hitro) in podaljša čas obdelave. Deluje v vaši napravi.</string>
+    <string name="flags_setting_unsupported">Za jezik %1$s ni na voljo, zato nobena beseda ni označena.</string>
+    <string name="flags_a11y_unsure">negotovo</string>
+</resources>

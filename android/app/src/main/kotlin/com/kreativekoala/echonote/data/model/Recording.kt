@@ -109,6 +109,21 @@ enum class RecordingQuality(
     MAXIMUM("Maximum", 48000, 256000, R.string.quality_maximum)
 }
 
+/**
+ * Where a recording is in its life. A row is written the moment recording starts ([IN_PROGRESS]) so a killed or crashed app
+ * can never leave audio on disk that the database does not know about.
+ *
+ * - [COMPLETE]: a normal recording (everything saved before database version 5 is this).
+ * - [IN_PROGRESS]: being recorded right now. Hidden from every list. If the process dies this stays behind and the next
+ *   launch resolves it to [RECOVERED] or [INTERRUPTED], or removes the row when there was no audio at all.
+ * - [RECOVERED]: the app was interrupted while recording and the file on disk is readable audio, so it is a usable recording.
+ * - [INTERRUPTED]: the app was interrupted and the file is kept but could not be read as audio (the encoder never wrote the
+ *   index that players need). Never deleted; shown with a warning so the user can still export or share the raw file.
+ *
+ * The enum NAME is stored in the database, so entries are never renamed or removed.
+ */
+enum class RecordingState { COMPLETE, IN_PROGRESS, RECOVERED, INTERRUPTED }
+
 @Entity(
     tableName = "recordings",
     foreignKeys = [
@@ -145,7 +160,8 @@ data class Recording(
     // when the contribution upload succeeded, and whether an upload is outstanding.
     val contributionLanguage: TranscriptionLanguage? = null,
     val contributedAt: Long? = null,
-    val pendingContribution: Boolean = false
+    val pendingContribution: Boolean = false,
+    val state: RecordingState = RecordingState.COMPLETE
 ) {
     val formattedDuration: String
         get() {
@@ -171,7 +187,8 @@ data class Recording(
                 folderId == other.folderId &&
                 locationName == other.locationName &&
                 duration == other.duration &&
-                fileSize == other.fileSize
+                fileSize == other.fileSize &&
+                state == other.state
     }
 
     override fun hashCode(): Int {

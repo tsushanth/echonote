@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Dəqiq model bu telefonda olandan çox yaddaş tələb edir, ona görə %1$s əvəzinə Sürətli model istifadə edir. Danışan etiketləri əlçatan deyil.</string>
+    <string name="settings_accurate_lowram_smaller">Bu telefonun yaddaşı ən yaxşı modelin tələb etdiyindən azdır, ona görə Dəqiq rejim daha kiçik model istifadə edir (%1$d MB yükləmə, bir dəfə). Yaddaşı çox olan telefonlara nisbətən bir qədər az dəqiqdir. Danışan etiketləri işləyir.</string>
+</resources>

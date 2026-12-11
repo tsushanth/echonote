@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">საეჭვო სიტყვების მონიშვნა</string>
+    <string name="flags_setting_desc">ხაზს უსვამს სიტყვებს, რომლებსაც მეორე შემოწმება არ ეთანხმება. საჭიროა „ზუსტი“ ხარისხი, დაახლოებით 45 MB-ის ერთჯერადი ჩამოტვირთვა („სწრაფი“ მოდელი) და ზრდის დამუშავების დროს. მუშაობს თქვენს მოწყობილობაზე.</string>
+    <string name="flags_setting_unsupported">%1$s-ისთვის მიუწვდომელია, ამიტომ სიტყვები არ მოინიშნება.</string>
+    <string name="flags_a11y_unsure">არ არის დარწმუნებული</string>
+</resources>

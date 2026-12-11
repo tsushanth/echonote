@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s ನಲ್ಲಿ ಲಿಪ್ಯಂತರಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="first_run_language_body">ಪ್ರತಿ ಭಾಷೆಯನ್ನು ಒಮ್ಮೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತದೆ, ನಂತರ ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಲಿಪ್ಯಂತರವಾಗುತ್ತದೆ.</string>
+    <string name="first_run_language_change">ಬದಲಾಯಿಸಿ</string>
+    <string name="first_run_language_ok">ಸರಿಯಾಗಿದೆ</string>
+    <string name="first_run_engine_hint">%1$s ಗೆ, ನಿಖರ ಗುಣಮಟ್ಟದಲ್ಲಿ ತಪ್ಪುಗಳು ಬಹಳ ಕಡಿಮೆ: ನಮ್ಮ ಪರೀಕ್ಷೆಯಲ್ಲಿ ವೇಗದ ಗುಣಮಟ್ಟದ %2$d%% ಕ್ಕೆ ಹೋಲಿಸಿದರೆ ಸುಮಾರು %3$d%% ತಪ್ಪುಗಳು. ಇದು %4$d MB ಡೌನ್‌ಲೋಡ್, ಒಮ್ಮೆ ಮಾತ್ರ.</string>
+    <string name="first_run_engine_use">ನಿಖರ ಬಳಸಿ</string>
+    <string name="first_run_engine_on">ನಿಖರ ಗುಣಮಟ್ಟ ಆನ್ ಆಗಿದೆ. ಮೊದಲ ಬಾರಿ ಲಿಪ್ಯಂತರಿಸುವಾಗ %1$d MB ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತದೆ, ಒಮ್ಮೆ ಮಾತ್ರ.</string>
+</resources>

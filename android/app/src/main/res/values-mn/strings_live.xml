@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Шууд бичвэр</string>
+    <string name="live_transcript_starting">Бэлдэж байна...</string>
+    <string name="live_transcript_listening">Сонсож байна...</string>
+    <string name="live_transcript_no_model">Шууд бичвэрт Хурдан загвар хэрэгтэй. Татаж авахын тулд Хурдан хөрвүүлгийг нэг удаа ажиллуулна уу. Бичлэг үргэлжилнэ.</string>
+    <string name="live_transcript_not_for_language">Энэ хэлэнд шууд үг харуулах боломжгүй. Таны бичлэгийг зогсоосны дараа бичвэр болгоно.</string>
+    <string name="live_transcript_unavailable">Шууд бичвэр зогссон. Бичлэг үргэлжилнэ.</string>
+    <string name="settings_live_transcript_title">Бичлэг хийх үеийн шууд бичвэр</string>
+    <string name="settings_live_transcript_subtitle">Таныг ярихад үгсийг харуулна. Батерейг илүү их ашиглана. Таны хэлний Хурдан загвар хэрэгтэй (Android 10 буюу түүнээс шинэ).</string>
+</resources>

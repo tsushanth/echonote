@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ٹرانسکرپشن کی زبان</string>
+    <string name="language_picker_close">بند کریں</string>
+    <string name="language_picker_intro">بیجز پڑھی گئی تقریر کے ٹیسٹ سے لیے گئے ہیں۔ شور، لہجوں یا بولیوں والی اصل ریکارڈنگز مشکل ہوتی ہیں، اس لیے اعداد و شمار سے زیادہ غلطیوں کی توقع رکھیں۔</string>
+    <string name="language_section_supported">معاون</string>
+    <string name="language_section_experimental">تجرباتی: بہت سی غلطیوں کی توقع رکھیں</string>
+    <string name="language_section_bigger_phone">بڑے فون کی ضرورت ہے</string>
+    <string name="language_section_not_yet">ابھی معاون نہیں</string>
+    <string name="language_badge_supported">معاون</string>
+    <string name="language_badge_experimental">تجرباتی</string>
+    <string name="language_accurate_size">درست: %1$s، %2$d MB ڈاؤن لوڈ، صرف ایک بار۔</string>
+    <string name="language_accurate_size_large">درست: %1$s، %2$d MB ڈاؤن لوڈ، صرف ایک بار۔ بڑا ڈاؤن لوڈ: Wi-Fi استعمال کریں۔</string>
+    <string name="language_fast_size">تیز: %1$d MB ڈاؤن لوڈ، صرف ایک بار۔</string>
+    <string name="language_fast_unavailable">اس زبان کے لیے تیز ماڈل دستیاب نہیں۔ ہمیشہ درست ماڈل استعمال ہوتا ہے۔</string>
+    <string name="language_fast_poor">تیز ماڈل اس زبان کے لیے کافی درست نہیں، اس لیے ہمیشہ درست ماڈل استعمال ہوتا ہے۔</string>
+    <string name="language_ram_smaller">اس فون میں بہترین ماڈل کے لیے درکار میموری سے کم میموری ہے، اس لیے چھوٹا ماڈل استعمال ہوتا ہے اور نتائج کم درست ہوتے ہیں۔</string>
+    <string name="language_ram_needs_bigger">6 GB یا زیادہ میموری والا فون درکار ہے (%1$s، %2$d MB)۔ یہ فون اسے نہیں چلا سکتا۔</string>
+    <string name="language_not_yet_closest">ابھی معاون نہیں: ہمارے ٹیسٹ میں اس میں %1$d%% غلطیاں آئیں۔ قریب ترین دستیاب: %2$s۔</string>
+    <string name="language_not_yet_none">ابھی معاون نہیں: ہمارے ٹیسٹ میں اس میں %1$d%% غلطیاں آئیں، جو مفید ہونے کے لیے بہت زیادہ ہیں۔ کوئی قریبی زبان دستیاب نہیں۔</string>
+    <string name="settings_accurate_fast_unavailable">%1$s کے لیے تیز ماڈل نہیں ہے، اس لیے ہمیشہ درست (%2$s، %3$d MB ڈاؤن لوڈ، صرف ایک بار) استعمال ہوتا ہے۔</string>
+    <string name="settings_accurate_fast_poor">تیز ماڈل %1$s کے لیے کافی درست نہیں، اس لیے ہمیشہ درست (%2$s، %3$d MB ڈاؤن لوڈ، صرف ایک بار) استعمال ہوتا ہے۔</string>
+    <string name="settings_accurate_needs_bigger">%1$s کے لیے 6 GB یا زیادہ میموری والا فون درکار ہے (%2$s، %3$d MB)۔ یہ فون اسے نہیں چلا سکتا۔</string>
+    <string name="settings_language_experimental_note">%1$s تجرباتی ہے: ہمارے ٹیسٹ میں تقریباً %2$d%% غلط نکلا۔</string>
+    <string name="language_dialect_warning">%1$s معیاری (رسمی) گفتگو جیسے خبروں اور لیکچرز کے لیے کام کرتا ہے۔ روزمرہ بولی کی گفتگو میں نتائج کافی خراب ہیں: ہمارے مصری بولی کے ٹیسٹ میں تقریباً دو تہائی الفاظ غلط تھے۔</string>
+    <string name="language_search_hint">زبانیں تلاش کریں</string>
+    <string name="language_search_no_match">آپ کی تلاش سے کوئی زبان میل نہیں کھاتی۔</string>
+</resources>

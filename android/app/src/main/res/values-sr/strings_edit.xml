@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Уреди транскрипт</string>
+    <string name="edit_title">Уреди текст</string>
+    <string name="edit_blank">Текст не може бити празан</string>
+    <string name="edit_save">Сачувај</string>
+    <string name="edit_cancel">Откажи</string>
+    <string name="edit_retranscribe_title">Заменити ваше измене?</string>
+    <string name="edit_retranscribe_body">Поновна транскрипција замењује текст који сте исправили.</string>
+    <string name="edit_retranscribe_confirm">Транскрибуј поново</string>
+</resources>

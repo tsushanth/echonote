@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Opsummér</string>
+    <string name="summary_title_key_points">Hovedpunkter</string>
+    <string name="summary_title_ai">Resumé</string>
+    <string name="summary_note_extracted">Sætninger udvalgt fra transskriptionen</string>
+    <string name="summary_note_ai">Skrevet af AI på enheden</string>
+    <string name="summary_working">Finder hovedpunkter…</string>
+    <string name="summary_too_short">Denne transskription er for kort til at blive opsummeret.</string>
+    <string name="summary_stale">Transskriptionen er ændret, efter at disse hovedpunkter blev lavet.</string>
+    <string name="summary_update">Opdatér</string>
+    <string name="summary_copy">Kopiér hovedpunkter</string>
+    <string name="summary_copied">Hovedpunkter kopieret</string>
+    <string name="summary_hide">Skjul hovedpunkter</string>
+    <string name="summary_show">Vis hovedpunkter</string>
+</resources>

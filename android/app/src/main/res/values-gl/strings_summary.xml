@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Resumir</string>
+    <string name="summary_title_key_points">Puntos clave</string>
+    <string name="summary_title_ai">Resumo</string>
+    <string name="summary_note_extracted">Frases escollidas da transcrición</string>
+    <string name="summary_note_ai">Escrito por IA no dispositivo</string>
+    <string name="summary_working">Buscando os puntos clave…</string>
+    <string name="summary_too_short">Esta transcrición é demasiado curta para resumila.</string>
+    <string name="summary_stale">A transcrición cambiou despois de crear estes puntos clave.</string>
+    <string name="summary_update">Actualizar</string>
+    <string name="summary_copy">Copiar puntos clave</string>
+    <string name="summary_copied">Puntos clave copiados</string>
+    <string name="summary_hide">Ocultar puntos clave</string>
+    <string name="summary_show">Mostrar puntos clave</string>
+</resources>

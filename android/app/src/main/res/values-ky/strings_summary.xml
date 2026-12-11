@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Кыскача мазмун</string>
+    <string name="summary_title_key_points">Негизги пункттар</string>
+    <string name="summary_title_ai">Кыскача мазмун</string>
+    <string name="summary_note_extracted">Транскрипциядан тандалган сүйлөмдөр</string>
+    <string name="summary_note_ai">Түзмөктөгү жасалма интеллект жазды</string>
+    <string name="summary_working">Негизги пункттар изделүүдө…</string>
+    <string name="summary_too_short">Бул транскрипция кыскача мазмун түзүү үчүн өтө кыска.</string>
+    <string name="summary_stale">Бул негизги пункттар түзүлгөндөн кийин транскрипция өзгөрдү.</string>
+    <string name="summary_update">Жаңыртуу</string>
+    <string name="summary_copy">Негизги пункттарды көчүрүү</string>
+    <string name="summary_copied">Негизги пункттар көчүрүлдү</string>
+    <string name="summary_hide">Негизги пункттарды жашыруу</string>
+    <string name="summary_show">Негизги пункттарды көрсөтүү</string>
+</resources>

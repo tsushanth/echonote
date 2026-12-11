@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Precīzajam modelim vajag vairāk atmiņas, nekā ir šajā tālrunī, tāpēc valodai %1$s tiek izmantots Ātrais. Runātāju atzīmes nav pieejamas.</string>
+    <string name="settings_accurate_lowram_smaller">Šajā tālrunī ir mazāk atmiņas, nekā vajag labākajam modelim, tāpēc Precīzais izmanto mazāku modeli (%1$d MB lejupielāde, vienreiz). Tas ir nedaudz mazāk precīzs nekā tālruņos ar vairāk atmiņas. Runātāju atzīmes joprojām darbojas.</string>
+</resources>

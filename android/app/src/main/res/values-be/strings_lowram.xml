@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Для Дакладнага патрэбна больш памяці, чым ёсць у гэтым тэлефоне, таму %1$s выкарыстоўвае Хуткі. Пазнакі гаворцаў недаступныя.</string>
+    <string name="settings_accurate_lowram_smaller">У гэтым тэлефоне менш памяці, чым патрэбна лепшай мадэлі, таму Дакладны выкарыстоўвае меншую мадэль (загрузка %1$d MB, адзін раз). Яна крыху менш дакладная, чым на тэлефонах з большай памяццю. Пазнакі гаворцаў працуюць.</string>
+</resources>

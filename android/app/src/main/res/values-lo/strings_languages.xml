@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ພາສາການຖອດຄວາມ</string>
+    <string name="language_picker_close">ປິດ</string>
+    <string name="language_picker_intro">ປ້າຍຄະແນນມາຈາກການທົດສອບກັບສຽງອ່ານ. ການບັນທຶກສຽງຈິງທີ່ມີສຽງລົບກວນ, ສຳນຽງ ຫຼື ພາສາຖິ່ນຈະຍາກກວ່າ, ດັ່ງນັ້ນຄວນຄາດວ່າຈະມີຂໍ້ຜິດພາດຫຼາຍກວ່າຕົວເລກທີ່ສະແດງ.</string>
+    <string name="language_section_supported">ຮອງຮັບ</string>
+    <string name="language_section_experimental">ທົດລອງ: ຄາດວ່າຈະມີຂໍ້ຜິດພາດຫຼາຍ</string>
+    <string name="language_section_bigger_phone">ຕ້ອງໃຊ້ໂທລະສັບທີ່ແຮງກວ່າ</string>
+    <string name="language_section_not_yet">ຍັງບໍ່ຮອງຮັບ</string>
+    <string name="language_badge_supported">ຮອງຮັບ</string>
+    <string name="language_badge_experimental">ທົດລອງ</string>
+    <string name="language_accurate_size">ແມ່ນຍຳ: %1$s, ດາວໂຫຼດ %2$d MB, ຄັ້ງດຽວ.</string>
+    <string name="language_accurate_size_large">ແມ່ນຍຳ: %1$s, ດາວໂຫຼດ %2$d MB, ຄັ້ງດຽວ. ໄຟລ໌ໃຫຍ່: ກະລຸນາໃຊ້ Wi-Fi.</string>
+    <string name="language_fast_size">ໄວ: ດາວໂຫຼດ %1$d MB, ຄັ້ງດຽວ.</string>
+    <string name="language_fast_unavailable">ບໍ່ມີໂມເດວແບບໄວສຳລັບພາສານີ້. ຈະໃຊ້ແບບແມ່ນຍຳສະເໝີ.</string>
+    <string name="language_fast_poor">ແບບໄວບໍ່ແມ່ນຍຳພໍສຳລັບພາສານີ້, ດັ່ງນັ້ນຈະໃຊ້ແບບແມ່ນຍຳສະເໝີ.</string>
+    <string name="language_ram_smaller">ໂທລະສັບເຄື່ອງນີ້ມີໜ່ວຍຄວາມຈຳໜ້ອຍກວ່າທີ່ໂມເດວທີ່ດີທີ່ສຸດຕ້ອງການ, ຈຶ່ງໃຊ້ໂມເດວທີ່ນ້ອຍກວ່າ ແລະ ຜົນລັບຈະແມ່ນຍຳໜ້ອຍລົງ.</string>
+    <string name="language_ram_needs_bigger">ຕ້ອງໃຊ້ໂທລະສັບທີ່ມີໜ່ວຍຄວາມຈຳ 6 GB ຂຶ້ນໄປ (%1$s, %2$d MB). ໂທລະສັບເຄື່ອງນີ້ບໍ່ສາມາດໃຊ້ງານໄດ້.</string>
+    <string name="language_not_yet_closest">ຍັງບໍ່ຮອງຮັບ: ໄດ້ຄ່າຄວາມຜິດພາດ %1$d%% ໃນການທົດສອບຂອງເຮົາ. ພາສາທີ່ໃກ້ຄຽງທີ່ສຸດ: %2$s.</string>
+    <string name="language_not_yet_none">ຍັງບໍ່ຮອງຮັບ: ໄດ້ຄ່າຄວາມຜິດພາດ %1$d%% ໃນການທົດສອບຂອງເຮົາ, ຫຼາຍເກີນໄປຈົນບໍ່ເປັນປະໂຫຍດ. ບໍ່ມີພາສາທີ່ໃກ້ຄຽງ.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s ບໍ່ມີໂມເດວແບບໄວ, ດັ່ງນັ້ນຈະໃຊ້ແບບແມ່ນຍຳ (%2$s, ດາວໂຫຼດ %3$d MB, ຄັ້ງດຽວ) ສະເໝີ.</string>
+    <string name="settings_accurate_fast_poor">ແບບໄວບໍ່ແມ່ນຍຳພໍສຳລັບ %1$s, ດັ່ງນັ້ນຈະໃຊ້ແບບແມ່ນຍຳ (%2$s, ດາວໂຫຼດ %3$d MB, ຄັ້ງດຽວ) ສະເໝີ.</string>
+    <string name="settings_accurate_needs_bigger">%1$s ຕ້ອງໃຊ້ໂທລະສັບທີ່ມີໜ່ວຍຄວາມຈຳ 6 GB ຂຶ້ນໄປ (%2$s, %3$d MB). ໂທລະສັບເຄື່ອງນີ້ບໍ່ສາມາດໃຊ້ງານໄດ້.</string>
+    <string name="settings_language_experimental_note">%1$s ຍັງຢູ່ໃນໄລຍະທົດລອງ: ໃນການທົດສອບຂອງເຮົາ ມີປະມານ %2$d%% ທີ່ຜິດ.</string>
+    <string name="language_dialect_warning">%1$s ໃຊ້ໄດ້ດີກັບການເວົ້າແບບມາດຕະຖານ (ເປັນທາງການ) ເຊັ່ນ ຂ່າວ ແລະ ການບັນຍາຍ. ການເວົ້າພາສາຖິ່ນໃນຊີວິດປະຈຳວັນຈະຖືກຕ້ອງໜ້ອຍລົງຫຼາຍ: ປະມານສອງສ່ວນສາມຂອງຄຳຜິດໃນການທົດສອບພາສາຖິ່ນອີຢິບຂອງເຮົາ.</string>
+    <string name="language_search_hint">ຊອກຫາພາສາ</string>
+    <string name="language_search_no_match">ບໍ່ມີພາສາທີ່ກົງກັບການຊອກຫາຂອງທ່ານ.</string>
+</resources>

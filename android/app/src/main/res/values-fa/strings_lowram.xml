@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">حالت دقیق به حافظهٔ بیشتری از حافظهٔ این گوشی نیاز دارد، بنابراین %1$s به جای آن از حالت سریع استفاده می‌کند. برچسب گوینده در دسترس نیست.</string>
+    <string name="settings_accurate_lowram_smaller">حافظهٔ این گوشی کمتر از حافظهٔ موردنیاز بهترین مدل است، بنابراین حالت دقیق از مدل کوچک‌تری استفاده می‌کند (دانلود %1$d MB، فقط یک بار). دقت آن کمی کمتر از گوشی‌های با حافظهٔ بیشتر است. برچسب گوینده همچنان کار می‌کند.</string>
+</resources>

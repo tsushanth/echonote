@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">எழுத்தாக்க மொழி</string>
+    <string name="language_picker_close">மூடு</string>
+    <string name="language_picker_intro">குறியீடுகள் வாசிக்கப்பட்ட பேச்சின் சோதனைகளிலிருந்து வருகின்றன. இரைச்சல், உச்சரிப்புகள் அல்லது வட்டார வழக்குகள் உள்ள உண்மையான பதிவுகள் கடினமானவை, எனவே எண்கள் காட்டுவதைவிட அதிகப் பிழைகளை எதிர்பாருங்கள்.</string>
+    <string name="language_section_supported">ஆதரிக்கப்படுபவை</string>
+    <string name="language_section_experimental">சோதனை நிலை: பல பிழைகள் இருக்கலாம்</string>
+    <string name="language_section_bigger_phone">பெரிய ஃபோன் தேவை</string>
+    <string name="language_section_not_yet">இன்னும் ஆதரிக்கப்படவில்லை</string>
+    <string name="language_badge_supported">ஆதரிக்கப்படுகிறது</string>
+    <string name="language_badge_experimental">சோதனை நிலை</string>
+    <string name="language_accurate_size">துல்லியம்: %1$s, %2$d MB பதிவிறக்கம், ஒரு முறை மட்டும்.</string>
+    <string name="language_accurate_size_large">துல்லியம்: %1$s, %2$d MB பதிவிறக்கம், ஒரு முறை மட்டும். பெரிய பதிவிறக்கம்: Wi-Fi பயன்படுத்தவும்.</string>
+    <string name="language_fast_size">வேகம்: %1$d MB பதிவிறக்கம், ஒரு முறை மட்டும்.</string>
+    <string name="language_fast_unavailable">இந்த மொழிக்கு வேகமான மாடல் இல்லை. எப்போதும் துல்லியமான மாடலே பயன்படுத்தப்படும்.</string>
+    <string name="language_fast_poor">இந்த மொழிக்கு வேகமான மாடல் போதுமான துல்லியம் இல்லை, எனவே எப்போதும் துல்லியமான மாடலே பயன்படுத்தப்படும்.</string>
+    <string name="language_ram_smaller">சிறந்த மாடலுக்குத் தேவையான நினைவகம் இந்த ஃபோனில் இல்லை, எனவே சிறிய மாடல் பயன்படுத்தப்படும், முடிவுகள் குறைவான துல்லியத்துடன் இருக்கும்.</string>
+    <string name="language_ram_needs_bigger">6 GB அல்லது அதற்கு மேல் நினைவகம் உள்ள ஃபோன் தேவை (%1$s, %2$d MB). இந்த ஃபோனில் இதை இயக்க முடியாது.</string>
+    <string name="language_not_yet_closest">இன்னும் ஆதரிக்கப்படவில்லை: எங்கள் சோதனையில் %1$d%% பிழைகள் வந்தன. அருகிலுள்ள மொழி: %2$s.</string>
+    <string name="language_not_yet_none">இன்னும் ஆதரிக்கப்படவில்லை: எங்கள் சோதனையில் %1$d%% பிழைகள் வந்தன, பயனுள்ளதாக இருக்க மிக அதிகம். அருகிலுள்ளது எதுவும் இல்லை.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s மொழிக்கு வேகமான மாடல் இல்லை, எனவே எப்போதும் துல்லியமான மாடல் (%2$s, %3$d MB பதிவிறக்கம், ஒரு முறை மட்டும்) பயன்படுத்தப்படும்.</string>
+    <string name="settings_accurate_fast_poor">%1$s மொழிக்கு வேகமான மாடல் போதுமான துல்லியம் இல்லை, எனவே எப்போதும் துல்லியமான மாடல் (%2$s, %3$d MB பதிவிறக்கம், ஒரு முறை மட்டும்) பயன்படுத்தப்படும்.</string>
+    <string name="settings_accurate_needs_bigger">%1$s மொழிக்கு 6 GB அல்லது அதற்கு மேல் நினைவகம் உள்ள ஃபோன் தேவை (%2$s, %3$d MB). இந்த ஃபோனில் இதை இயக்க முடியாது.</string>
+    <string name="settings_language_experimental_note">%1$s சோதனை நிலையில் உள்ளது: எங்கள் சோதனையில் சுமார் %2$d%% தவறாக வந்தது.</string>
+    <string name="language_dialect_warning">செய்திகள், சொற்பொழிவுகள் போன்ற தரமான (முறையான) பேச்சுக்கு %1$s நன்றாகச் செயல்படும். அன்றாட வட்டார வழக்குப் பேச்சில் மிகவும் மோசமாக உள்ளது: எங்கள் எகிப்திய வட்டார வழக்குச் சோதனையில் மூன்றில் இரண்டு பங்கு சொற்கள் தவறாக இருந்தன.</string>
+    <string name="language_search_hint">மொழிகளைத் தேடுங்கள்</string>
+    <string name="language_search_no_match">உங்கள் தேடலுக்குப் பொருந்தும் மொழி இல்லை.</string>
+</resources>

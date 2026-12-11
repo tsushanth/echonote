@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">עריכת התמליל</string>
+    <string name="edit_title">עריכת טקסט</string>
+    <string name="edit_blank">הטקסט לא יכול להיות ריק</string>
+    <string name="edit_save">שמירה</string>
+    <string name="edit_cancel">ביטול</string>
+    <string name="edit_retranscribe_title">להחליף את העריכות שלך?</string>
+    <string name="edit_retranscribe_body">תמלול מחדש יחליף את הטקסט שתיקנת.</string>
+    <string name="edit_retranscribe_confirm">תמלול מחדש</string>
+</resources>

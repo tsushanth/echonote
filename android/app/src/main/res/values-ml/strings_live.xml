@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">തത്സമയ ട്രാൻസ്ക്രിപ്റ്റ്</string>
+    <string name="live_transcript_starting">തയ്യാറാകുന്നു...</string>
+    <string name="live_transcript_listening">ശ്രദ്ധിക്കുന്നു...</string>
+    <string name="live_transcript_no_model">തത്സമയ ട്രാൻസ്ക്രിപ്റ്റിന് വേഗത മോഡൽ ആവശ്യമാണ്. അത് ഡൗൺലോഡ് ചെയ്യാൻ ഒരു തവണ വേഗത ട്രാൻസ്ക്രിപ്ഷൻ പ്രവർത്തിപ്പിക്കുക. റെക്കോർഡിംഗ് തുടരുന്നു.</string>
+    <string name="live_transcript_not_for_language">ഈ ഭാഷയ്ക്ക് തത്സമയ വാക്കുകൾ ലഭ്യമല്ല. നിങ്ങൾ നിർത്തുമ്പോൾ റെക്കോർഡിംഗ് ട്രാൻസ്ക്രൈബ് ചെയ്യും.</string>
+    <string name="live_transcript_unavailable">തത്സമയ ട്രാൻസ്ക്രിപ്റ്റ് നിലച്ചു. റെക്കോർഡിംഗ് തുടരുന്നു.</string>
+    <string name="settings_live_transcript_title">റെക്കോർഡ് ചെയ്യുമ്പോൾ തത്സമയ ട്രാൻസ്ക്രിപ്റ്റ്</string>
+    <string name="settings_live_transcript_subtitle">നിങ്ങൾ സംസാരിക്കുമ്പോൾ വാക്കുകൾ കാണിക്കുന്നു. കൂടുതൽ ബാറ്ററി ഉപയോഗിക്കും. നിങ്ങളുടെ ഭാഷയ്ക്ക് വേഗത മോഡൽ ആവശ്യമാണ് (Android 10 അല്ലെങ്കിൽ പുതിയത്).</string>
+</resources>

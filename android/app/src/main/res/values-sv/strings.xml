@@ -186,4 +186,6 @@
     <string name="acknowledgments_view_licenses">Visa fullständiga licenstexter</string>
     <string name="acknowledgments_nemo_desc">Exakt transkribering för tyska, spanska och franska. CC BY 4.0 eller Apache 2.0.</string>
     <string name="licenses_title">Öppen källkod-licenser</string>
+    <string name="recording_state_recovered">Återställd efter ett avbrott</string>
+    <string name="recording_state_interrupted">Avbruten: ljudet kan vara skadat</string>
 </resources>

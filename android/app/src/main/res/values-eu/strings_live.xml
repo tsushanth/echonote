@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Zuzeneko transkripzioa</string>
+    <string name="live_transcript_starting">Prestatzen...</string>
+    <string name="live_transcript_listening">Entzuten...</string>
+    <string name="live_transcript_no_model">Zuzeneko transkripzioak Azkarra eredua behar du. Exekutatu Azkarra transkripzio bat behin deskargatzeko. Grabaketak jarraitzen du.</string>
+    <string name="live_transcript_not_for_language">Zuzeneko hitzak ez daude erabilgarri hizkuntza honetarako. Zure grabaketa gelditzen duzunean transkribatzen da.</string>
+    <string name="live_transcript_unavailable">Zuzeneko transkripzioa gelditu da. Grabaketak jarraitzen du.</string>
+    <string name="settings_live_transcript_title">Zuzeneko transkripzioa grabatzean</string>
+    <string name="settings_live_transcript_subtitle">Hitzak hitz egin ahala erakusten ditu. Bateria gehiago erabiltzen du. Zure hizkuntzarako Azkarra eredua behar du (Android 10 edo berriagoa).</string>
+</resources>

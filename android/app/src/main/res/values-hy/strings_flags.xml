@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Նշել անհասկանալի բառերը</string>
+    <string name="flags_setting_desc">Ընդգծում է այն բառերը, որոնց հետ երկրորդ ստուգումը համաձայն չէ։ Պահանջում է Accurate որակ, մոտ 45 MB մեկանգամյա ներբեռնում (Fast մոդելը) և ավելացնում է մշակման ժամանակը։ Աշխատում է ձեր սարքում։</string>
+    <string name="flags_setting_unsupported">%1$s լեզվի համար հասանելի չէ, ուստի բառեր չեն նշվում։</string>
+    <string name="flags_a11y_unsure">անհասկանալի</string>
+</resources>

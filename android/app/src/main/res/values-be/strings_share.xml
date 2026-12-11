@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Транскрыбаваць з ClearVoice</string>
+    <string name="share_preparing">Рыхтуем ваша аўдыя…</string>
+    <string name="share_retry">Паўтарыць</string>
+    <string name="share_close">Закрыць</string>
+    <string name="share_continue">Працягнуць</string>
+    <string name="share_partial">Дададзена: %1$d, не ўдалося адкрыць: %2$d.</string>
+    <string name="share_added_many">Дададзена аўдыяфайлаў: %1$d</string>
+    <string name="share_err_copy">ClearVoice не змог прачытаць файл, якім падзяліліся. Паспрабуйце падзяліцца ім яшчэ раз.</string>
+    <string name="share_err_no_space">На гэтым тэлефоне недастаткова вольнага месца, каб адкрыць гэта аўдыя.</string>
+    <string name="share_err_too_long">Гэта аўдыя занадта доўгае, каб яго адкрыць. ClearVoice прымае файлы да 2 гадзін і 300 MB.</string>
+    <string name="share_err_no_audio">У гэтым файле няма аўдыя.</string>
+    <string name="share_err_unreadable">ClearVoice не змог прайграць гэта аўдыя. Магчыма, яно пашкоджана або ў фармаце, які гэты тэлефон не падтрымлівае.</string>
+</resources>

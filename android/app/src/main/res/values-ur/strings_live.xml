@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">لائیو ٹرانسکرپٹ</string>
+    <string name="live_transcript_starting">تیاری ہو رہی ہے...</string>
+    <string name="live_transcript_listening">سن رہا ہے...</string>
+    <string name="live_transcript_no_model">لائیو ٹرانسکرپٹ کے لیے تیز ماڈل درکار ہے۔ اسے ڈاؤن لوڈ کرنے کے لیے ایک بار تیز ٹرانسکرپشن چلائیں۔ ریکارڈنگ جاری رہتی ہے۔</string>
+    <string name="live_transcript_not_for_language">اس زبان کے لیے لائیو الفاظ دستیاب نہیں۔ آپ کی ریکارڈنگ روکنے پر ٹرانسکرائب ہو گی۔</string>
+    <string name="live_transcript_unavailable">لائیو ٹرانسکرپٹ رک گیا۔ ریکارڈنگ جاری ہے۔</string>
+    <string name="settings_live_transcript_title">ریکارڈنگ کے دوران لائیو ٹرانسکرپٹ</string>
+    <string name="settings_live_transcript_subtitle">بولتے وقت الفاظ دکھاتا ہے۔ زیادہ بیٹری استعمال ہوتی ہے۔ آپ کی زبان کے لیے تیز ماڈل درکار ہے (Android 10 یا نیا)۔</string>
+</resources>

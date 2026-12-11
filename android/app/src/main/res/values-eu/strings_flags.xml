@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Markatu hitz zalantzagarriak</string>
+    <string name="flags_setting_desc">Bigarren egiaztapen batek bat ez datorren hitzak azpimarratzen ditu. Kalitate zehatza behar du, 45 MB inguruko aldi bakarreko deskarga (eredu Azkarra) eta prozesatze-denbora gehitzen du. Zure gailuan exekutatzen da.</string>
+    <string name="flags_setting_unsupported">Ez dago erabilgarri %1$s hizkuntzarako, beraz ez da hitzik markatzen.</string>
+    <string name="flags_a11y_unsure">zalantzagarria</string>
+</resources>

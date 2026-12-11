@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">පිටපත සංස්කරණය කරන්න</string>
+    <string name="edit_title">පෙළ සංස්කරණය කරන්න</string>
+    <string name="edit_blank">පෙළ හිස් විය නොහැක</string>
+    <string name="edit_save">සුරකින්න</string>
+    <string name="edit_cancel">අවලංගු කරන්න</string>
+    <string name="edit_retranscribe_title">ඔබේ සංස්කරණ ප්‍රතිස්ථාපනය කරන්නද?</string>
+    <string name="edit_retranscribe_body">නැවත පිටපත් කිරීමෙන් ඔබ නිවැරදි කළ පෙළ ප්‍රතිස්ථාපනය වේ.</string>
+    <string name="edit_retranscribe_confirm">නැවත පිටපත් කරන්න</string>
+</resources>

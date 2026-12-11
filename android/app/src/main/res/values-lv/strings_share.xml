@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Atšifrēt ar ClearVoice</string>
+    <string name="share_preparing">Sagatavo jūsu audio…</string>
+    <string name="share_retry">Mēģināt vēlreiz</string>
+    <string name="share_close">Aizvērt</string>
+    <string name="share_continue">Turpināt</string>
+    <string name="share_partial">Pievienoti: %1$d, neizdevās atvērt: %2$d.</string>
+    <string name="share_added_many">Pievienotie audio faili: %1$d</string>
+    <string name="share_err_copy">ClearVoice nevarēja nolasīt kopīgoto failu. Mēģiniet to kopīgot vēlreiz.</string>
+    <string name="share_err_no_space">Šajā tālrunī nav pietiekami daudz brīvas vietas, lai atvērtu šo audio.</string>
+    <string name="share_err_too_long">Šis audio ir pārāk garš, lai to atvērtu. ClearVoice pieņem failus līdz 2 stundām un 300 MB.</string>
+    <string name="share_err_no_audio">Šajā failā nav audio.</string>
+    <string name="share_err_unreadable">ClearVoice nevarēja atskaņot šo audio. Iespējams, tas ir bojāts vai formātā, ko šis tālrunis neatbalsta.</string>
+</resources>

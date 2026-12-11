@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice සමඟ පිටපත් කරන්න</string>
+    <string name="share_preparing">ඔබේ ශ්‍රව්‍යය සූදානම් කරමින්…</string>
+    <string name="share_retry">නැවත උත්සාහ කරන්න</string>
+    <string name="share_close">වසන්න</string>
+    <string name="share_continue">ඉදිරියට</string>
+    <string name="share_partial">%1$d ක් එක් කරන ලදී, %2$d ක් විවෘත කළ නොහැකි විය.</string>
+    <string name="share_added_many">එක් කළ ශ්‍රව්‍ය ගොනු: %1$d</string>
+    <string name="share_err_copy">බෙදාගත් ගොනුව ClearVoice වෙත කියවීමට නොහැකි විය. නැවත බෙදාගැනීමට උත්සාහ කරන්න.</string>
+    <string name="share_err_no_space">මෙම ශ්‍රව්‍යය විවෘත කිරීමට මෙම දුරකථනයේ ප්‍රමාණවත් නිදහස් ඉඩක් නැත.</string>
+    <string name="share_err_too_long">මෙම ශ්‍රව්‍යය විවෘත කිරීමට නොහැකි තරම් දිගය. ClearVoice පැය 2ක් සහ 300 MB දක්වා ගොනු පිළිගනී.</string>
+    <string name="share_err_no_audio">මෙම ගොනුවේ ශ්‍රව්‍යයක් නැත.</string>
+    <string name="share_err_unreadable">ClearVoice වෙත මෙම ශ්‍රව්‍යය වාදනය කිරීමට නොහැකි විය. එය හානි වී තිබිය හැක, නැතහොත් මෙම දුරකථනය සහාය නොදක්වන ආකෘතියක් විය හැක.</string>
+</resources>

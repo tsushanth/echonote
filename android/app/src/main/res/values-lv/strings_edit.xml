@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Rediģēt transkriptu</string>
+    <string name="edit_title">Rediģēt tekstu</string>
+    <string name="edit_blank">Teksts nedrīkst būt tukšs</string>
+    <string name="edit_save">Saglabāt</string>
+    <string name="edit_cancel">Atcelt</string>
+    <string name="edit_retranscribe_title">Aizstāt jūsu labojumus?</string>
+    <string name="edit_retranscribe_body">Atkārtota transkribēšana aizstās tekstu, ko izlabojāt.</string>
+    <string name="edit_retranscribe_confirm">Transkribēt vēlreiz</string>
+</resources>

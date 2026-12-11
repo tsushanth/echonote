@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">מתמלל ב%1$s</string>
+    <string name="first_run_language_body">כל שפה מורדת פעם אחת, ואז מתומללת בטלפון שלך ללא אינטרנט.</string>
+    <string name="first_run_language_change">שינוי</string>
+    <string name="first_run_language_ok">נראה נכון</string>
+    <string name="first_run_engine_hint">עבור %1$s, מצב מדויק עושה הרבה פחות טעויות: כ-%3$d%% שגיאות לעומת %2$d%% במצב מהיר בבדיקה שלנו. ההורדה היא %4$d MB, פעם אחת.</string>
+    <string name="first_run_engine_use">שימוש במצב מדויק</string>
+    <string name="first_run_engine_on">מצב מדויק פעיל. הוא מוריד %1$d MB בפעם הראשונה שתמלל, פעם אחת.</string>
+</resources>

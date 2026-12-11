@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Täpne vajab rohkem mälu, kui sellel telefonil on, seega kasutab keel %1$s hoopis Kiiret. Kõneleja siltid pole saadaval.</string>
+    <string name="settings_accurate_lowram_smaller">Selle telefoni mälu on väiksem, kui parim mudel vajab, seega kasutab Täpne väiksemat mudelit (%1$d MB allalaadimine, ühekordne). See on veidi vähem täpne kui rohkema mäluga telefonides. Kõneleja siltid töötavad endiselt.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Transcribindo en %1$s</string>
+    <string name="first_run_language_body">Cada idioma descárgase unha vez e despois transcribe no teu teléfono sen internet.</string>
+    <string name="first_run_language_change">Cambiar</string>
+    <string name="first_run_language_ok">Parece correcto</string>
+    <string name="first_run_engine_hint">Para %1$s, Accurate comete moitos menos erros: preto dun %3$d%% de erros fronte ao %2$d%% de Fast na nosa proba. É unha descarga de %4$d MB, unha soa vez.</string>
+    <string name="first_run_engine_use">Usar Accurate</string>
+    <string name="first_run_engine_on">Accurate está activado. Descarga %1$d MB a primeira vez que transcribas, só unha vez.</string>
+</resources>

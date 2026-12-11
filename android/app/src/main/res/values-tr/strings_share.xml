@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">ClearVoice ile yazıya dök</string>
+    <string name="share_preparing">Sesiniz hazırlanıyor…</string>
+    <string name="share_retry">Tekrar dene</string>
+    <string name="share_close">Kapat</string>
+    <string name="share_continue">Devam</string>
+    <string name="share_partial">%1$d eklendi, %2$d açılamadı.</string>
+    <string name="share_added_many">Eklenen ses dosyaları: %1$d</string>
+    <string name="share_err_copy">ClearVoice paylaşılan dosyayı okuyamadı. Dosyayı tekrar paylaşmayı deneyin.</string>
+    <string name="share_err_no_space">Bu sesi açmak için telefonda yeterli boş alan yok.</string>
+    <string name="share_err_too_long">Bu ses açılamayacak kadar uzun. ClearVoice en fazla 2 saat ve 300 MB boyutundaki dosyaları kabul eder.</string>
+    <string name="share_err_no_audio">Bu dosyada ses yok.</string>
+    <string name="share_err_unreadable">ClearVoice bu sesi oynatamadı. Dosya hasarlı olabilir veya telefonunuzun desteklemediği bir biçimde olabilir.</string>
+</resources>

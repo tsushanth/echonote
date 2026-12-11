@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Markér usikre ord</string>
+    <string name="flags_setting_desc">Understreger ord, som et andet tjek er uenigt i. Kræver kvaliteten Nøjagtig, en engangsdownload på ca. 45 MB (modellen Hurtig) og giver længere behandlingstid. Kører på din enhed.</string>
+    <string name="flags_setting_unsupported">Ikke tilgængelig for %1$s, så ingen ord markeres.</string>
+    <string name="flags_a11y_unsure">usikker</string>
+</resources>

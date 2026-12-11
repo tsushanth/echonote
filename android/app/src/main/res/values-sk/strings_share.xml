@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Prepísať pomocou ClearVoice</string>
+    <string name="share_preparing">Pripravuje sa zvuk…</string>
+    <string name="share_retry">Skúsiť znova</string>
+    <string name="share_close">Zavrieť</string>
+    <string name="share_continue">Pokračovať</string>
+    <string name="share_partial">Pridané: %1$d, nepodarilo sa otvoriť: %2$d.</string>
+    <string name="share_added_many">Pridané zvukové súbory: %1$d</string>
+    <string name="share_err_copy">ClearVoice nedokázal prečítať zdieľaný súbor. Skúste ho zdieľať znova.</string>
+    <string name="share_err_no_space">V tomto telefóne nie je dosť voľného miesta na otvorenie tohto zvuku.</string>
+    <string name="share_err_too_long">Tento zvuk je príliš dlhý na otvorenie. ClearVoice prijíma súbory do 2 hodín a 300 MB.</string>
+    <string name="share_err_no_audio">V tomto súbore nie je žiadny zvuk.</string>
+    <string name="share_err_unreadable">ClearVoice nedokázal prehrať tento zvuk. Môže byť poškodený alebo v formáte, ktorý tento telefón nepodporuje.</string>
+</resources>

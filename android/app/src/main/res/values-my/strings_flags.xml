@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">မသေချာသော စကားလုံးများကို အမှတ်အသားပြုရန်</string>
+    <string name="flags_setting_desc">ဒုတိယအကြိမ် စစ်ဆေးမှုနှင့် ကွဲလွဲသော စကားလုံးများကို မျဉ်းကြောင်းသားပေးသည်။ Accurate အရည်အသွေး လိုအပ်ပြီး (Fast မော်ဒယ်) ၄၅ MB ခန့်ကို တစ်ကြိမ်ဒေါင်းလုဒ်လုပ်ရမည်ဖြစ်ကာ လုပ်ဆောင်ချိန် ပိုကြာစေသည်။ သင့်စက်ပေါ်တွင်ပင် လုပ်ဆောင်သည်။</string>
+    <string name="flags_setting_unsupported">%1$s အတွက် မရနိုင်သေးသဖြင့် စကားလုံးများကို အမှတ်အသားမပြုပါ။</string>
+    <string name="flags_a11y_unsure">မသေချာ</string>
+</resources>

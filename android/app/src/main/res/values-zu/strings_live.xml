@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Umbhalo bukhoma</string>
+    <string name="live_transcript_starting">Iyalungiselela...</string>
+    <string name="live_transcript_listening">Iyalalela...</string>
+    <string name="live_transcript_no_model">Umbhalo bukhoma udinga imodeli Esheshayo. Qhuba ukulanda okusheshayo kanye ukuzeuyilande. Ukuqopha kuyaqhubeka.</string>
+    <string name="live_transcript_not_for_language">Amazwi abukhoma awatholakali kulolu limi. Ukuqopha kwakho kuyalotshwa uma umisa.</string>
+    <string name="live_transcript_unavailable">Umbhalo bukhoma umisiwe. Ukuqopha kuyaqhubeka.</string>
+    <string name="settings_live_transcript_title">Umbhalo bukhoma ngenkathi uqopha</string>
+    <string name="settings_live_transcript_subtitle">Ibonisa amazwi njengoba ukhuluma. Isebenzisa ibhethri eliningi. Idinga imodeli Esheshayo yolimi lwakho (Android 10 noma entsha).</string>
+</resources>

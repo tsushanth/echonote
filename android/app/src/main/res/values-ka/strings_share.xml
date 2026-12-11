@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice-ით ტრანსკრიფცია</string>
+    <string name="share_preparing">თქვენი აუდიო მზადდება…</string>
+    <string name="share_retry">ხელახლა ცდა</string>
+    <string name="share_close">დახურვა</string>
+    <string name="share_continue">გაგრძელება</string>
+    <string name="share_partial">დაემატა %1$d, გახსნა ვერ მოხერხდა %2$d.</string>
+    <string name="share_added_many">დამატებული აუდიოფაილები: %1$d</string>
+    <string name="share_err_copy">ClearVoice-მა გაზიარებული ფაილი ვერ წაიკითხა. სცადეთ ხელახლა გაზიარება.</string>
+    <string name="share_err_no_space">ამ ტელეფონზე ამ აუდიოს გასახსნელად საკმარისი თავისუფალი ადგილი არ არის.</string>
+    <string name="share_err_too_long">ეს აუდიო ძალიან გრძელია გასახსნელად. ClearVoice იღებს ფაილებს 2 საათამდე და 300 MB-მდე.</string>
+    <string name="share_err_no_audio">ამ ფაილში აუდიო არ არის.</string>
+    <string name="share_err_unreadable">ClearVoice-მა ეს აუდიო ვერ დაუკრა. შესაძლოა დაზიანებულია ან ისეთ ფორმატშია, რომელსაც ეს ტელეფონი არ უჭერს მხარს.</string>
+</resources>
