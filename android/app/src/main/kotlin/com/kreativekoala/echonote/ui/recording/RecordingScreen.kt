@@ -196,7 +196,8 @@ fun RecordingScreen(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.SpaceBetween
             ) {
-                Spacer(modifier = Modifier.weight(1f))
+                // While idle the settings panel needs the room (its wrapped chips make it taller), so the top gap is fixed.
+                if (isRecording) Spacer(modifier = Modifier.weight(1f)) else Spacer(modifier = Modifier.height(8.dp))
 
                 // Timer display
                 val totalSeconds = elapsedTimeMs / 1000
@@ -317,6 +318,7 @@ fun RecordingScreen(
 
                 // Format/Quality selectors (only when not recording)
                 if (!isRecording) {
+                    Box(modifier = Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {
                     RecordingSettingsPanel(
                         format = selectedFormat,
                         onFormat = { viewModel.setFormat(it) },
@@ -327,9 +329,10 @@ fun RecordingScreen(
                         gain = gain,
                         onGain = { viewModel.setGain(it) }
                     )
+                    }
                 }
 
-                Spacer(modifier = Modifier.weight(1f))
+                if (isRecording) Spacer(modifier = Modifier.weight(1f))
             }
         }
     }
