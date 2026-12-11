@@ -19,7 +19,6 @@
     <string name="recording_resume">আবার শুরু করুন</string>
     <string name="recording_pause">বিরতি</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">স্টেরিও</string>
     <string name="recording_new_default_title">নতুন রেকর্ডিং</string>
     <string name="playback_back">পেছনে যান</string>

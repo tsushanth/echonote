@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Hanghatások</string>
     <string name="settings_haptic">Tapintható visszajelzés</string>
     <string name="settings_contribute_voice">Hangadatok megosztása</string>
+    <string name="settings_section_feedback">Visszajelzés</string>
+    <string name="settings_section_privacy">Adatvédelem</string>
+    <string name="settings_label_speakers_desc">Megjelöli, ki beszél az egyes bekezdésekben. Pontos minőséget, egyszeri %1$d MB letöltést és legfeljebb 30 perces felvételeket igényel.</string>
+    <string name="settings_auto_copy_desc">Az átiratok automatikus másolása a vágólapra</string>
+    <string name="settings_auto_delete_audio_desc">A hangfájl törlése a sikeres átírás után a hely megtakarításához</string>
+    <string name="settings_sound_effects_desc">Hangok lejátszása a felvétel indításakor és leállításakor</string>
+    <string name="settings_haptic_desc">Rezgés a felvétel indításakor és leállításakor</string>
+    <string name="settings_contribute_voice_desc">Oszd meg a felvétel hangját, átiratát és nyelvét a beszédfelismerés tanításához. Alapértelmezés szerint ki van kapcsolva, teljesen opcionális.</string>
     <string name="storage_used">Használt</string>
     <string name="storage_recordings">Felvételek</string>
     <string name="storage_total_time">Teljes idő</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Kis letöltés, alacsonyabb pontosság.</string>
     <string name="engine_accurate">Pontos</string>
     <string name="engine_accurate_summary">Egy nagyobb, a nyelvedhez kiválasztott modell. 60-490 MB letöltés nyelvtől függően, lassabb.</string>
-    <string name="format_uncompressed">Tömörítetlen (M4A)</string>
-    <string name="format_compressed">Tömörített (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, a bitráta a minőséghez igazodik)</string>
     <string name="quality_low">Alacsony</string>
     <string name="quality_medium">Közepes</string>
     <string name="quality_high">Magas</string>

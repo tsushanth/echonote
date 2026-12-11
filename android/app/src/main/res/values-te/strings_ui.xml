@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">సౌండ్ ఎఫెక్ట్‌లు</string>
     <string name="settings_haptic">హాప్టిక్ ఫీడ్‌బ్యాక్</string>
     <string name="settings_contribute_voice">వాయిస్ డేటాను అందించండి</string>
+    <string name="settings_section_feedback">ఫీడ్‌బ్యాక్</string>
+    <string name="settings_section_privacy">గోప్యత</string>
+    <string name="settings_label_speakers_desc">ప్రతి పేరాగ్రాఫ్‌లో ఎవరు మాట్లాడుతున్నారో గుర్తించండి. ఖచ్చితమైనది నాణ్యత, ఒకసారి %1$d MB డౌన్‌లోడ్, మరియు 30 నిమిషాల వరకు రికార్డింగ్‌లు అవసరం.</string>
+    <string name="settings_auto_copy_desc">ట్రాన్స్‌క్రిప్ట్‌లను స్వయంచాలకంగా క్లిప్‌బోర్డ్‌కు కాపీ చేయండి</string>
+    <string name="settings_auto_delete_audio_desc">స్థలం ఆదా చేయడానికి ట్రాన్స్‌క్రిప్షన్ విజయవంతమైన తర్వాత ఆడియో ఫైల్‌ను తొలగించండి</string>
+    <string name="settings_sound_effects_desc">రికార్డింగ్ ప్రారంభం/ఆపినప్పుడు సౌండ్‌లను ప్లే చేయండి</string>
+    <string name="settings_haptic_desc">రికార్డింగ్ ప్రారంభం/ఆపినప్పుడు వైబ్రేట్ అవుతుంది</string>
+    <string name="settings_contribute_voice_desc">స్పీచ్ రికగ్నిషన్‌కు శిక్షణ ఇవ్వడంలో సహాయపడటానికి రికార్డింగ్ ఆడియో, ట్రాన్స్‌క్రిప్ట్, భాషను షేర్ చేయండి. డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది, పూర్తిగా ఐచ్ఛికం.</string>
     <string name="storage_used">ఉపయోగించినది</string>
     <string name="storage_recordings">రికార్డింగ్‌లు</string>
     <string name="storage_total_time">మొత్తం సమయం</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">చిన్న డౌన్‌లోడ్, తక్కువ ఖచ్చితత్వం.</string>
     <string name="engine_accurate">ఖచ్చితమైనది</string>
     <string name="engine_accurate_summary">మీ భాష కోసం ఎంచుకున్న పెద్ద మోడల్. భాషను బట్టి 60-490 MB డౌన్‌లోడ్, నెమ్మదిగా ఉంటుంది.</string>
-    <string name="format_uncompressed">కంప్రెస్ చేయనిది (M4A)</string>
-    <string name="format_compressed">కంప్రెస్ చేసినది (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, బిట్‌రేట్ నాణ్యతను అనుసరిస్తుంది)</string>
     <string name="quality_low">తక్కువ</string>
     <string name="quality_medium">మధ్యస్థం</string>
     <string name="quality_high">ఎక్కువ</string>

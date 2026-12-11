@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Effets sonores</string>
     <string name="settings_haptic">Retour haptique</string>
     <string name="settings_contribute_voice">Contribuer des données vocales</string>
+    <string name="settings_section_feedback">Retour</string>
+    <string name="settings_section_privacy">Confidentialité</string>
+    <string name="settings_label_speakers_desc">Indique qui parle dans chaque paragraphe. Nécessite la qualité Précise, un téléchargement unique de %1$d Mo et des enregistrements de 30 minutes maximum.</string>
+    <string name="settings_auto_copy_desc">Copier automatiquement les transcriptions dans le presse-papiers</string>
+    <string name="settings_auto_delete_audio_desc">Supprimer le fichier audio après une transcription réussie pour économiser de l\'espace</string>
+    <string name="settings_sound_effects_desc">Jouer des sons au début et à la fin de l\'enregistrement</string>
+    <string name="settings_haptic_desc">Faire vibrer au début et à la fin de l\'enregistrement</string>
+    <string name="settings_contribute_voice_desc">Partagez l\'audio, la transcription et la langue de l\'enregistrement pour aider à entraîner la reconnaissance vocale. Désactivé par défaut, entièrement facultatif.</string>
     <string name="storage_used">Utilisé</string>
     <string name="storage_recordings">Enregistrements</string>
     <string name="storage_total_time">Durée totale</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Petit téléchargement, précision moindre.</string>
     <string name="engine_accurate">Précise</string>
     <string name="engine_accurate_summary">Un modèle plus grand choisi pour votre langue. Téléchargement de 60 à 490 Mo selon la langue, plus lent.</string>
-    <string name="format_uncompressed">Non compressé (M4A)</string>
-    <string name="format_compressed">Compressé (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, débit selon la qualité)</string>
     <string name="quality_low">Faible</string>
     <string name="quality_medium">Moyenne</string>
     <string name="quality_high">Élevée</string>

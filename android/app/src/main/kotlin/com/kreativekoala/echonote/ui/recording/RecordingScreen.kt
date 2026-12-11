@@ -349,7 +349,7 @@ private fun RecordingSettingsPanel(
 ) {
     val formats = listOf(
         com.kreativekoala.echonote.data.model.AudioFormat.COMPRESSED to stringResource(R.string.recording_format_m4a),
-        com.kreativekoala.echonote.data.model.AudioFormat.UNCOMPRESSED to stringResource(R.string.recording_format_wav)
+        com.kreativekoala.echonote.data.model.AudioFormat.UNCOMPRESSED to stringResource(R.string.recording_format_m4a_320)
     )
     val qualities = com.kreativekoala.echonote.data.model.RecordingQuality.entries
     Column(

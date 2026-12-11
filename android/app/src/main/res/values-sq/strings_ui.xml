@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Efekte zanore</string>
     <string name="settings_haptic">Reagim me dridhje</string>
     <string name="settings_contribute_voice">Kontribuo me të dhëna zëri</string>
+    <string name="settings_section_feedback">Reagimi</string>
+    <string name="settings_section_privacy">Privatësia</string>
+    <string name="settings_label_speakers_desc">Shënon kush po flet në çdo paragraf. Kërkon cilësi të saktë, një shkarkim një herë prej %1$d MB dhe regjistrime deri në 30 minuta.</string>
+    <string name="settings_auto_copy_desc">Kopjo automatikisht transkriptimet në clipboard</string>
+    <string name="settings_auto_delete_audio_desc">Fshi skedarin audio pas transkriptimit të suksesshëm për të kursyer hapësirë</string>
+    <string name="settings_sound_effects_desc">Luaj tinguj kur regjistrimi fillon/ndalon</string>
+    <string name="settings_haptic_desc">Dridh kur regjistrimi fillon/ndalon</string>
+    <string name="settings_contribute_voice_desc">Ndaj audion e regjistrimit, transkriptimin dhe gjuhën për të ndihmuar në trajnimin e njohjes së të folurit. E çaktivizuar si parazgjedhje, plotësisht opsionale.</string>
     <string name="storage_used">Të përdorura</string>
     <string name="storage_recordings">Regjistrime</string>
     <string name="storage_total_time">Koha totale</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Shkarkim i vogël, saktësi më e ulët.</string>
     <string name="engine_accurate">I saktë</string>
     <string name="engine_accurate_summary">Një model më i madh i zgjedhur për gjuhën tuaj. Shkarkim 60-490 MB sipas gjuhës, më i ngadaltë.</string>
-    <string name="format_uncompressed">Pa kompresim (M4A)</string>
-    <string name="format_compressed">I kompresuar (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrate sipas cilësisë)</string>
     <string name="quality_low">E ulët</string>
     <string name="quality_medium">Mesatare</string>
     <string name="quality_high">E lartë</string>

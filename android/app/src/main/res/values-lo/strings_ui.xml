@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">ສຽງເອັບເຟັກ</string>
     <string name="settings_haptic">ການສັ່ນຕອບສະໜອງ</string>
     <string name="settings_contribute_voice">ຮ່ວມສະໜອງຂໍ້ມູນສຽງ</string>
+    <string name="settings_section_feedback">ການຕອບສະໜອງ</string>
+    <string name="settings_section_privacy">ຄວາມເປັນສ່ວນຕົວ</string>
+    <string name="settings_label_speakers_desc">ໝາຍວ່າໃຜກຳລັງເວົ້າໃນແຕ່ລະຫຍໍ້ໜ້າ. ຕ້ອງໃຊ້ຄຸນນະພາບແມ່ນຍຳ, ດາວໂຫຼດຄັ້ງດຽວ %1$d MB, ແລະ ການບັນທຶກສຽງບໍ່ເກີນ 30 ນາທີ.</string>
+    <string name="settings_auto_copy_desc">ສຳເນົາຂໍ້ຄວາມຖອດອັດຕະໂນມັດໄປຍັງຄລິບບອດ</string>
+    <string name="settings_auto_delete_audio_desc">ລຶບໄຟລ໌ສຽງຫຼັງຖອດຂໍ້ຄວາມສຳເລັດ ເພື່ອປະຫຍັດພື້ນທີ່</string>
+    <string name="settings_sound_effects_desc">ຫຼິ້ນສຽງເມື່ອເລີ່ມ/ຢຸດການອັດສຽງ</string>
+    <string name="settings_haptic_desc">ສັ່ນເມື່ອເລີ່ມ/ຢຸດການອັດສຽງ</string>
+    <string name="settings_contribute_voice_desc">ແບ່ງປັນສຽງທີ່ອັດ, ຂໍ້ຄວາມຖອດ, ແລະ ພາສາ ເພື່ອຊ່ວຍຝຶກການຮັບຮູ້ສຽງເວົ້າ. ປິດເປັນຄ່າເລີ່ມຕົ້ນ, ເປັນທາງເລືອກທັງໝົດ.</string>
     <string name="storage_used">ໃຊ້ແລ້ວ</string>
     <string name="storage_recordings">ການບັນທຶກ</string>
     <string name="storage_total_time">ເວລາລວມ</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ດາວໂຫຼດນ້ອຍ, ຄວາມແມ່ນຍຳຕ່ຳກວ່າ.</string>
     <string name="engine_accurate">ແມ່ນຍຳ</string>
     <string name="engine_accurate_summary">ໂມເດວທີ່ໃຫຍ່ກວ່າທີ່ເລືອກໃຫ້ພາສາຂອງທ່ານ. ດາວໂຫຼດ 60-490 MB ຂຶ້ນກັບພາສາ, ຊ້າກວ່າ.</string>
-    <string name="format_uncompressed">ບໍ່ບີບອັດ (M4A)</string>
-    <string name="format_compressed">ບີບອັດ (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, ບິດເรດຕາມຄຸນນະພາບ)</string>
     <string name="quality_low">ຕ່ຳ</string>
     <string name="quality_medium">ປານກາງ</string>
     <string name="quality_high">ສູງ</string>

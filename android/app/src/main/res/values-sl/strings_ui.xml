@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Zvočni učinki</string>
     <string name="settings_haptic">Haptični odziv</string>
     <string name="settings_contribute_voice">Prispevanje glasovnih podatkov</string>
+    <string name="settings_section_feedback">Odziv</string>
+    <string name="settings_section_privacy">Zasebnost</string>
+    <string name="settings_label_speakers_desc">Označi, kdo govori v posameznem odstavku. Zahteva kakovost Natančno, enkratni prenos (%1$d MB) in posnetke do 30 minut.</string>
+    <string name="settings_auto_copy_desc">Samodejno kopiraj prepise v odložišče</string>
+    <string name="settings_auto_delete_audio_desc">Po uspešnem prepisu izbriši zvočno datoteko, da prihraniš prostor</string>
+    <string name="settings_sound_effects_desc">Predvajaj zvoke ob začetku/koncu snemanja</string>
+    <string name="settings_haptic_desc">Vibriraj ob začetku/koncu snemanja</string>
+    <string name="settings_contribute_voice_desc">Delite zvok posnetka, prepis in jezik za pomoč pri učenju prepoznavanja govora. Privzeto izklopljeno, povsem izbirno.</string>
     <string name="storage_used">Porabljeno</string>
     <string name="storage_recordings">Posnetki</string>
     <string name="storage_total_time">Skupni čas</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Majhen prenos, manjša natančnost.</string>
     <string name="engine_accurate">Natančno</string>
     <string name="engine_accurate_summary">Večji model, izbran za vaš jezik. Prenos 60–490 MB glede na jezik, počasneje.</string>
-    <string name="format_uncompressed">Nestisnjeno (M4A)</string>
-    <string name="format_compressed">Stisnjeno (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitna hitrost sledi kakovosti)</string>
     <string name="quality_low">Nizka</string>
     <string name="quality_medium">Srednja</string>
     <string name="quality_high">Visoka</string>

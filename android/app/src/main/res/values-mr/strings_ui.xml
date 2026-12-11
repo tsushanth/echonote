@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">ध्वनी प्रभाव</string>
     <string name="settings_haptic">हॅप्टिक फीडबॅक</string>
     <string name="settings_contribute_voice">व्हॉइस डेटा योगदान द्या</string>
+    <string name="settings_section_feedback">फीडबॅक</string>
+    <string name="settings_section_privacy">गोपनीयता</string>
+    <string name="settings_label_speakers_desc">प्रत्येक परिच्छेदात कोण बोलत आहे ते चिन्हांकित करा. अचूक गुणवत्ता, एकदाच %1$d MB डाउनलोड आणि 30 मिनिटांपर्यंतचे रेकॉर्डिंग आवश्यक आहे.</string>
+    <string name="settings_auto_copy_desc">ट्रान्सक्रिप्ट आपोआप क्लिपबोर्डवर कॉपी करा</string>
+    <string name="settings_auto_delete_audio_desc">जागा वाचवण्यासाठी यशस्वी ट्रान्सक्रिप्शननंतर ऑडिओ फाइल हटवा</string>
+    <string name="settings_sound_effects_desc">रेकॉर्डिंग सुरू/बंद होताना आवाज वाजवा</string>
+    <string name="settings_haptic_desc">रेकॉर्डिंग सुरू/बंद होताना कंपन करा</string>
+    <string name="settings_contribute_voice_desc">स्पीच रेकग्निशनला प्रशिक्षण देण्यासाठी रेकॉर्डिंग ऑडिओ, ट्रान्सक्रिप्ट आणि भाषा शेअर करा. डीफॉल्टनुसार बंद, पूर्णपणे ऐच्छिक.</string>
     <string name="storage_used">वापरलेले</string>
     <string name="storage_recordings">रेकॉर्डिंग</string>
     <string name="storage_total_time">एकूण वेळ</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">लहान डाउनलोड, कमी अचूकता.</string>
     <string name="engine_accurate">अचूक</string>
     <string name="engine_accurate_summary">तुमच्या भाषेसाठी निवडलेले मोठे मॉडेल. भाषेनुसार 60-490 MB डाउनलोड, हळू.</string>
-    <string name="format_uncompressed">असंकुचित (M4A)</string>
-    <string name="format_compressed">संकुचित (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, बिटरेट गुणवत्तेनुसार)</string>
     <string name="quality_low">कमी</string>
     <string name="quality_medium">मध्यम</string>
     <string name="quality_high">उच्च</string>

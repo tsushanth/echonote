@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">ਧੁਨੀ ਪ੍ਰਭਾਵ</string>
     <string name="settings_haptic">ਹੈਪਟਿਕ ਫੀਡਬੈਕ</string>
     <string name="settings_contribute_voice">ਆਵਾਜ਼ ਡਾਟਾ ਦਾ ਯੋਗਦਾਨ ਦਿਓ</string>
+    <string name="settings_section_feedback">ਫੀਡਬੈਕ</string>
+    <string name="settings_section_privacy">ਪਰਦੇਦਾਰੀ</string>
+    <string name="settings_label_speakers_desc">ਹਰ ਪੈਰੇ ਵਿੱਚ ਦੱਸੋ ਕਿ ਕੌਣ ਬੋਲ ਰਿਹਾ ਹੈ। ਇਸ ਲਈ ਸਟੀਕ ਗੁਣਵੱਤਾ, ਇੱਕ ਵਾਰ %1$d MB ਡਾਊਨਲੋਡ ਅਤੇ 30 ਮਿੰਟ ਤੱਕ ਦੀਆਂ ਰਿਕਾਰਡਿੰਗਾਂ ਦੀ ਲੋੜ ਹੈ।</string>
+    <string name="settings_auto_copy_desc">ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਆਪਣੇ-ਆਪ ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕਾਪੀ ਕਰੋ</string>
+    <string name="settings_auto_delete_audio_desc">ਜਗ੍ਹਾ ਬਚਾਉਣ ਲਈ ਸਫਲ ਟ੍ਰਾਂਸਕ੍ਰਿਪਸ਼ਨ ਤੋਂ ਬਾਅਦ ਆਡੀਓ ਫਾਈਲ ਮਿਟਾਓ</string>
+    <string name="settings_sound_effects_desc">ਰਿਕਾਰਡਿੰਗ ਸ਼ੁਰੂ/ਬੰਦ ਹੋਣ \'ਤੇ ਆਵਾਜ਼ਾਂ ਚਲਾਓ</string>
+    <string name="settings_haptic_desc">ਰਿਕਾਰਡਿੰਗ ਸ਼ੁਰੂ/ਬੰਦ ਹੋਣ \'ਤੇ ਵਾਈਬ੍ਰੇਟ ਕਰੋ</string>
+    <string name="settings_contribute_voice_desc">ਸਪੀਚ ਪਛਾਣ ਨੂੰ ਸਿਖਲਾਈ ਦੇਣ ਵਿੱਚ ਮਦਦ ਲਈ ਰਿਕਾਰਡਿੰਗ ਆਡੀਓ, ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਅਤੇ ਭਾਸ਼ਾ ਸਾਂਝੀ ਕਰੋ। ਮੂਲ ਰੂਪ ਵਿੱਚ ਬੰਦ ਹੈ, ਪੂਰੀ ਤਰ੍ਹਾਂ ਵਿਕਲਪਿਕ।</string>
     <string name="storage_used">ਵਰਤੀ</string>
     <string name="storage_recordings">ਰਿਕਾਰਡਿੰਗਾਂ</string>
     <string name="storage_total_time">ਕੁੱਲ ਸਮਾਂ</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ਛੋਟਾ ਡਾਊਨਲੋਡ, ਘੱਟ ਸਟੀਕਤਾ।</string>
     <string name="engine_accurate">ਸਟੀਕ</string>
     <string name="engine_accurate_summary">ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਲਈ ਚੁਣਿਆ ਵੱਡਾ ਮਾਡਲ। ਭਾਸ਼ਾ ਅਨੁਸਾਰ 60-490 MB ਡਾਊਨਲੋਡ, ਹੌਲੀ।</string>
-    <string name="format_uncompressed">ਅਣਸੰਕੁਚਿਤ (M4A)</string>
-    <string name="format_compressed">ਸੰਕੁਚਿਤ (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, ਬਿੱਟਰੇਟ ਗੁਣਵੱਤਾ ਅਨੁਸਾਰ)</string>
     <string name="quality_low">ਘੱਟ</string>
     <string name="quality_medium">ਦਰਮਿਆਨੀ</string>
     <string name="quality_high">ਉੱਚ</string>

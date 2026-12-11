@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Geluidseffecten</string>
     <string name="settings_haptic">Haptische feedback</string>
     <string name="settings_contribute_voice">Spraakgegevens bijdragen</string>
+    <string name="settings_section_feedback">Feedback</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_label_speakers_desc">Geef aan wie er praat in elke alinea. Vereist kwaliteit Nauwkeurig, een eenmalige download van %1$d MB en opnames tot 30 minuten.</string>
+    <string name="settings_auto_copy_desc">Kopieer transcripten automatisch naar het klembord</string>
+    <string name="settings_auto_delete_audio_desc">Verwijder het audiobestand na een geslaagde transcriptie om ruimte te besparen</string>
+    <string name="settings_sound_effects_desc">Speel geluiden af bij het starten en stoppen van de opname</string>
+    <string name="settings_haptic_desc">Trillen bij het starten en stoppen van de opname</string>
+    <string name="settings_contribute_voice_desc">Deel de audio, het transcript en de taal van opnames om spraakherkenning te helpen trainen. Standaard uit, volledig optioneel.</string>
     <string name="storage_used">Gebruikt</string>
     <string name="storage_recordings">Opnamen</string>
     <string name="storage_total_time">Totale duur</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Kleine download, lagere nauwkeurigheid.</string>
     <string name="engine_accurate">Nauwkeurig</string>
     <string name="engine_accurate_summary">Een groter model, gekozen voor jouw taal. Download van 60-490 MB afhankelijk van de taal, langzamer.</string>
-    <string name="format_uncompressed">Ongecomprimeerd (M4A)</string>
-    <string name="format_compressed">Gecomprimeerd (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrate volgt kwaliteit)</string>
     <string name="quality_low">Laag</string>
     <string name="quality_medium">Gemiddeld</string>
     <string name="quality_high">Hoog</string>

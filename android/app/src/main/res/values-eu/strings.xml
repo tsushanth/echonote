@@ -19,7 +19,6 @@
     <string name="recording_resume">Jarraitu</string>
     <string name="recording_pause">Pausatu</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">Estereoa</string>
     <string name="recording_new_default_title">Grabaketa berria</string>
     <string name="playback_back">Atzera</string>

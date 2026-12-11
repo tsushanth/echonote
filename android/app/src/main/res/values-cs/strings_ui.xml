@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Zvukové efekty</string>
     <string name="settings_haptic">Hmatová odezva</string>
     <string name="settings_contribute_voice">Přispět hlasovými daty</string>
+    <string name="settings_section_feedback">Odezva</string>
+    <string name="settings_section_privacy">Soukromí</string>
+    <string name="settings_label_speakers_desc">Označí, kdo mluví v jednotlivých odstavcích. Vyžaduje kvalitu Přesný, jednorázové stažení %1$d MB a nahrávky do 30 minut.</string>
+    <string name="settings_auto_copy_desc">Automaticky kopírovat přepisy do schránky</string>
+    <string name="settings_auto_delete_audio_desc">Po úspěšném přepisu smazat zvukový soubor a ušetřit místo</string>
+    <string name="settings_sound_effects_desc">Přehrát zvuk při spuštění a zastavení nahrávání</string>
+    <string name="settings_haptic_desc">Vibrovat při spuštění a zastavení nahrávání</string>
+    <string name="settings_contribute_voice_desc">Sdílejte zvuk nahrávky, přepis a jazyk a pomozte trénovat rozpoznávání řeči. Ve výchozím stavu je vypnuto, zcela volitelné.</string>
     <string name="storage_used">Využito</string>
     <string name="storage_recordings">Nahrávky</string>
     <string name="storage_total_time">Celková doba</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Malé stažení, nižší přesnost.</string>
     <string name="engine_accurate">Přesný</string>
     <string name="engine_accurate_summary">Větší model vybraný pro váš jazyk. Stažení 60–490 MB podle jazyka, pomalejší.</string>
-    <string name="format_uncompressed">Nekomprimovaný (M4A)</string>
-    <string name="format_compressed">Komprimovaný (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, datový tok podle kvality)</string>
     <string name="quality_low">Nízká</string>
     <string name="quality_medium">Střední</string>
     <string name="quality_high">Vysoká</string>

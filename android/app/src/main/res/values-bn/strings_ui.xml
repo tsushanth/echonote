@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">সাউন্ড ইফেক্ট</string>
     <string name="settings_haptic">হ্যাপটিক ফিডব্যাক</string>
     <string name="settings_contribute_voice">ভয়েস ডেটা দিয়ে অবদান রাখুন</string>
+    <string name="settings_section_feedback">ফিডব্যাক</string>
+    <string name="settings_section_privacy">গোপনীয়তা</string>
+    <string name="settings_label_speakers_desc">প্রতিটি অনুচ্ছেদে কে কথা বলছে তা চিহ্নিত করুন। এর জন্য নির্ভুল মান, একবারের %1$d MB ডাউনলোড এবং সর্বোচ্চ ৩০ মিনিটের রেকর্ডিং লাগবে।</string>
+    <string name="settings_auto_copy_desc">ট্রান্সক্রিপ্ট নিজে নিজে ক্লিপবোর্ডে কপি করুন</string>
+    <string name="settings_auto_delete_audio_desc">সফলভাবে ট্রান্সক্রিপশনের পর জায়গা বাঁচাতে অডিও ফাইল মুছুন</string>
+    <string name="settings_sound_effects_desc">রেকর্ডিং শুরু ও বন্ধের সময় সাউন্ড বাজান</string>
+    <string name="settings_haptic_desc">রেকর্ডিং শুরু ও বন্ধের সময় ভাইব্রেট করুন</string>
+    <string name="settings_contribute_voice_desc">স্পিচ রিকগনিশন প্রশিক্ষণে সাহায্য করতে রেকর্ডিংয়ের অডিও, ট্রান্সক্রিপ্ট ও ভাষা শেয়ার করুন। ডিফল্টভাবে বন্ধ, সম্পূর্ণ ঐচ্ছিক।</string>
     <string name="storage_used">ব্যবহৃত</string>
     <string name="storage_recordings">রেকর্ডিং</string>
     <string name="storage_total_time">মোট সময়</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ছোট ডাউনলোড, কম নির্ভুলতা।</string>
     <string name="engine_accurate">নির্ভুল</string>
     <string name="engine_accurate_summary">আপনার ভাষার জন্য বেছে নেওয়া একটি বড় মডেল। ভাষা অনুযায়ী 60-490 MB ডাউনলোড, তুলনামূলক ধীর।</string>
-    <string name="format_uncompressed">আনকমপ্রেসড (M4A)</string>
-    <string name="format_compressed">কমপ্রেসড (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, বিটরেট মান অনুসারে)</string>
     <string name="quality_low">কম</string>
     <string name="quality_medium">মাঝারি</string>
     <string name="quality_high">উচ্চ</string>

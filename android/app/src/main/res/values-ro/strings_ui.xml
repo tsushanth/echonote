@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Efecte sonore</string>
     <string name="settings_haptic">Feedback haptic</string>
     <string name="settings_contribute_voice">Contribuie cu date vocale</string>
+    <string name="settings_section_feedback">Feedback</string>
+    <string name="settings_section_privacy">Confidențialitate</string>
+    <string name="settings_label_speakers_desc">Marchează cine vorbește în fiecare paragraf. Necesită calitatea Precis, o descărcare unică de %1$d MB și înregistrări de până la 30 de minute.</string>
+    <string name="settings_auto_copy_desc">Copiază automat transcrierile în clipboard</string>
+    <string name="settings_auto_delete_audio_desc">Șterge fișierul audio după transcrierea reușită, pentru a economisi spațiu</string>
+    <string name="settings_sound_effects_desc">Redă sunete la pornirea/oprirea înregistrării</string>
+    <string name="settings_haptic_desc">Vibrează la pornirea/oprirea înregistrării</string>
+    <string name="settings_contribute_voice_desc">Partajează sunetul înregistrării, transcrierea și limba pentru a ajuta la antrenarea recunoașterii vocale. Dezactivat implicit, complet opțional.</string>
     <string name="storage_used">Folosit</string>
     <string name="storage_recordings">Înregistrări</string>
     <string name="storage_total_time">Timp total</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Descărcare mică, precizie mai redusă.</string>
     <string name="engine_accurate">Precis</string>
     <string name="engine_accurate_summary">Un model mai mare, ales pentru limba ta. Descărcare de 60-490 MB în funcție de limbă, mai lent.</string>
-    <string name="format_uncompressed">Necomprimat (M4A)</string>
-    <string name="format_compressed">Comprimat (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, rata de biți urmează calitatea)</string>
     <string name="quality_low">Scăzută</string>
     <string name="quality_medium">Medie</string>
     <string name="quality_high">Ridicată</string>

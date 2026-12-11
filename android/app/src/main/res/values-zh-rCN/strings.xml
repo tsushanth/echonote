@@ -25,7 +25,6 @@
     <string name="recording_resume">继续</string>
     <string name="recording_pause">暂停</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">立体声</string>
     <string name="recording_new_default_title">新录音</string>
 

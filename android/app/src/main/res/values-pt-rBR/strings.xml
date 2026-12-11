@@ -25,7 +25,6 @@
     <string name="recording_resume">Retomar</string>
     <string name="recording_pause">Pausar</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">Estéreo</string>
     <string name="recording_new_default_title">Nova gravação</string>
 

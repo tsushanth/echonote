@@ -26,6 +26,14 @@
     <string name="settings_sound_effects">Sound Effects</string>
     <string name="settings_haptic">Haptic Feedback</string>
     <string name="settings_contribute_voice">Contribute Voice Data</string>
+    <string name="settings_section_feedback">Feedback</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_label_speakers_desc">Mark who is talking in each paragraph. Needs Accurate quality, a one-time %1$d MB download, and recordings up to 30 minutes.</string>
+    <string name="settings_auto_copy_desc">Automatically copy transcripts to clipboard</string>
+    <string name="settings_auto_delete_audio_desc">Delete audio file after successful transcription to save space</string>
+    <string name="settings_sound_effects_desc">Play sounds on recording start/stop</string>
+    <string name="settings_haptic_desc">Vibrate on recording start/stop</string>
+    <string name="settings_contribute_voice_desc">Share recording audio, transcript, and language to help train speech recognition. Off by default, fully optional.</string>
     <string name="storage_used">Used</string>
     <string name="storage_recordings">Recordings</string>
     <string name="storage_total_time">Total Time</string>
@@ -35,8 +43,8 @@
     <string name="engine_fast_summary">Small download, lower accuracy.</string>
     <string name="engine_accurate">Accurate</string>
     <string name="engine_accurate_summary">A larger model chosen for your language. 60-490 MB download depending on the language, slower.</string>
-    <string name="format_uncompressed">Uncompressed (M4A)</string>
-    <string name="format_compressed">Compressed (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrate follows quality)</string>
     <string name="quality_low">Low</string>
     <string name="quality_medium">Medium</string>
     <string name="quality_high">High</string>

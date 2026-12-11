@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Zvučni efekti</string>
     <string name="settings_haptic">Haptički odziv</string>
     <string name="settings_contribute_voice">Doprinesi glasovne podatke</string>
+    <string name="settings_section_feedback">Povratne informacije</string>
+    <string name="settings_section_privacy">Privatnost</string>
+    <string name="settings_label_speakers_desc">Označite ko govori u svakom odlomku. Potreban je kvalitet Tačno, jednokratno preuzimanje od %1$d MB i snimci do 30 minuta.</string>
+    <string name="settings_auto_copy_desc">Automatski kopiraj transkripte u međuspremnik</string>
+    <string name="settings_auto_delete_audio_desc">Obriši audio datoteku nakon uspješne transkripcije radi uštede prostora</string>
+    <string name="settings_sound_effects_desc">Reprodukuj zvukove na početku i kraju snimanja</string>
+    <string name="settings_haptic_desc">Vibriraj na početku i kraju snimanja</string>
+    <string name="settings_contribute_voice_desc">Podijelite audio snimka, transkript i jezik za pomoć u treniranju prepoznavanja govora. Isključeno je podrazumijevano, potpuno neobavezno.</string>
     <string name="storage_used">Iskorišteno</string>
     <string name="storage_recordings">Snimci</string>
     <string name="storage_total_time">Ukupno vrijeme</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Malo preuzimanje, manja tačnost.</string>
     <string name="engine_accurate">Tačno</string>
     <string name="engine_accurate_summary">Veći model odabran za vaš jezik. Preuzimanje od 60 do 490 MB ovisno o jeziku, sporije.</string>
-    <string name="format_uncompressed">Nekomprimirano (M4A)</string>
-    <string name="format_compressed">Komprimirano (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrata prati kvalitet)</string>
     <string name="quality_low">Nizak</string>
     <string name="quality_medium">Srednji</string>
     <string name="quality_high">Visok</string>

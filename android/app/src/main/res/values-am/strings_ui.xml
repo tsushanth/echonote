@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">የድምጽ ተፅዕኖዎች</string>
     <string name="settings_haptic">የንዝረት ግብረ መልስ</string>
     <string name="settings_contribute_voice">የድምጽ ውሂብ አስተዋጽኦ</string>
+    <string name="settings_section_feedback">ግብረ መልስ</string>
+    <string name="settings_section_privacy">ግላዊነት</string>
+    <string name="settings_label_speakers_desc">በእያንዳንዱ አንቀጽ ውስጥ ማን እየተናገረ እንደሆነ ምልክት ያድርጉ። ትክክለኛ ጥራት፣ የአንድ ጊዜ %1$d MB ማውረድ እና እስከ 30 ደቂቃ የሚደርሱ ቅጂዎች ያስፈልጋሉ።</string>
+    <string name="settings_auto_copy_desc">ጽሑፍ ቅጂዎችን በራስ ሰር ወደ ቅንጥብ ሰሌዳ ቅዳ</string>
+    <string name="settings_auto_delete_audio_desc">ቦታ ለመቆጠብ ጽሑፍ ከተቀዳ በኋላ የድምጽ ፋይሉን ሰርዝ</string>
+    <string name="settings_sound_effects_desc">ቀረጻ ሲጀምር/ሲቆም ድምጾችን አጫውት</string>
+    <string name="settings_haptic_desc">ቀረጻ ሲጀምር/ሲቆም ንዘር</string>
+    <string name="settings_contribute_voice_desc">የንግግር ማወቂያን ለማሰልጠን እንዲረዳ የቀረጻ ድምጽን፣ ጽሑፍ ቅጂን እና ቋንቋን አጋራ። በነባሪ ጠፍቷል፣ ሙሉ በሙሉ አማራጭ ነው።</string>
     <string name="storage_used">ጥቅም ላይ የዋለ</string>
     <string name="storage_recordings">ቀረጻዎች</string>
     <string name="storage_total_time">ጠቅላላ ጊዜ</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ትንሽ ማውረድ፣ ዝቅተኛ ትክክለኛነት።</string>
     <string name="engine_accurate">ትክክለኛ</string>
     <string name="engine_accurate_summary">ለቋንቋዎ የተመረጠ ትልቅ ሞዴል። እንደ ቋንቋው 60-490 MB ማውረድ፣ ቀርፋፋ።</string>
-    <string name="format_uncompressed">ያልተጨመቀ (M4A)</string>
-    <string name="format_compressed">የተጨመቀ (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC፣ 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC፣ ቢትሬት ጥራቱን ይከተላል)</string>
     <string name="quality_low">ዝቅተኛ</string>
     <string name="quality_medium">መካከለኛ</string>
     <string name="quality_high">ከፍተኛ</string>

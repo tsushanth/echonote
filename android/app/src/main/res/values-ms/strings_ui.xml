@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Kesan Bunyi</string>
     <string name="settings_haptic">Maklum Balas Haptik</string>
     <string name="settings_contribute_voice">Sumbang Data Suara</string>
+    <string name="settings_section_feedback">Maklum Balas</string>
+    <string name="settings_section_privacy">Privasi</string>
+    <string name="settings_label_speakers_desc">Tandakan siapa yang bercakap dalam setiap perenggan. Memerlukan kualiti Tepat, muat turun sekali sahaja sebanyak %1$d MB, dan rakaman sehingga 30 minit.</string>
+    <string name="settings_auto_copy_desc">Salin transkrip ke papan keratan secara automatik</string>
+    <string name="settings_auto_delete_audio_desc">Padam fail audio selepas transkripsi berjaya untuk menjimatkan ruang</string>
+    <string name="settings_sound_effects_desc">Mainkan bunyi semasa rakaman bermula/berhenti</string>
+    <string name="settings_haptic_desc">Bergetar semasa rakaman bermula/berhenti</string>
+    <string name="settings_contribute_voice_desc">Kongsi audio rakaman, transkrip dan bahasa untuk membantu melatih pengecaman pertuturan. Dimatikan secara lalai, sepenuhnya pilihan.</string>
     <string name="storage_used">Digunakan</string>
     <string name="storage_recordings">Rakaman</string>
     <string name="storage_total_time">Jumlah Masa</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Muat turun kecil, ketepatan lebih rendah.</string>
     <string name="engine_accurate">Tepat</string>
     <string name="engine_accurate_summary">Model yang lebih besar dipilih untuk bahasa anda. Muat turun 60-490 MB bergantung pada bahasa, lebih perlahan.</string>
-    <string name="format_uncompressed">Tidak dimampatkan (M4A)</string>
-    <string name="format_compressed">Dimampatkan (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, kadar bit mengikut kualiti)</string>
     <string name="quality_low">Rendah</string>
     <string name="quality_medium">Sederhana</string>
     <string name="quality_high">Tinggi</string>

@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">ശബ്ദ ഇഫക്റ്റുകൾ</string>
     <string name="settings_haptic">ഹാപ്റ്റിക് ഫീഡ്ബാക്ക്</string>
     <string name="settings_contribute_voice">ശബ്ദ ഡാറ്റ സംഭാവന ചെയ്യുക</string>
+    <string name="settings_section_feedback">ഫീഡ്ബാക്ക്</string>
+    <string name="settings_section_privacy">സ്വകാര്യത</string>
+    <string name="settings_label_speakers_desc">ഓരോ ഖണ്ഡികയിലും ആരാണ് സംസാരിക്കുന്നതെന്ന് അടയാളപ്പെടുത്തുക. കൃത്യത നിലവാരവും, ഒരു തവണ %1$d MB ഡൗൺലോഡും, 30 മിനിറ്റ് വരെയുള്ള റെക്കോർഡിംഗുകളും ആവശ്യമാണ്.</string>
+    <string name="settings_auto_copy_desc">ട്രാൻസ്ക്രിപ്റ്റുകൾ സ്വയം ക്ലിപ്ബോർഡിലേക്ക് പകർത്തുക</string>
+    <string name="settings_auto_delete_audio_desc">സ്ഥലം ലാഭിക്കാൻ ട്രാൻസ്ക്രിപ്ഷൻ വിജയകരമായ ശേഷം ഓഡിയോ ഫയൽ ഇല്ലാതാക്കുക</string>
+    <string name="settings_sound_effects_desc">റെക്കോർഡിംഗ് തുടങ്ങുമ്പോഴും നിർത്തുമ്പോഴും ശബ്ദം പ്ലേ ചെയ്യുക</string>
+    <string name="settings_haptic_desc">റെക്കോർഡിംഗ് തുടങ്ങുമ്പോഴും നിർത്തുമ്പോഴും വൈബ്രേറ്റ് ചെയ്യുക</string>
+    <string name="settings_contribute_voice_desc">സ്പീച്ച് റെക്കഗ്നിഷൻ പരിശീലിപ്പിക്കാൻ സഹായിക്കുന്നതിന് റെക്കോർഡിംഗ് ഓഡിയോ, ട്രാൻസ്ക്രിപ്റ്റ്, ഭാഷ എന്നിവ പങ്കിടുക. ഡിഫോൾട്ടായി ഓഫ് ആണ്, പൂർണ്ണമായും ഓപ്ഷണൽ.</string>
     <string name="storage_used">ഉപയോഗിച്ചത്</string>
     <string name="storage_recordings">റെക്കോർഡിംഗുകൾ</string>
     <string name="storage_total_time">ആകെ സമയം</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ചെറിയ ഡൗൺലോഡ്, കുറഞ്ഞ കൃത്യത.</string>
     <string name="engine_accurate">കൃത്യത</string>
     <string name="engine_accurate_summary">നിങ്ങളുടെ ഭാഷയ്ക്കായി തിരഞ്ഞെടുത്ത വലിയ മോഡൽ. ഭാഷയനുസരിച്ച് 60-490 MB ഡൗൺലോഡ്, വേഗം കുറവ്.</string>
-    <string name="format_uncompressed">കംപ്രസ് ചെയ്യാത്തത് (M4A)</string>
-    <string name="format_compressed">കംപ്രസ് ചെയ്തത് (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, ബിറ്റ്റേറ്റ് നിലവാരത്തിനനുസരിച്ച്)</string>
     <string name="quality_low">കുറഞ്ഞത്</string>
     <string name="quality_medium">ഇടത്തരം</string>
     <string name="quality_high">ഉയർന്നത്</string>

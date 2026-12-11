@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Ձայնային էֆեկտներ</string>
     <string name="settings_haptic">Հպումային արձագանք</string>
     <string name="settings_contribute_voice">Տրամադրել ձայնային տվյալներ</string>
+    <string name="settings_section_feedback">Արձագանք</string>
+    <string name="settings_section_privacy">Գաղտնիություն</string>
+    <string name="settings_label_speakers_desc">Նշել, թե ով է խոսում յուրաքանչյուր պարբերությունում։ Պահանջում է Ճշգրիտ որակ, մեկանգամյա ներբեռնում (%1$d MB) և մինչև 30 րոպե տևողությամբ ձայնագրություններ։</string>
+    <string name="settings_auto_copy_desc">Տառադարձությունները ինքնաշխատ պատճենել clipboard-ում</string>
+    <string name="settings_auto_delete_audio_desc">Հաջող տառադարձումից հետո ջնջել աուդիո ֆայլը՝ տարածք խնայելու համար</string>
+    <string name="settings_sound_effects_desc">Ձայներ նվագարկել ձայնագրության սկզբում և ավարտին</string>
+    <string name="settings_haptic_desc">Թրթռալ ձայնագրության սկզբում և ավարտին</string>
+    <string name="settings_contribute_voice_desc">Կիսվել ձայնագրության աուդիոյով, տառադարձությամբ և լեզվով՝ խոսքի ճանաչումը մարզելուն օգնելու համար։ Լռելյայն անջատված է, լիովին կամընտիր է։</string>
     <string name="storage_used">Օգտագործված</string>
     <string name="storage_recordings">Ձայնագրություններ</string>
     <string name="storage_total_time">Ընդհանուր տևողություն</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Փոքր ներբեռնում, ավելի ցածր ճշգրտություն։</string>
     <string name="engine_accurate">Ճշգրիտ</string>
     <string name="engine_accurate_summary">Ձեր լեզվի համար ընտրված ավելի մեծ մոդել։ 60-490 MB ներբեռնում՝ կախված լեզվից, ավելի դանդաղ։</string>
-    <string name="format_uncompressed">Չսեղմված (M4A)</string>
-    <string name="format_compressed">Սեղմված (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, բիթրեյթը կախված է որակից)</string>
     <string name="quality_low">Ցածր</string>
     <string name="quality_medium">Միջին</string>
     <string name="quality_high">Բարձր</string>

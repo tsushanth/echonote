@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Ηχητικά εφέ</string>
     <string name="settings_haptic">Απτική ανάδραση</string>
     <string name="settings_contribute_voice">Συνεισφορά φωνητικών δεδομένων</string>
+    <string name="settings_section_feedback">Ανάδραση</string>
+    <string name="settings_section_privacy">Απόρρητο</string>
+    <string name="settings_label_speakers_desc">Επισημαίνει ποιος μιλά σε κάθε παράγραφο. Απαιτεί ποιότητα Ακριβής, εφάπαξ λήψη %1$d MB και ηχογραφήσεις έως 30 λεπτά.</string>
+    <string name="settings_auto_copy_desc">Αυτόματη αντιγραφή των μεταγραφών στο πρόχειρο</string>
+    <string name="settings_auto_delete_audio_desc">Διαγραφή του αρχείου ήχου μετά την επιτυχή μεταγραφή για εξοικονόμηση χώρου</string>
+    <string name="settings_sound_effects_desc">Αναπαραγωγή ήχων κατά την έναρξη/παύση της ηχογράφησης</string>
+    <string name="settings_haptic_desc">Δόνηση κατά την έναρξη/παύση της ηχογράφησης</string>
+    <string name="settings_contribute_voice_desc">Κοινοποίηση του ήχου, της μεταγραφής και της γλώσσας της ηχογράφησης για την εκπαίδευση της αναγνώρισης ομιλίας. Απενεργοποιημένο από προεπιλογή, εντελώς προαιρετικό.</string>
     <string name="storage_used">Σε χρήση</string>
     <string name="storage_recordings">Εγγραφές</string>
     <string name="storage_total_time">Συνολικός χρόνος</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Μικρή λήψη, χαμηλότερη ακρίβεια.</string>
     <string name="engine_accurate">Ακριβής</string>
     <string name="engine_accurate_summary">Ένα μεγαλύτερο μοντέλο που επιλέγεται για τη γλώσσα σας. Λήψη 60-490 MB ανάλογα με τη γλώσσα, πιο αργό.</string>
-    <string name="format_uncompressed">Χωρίς συμπίεση (M4A)</string>
-    <string name="format_compressed">Συμπιεσμένο (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, ο ρυθμός bit ακολουθεί την ποιότητα)</string>
     <string name="quality_low">Χαμηλή</string>
     <string name="quality_medium">Μέτρια</string>
     <string name="quality_high">Υψηλή</string>
