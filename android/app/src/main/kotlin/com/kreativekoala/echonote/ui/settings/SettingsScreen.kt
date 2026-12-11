@@ -1,8 +1,13 @@
 package com.kreativekoala.echonote.ui.settings
 
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import android.Manifest
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.net.Uri
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -64,6 +69,21 @@ fun SettingsScreen(
     val contributeVoiceData by viewModel.contributeVoiceData.collectAsState()
     val context = LocalContext.current
     var showAcknowledgments by remember { mutableStateOf(false) }
+    // Location is asked for only when the user turns place tagging on; a denial leaves the switch off.
+    val locationPermissionLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted -> viewModel.setAutoLocation(granted) }
+    val onAutoLocationChange: (Boolean) -> Unit = { enabled ->
+        val hasPermission = ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_COARSE_LOCATION) ==
+            PackageManager.PERMISSION_GRANTED ||
+            ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_FINE_LOCATION) ==
+            PackageManager.PERMISSION_GRANTED
+        if (enabled && !hasPermission) {
+            locationPermissionLauncher.launch(Manifest.permission.ACCESS_COARSE_LOCATION)
+        } else {
+            viewModel.setAutoLocation(enabled)
+        }
+    }
 
     if (showAcknowledgments) {
         AcknowledgmentsScreen(onBack = { showAcknowledgments = false })
@@ -149,7 +169,7 @@ fun SettingsScreen(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clickable { viewModel.setAutoLocation(!autoLocation) }
+                    .clickable { onAutoLocationChange(!autoLocation) }
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -168,7 +188,7 @@ fun SettingsScreen(
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
-                Switch(checked = autoLocation, onCheckedChange = { viewModel.setAutoLocation(it) })
+                Switch(checked = autoLocation, onCheckedChange = onAutoLocationChange)
             }
 
             HorizontalDivider(modifier = Modifier.padding(start = 56.dp))

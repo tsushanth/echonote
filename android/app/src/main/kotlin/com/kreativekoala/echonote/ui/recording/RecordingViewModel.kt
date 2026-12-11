@@ -69,7 +69,7 @@ class RecordingViewModel @Inject constructor(
     private val _isStereo = MutableStateFlow(false)
     val isStereo: StateFlow<Boolean> = _isStereo
 
-    private var autoLocationEnabled = true
+    private var autoLocationEnabled = false
 
     /** Emitted when startRecording() returns null (permission/hardware error). */
     private val _showPermissionError = MutableStateFlow(false)
