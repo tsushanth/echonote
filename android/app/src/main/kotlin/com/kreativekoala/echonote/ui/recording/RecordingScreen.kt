@@ -335,7 +335,7 @@ fun RecordingScreen(
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 private fun RecordingSettingsPanel(
     format: com.kreativekoala.echonote.data.model.AudioFormat,
@@ -360,38 +360,20 @@ private fun RecordingSettingsPanel(
             .padding(horizontal = 16.dp, vertical = 12.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        val segColors = SegmentedButtonDefaults.colors(
-            activeContainerColor = MaterialTheme.colorScheme.primaryContainer,
-            activeContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
-            activeBorderColor = MaterialTheme.colorScheme.primary,
-            inactiveContainerColor = Color.Transparent,
-            inactiveContentColor = MaterialTheme.colorScheme.onSurfaceVariant,
-            inactiveBorderColor = MaterialTheme.colorScheme.outline
-        )
-        SettingRow(label = stringResource(R.string.recording_format)) {
-            SingleChoiceSegmentedButtonRow {
-                formats.forEachIndexed { i, (value, label) ->
-                    SegmentedButton(
-                        selected = format == value,
-                        onClick = { onFormat(value) },
-                        shape = SegmentedButtonDefaults.itemShape(i, formats.size),
-                        colors = segColors
-                    ) { Text(label) }
+        // Chips wrap onto a new line when a language's labels do not fit, so no label is cut or broken mid-word.
+        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(stringResource(R.string.recording_format), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurface)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                formats.forEach { (value, label) ->
+                    FilterChip(selected = format == value, onClick = { onFormat(value) }, label = { Text(label, maxLines = 1) })
                 }
             }
         }
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(stringResource(R.string.recording_quality), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurface)
-            SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
-                qualities.forEachIndexed { i, q ->
-                    SegmentedButton(
-                        selected = quality == q,
-                        onClick = { onQuality(q) },
-                        shape = SegmentedButtonDefaults.itemShape(i, qualities.size),
-                        colors = segColors,
-                        icon = {},
-                        label = { Text(stringResource(q.displayRes), maxLines = 1, softWrap = false, style = MaterialTheme.typography.labelMedium) }
-                    )
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                qualities.forEach { q ->
+                    FilterChip(selected = quality == q, onClick = { onQuality(q) }, label = { Text(stringResource(q.displayRes), maxLines = 1) })
                 }
             }
         }
