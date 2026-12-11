@@ -30,7 +30,9 @@ class RecordingJournal(
     private val scope: CoroutineScope,
     private val recovery: RecordingRecovery,
     private val heartbeatMs: Long = HEARTBEAT_MS,
-    private val now: () -> Long = System::currentTimeMillis
+    private val now: () -> Long = System::currentTimeMillis,
+    /** Called after a recording becomes visible, is renamed or is discarded (refreshes the home-screen widget). */
+    private val onListChanged: () -> Unit = {}
 ) {
     private val work = Channel<suspend () -> Unit>(Channel.UNLIMITED)
     private var heartbeat: Job? = null
@@ -83,6 +85,7 @@ class RecordingJournal(
         work.trySend {
             val row = dao.getRecordingById(id) ?: return@trySend
             dao.update(row.copy(state = RecordingState.COMPLETE, duration = durationMs, fileSize = fileSize, dateModified = now()))
+            onListChanged()
         }
     }
 
@@ -90,7 +93,7 @@ class RecordingJournal(
     fun interrupted() {
         val id = activeId ?: return
         endSession()
-        work.trySend { recovery.resolveNow(id) }
+        work.trySend { recovery.resolveNow(id); onListChanged() }
     }
 
     /** The user named the recording in the dialog. Falls back to inserting the row if it never reached the database. */
@@ -101,6 +104,7 @@ class RecordingJournal(
             val row = id?.let { dao.getRecordingById(it) }
             if (row != null) dao.update(row.copy(title = title, locationName = locationName ?: row.locationName, dateModified = now()))
             else dao.insert(fallback.copy(title = title, locationName = locationName))
+            onListChanged()
         }
     }
 
@@ -109,7 +113,7 @@ class RecordingJournal(
         val id = namingId ?: activeId ?: return
         namingId = null
         endSession()
-        work.trySend { dao.deleteByIds(listOf(id)) }
+        work.trySend { dao.deleteByIds(listOf(id)); onListChanged() }
     }
 
     private fun endSession() {

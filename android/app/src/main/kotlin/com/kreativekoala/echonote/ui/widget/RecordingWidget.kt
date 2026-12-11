@@ -27,15 +27,25 @@ import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
 import com.kreativekoala.echonote.MainActivity
-import com.kreativekoala.echonote.data.local.EchoNoteDatabase
+import com.kreativekoala.echonote.data.local.RecordingDao
+import dagger.hilt.EntryPoint
+import dagger.hilt.InstallIn
+import dagger.hilt.android.EntryPointAccessors
+import dagger.hilt.components.SingletonComponent
+
+/** Gives the widget the app's single Room instance instead of opening a second one. */
+@EntryPoint
+@InstallIn(SingletonComponent::class)
+interface WidgetEntryPoint {
+    fun recordingDao(): RecordingDao
+}
 
 class RecordingWidget : GlanceAppWidget() {
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         val count = try {
-            EchoNoteDatabase.create(context)
+            EntryPointAccessors.fromApplication(context.applicationContext, WidgetEntryPoint::class.java)
                 .recordingDao()
-                .getAllRecordingsOnce()
-                .size
+                .countActive()
         } catch (_: Exception) {
             0
         }

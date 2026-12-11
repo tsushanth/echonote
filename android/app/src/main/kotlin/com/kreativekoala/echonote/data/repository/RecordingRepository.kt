@@ -1,11 +1,14 @@
 package com.kreativekoala.echonote.data.repository
 
+import android.content.Context
 import com.kreativekoala.echonote.data.local.BookmarkDao
 import com.kreativekoala.echonote.data.local.RecordingDao
 import com.kreativekoala.echonote.data.model.Bookmark
 import com.kreativekoala.echonote.data.model.Recording
 import com.kreativekoala.echonote.service.PlaybackPositionStore
 import com.kreativekoala.echonote.service.summary.SummaryStore
+import com.kreativekoala.echonote.ui.widget.WidgetRefresher
+import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.Flow
 import java.io.File
 import javax.inject.Inject
@@ -16,8 +19,11 @@ class RecordingRepository @Inject constructor(
     private val recordingDao: RecordingDao,
     private val bookmarkDao: BookmarkDao,
     private val summaryStore: SummaryStore,
-    private val positionStore: PlaybackPositionStore
+    private val positionStore: PlaybackPositionStore,
+    @ApplicationContext private val context: Context
 ) {
+    private fun refreshWidget() = WidgetRefresher.refresh(context)
+
     fun getAllRecordings(): Flow<List<Recording>> = recordingDao.getAllRecordings()
 
     fun getFavoriteRecordings(): Flow<List<Recording>> = recordingDao.getFavoriteRecordings()
@@ -30,12 +36,16 @@ class RecordingRepository @Inject constructor(
 
     suspend fun getRecordingById(id: String): Recording? = recordingDao.getRecordingById(id)
 
-    suspend fun insertRecording(recording: Recording) = recordingDao.insert(recording)
+    suspend fun insertRecording(recording: Recording) {
+        recordingDao.insert(recording)
+        refreshWidget()
+    }
 
     suspend fun updateRecording(recording: Recording) = recordingDao.update(recording)
 
     suspend fun deleteRecording(recording: Recording) {
         recordingDao.update(recording.copy(deletedAt = System.currentTimeMillis()))
+        refreshWidget()
     }
 
     suspend fun deleteRecordingsByIds(ids: List<String>) {
@@ -44,12 +54,14 @@ class RecordingRepository @Inject constructor(
         recordings.forEach { rec ->
             recordingDao.update(rec.copy(deletedAt = now))
         }
+        refreshWidget()
     }
 
     fun getDeletedRecordings(): Flow<List<Recording>> = recordingDao.getDeletedRecordings()
 
     suspend fun restoreRecording(recording: Recording) {
         recordingDao.update(recording.copy(deletedAt = null))
+        refreshWidget()
     }
 
     suspend fun permanentlyDelete(recording: Recording) {
@@ -57,6 +69,7 @@ class RecordingRepository @Inject constructor(
         summaryStore.delete(recording.id)
         positionStore.clear(recording.id)
         recordingDao.delete(recording)
+        refreshWidget()
     }
 
     suspend fun emptyTrash() {

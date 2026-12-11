@@ -51,6 +51,13 @@ class RecordingDaoQueriesTest {
         }
     }
 
+    @Test fun countActiveExcludesTrashedAndInProgressRows() {
+        seeded().use { c ->
+            val n = c.createStatement().use { s -> s.executeQuery(queryOf("countActive")).use { it.next(); it.getInt(1) } }
+            assertEquals("done, fav, rec and int only", 4, n)
+        }
+    }
+
     @Test fun folderListHidesInProgressRows() {
         val c = seeded()
         c.use {
