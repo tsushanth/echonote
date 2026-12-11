@@ -16,7 +16,7 @@ class LanguageFunnelOnTest {
         val events = mutableListOf<Pair<String, Map<String, String>>>()
         val properties = mutableListOf<Pair<String, String?>>()
         override fun log(name: String, params: Map<String, String>) { events += name to params }
-        override fun setUserProperty(name: String, value: String?) { properties += name to value }
+        override fun setUserProperty(name: String, value: String) { properties += name to value }
     }
     private class Once : OnceStore {
         private val seen = mutableSetOf<String>()
