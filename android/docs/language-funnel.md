@@ -41,7 +41,7 @@ All values are one of a short closed list. No free text, no names, no paths, no 
 
 Closed values:
 
-- `ui_lang`: the app language, one of the 27 language codes in `res/xml/locales_config.xml` (`en es fr de ja zh ko pt it hi ar id ms nl pl ru th fil tr vi cs el fi hu ro sv uk`) or `other`. A test compares the list with the shipped file.
+- `ui_lang`: the app language, one of the 72 language codes in `res/xml/locales_config.xml` (the language part only, for example `en`, `es`, `id`, `fil`, `he`, `sw`; the full list is `FunnelLabels.UI_LANGUAGES`) or `other`. A test compares the list with the shipped file.
 - `lang`: the chosen transcription language, the lower-case enum name of `TranscriptionLanguage` (41 values, for example `indonesian`).
 - `engine`: the lower-case enum name of `AsrEngine` (`vosk`, `whisper_small`, `starling`, ...).
 - `size`: what the download fetches: `lt_50mb`, `50_150mb`, `150_300mb`, `gt_300mb`.

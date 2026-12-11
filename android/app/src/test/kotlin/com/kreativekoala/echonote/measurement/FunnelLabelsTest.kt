@@ -28,7 +28,9 @@ class FunnelLabelsTest {
         assertEquals("zh", FunnelLabels.uiLanguage(Locale.forLanguageTag("zh-Hant-TW")))
         assertEquals("pt", FunnelLabels.uiLanguage(Locale.forLanguageTag("pt-BR")))
         assertEquals("en", FunnelLabels.uiLanguage(Locale.US))
-        assertEquals("other", FunnelLabels.uiLanguage(Locale.forLanguageTag("sw-KE")))
+        assertEquals("sw", FunnelLabels.uiLanguage(Locale.forLanguageTag("sw-KE")))
+        assertEquals("he", FunnelLabels.uiLanguage("iw"))
+        assertEquals("other", FunnelLabels.uiLanguage(Locale.forLanguageTag("yo-NG")))
         assertEquals("other", FunnelLabels.uiLanguage(Locale("")))
         for (l in Locale.getAvailableLocales()) assertTrue(FunnelLabels.uiLanguage(l), FunnelLabels.uiLanguage(l) in FunnelLabels.UI_LANGUAGES + "other")
     }

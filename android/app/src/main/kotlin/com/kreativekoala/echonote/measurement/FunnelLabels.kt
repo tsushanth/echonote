@@ -12,10 +12,12 @@ object FunnelLabels {
     /** The user-interface languages the app ships (res/xml/locales_config.xml), reduced to the language part. Keep in step; a test compares. */
     val UI_LANGUAGES = setOf(
         "en", "es", "fr", "de", "ja", "zh", "ko", "pt", "it", "hi", "ar", "id", "ms", "nl", "pl", "ru", "th", "fil", "tr", "vi",
-        "cs", "el", "fi", "hu", "ro", "sv", "uk"
+        "cs", "el", "fi", "hu", "ro", "sv", "uk", "af", "am", "az", "be", "bg", "bn", "bs", "ca", "da", "et", "eu", "fa", "gl",
+        "gu", "he", "hr", "hy", "is", "ka", "kk", "km", "kn", "ky", "lo", "lt", "lv", "mk", "ml", "mn", "mr", "my", "nb", "ne",
+        "pa", "si", "sk", "sl", "sq", "sr", "sw", "ta", "te", "ur", "uz", "zu"
     )
 
-    /** The app's language as one of [UI_LANGUAGES] or "other". Java still reports Indonesian as "in" and Filipino as "tl". */
+    /** The app's language as one of [UI_LANGUAGES] or "other". Java still reports Indonesian as "in", Filipino as "tl" and Hebrew as "iw". */
     fun uiLanguage(locale: Locale): String = uiLanguage(locale.language)
 
     /** [languageCode] is what `Locale.getLanguage()` returned; Android still gives "in" for Indonesian (newer JVMs give "id"). */
@@ -23,6 +25,7 @@ object FunnelLabels {
         val code = when (val raw = languageCode.lowercase()) {
             "in" -> "id"
             "tl" -> "fil"
+            "iw" -> "he" // Android still reports Hebrew as "iw"
             else -> raw
         }
         return if (code in UI_LANGUAGES) code else "other"
