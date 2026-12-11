@@ -14,7 +14,9 @@ import com.kreativekoala.echonote.service.TikTokHelper
 import com.kreativekoala.ratingkit.RatingKit
 import dagger.hilt.android.HiltAndroidApp
 import com.kreativekoala.echonote.billing.EntitlementRepository
+import com.kreativekoala.echonote.data.repository.SettingsRepository
 import com.kreativekoala.echonote.diagnostics.FailureReporter
+import com.kreativekoala.echonote.measurement.LanguageFunnel
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -29,6 +31,7 @@ class EchoNoteApplication : Application(), Configuration.Provider {
     @Inject lateinit var appOpenTracker: AppOpenTracker
     @Inject lateinit var workerFactory: HiltWorkerFactory
     @Inject lateinit var entitlements: EntitlementRepository
+    @Inject lateinit var settings: SettingsRepository
     @Inject lateinit var recordingRecovery: RecordingRecovery
     @Inject lateinit var recordingJournal: RecordingJournal
 
@@ -44,7 +47,9 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         // First, so a crash while the SDKs below start is reported too. Inactive without a key and in debug or test runs.
         FailureReporter.init(this, BuildConfig.REPORTER_KEY, BuildConfig.VERSION_NAME, BuildConfig.DEBUG)
         FirebaseAnalyticsHelper.initialize(this)
-        Funnel.init(this)
+        Funnel.init(this, LanguageFunnel)
+        // Per-language funnel (docs/language-funnel.md): returns at once, doing nothing, unless the build has a flag address.
+        LanguageFunnel.init(this, BuildConfig.FUNNEL_FLAG_URL, settings.transcriptionLanguage, appScope)
         TikTokHelper.initialize(this)
         FacebookSDKHelper.initialize(this)
         RatingKit.init(this, appId = "clearvoice", config = CLEARVOICE_RATING_CONFIG)

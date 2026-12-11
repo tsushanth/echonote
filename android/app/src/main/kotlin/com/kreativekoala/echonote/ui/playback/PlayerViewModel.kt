@@ -294,7 +294,7 @@ class PlayerViewModel @Inject constructor(
         viewModelScope.launch(Dispatchers.Main) {
             when (val result = transcriptionService.transcribe(rec.fileUri)) {
                 is TranscriptionResult.Success -> {
-                    Funnel.transcriptionCompleted()
+                    Funnel.transcriptionCompleted(result.engine, rec.duration)
                     if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscribed()
                     _transcriptionResult.value = result.text
                     _transcriptSegments.value = result.segments

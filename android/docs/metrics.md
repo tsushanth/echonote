@@ -71,6 +71,13 @@ Funnel in the Firebase console: `first_open` -> `first_recording_started` -> `fi
 Not collected: audio, transcript text, titles, file names or paths, free-text error messages (messages are mapped
 to the fixed codes above), locations, user ids. "First" events use a local flag, not an identifier.
 
+## Language funnel (flag, default off)
+
+A second layer of closed labels on the events above (app language, transcription language, engine) and new
+`first_launch` and `model_download_*` events, all behind a remote flag that is off. Everything about it, including the
+exact parameters, the flag and the rollout order, is in `language-funnel.md`. While the flag is off the events above
+are exactly what this file lists.
+
 ## Failure reports
 
 Separate from the funnel. `diagnostics/FailureReporter` posts crashes and handled failures to the developer's
