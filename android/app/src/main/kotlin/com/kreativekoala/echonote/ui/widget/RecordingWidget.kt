@@ -9,8 +9,8 @@ import androidx.compose.ui.unit.sp
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
-import androidx.glance.action.actionStartActivity
 import androidx.glance.action.clickable
+import androidx.glance.appwidget.action.actionStartActivity
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.provideContent
@@ -27,15 +27,25 @@ import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
 import com.kreativekoala.echonote.MainActivity
-import com.kreativekoala.echonote.data.local.EchoNoteDatabase
+import com.kreativekoala.echonote.data.local.RecordingDao
+import dagger.hilt.EntryPoint
+import dagger.hilt.InstallIn
+import dagger.hilt.android.EntryPointAccessors
+import dagger.hilt.components.SingletonComponent
+
+/** Gives the widget the app's single Room instance instead of opening a second one. */
+@EntryPoint
+@InstallIn(SingletonComponent::class)
+interface WidgetEntryPoint {
+    fun recordingDao(): RecordingDao
+}
 
 class RecordingWidget : GlanceAppWidget() {
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         val count = try {
-            EchoNoteDatabase.create(context)
+            EntryPointAccessors.fromApplication(context.applicationContext, WidgetEntryPoint::class.java)
                 .recordingDao()
-                .getAllRecordingsOnce()
-                .size
+                .countActive()
         } catch (_: Exception) {
             0
         }
@@ -55,7 +65,14 @@ private fun RecordingWidgetContent(count: Int, context: Context) {
             .fillMaxSize()
             .background(GlanceTheme.colors.surface)
             .padding(12.dp)
-            .clickable(actionStartActivity<MainActivity>()),
+            .clickable(
+                // Same flags as the share target, so an app already open gets onNewIntent and jumps to the recorder.
+                actionStartActivity(
+                    Intent(context, MainActivity::class.java)
+                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
+                        .putExtra(MainActivity.EXTRA_START_RECORDING, true)
+                )
+            ),
         verticalAlignment = Alignment.CenterVertically,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {

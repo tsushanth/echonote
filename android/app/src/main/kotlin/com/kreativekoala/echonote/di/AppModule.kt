@@ -9,6 +9,7 @@ import com.kreativekoala.echonote.recovery.AudioProbe
 import com.kreativekoala.echonote.recovery.MediaAudioProbe
 import com.kreativekoala.echonote.recovery.RecordingJournal
 import com.kreativekoala.echonote.recovery.RecordingRecovery
+import com.kreativekoala.echonote.ui.widget.WidgetRefresher
 import com.kreativekoala.echonote.util.DateFormatting
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -57,6 +58,13 @@ object AppModule {
     /** One journal for the whole process, on its own scope, so a screen being closed never cancels a database write. */
     @Provides
     @Singleton
-    fun provideRecordingJournal(dao: RecordingDao, recovery: RecordingRecovery): RecordingJournal =
-        RecordingJournal(dao, CoroutineScope(SupervisorJob() + Dispatchers.IO), recovery)
+    fun provideRecordingJournal(
+        @ApplicationContext context: Context,
+        dao: RecordingDao,
+        recovery: RecordingRecovery
+    ): RecordingJournal =
+        RecordingJournal(
+            dao, CoroutineScope(SupervisorJob() + Dispatchers.IO), recovery,
+            onListChanged = { WidgetRefresher.refresh(context) }
+        )
 }

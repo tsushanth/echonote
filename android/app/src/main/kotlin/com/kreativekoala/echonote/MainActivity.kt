@@ -30,11 +30,12 @@ class MainActivity : AppCompatActivity() {
     /** What the share target just added; the navigation shows it, then clears this. */
     private var openRequest by mutableStateOf<OpenRequest?>(null)
 
-    private fun Intent.toOpenRequest(): OpenRequest? = when {
-        hasExtra(EXTRA_OPEN_RECORDING_ID) -> OpenRequest(getStringExtra(EXTRA_OPEN_RECORDING_ID))
-        getBooleanExtra(EXTRA_OPEN_LIST, false) -> OpenRequest(null)
-        else -> null
-    }
+    private fun Intent.toOpenRequest(): OpenRequest? = OpenRequest.fromExtras(
+        recordingId = getStringExtra(EXTRA_OPEN_RECORDING_ID),
+        hasRecordingId = hasExtra(EXTRA_OPEN_RECORDING_ID),
+        openList = getBooleanExtra(EXTRA_OPEN_LIST, false),
+        startRecording = getBooleanExtra(EXTRA_START_RECORDING, false)
+    )
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -64,6 +65,8 @@ class MainActivity : AppCompatActivity() {
     companion object {
         const val EXTRA_OPEN_RECORDING_ID = "com.kreativekoala.echonote.OPEN_RECORDING_ID"
         const val EXTRA_OPEN_LIST = "com.kreativekoala.echonote.OPEN_LIST"
+        /** Set by the home-screen widget's "Tap to record": open the recorder straight away. */
+        const val EXTRA_START_RECORDING = "com.kreativekoala.echonote.START_RECORDING"
     }
 
     private fun requestPermissionsIfNeeded() {

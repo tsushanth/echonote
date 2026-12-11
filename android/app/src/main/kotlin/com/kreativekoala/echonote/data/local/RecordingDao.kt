@@ -66,6 +66,10 @@ interface RecordingDao {
     @Query("SELECT * FROM recordings WHERE deletedAt IS NULL AND state != 'IN_PROGRESS' ORDER BY dateCreated DESC")
     suspend fun getAllRecordingsOnce(): List<Recording>
 
+    /** The number of recordings the list shows, without loading any rows (used by the home-screen widget). */
+    @Query("SELECT COUNT(*) FROM recordings WHERE deletedAt IS NULL AND state != 'IN_PROGRESS'")
+    suspend fun countActive(): Int
+
     @Query("SELECT COUNT(*) FROM recordings WHERE folderId = :folderId")
     fun getRecordingCountForFolder(folderId: String): Flow<Int>
 
