@@ -188,4 +188,7 @@
     <string name="licenses_title">Opinn hugbúnaður: leyfi</string>
     <string name="recording_state_recovered">Endurheimt eftir truflun</string>
     <string name="recording_state_interrupted">Truflun: hljóðið gæti verið skemmt</string>
+    <!-- In-app update -->
+    <string name="update_ready">Uppfærsla tilbúin</string>
+    <string name="update_restart">Endurræsa</string>
 </resources>

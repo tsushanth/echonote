@@ -188,4 +188,7 @@
     <string name="licenses_title">ಓಪನ್-ಸೋರ್ಸ್ ಪರವಾನಗಿಗಳು</string>
     <string name="recording_state_recovered">ಅಡಚಣೆಯ ನಂತರ ಮರುಪಡೆಯಲಾಗಿದೆ</string>
     <string name="recording_state_interrupted">ಅಡಚಣೆಯಾಗಿದೆ: ಆಡಿಯೊ ಹಾನಿಗೊಂಡಿರಬಹುದು</string>
+    <!-- In-app update -->
+    <string name="update_ready">ಅಪ್‌ಡೇಟ್ ಸಿದ್ಧವಾಗಿದೆ</string>
+    <string name="update_restart">ಮರುಪ್ರಾರಂಭಿಸಿ</string>
 </resources>

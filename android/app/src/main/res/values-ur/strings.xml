@@ -188,4 +188,7 @@
     <string name="licenses_title">اوپن سورس لائسنسز</string>
     <string name="recording_state_recovered">رکاوٹ کے بعد بحال کی گئی</string>
     <string name="recording_state_interrupted">رکاوٹ آئی: آڈیو خراب ہو سکتی ہے</string>
+    <!-- In-app update -->
+    <string name="update_ready">اپ ڈیٹ تیار ہے</string>
+    <string name="update_restart">ری اسٹارٹ کریں</string>
 </resources>

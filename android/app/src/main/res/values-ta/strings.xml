@@ -188,4 +188,7 @@
     <string name="licenses_title">திறந்தமூல உரிமங்கள்</string>
     <string name="recording_state_recovered">இடையூறுக்குப் பிறகு மீட்கப்பட்டது</string>
     <string name="recording_state_interrupted">இடையூறு: ஆடியோ சேதமடைந்திருக்கலாம்</string>
+    <!-- In-app update -->
+    <string name="update_ready">புதுப்பிப்பு தயார்</string>
+    <string name="update_restart">மறுதொடங்கு</string>
 </resources>

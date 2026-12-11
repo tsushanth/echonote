@@ -233,4 +233,7 @@
     <string name="widget_description">ClearVoice-widget</string>
     <string name="recording_state_recovered">Hersteld na een onderbreking</string>
     <string name="recording_state_interrupted">Onderbroken: audio kan beschadigd zijn</string>
+    <!-- In-app update -->
+    <string name="update_ready">Update gereed</string>
+    <string name="update_restart">Herstarten</string>
 </resources>

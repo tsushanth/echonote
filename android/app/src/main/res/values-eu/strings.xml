@@ -188,4 +188,7 @@
     <string name="licenses_title">Kode irekiko lizentziak</string>
     <string name="recording_state_recovered">Eten ondoren berreskuratua</string>
     <string name="recording_state_interrupted">Etenda: audioa kaltetuta egon liteke</string>
+    <!-- In-app update -->
+    <string name="update_ready">Eguneratzea prest</string>
+    <string name="update_restart">Berrabiarazi</string>
 </resources>

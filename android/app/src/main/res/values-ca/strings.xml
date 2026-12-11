@@ -188,4 +188,7 @@
     <string name="licenses_title">Llicències de codi obert</string>
     <string name="recording_state_recovered">Recuperat després d\'una interrupció</string>
     <string name="recording_state_interrupted">Interromput: l\'àudio pot estar malmès</string>
+    <!-- In-app update -->
+    <string name="update_ready">Actualització a punt</string>
+    <string name="update_restart">Reinicia</string>
 </resources>

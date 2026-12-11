@@ -188,4 +188,7 @@
     <string name="licenses_title">អាជ្ញាបណ្ណប្រភពចំហ</string>
     <string name="recording_state_recovered">បានស្ដារឡើងវិញបន្ទាប់ពីការរំខាន</string>
     <string name="recording_state_interrupted">ត្រូវបានរំខាន៖ សំឡេងអាចខូច</string>
+    <!-- In-app update -->
+    <string name="update_ready">បច្ចុប្បន្នភាពរួចរាល់</string>
+    <string name="update_restart">ចាប់ផ្ដើមឡើងវិញ</string>
 </resources>

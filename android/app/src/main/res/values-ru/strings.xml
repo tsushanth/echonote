@@ -233,4 +233,7 @@
     <string name="widget_description">Виджет ClearVoice</string>
     <string name="recording_state_recovered">Восстановлено после прерывания</string>
     <string name="recording_state_interrupted">Прервано: аудио может быть повреждено</string>
+    <!-- In-app update -->
+    <string name="update_ready">Обновление готово</string>
+    <string name="update_restart">Перезапустить</string>
 </resources>

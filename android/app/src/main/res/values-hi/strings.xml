@@ -233,4 +233,7 @@
     <string name="widget_description">ClearVoice विजेट</string>
     <string name="recording_state_recovered">रुकावट के बाद पुनर्स्थापित</string>
     <string name="recording_state_interrupted">बाधित: ऑडियो क्षतिग्रस्त हो सकता है</string>
+    <!-- In-app update -->
+    <string name="update_ready">अपडेट तैयार है</string>
+    <string name="update_restart">रीस्टार्ट करें</string>
 </resources>

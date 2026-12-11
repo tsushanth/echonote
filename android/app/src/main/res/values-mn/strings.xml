@@ -188,4 +188,7 @@
     <string name="licenses_title">Нээлттэй эхийн лицензүүд</string>
     <string name="recording_state_recovered">Тасалдлын дараа сэргээсэн</string>
     <string name="recording_state_interrupted">Тасалдсан: аудио гэмтсэн байж болзошгүй</string>
+    <!-- In-app update -->
+    <string name="update_ready">Шинэчлэлт бэлэн</string>
+    <string name="update_restart">Дахин эхлүүлэх</string>
 </resources>

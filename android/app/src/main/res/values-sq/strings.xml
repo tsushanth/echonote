@@ -188,4 +188,7 @@
     <string name="licenses_title">Licencat me burim të hapur</string>
     <string name="recording_state_recovered">U rikuperua pas një ndërprerjeje</string>
     <string name="recording_state_interrupted">U ndërpre: audioja mund të jetë e dëmtuar</string>
+    <!-- In-app update -->
+    <string name="update_ready">Përditësimi është gati</string>
+    <string name="update_restart">Rinis</string>
 </resources>

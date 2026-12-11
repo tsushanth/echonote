@@ -188,4 +188,7 @@
     <string name="licenses_title">ღია კოდის ლიცენზიები</string>
     <string name="recording_state_recovered">აღდგენილია შეფერხების შემდეგ</string>
     <string name="recording_state_interrupted">შეწყვეტილია: აუდიო შეიძლება დაზიანებული იყოს</string>
+    <!-- In-app update -->
+    <string name="update_ready">განახლება მზადაა</string>
+    <string name="update_restart">გადატვირთვა</string>
 </resources>

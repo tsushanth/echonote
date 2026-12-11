@@ -188,4 +188,7 @@
     <string name="licenses_title">Nyílt forráskódú licencek</string>
     <string name="recording_state_recovered">Megszakadás után helyreállítva</string>
     <string name="recording_state_interrupted">Megszakadt: a hang sérült lehet</string>
+    <!-- In-app update -->
+    <string name="update_ready">A frissítés kész</string>
+    <string name="update_restart">Újraindítás</string>
 </resources>

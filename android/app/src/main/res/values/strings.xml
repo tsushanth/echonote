@@ -244,4 +244,7 @@
     <string name="licenses_title">Open-source licenses</string>
     <string name="recording_state_recovered">Recovered after an interruption</string>
     <string name="recording_state_interrupted">Interrupted: audio may be damaged</string>
+    <!-- In-app update -->
+    <string name="update_ready">Update ready</string>
+    <string name="update_restart">Restart</string>
 </resources>

@@ -188,4 +188,7 @@
     <string name="licenses_title">Atvirojo kodo licencijos</string>
     <string name="recording_state_recovered">Atkurta po pertraukimo</string>
     <string name="recording_state_interrupted">Pertraukta: garsas gali būti pažeistas</string>
+    <!-- In-app update -->
+    <string name="update_ready">Naujinimas paruoštas</string>
+    <string name="update_restart">Paleisti iš naujo</string>
 </resources>

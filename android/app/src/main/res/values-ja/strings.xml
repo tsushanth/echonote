@@ -233,4 +233,7 @@
     <string name="widget_description">ClearVoiceウィジェット</string>
     <string name="recording_state_recovered">中断後に復元されました</string>
     <string name="recording_state_interrupted">中断されました：音声が破損している可能性があります</string>
+    <!-- In-app update -->
+    <string name="update_ready">アップデートの準備完了</string>
+    <string name="update_restart">再起動</string>
 </resources>

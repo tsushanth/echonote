@@ -188,4 +188,7 @@
     <string name="licenses_title">Leseni za chanzo huria</string>
     <string name="recording_state_recovered">Imerejeshwa baada ya kukatizwa</string>
     <string name="recording_state_interrupted">Imekatizwa: sauti inaweza kuwa imeharibika</string>
+    <!-- In-app update -->
+    <string name="update_ready">Sasisho liko tayari</string>
+    <string name="update_restart">Anzisha upya</string>
 </resources>

@@ -233,4 +233,7 @@
     <string name="widget_description">ClearVoice 小组件</string>
     <string name="recording_state_recovered">中断后已恢复</string>
     <string name="recording_state_interrupted">已中断：音频可能已损坏</string>
+    <!-- In-app update -->
+    <string name="update_ready">更新已就绪</string>
+    <string name="update_restart">重启</string>
 </resources>

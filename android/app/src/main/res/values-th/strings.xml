@@ -233,4 +233,7 @@
     <string name="widget_description">วิดเจ็ต ClearVoice</string>
     <string name="recording_state_recovered">กู้คืนหลังจากการหยุดชะงัก</string>
     <string name="recording_state_interrupted">ถูกขัดจังหวะ: เสียงอาจเสียหาย</string>
+    <!-- In-app update -->
+    <string name="update_ready">อัปเดตพร้อมแล้ว</string>
+    <string name="update_restart">รีสตาร์ท</string>
 </resources>

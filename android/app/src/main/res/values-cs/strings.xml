@@ -188,4 +188,7 @@
     <string name="licenses_title">Open-source licence</string>
     <string name="recording_state_recovered">Obnoveno po přerušení</string>
     <string name="recording_state_interrupted">Přerušeno: zvuk může být poškozen</string>
+    <!-- In-app update -->
+    <string name="update_ready">Aktualizace je připravena</string>
+    <string name="update_restart">Restartovat</string>
 </resources>

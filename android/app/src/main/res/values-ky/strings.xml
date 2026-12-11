@@ -188,4 +188,7 @@
     <string name="licenses_title">Ачык булактуу лицензиялар</string>
     <string name="recording_state_recovered">Үзгүлтүктөн кийин калыбына келтирилди</string>
     <string name="recording_state_interrupted">Үзгүлтүккө учурады: аудио бузулган болушу мүмкүн</string>
+    <!-- In-app update -->
+    <string name="update_ready">Жаңыртуу даяр</string>
+    <string name="update_restart">Кайра баштоо</string>
 </resources>

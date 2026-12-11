@@ -188,4 +188,7 @@
     <string name="licenses_title">ओपन-सोर्स परवाने</string>
     <string name="recording_state_recovered">व्यत्ययानंतर पुनर्प्राप्त केले</string>
     <string name="recording_state_interrupted">व्यत्यय आला: ऑडिओ खराब झालेला असू शकतो</string>
+    <!-- In-app update -->
+    <string name="update_ready">अपडेट तयार आहे</string>
+    <string name="update_restart">रीस्टार्ट करा</string>
 </resources>

@@ -189,6 +189,9 @@ dependencies {
     // In-App Review
     implementation("com.google.android.play:review-ktx:2.0.2")
 
+    // In-App Updates (flexible). 2.1.0 is the current stable, published 2023-05-22.
+    implementation("com.google.android.play:app-update-ktx:2.1.0")
+
     // DataStore (UserDefaults equivalent)
     implementation("androidx.datastore:datastore-preferences:1.1.4")
 

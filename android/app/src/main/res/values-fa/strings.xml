@@ -188,4 +188,7 @@
     <string name="licenses_title">مجوزهای متن‌باز</string>
     <string name="recording_state_recovered">پس از وقفه بازیابی شد</string>
     <string name="recording_state_interrupted">قطع شد: ممکن است صدا آسیب دیده باشد</string>
+    <!-- In-app update -->
+    <string name="update_ready">به‌روزرسانی آماده است</string>
+    <string name="update_restart">راه‌اندازی مجدد</string>
 </resources>

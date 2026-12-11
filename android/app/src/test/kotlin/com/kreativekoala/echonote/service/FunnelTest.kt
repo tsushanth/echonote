@@ -29,6 +29,16 @@ class FunnelTest {
         assertTrue(names.indexOf("first_recording_started") < names.indexOf("recording_started"))
     }
 
+    @Test fun updateEventsCarryNoParameters() {
+        val s = Sink(); val t = FunnelTracker(s, Once())
+        t.updatePromptShown(); t.updateAccepted(); t.updateDownloaded(); t.updateCompleted()
+        assertEquals(
+            listOf("update_prompt_shown", "update_accepted", "update_downloaded", "update_completed"),
+            s.events.map { it.first },
+        )
+        assertTrue(s.events.all { it.second.isEmpty() })
+    }
+
     @Test fun durationBuckets() {
         assertEquals("lt_10s", FunnelTracker.durationBucket(9_999))
         assertEquals("10s_1m", FunnelTracker.durationBucket(10_000))

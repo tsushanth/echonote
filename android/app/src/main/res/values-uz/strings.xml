@@ -188,4 +188,7 @@
     <string name="licenses_title">Ochiq manbali litsenziyalar</string>
     <string name="recording_state_recovered">Uzilishdan keyin tiklandi</string>
     <string name="recording_state_interrupted">Uzilgan: audio shikastlangan bo\'lishi mumkin</string>
+    <!-- In-app update -->
+    <string name="update_ready">Yangilanish tayyor</string>
+    <string name="update_restart">Qayta ishga tushirish</string>
 </resources>

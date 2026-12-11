@@ -233,5 +233,8 @@ class ListenController internal constructor(context: Context, val engine: TtsEng
 
         /** Stops speech if the controller exists. Used when a recording starts so the voice never leaks into it. */
         fun stopIfRunning() { INSTANCE?.stop() }
+
+        /** True while Listen is speaking or preparing to. False if the controller was never created. */
+        fun isActive(): Boolean = INSTANCE?.ui?.value?.phase.let { it == ListenPhase.Speaking || it == ListenPhase.Preparing }
     }
 }

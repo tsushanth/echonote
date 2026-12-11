@@ -188,4 +188,7 @@
     <string name="licenses_title">Atvērtā koda licences</string>
     <string name="recording_state_recovered">Atjaunots pēc pārtraukuma</string>
     <string name="recording_state_interrupted">Pārtraukts: audio var būt bojāts</string>
+    <!-- In-app update -->
+    <string name="update_ready">Atjauninājums gatavs</string>
+    <string name="update_restart">Restartēt</string>
 </resources>

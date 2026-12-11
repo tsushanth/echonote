@@ -233,4 +233,7 @@
     <string name="widget_description">Widget ng ClearVoice</string>
     <string name="recording_state_recovered">Naibalik pagkatapos ng pagkaantala</string>
     <string name="recording_state_interrupted">Naantala: maaaring nasira ang audio</string>
+    <!-- In-app update -->
+    <string name="update_ready">Handa na ang update</string>
+    <string name="update_restart">I-restart</string>
 </resources>

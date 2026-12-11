@@ -188,4 +188,7 @@
     <string name="licenses_title">Բաց կոդով լիցենզիաներ</string>
     <string name="recording_state_recovered">Վերականգնվել է ընդհատումից հետո</string>
     <string name="recording_state_interrupted">Ընդհատվել է․ աուդիոն կարող է վնասված լինել</string>
+    <!-- In-app update -->
+    <string name="update_ready">Թարմացումը պատրաստ է</string>
+    <string name="update_restart">Վերագործարկել</string>
 </resources>

@@ -188,4 +188,7 @@
     <string name="licenses_title">ഓപ്പൺ സോഴ്സ് ലൈസൻസുകൾ</string>
     <string name="recording_state_recovered">തടസ്സത്തിന് ശേഷം വീണ്ടെടുത്തു</string>
     <string name="recording_state_interrupted">തടസ്സപ്പെട്ടു: ഓഡിയോയ്ക്ക് കേടുപാടുണ്ടാകാം</string>
+    <!-- In-app update -->
+    <string name="update_ready">അപ്‌ഡേറ്റ് തയ്യാറാണ്</string>
+    <string name="update_restart">റീസ്റ്റാർട്ട് ചെയ്യുക</string>
 </resources>

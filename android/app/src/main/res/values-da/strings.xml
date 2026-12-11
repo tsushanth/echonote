@@ -188,4 +188,7 @@
     <string name="licenses_title">Open source-licenser</string>
     <string name="recording_state_recovered">Gendannet efter en afbrydelse</string>
     <string name="recording_state_interrupted">Afbrudt: lyden kan være beskadiget</string>
+    <!-- In-app update -->
+    <string name="update_ready">Opdatering klar</string>
+    <string name="update_restart">Genstart</string>
 </resources>
