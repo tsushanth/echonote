@@ -122,7 +122,7 @@ class LocalizationTest {
     @Test
     fun theFirstRunAndLanguagePickerStringsExistInEveryLocaleWithTheSameFormatArguments() {
         val locales = resDir.listFiles { f -> f.isDirectory && f.name.startsWith("values-") }!!
-        assertEquals(29, locales.size)
+        assertEquals(74, locales.size)
         for (name in listOf("strings_firstrun.xml", "strings_languages.xml")) {
             val base = File(resDir, "values/$name")
             val keys = stringKeys(base)
@@ -148,6 +148,7 @@ class LocalizationTest {
         // values-pt-rBR and values-zh-rCN carry their region.
         fun tagFor(folder: String): String = when (val q = folder.removePrefix("values-")) {
             "in" -> "id"
+            "iw" -> "he"
             "tl" -> "fil"
             "pt-rBR" -> "pt-BR"
             "zh-rCN" -> "zh-CN"
@@ -158,7 +159,7 @@ class LocalizationTest {
         val folders = resDir.listFiles { f -> f.isDirectory && f.name.startsWith("values-") && f.name != "values-b+zh+Hant" && File(f, "strings.xml").exists() }!!
             .map { tagFor(it.name) }.toSet()
         // values-b+zh+Hant is the Traditional script fallback (Macau etc.), not a picker entry.
-        assertEquals(28, folders.size)
+        assertEquals(73, folders.size)
         assertEquals("every shipped locale must be pickable per app on Android 13+", folders + "en", listed.toSet())
     }
 }

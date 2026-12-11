@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Transcriu amb ClearVoice</string>
+    <string name="share_preparing">Preparant l\'àudio…</string>
+    <string name="share_retry">Torna-ho a provar</string>
+    <string name="share_close">Tanca</string>
+    <string name="share_continue">Continua</string>
+    <string name="share_partial">%1$d afegits, %2$d no s\'han pogut obrir.</string>
+    <string name="share_added_many">Fitxers d\'àudio afegits: %1$d</string>
+    <string name="share_err_copy">ClearVoice no ha pogut llegir el fitxer compartit. Proveu de compartir-lo de nou.</string>
+    <string name="share_err_no_space">No hi ha prou espai lliure en aquest telèfon per obrir aquest àudio.</string>
+    <string name="share_err_too_long">Aquest àudio és massa llarg per obrir-lo. ClearVoice accepta fitxers de fins a 2 hores i 300 MB.</string>
+    <string name="share_err_no_audio">Aquest fitxer no conté cap àudio.</string>
+    <string name="share_err_unreadable">ClearVoice no ha pogut reproduir aquest àudio. Pot estar malmès o en un format que aquest telèfon no admet.</string>
+</resources>

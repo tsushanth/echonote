@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ട്രാൻസ്ക്രിപ്റ്റ് എഡിറ്റ് ചെയ്യുക</string>
+    <string name="edit_title">ടെക്സ്റ്റ് എഡിറ്റ് ചെയ്യുക</string>
+    <string name="edit_blank">ടെക്സ്റ്റ് ശൂന്യമാകാൻ പാടില്ല</string>
+    <string name="edit_save">സേവ് ചെയ്യുക</string>
+    <string name="edit_cancel">റദ്ദാക്കുക</string>
+    <string name="edit_retranscribe_title">നിങ്ങളുടെ തിരുത്തലുകൾ മാറ്റിസ്ഥാപിക്കണോ?</string>
+    <string name="edit_retranscribe_body">വീണ്ടും ട്രാൻസ്ക്രൈബ് ചെയ്യുമ്പോൾ നിങ്ങൾ തിരുത്തിയ ടെക്സ്റ്റ് മാറ്റിസ്ഥാപിക്കപ്പെടും.</string>
+    <string name="edit_retranscribe_confirm">വീണ്ടും ട്രാൻസ്ക്രൈബ് ചെയ്യുക</string>
+</resources>

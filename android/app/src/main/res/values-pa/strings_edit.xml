@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਸੰਪਾਦਿਤ ਕਰੋ</string>
+    <string name="edit_title">ਟੈਕਸਟ ਸੰਪਾਦਿਤ ਕਰੋ</string>
+    <string name="edit_blank">ਟੈਕਸਟ ਖਾਲੀ ਨਹੀਂ ਹੋ ਸਕਦਾ</string>
+    <string name="edit_save">ਸੰਭਾਲੋ</string>
+    <string name="edit_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="edit_retranscribe_title">ਆਪਣੀਆਂ ਸੋਧਾਂ ਬਦਲਣੀਆਂ ਹਨ?</string>
+    <string name="edit_retranscribe_body">ਦੁਬਾਰਾ ਟ੍ਰਾਂਸਕ੍ਰਾਈਬ ਕਰਨ ਨਾਲ ਤੁਹਾਡਾ ਠੀਕ ਕੀਤਾ ਟੈਕਸਟ ਬਦਲ ਜਾਵੇਗਾ।</string>
+    <string name="edit_retranscribe_confirm">ਦੁਬਾਰਾ ਟ੍ਰਾਂਸਕ੍ਰਾਈਬ ਕਰੋ</string>
+</resources>

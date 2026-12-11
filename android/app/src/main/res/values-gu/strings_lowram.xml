@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">સચોટ માટે આ ફોન પાસે છે તેથી વધુ મેમરી જોઈએ, તેથી %1$s તેની જગ્યાએ ઝડપી વાપરે છે. સ્પીકર લેબલ ઉપલબ્ધ નથી.</string>
+    <string name="settings_accurate_lowram_smaller">શ્રેષ્ઠ મોડેલને જેટલી મેમરી જોઈએ તેટલી આ ફોનમાં નથી, તેથી સચોટ નાનું મોડેલ વાપરે છે (%1$d MB ડાઉનલોડ, એક જ વાર). વધુ મેમરીવાળા ફોન કરતાં તે થોડું ઓછું સચોટ છે. સ્પીકર લેબલ હજી કામ કરે છે.</string>
+</resources>

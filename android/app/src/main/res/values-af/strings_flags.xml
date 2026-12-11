@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Merk onseker woorde</string>
+    <string name="flags_setting_desc">Onderstreep woorde waarmee \'n tweede toets nie saamstem nie. Vereis Akkurate gehalte, \'n eenmalige aflaai van ongeveer 45 MB (die Vinnige model) en neem meer verwerkingstyd. Loop op jou toestel.</string>
+    <string name="flags_setting_unsupported">Nie beskikbaar vir %1$s nie, dus word geen woorde gemerk nie.</string>
+    <string name="flags_a11y_unsure">onseker</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Ishonchsiz so\'zlarni belgilash</string>
+    <string name="flags_setting_desc">Ikkinchi tekshiruv rozi bo\'lmagan so\'zlarning tagiga chizadi. Aniq sifat rejimi va taxminan 45 MB hajmli bir martalik yuklab olishni (Tezkor model) talab qiladi, ishlov berish vaqtini oshiradi. Qurilmangizda ishlaydi.</string>
+    <string name="flags_setting_unsupported">%1$s uchun mavjud emas, shuning uchun so\'zlar belgilanmaydi.</string>
+    <string name="flags_a11y_unsure">ishonchsiz</string>
+</resources>

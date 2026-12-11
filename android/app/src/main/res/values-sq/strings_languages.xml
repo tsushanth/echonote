@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Gjuha e transkriptimit</string>
+    <string name="language_picker_close">Mbyll</string>
+    <string name="language_picker_intro">Dallimet vijnë nga teste me të folur të lexuar. Regjistrimet reale me zhurmë, thekse ose dialekte janë më të vështira, prandaj prisni më shumë gabime se sa sugjerojnë shifrat.</string>
+    <string name="language_section_supported">Të mbështetura</string>
+    <string name="language_section_experimental">Eksperimentale: prisni shumë gabime</string>
+    <string name="language_section_bigger_phone">Kërkon telefon më të fuqishëm</string>
+    <string name="language_section_not_yet">Ende e pambështetur</string>
+    <string name="language_badge_supported">E mbështetur</string>
+    <string name="language_badge_experimental">Eksperimentale</string>
+    <string name="language_accurate_size">I saktë: %1$s, shkarkim %2$d MB, vetëm një herë.</string>
+    <string name="language_accurate_size_large">I saktë: %1$s, shkarkim %2$d MB, vetëm një herë. Shkarkim i madh: përdorni Wi-Fi.</string>
+    <string name="language_fast_size">I shpejtë: shkarkim %1$d MB, vetëm një herë.</string>
+    <string name="language_fast_unavailable">Nuk ka model të shpejtë për këtë gjuhë. Përdoret gjithmonë modeli i saktë.</string>
+    <string name="language_fast_poor">Modeli i shpejtë nuk është mjaftueshëm i saktë për këtë gjuhë, ndaj përdoret gjithmonë modeli i saktë.</string>
+    <string name="language_ram_smaller">Ky telefon ka më pak memorie sesa i duhet modelit më të mirë, ndaj përdoret një model më i vogël dhe rezultatet janë më pak të sakta.</string>
+    <string name="language_ram_needs_bigger">Kërkon një telefon me 6 GB memorie ose më shumë (%1$s, %2$d MB). Ky telefon nuk mund ta xhirojë.</string>
+    <string name="language_not_yet_closest">Ende e pambështetur: në testin tonë pati %1$d%% gabime. Më e afërta e disponueshme: %2$s.</string>
+    <string name="language_not_yet_none">Ende e pambështetur: në testin tonë pati %1$d%% gabime, shumë për të qenë e dobishme. Nuk ka asnjë alternativë të afërt.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s nuk ka model të shpejtë, ndaj përdoret gjithmonë modeli i saktë (%2$s, shkarkim %3$d MB, vetëm një herë).</string>
+    <string name="settings_accurate_fast_poor">Modeli i shpejtë nuk është mjaftueshëm i saktë për %1$s, ndaj përdoret gjithmonë modeli i saktë (%2$s, shkarkim %3$d MB, vetëm një herë).</string>
+    <string name="settings_accurate_needs_bigger">%1$s kërkon një telefon me 6 GB memorie ose më shumë (%2$s, %3$d MB). Ky telefon nuk mund ta xhirojë.</string>
+    <string name="settings_language_experimental_note">%1$s është eksperimentale: në testin tonë rreth %2$d%% e saj doli gabim.</string>
+    <string name="language_dialect_warning">%1$s funksionon për të folurin standard (formal), si lajmet dhe leksionet. Të folurit e përditshëm në dialekt është shumë më i dobët: rreth dy të tretat e fjalëve ishin gabim në testin tonë me dialektin egjiptian.</string>
+    <string name="language_search_hint">Kërko gjuhë</string>
+    <string name="language_search_no_match">Asnjë gjuhë nuk përputhet me kërkimin tuaj.</string>
+</resources>

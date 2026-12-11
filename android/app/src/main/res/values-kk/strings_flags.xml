@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Күмәнді сөздерді белгілеу</string>
+    <string name="flags_setting_desc">Екінші тексеру келіспейтін сөздердің астын сызады. Accurate сапасы қажет, шамамен 45 MB бір реттік жүктеу (Fast моделі) және өңдеу уақытын арттырады. Құрылғыда орындалады.</string>
+    <string name="flags_setting_unsupported">%1$s үшін қолжетімсіз, сондықтан сөздер белгіленбейді.</string>
+    <string name="flags_a11y_unsure">сенімсіз</string>
+</resources>

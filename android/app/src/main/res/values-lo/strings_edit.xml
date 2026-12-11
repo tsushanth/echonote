@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ແກ້ໄຂຂໍ້ຄວາມຖອດສຽງ</string>
+    <string name="edit_title">ແກ້ໄຂຂໍ້ຄວາມ</string>
+    <string name="edit_blank">ຂໍ້ຄວາມຕ້ອງບໍ່ຫວ່າງ</string>
+    <string name="edit_save">ບັນທຶກ</string>
+    <string name="edit_cancel">ຍົກເລີກ</string>
+    <string name="edit_retranscribe_title">ປ່ຽນແທນສິ່ງທີ່ທ່ານແກ້ໄຂບໍ?</string>
+    <string name="edit_retranscribe_body">ການຖອດຄວາມໃໝ່ຈະປ່ຽນແທນຂໍ້ຄວາມທີ່ທ່ານແກ້ໄຂແລ້ວ.</string>
+    <string name="edit_retranscribe_confirm">ຖອດຄວາມໃໝ່</string>
+</resources>

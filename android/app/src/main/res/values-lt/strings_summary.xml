@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Apibendrinti</string>
+    <string name="summary_title_key_points">Pagrindinės mintys</string>
+    <string name="summary_title_ai">Santrauka</string>
+    <string name="summary_note_extracted">Iš transkripcijos parinkti sakiniai</string>
+    <string name="summary_note_ai">Parašė įrenginyje veikiantis DI</string>
+    <string name="summary_working">Ieškoma pagrindinių minčių…</string>
+    <string name="summary_too_short">Ši transkripcija per trumpa apibendrinti.</string>
+    <string name="summary_stale">Transkripcija pasikeitė po to, kai buvo sudarytos šios pagrindinės mintys.</string>
+    <string name="summary_update">Atnaujinti</string>
+    <string name="summary_copy">Kopijuoti pagrindines mintis</string>
+    <string name="summary_copied">Pagrindinės mintys nukopijuotos</string>
+    <string name="summary_hide">Slėpti pagrindines mintis</string>
+    <string name="summary_show">Rodyti pagrindines mintis</string>
+</resources>

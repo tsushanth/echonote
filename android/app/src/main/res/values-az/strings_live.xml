@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Canlı transkript</string>
+    <string name="live_transcript_starting">Hazırlaşır...</string>
+    <string name="live_transcript_listening">Dinləyir...</string>
+    <string name="live_transcript_no_model">Canlı transkript üçün Sürətli model lazımdır. Onu yükləmək üçün bir dəfə Sürətli transkripsiya edin. Yazı davam edir.</string>
+    <string name="live_transcript_not_for_language">Canlı sözlər bu dil üçün əlçatan deyil. Yazınız dayandırdığınız zaman transkripsiya olunur.</string>
+    <string name="live_transcript_unavailable">Canlı transkript dayandı. Yazı davam edir.</string>
+    <string name="settings_live_transcript_title">Yazı zamanı canlı transkript</string>
+    <string name="settings_live_transcript_subtitle">Danışdıqca sözləri göstərir. Daha çox batareya işlədir. Dilinizin Sürətli modeli lazımdır (Android 10 və ya daha yeni).</string>
+</resources>

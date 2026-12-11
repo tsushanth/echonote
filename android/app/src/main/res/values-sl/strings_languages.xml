@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Jezik prepisovanja</string>
+    <string name="language_picker_close">Zapri</string>
+    <string name="language_picker_intro">Značke izhajajo iz testov na prebranem govoru. Pravi posnetki s hrupom, naglasi ali narečji so težji, zato pričakujte več napak, kot kažejo številke.</string>
+    <string name="language_section_supported">Podprto</string>
+    <string name="language_section_experimental">Preizkusno: pričakujte veliko napak</string>
+    <string name="language_section_bigger_phone">Potrebuje zmogljivejši telefon</string>
+    <string name="language_section_not_yet">Še ni podprto</string>
+    <string name="language_badge_supported">Podprto</string>
+    <string name="language_badge_experimental">Eksperimentalno</string>
+    <string name="language_accurate_size">Natančno: %1$s, enkratni prenos %2$d MB.</string>
+    <string name="language_accurate_size_large">Natančno: %1$s, enkratni prenos %2$d MB. Velik prenos: uporabite Wi-Fi.</string>
+    <string name="language_fast_size">Hitro: enkratni prenos %1$d MB.</string>
+    <string name="language_fast_unavailable">Za ta jezik ni modela Hitro. Vedno se uporablja Natančno.</string>
+    <string name="language_fast_poor">Hitro za ta jezik ni dovolj natančno, zato se vedno uporablja Natančno.</string>
+    <string name="language_ram_smaller">Ta telefon ima manj pomnilnika, kot ga potrebuje najboljši model, zato se uporablja manjši, rezultati pa so manj natančni.</string>
+    <string name="language_ram_needs_bigger">Potrebuje telefon s 6 GB pomnilnika ali več (%1$s, %2$d MB). Ta telefon ga ne more zagnati.</string>
+    <string name="language_not_yet_closest">Še ni podprto: v našem testu je imelo %1$d%% napak. Najbližje razpoložljivo: %2$s.</string>
+    <string name="language_not_yet_none">Še ni podprto: v našem testu je imelo %1$d%% napak, kar je preveč, da bi bilo uporabno. Nič podobnega ni na voljo.</string>
+    <string name="settings_accurate_fast_unavailable">Jezik %1$s nima modela Hitro, zato se vedno uporablja Natančno (%2$s, enkratni prenos %3$d MB).</string>
+    <string name="settings_accurate_fast_poor">Hitro ni dovolj natančno za jezik %1$s, zato se vedno uporablja Natančno (%2$s, enkratni prenos %3$d MB).</string>
+    <string name="settings_accurate_needs_bigger">Jezik %1$s potrebuje telefon s 6 GB pomnilnika ali več (%2$s, %3$d MB). Ta telefon ga ne more zagnati.</string>
+    <string name="settings_language_experimental_note">Jezik %1$s je eksperimentalen: v našem testu je bilo približno %2$d%% napačnega.</string>
+    <string name="language_dialect_warning">Jezik %1$s deluje za standardni (formalni) govor, kot so novice in predavanja. Vsakdanji narečni govor je precej slabši: v našem testu egipčanskega narečja je bilo napačnih okoli dve tretjini besed.</string>
+    <string name="language_search_hint">Iskanje jezikov</string>
+    <string name="language_search_no_match">Noben jezik ne ustreza iskanju.</string>
+</resources>

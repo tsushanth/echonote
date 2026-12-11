@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">תמלול עם ClearVoice</string>
+    <string name="share_preparing">מכינים את האודיו שלכם…</string>
+    <string name="share_retry">נסו שוב</string>
+    <string name="share_close">סגירה</string>
+    <string name="share_continue">המשך</string>
+    <string name="share_partial">%1$d נוספו, %2$d לא ניתן היה לפתוח.</string>
+    <string name="share_added_many">קובצי אודיו שנוספו: %1$d</string>
+    <string name="share_err_copy">ClearVoice לא הצליחה לקרוא את הקובץ ששותף. נסו לשתף אותו שוב.</string>
+    <string name="share_err_no_space">אין מספיק מקום פנוי בטלפון זה כדי לפתוח את האודיו הזה.</string>
+    <string name="share_err_too_long">האודיו הזה ארוך מדי לפתיחה. ClearVoice מקבלת קבצים של עד שעתיים ו-300 MB.</string>
+    <string name="share_err_no_audio">אין אודיו בקובץ הזה.</string>
+    <string name="share_err_unreadable">ClearVoice לא הצליחה לנגן את האודיו הזה. ייתכן שהוא פגום או בפורמט שהטלפון הזה אינו תומך בו.</string>
+</resources>

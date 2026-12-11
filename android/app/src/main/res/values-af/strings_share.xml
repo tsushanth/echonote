@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Transkribeer met ClearVoice</string>
+    <string name="share_preparing">Maak jou oudio gereed…</string>
+    <string name="share_retry">Probeer weer</string>
+    <string name="share_close">Maak toe</string>
+    <string name="share_continue">Gaan voort</string>
+    <string name="share_partial">%1$d bygevoeg, %2$d kon nie oopgemaak word nie.</string>
+    <string name="share_added_many">Oudiolêers bygevoeg: %1$d</string>
+    <string name="share_err_copy">ClearVoice kon nie die gedeelde lêer lees nie. Probeer dit weer deel.</string>
+    <string name="share_err_no_space">Daar is nie genoeg vrye spasie op hierdie foon om hierdie oudio oop te maak nie.</string>
+    <string name="share_err_too_long">Hierdie oudio is te lank om oop te maak. ClearVoice neem lêers tot 2 uur en 300 MB.</string>
+    <string name="share_err_no_audio">Daar is geen oudio in hierdie lêer nie.</string>
+    <string name="share_err_unreadable">ClearVoice kon nie hierdie oudio speel nie. Dit kan beskadig wees of in \'n formaat wees wat hierdie foon nie ondersteun nie.</string>
+</resources>

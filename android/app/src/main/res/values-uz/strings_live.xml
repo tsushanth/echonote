@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Jonli transkript</string>
+    <string name="live_transcript_starting">Tayyorlanmoqda...</string>
+    <string name="live_transcript_listening">Tinglanmoqda...</string>
+    <string name="live_transcript_no_model">Jonli transkript uchun Tezkor model kerak. Uni yuklab olish uchun bir marta Tezkor transkripsiyani ishga tushiring. Yozib olish davom etadi.</string>
+    <string name="live_transcript_not_for_language">Bu til uchun jonli so\'zlar mavjud emas. Yozuvingiz to\'xtatganingizda transkripsiya qilinadi.</string>
+    <string name="live_transcript_unavailable">Jonli transkript to\'xtadi. Yozib olish davom etadi.</string>
+    <string name="settings_live_transcript_title">Yozib olish paytida jonli transkript</string>
+    <string name="settings_live_transcript_subtitle">Gapirayotganingizda so\'zlarni ko\'rsatadi. Batareyani ko\'proq sarflaydi. Tilingiz uchun Tezkor model kerak (Android 10 yoki yangiroq).</string>
+</resources>

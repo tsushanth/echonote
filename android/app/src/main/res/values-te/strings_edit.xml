@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ట్రాన్స్‌క్రిప్ట్ సవరించండి</string>
+    <string name="edit_title">టెక్స్ట్ సవరించండి</string>
+    <string name="edit_blank">టెక్స్ట్ ఖాళీగా ఉండకూడదు</string>
+    <string name="edit_save">సేవ్ చేయండి</string>
+    <string name="edit_cancel">రద్దు చేయండి</string>
+    <string name="edit_retranscribe_title">మీ సవరణలను భర్తీ చేయాలా?</string>
+    <string name="edit_retranscribe_body">మళ్లీ ట్రాన్స్‌క్రైబ్ చేస్తే మీరు సరిచేసిన టెక్స్ట్ భర్తీ అవుతుంది.</string>
+    <string name="edit_retranscribe_confirm">మళ్లీ ట్రాన్స్‌క్రైబ్ చేయండి</string>
+</resources>

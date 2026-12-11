@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Transkript uživo</string>
+    <string name="live_transcript_starting">Pripremanje...</string>
+    <string name="live_transcript_listening">Slušanje...</string>
+    <string name="live_transcript_no_model">Transkript uživo zahtijeva model Brzo. Jednom pokrenite brzu transkripciju da ga preuzmete. Snimanje se nastavlja.</string>
+    <string name="live_transcript_not_for_language">Riječi uživo nisu dostupne za ovaj jezik. Vaš snimak se transkribuje kada zaustavite snimanje.</string>
+    <string name="live_transcript_unavailable">Transkript uživo je zaustavljen. Snimanje se nastavlja.</string>
+    <string name="settings_live_transcript_title">Transkript uživo tokom snimanja</string>
+    <string name="settings_live_transcript_subtitle">Prikazuje riječi dok govorite. Troši više baterije. Zahtijeva model Brzo za vaš jezik (Android 10 ili noviji).</string>
+</resources>

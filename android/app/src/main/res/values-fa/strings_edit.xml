@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ویرایش متن پیاده‌شده</string>
+    <string name="edit_title">ویرایش متن</string>
+    <string name="edit_blank">متن نمی‌تواند خالی باشد</string>
+    <string name="edit_save">ذخیره</string>
+    <string name="edit_cancel">لغو</string>
+    <string name="edit_retranscribe_title">ویرایش‌های شما جایگزین شود؟</string>
+    <string name="edit_retranscribe_body">تبدیل دوباره به متن، متنی را که اصلاح کرده‌اید جایگزین می‌کند.</string>
+    <string name="edit_retranscribe_confirm">تبدیل دوباره به متن</string>
+</resources>

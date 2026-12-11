@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">በClearVoice ወደ ጽሑፍ ቀይር</string>
+    <string name="share_preparing">ድምጽዎን በማዘጋጀት ላይ…</string>
+    <string name="share_retry">እንደገና ሞክር</string>
+    <string name="share_close">ዝጋ</string>
+    <string name="share_continue">ቀጥል</string>
+    <string name="share_partial">%1$d ተጨምሯል፣ %2$d ሊከፈት አልቻለም።</string>
+    <string name="share_added_many">የተጨመሩ የድምጽ ፋይሎች፦ %1$d</string>
+    <string name="share_err_copy">ClearVoice የተጋራውን ፋይል ማንበብ አልቻለም። እንደገና ለማጋራት ይሞክሩ።</string>
+    <string name="share_err_no_space">ይህን ድምጽ ለመክፈት በዚህ ስልክ ላይ በቂ ነጻ ቦታ የለም።</string>
+    <string name="share_err_too_long">ይህ ድምጽ ለመክፈት በጣም ረጅም ነው። ClearVoice እስከ 2 ሰዓት እና 300 MB ያሉ ፋይሎችን ይቀበላል።</string>
+    <string name="share_err_no_audio">በዚህ ፋይል ውስጥ ድምጽ የለም።</string>
+    <string name="share_err_unreadable">ClearVoice ይህን ድምጽ ማጫወት አልቻለም። ተጎድቶ ወይም ይህ ስልክ በማይደግፈው ቅርጸት ሊሆን ይችላል።</string>
+</resources>

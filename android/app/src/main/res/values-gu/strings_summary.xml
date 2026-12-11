@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">સારાંશ બનાવો</string>
+    <string name="summary_title_key_points">મુખ્ય મુદ્દાઓ</string>
+    <string name="summary_title_ai">સારાંશ</string>
+    <string name="summary_note_extracted">ટ્રાન્સ્ક્રિપ્ટમાંથી પસંદ કરેલાં વાક્યો</string>
+    <string name="summary_note_ai">ડિવાઇસ પરના AI દ્વારા લખાયેલું</string>
+    <string name="summary_working">મુખ્ય મુદ્દાઓ શોધી રહ્યું છે…</string>
+    <string name="summary_too_short">આ ટ્રાન્સ્ક્રિપ્ટનો સારાંશ બનાવવા માટે તે બહુ ટૂંકી છે.</string>
+    <string name="summary_stale">આ મુખ્ય મુદ્દાઓ બન્યા પછી ટ્રાન્સ્ક્રિપ્ટ બદલાઈ છે.</string>
+    <string name="summary_update">અપડેટ કરો</string>
+    <string name="summary_copy">મુખ્ય મુદ્દાઓ કૉપિ કરો</string>
+    <string name="summary_copied">મુખ્ય મુદ્દાઓ કૉપિ થયા</string>
+    <string name="summary_hide">મુખ્ય મુદ્દાઓ છુપાવો</string>
+    <string name="summary_show">મુખ્ય મુદ્દાઓ બતાવો</string>
+</resources>

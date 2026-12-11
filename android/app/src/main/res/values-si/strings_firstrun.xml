@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s භාෂාවෙන් පිටපත් කරමින්</string>
+    <string name="first_run_language_body">එක් එක් භාෂාව එක් වරක් බාගත වන අතර, පසුව අන්තර්ජාලයෙන් තොරව ඔබේ දුරකථනයේම පිටපත් කරයි.</string>
+    <string name="first_run_language_change">වෙනස් කරන්න</string>
+    <string name="first_run_language_ok">නිවැරදියි</string>
+    <string name="first_run_engine_hint">%1$s සඳහා, නිවැරදි (Accurate) විකල්පයෙන් වැරදි බොහෝ සෙයින් අඩුය: අපගේ පරීක්ෂණයේදී වේගවත් (Fast) විකල්පයේ %2$d%% ට වඩා %3$d%% ක පමණ දෝෂ. එය එක් වරක් බාගත කළ යුතු %4$d MB ක බාගැනීමකි.</string>
+    <string name="first_run_engine_use">නිවැරදි (Accurate) භාවිත කරන්න</string>
+    <string name="first_run_engine_on">නිවැරදි (Accurate) සක්‍රියයි. ඔබ පළමු වරට පිටපත් කරන විට එය %1$d MB ක් එක් වරක් බාගත කරයි.</string>
+</resources>

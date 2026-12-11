@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Transkriber med ClearVoice</string>
+    <string name="share_preparing">Gjør lyden din klar…</string>
+    <string name="share_retry">Prøv igjen</string>
+    <string name="share_close">Lukk</string>
+    <string name="share_continue">Fortsett</string>
+    <string name="share_partial">%1$d lagt til, %2$d kunne ikke åpnes.</string>
+    <string name="share_added_many">Lydfiler lagt til: %1$d</string>
+    <string name="share_err_copy">ClearVoice kunne ikke lese den delte filen. Prøv å dele den på nytt.</string>
+    <string name="share_err_no_space">Det er ikke nok ledig plass på denne telefonen til å åpne denne lyden.</string>
+    <string name="share_err_too_long">Denne lyden er for lang til å åpnes. ClearVoice tar filer på opptil 2 timer og 300 MB.</string>
+    <string name="share_err_no_audio">Det er ingen lyd i denne filen.</string>
+    <string name="share_err_unreadable">ClearVoice kunne ikke spille av denne lyden. Den kan være skadet eller i et format denne telefonen ikke støtter.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Akkuraat vereis meer geheue as wat hierdie foon het, so %1$s gebruik eerder Vinnig. Sprekeretikette is nie beskikbaar nie.</string>
+    <string name="settings_accurate_lowram_smaller">Hierdie foon het minder geheue as wat die beste model nodig het, so Akkuraat gebruik \'n kleiner model (%1$d MB-aflaai, eenmalig). Dit is effens minder akkuraat as op fone met meer geheue. Sprekeretikette werk steeds.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Xulosa qilish</string>
+    <string name="summary_title_key_points">Asosiy fikrlar</string>
+    <string name="summary_title_ai">Xulosa</string>
+    <string name="summary_note_extracted">Transkriptdan tanlangan gaplar</string>
+    <string name="summary_note_ai">Qurilmadagi AI tomonidan yozilgan</string>
+    <string name="summary_working">Asosiy fikrlar aniqlanmoqda…</string>
+    <string name="summary_too_short">Bu transkript xulosa qilish uchun juda qisqa.</string>
+    <string name="summary_stale">Bu asosiy fikrlar tuzilgandan keyin transkript o\'zgargan.</string>
+    <string name="summary_update">Yangilash</string>
+    <string name="summary_copy">Asosiy fikrlarni nusxalash</string>
+    <string name="summary_copied">Asosiy fikrlar nusxalandi</string>
+    <string name="summary_hide">Asosiy fikrlarni yashirish</string>
+    <string name="summary_show">Asosiy fikrlarni ko\'rsatish</string>
+</resources>

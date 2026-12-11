@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">டிரான்ஸ்கிரிப்டைத் திருத்து</string>
+    <string name="edit_title">உரையைத் திருத்து</string>
+    <string name="edit_blank">உரை காலியாக இருக்கக் கூடாது</string>
+    <string name="edit_save">சேமி</string>
+    <string name="edit_cancel">ரத்துசெய்</string>
+    <string name="edit_retranscribe_title">உங்கள் திருத்தங்களை மாற்றவா?</string>
+    <string name="edit_retranscribe_body">மீண்டும் எழுத்தாக்கம் செய்தால் நீங்கள் திருத்திய உரை மாற்றப்படும்.</string>
+    <string name="edit_retranscribe_confirm">மீண்டும் எழுத்தாக்கம் செய்</string>
+</resources>

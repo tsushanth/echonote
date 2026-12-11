@@ -52,8 +52,8 @@ android {
         applicationId = "com.kreativekoala.echonote"
         minSdk = 26
         targetSdk = 36
-        versionCode = 53
-        versionName = "1.15.4"
+        versionCode = 60
+        versionName = "1.15.11"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -109,6 +109,14 @@ android {
         jvmTarget = "17"
     }
 
+    // Keep every language in the bundle so the per-app language setting (Android 13+) can switch to a language other than
+    // the phone's languages without falling back to English. With language splits on, Play delivers only the phone's languages.
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
+
     buildFeatures {
         compose = true
         buildConfig = true
@@ -124,6 +132,11 @@ android {
 // UnusedLibraryActivitiesTest reads the manifest as a file; declare it so a manifest-only edit re-runs the tests.
 tasks.withType<Test>().configureEach {
     inputs.file("src/main/AndroidManifest.xml").withPropertyName("appManifest")
+}
+
+// Room writes one JSON per database version here; the migration test reads them. Commit every new version.
+ksp {
+    arg("room.schemaLocation", "$projectDir/schemas")
 }
 
 dependencies {
@@ -208,6 +221,7 @@ dependencies {
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0")
     testImplementation("io.mockk:mockk:1.13.13")
     testImplementation("com.squareup.okhttp3:mockwebserver:4.12.0") // download engine tests (modeldl)
+    testImplementation("org.xerial:sqlite-jdbc:3.46.1.3") // runs the Room migration and the DAO SQL against real SQLite on the JVM
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
     androidTestImplementation(composeBom)

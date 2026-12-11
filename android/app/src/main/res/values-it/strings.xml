@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">Più tardi</string>
     <string name="recording_error_permission">Per registrare l\'audio serve l\'autorizzazione del microfono.</string>
     <string name="widget_description">Widget ClearVoice</string>
+    <string name="recording_state_recovered">Recuperata dopo un\'interruzione</string>
+    <string name="recording_state_interrupted">Interrotta: l\'audio potrebbe essere danneggiato</string>
 </resources>

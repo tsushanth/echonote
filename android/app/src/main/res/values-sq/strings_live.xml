@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Transkriptim drejtpërdrejt</string>
+    <string name="live_transcript_starting">Po përgatitet...</string>
+    <string name="live_transcript_listening">Po dëgjon...</string>
+    <string name="live_transcript_no_model">Transkriptimi drejtpërdrejt kërkon modelin e shpejtë. Ekzekutoni një transkriptim të shpejtë një herë për ta shkarkuar. Regjistrimi vazhdon.</string>
+    <string name="live_transcript_not_for_language">Fjalët drejtpërdrejt nuk janë të disponueshme për këtë gjuhë. Regjistrimi transkriptohet kur ta ndaloni.</string>
+    <string name="live_transcript_unavailable">Transkriptimi drejtpërdrejt u ndal. Regjistrimi vazhdon.</string>
+    <string name="settings_live_transcript_title">Transkriptim drejtpërdrejt gjatë regjistrimit</string>
+    <string name="settings_live_transcript_subtitle">Shfaq fjalët ndërsa flisni. Përdor më shumë bateri. Kërkon modelin e shpejtë për gjuhën tuaj (Android 10 ose më i ri).</string>
+</resources>

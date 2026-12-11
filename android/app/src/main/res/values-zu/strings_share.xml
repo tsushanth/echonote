@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">Loba nge-ClearVoice</string>
+    <string name="share_preparing">Iyalungisa umsindo wakho…</string>
+    <string name="share_retry">Zama futhi</string>
+    <string name="share_close">Vala</string>
+    <string name="share_continue">Qhubeka</string>
+    <string name="share_partial">%1$d ikhulisiwe, %2$d ayikwazanga ukuvulwa.</string>
+    <string name="share_added_many">Amafayela omsindo akhulisiwe: %1$d</string>
+    <string name="share_err_copy">I-ClearVoice ayikwazanga ukufunda ifayela elabelwanwe. Zama ukulabelana futhi.</string>
+    <string name="share_err_no_space">Akukho ndawo eyanele kule foni yokuvula lo msindo.</string>
+    <string name="share_err_too_long">Lo msindo mude kakhulu ukuba uvulwe. I-ClearVoice yamukela amafayela afinyelela emahoreni angu-2 no-300 MB.</string>
+    <string name="share_err_no_audio">Alukho umsindo kuleli fayela.</string>
+    <string name="share_err_unreadable">I-ClearVoice ayikwazanga ukudlala lo msindo. Kungenzeka ulimele noma ukulandelana kwawo akusekelwa yile foni.</string>
+</resources>

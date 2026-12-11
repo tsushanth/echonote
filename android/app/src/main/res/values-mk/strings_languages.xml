@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Јазик на транскрипција</string>
+    <string name="language_picker_close">Затвори</string>
+    <string name="language_picker_intro">Ознаките доаѓаат од тестови на читан говор. Вистинските снимки со бучава, акценти или дијалекти се потешки, па очекувајте повеќе грешки отколку што покажуваат бројките.</string>
+    <string name="language_section_supported">Поддржани</string>
+    <string name="language_section_experimental">Експериментално: очекувајте многу грешки</string>
+    <string name="language_section_bigger_phone">Бара помоќен телефон</string>
+    <string name="language_section_not_yet">Сè уште не е поддржано</string>
+    <string name="language_badge_supported">Поддржан</string>
+    <string name="language_badge_experimental">Експериментален</string>
+    <string name="language_accurate_size">Прецизен: %1$s, преземање од %2$d MB, еднаш.</string>
+    <string name="language_accurate_size_large">Прецизен: %1$s, преземање од %2$d MB, еднаш. Големо преземање: користете Wi-Fi.</string>
+    <string name="language_fast_size">Брз: преземање од %1$d MB, еднаш.</string>
+    <string name="language_fast_unavailable">Нема Брз модел за овој јазик. Секогаш се користи Прецизен.</string>
+    <string name="language_fast_poor">Брзиот не е доволно прецизен за овој јазик, па секогаш се користи Прецизен.</string>
+    <string name="language_ram_smaller">Овој телефон има помалку меморија отколку што му треба на најдобриот модел, па се користи помал и резултатите се помалку прецизни.</string>
+    <string name="language_ram_needs_bigger">Потreбен е телефон со 6 GB меморија или повеќе (%1$s, %2$d MB). Овој телефон не може да го изврши.</string>
+    <string name="language_not_yet_closest">Сè уште не е поддржан: во нашиот тест постигна %1$d%% грешки. Најблизок достапен: %2$s.</string>
+    <string name="language_not_yet_none">Сè уште не е поддржан: во нашиот тест постигна %1$d%% грешки, премногу за да биде корисен. Нема достапен близок јазик.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s нема Брз модел, па секогаш се користи Прецизен (%2$s, преземање од %3$d MB, еднаш).</string>
+    <string name="settings_accurate_fast_poor">Брзиот не е доволно прецизен за %1$s, па секогаш се користи Прецизен (%2$s, преземање од %3$d MB, еднаш).</string>
+    <string name="settings_accurate_needs_bigger">%1$s бара телефон со 6 GB меморија или повеќе (%2$s, %3$d MB). Овој телефон не може да го изврши.</string>
+    <string name="settings_language_experimental_note">%1$s е експериментален: во нашиот тест околу %2$d%% беше погрешно.</string>
+    <string name="language_dialect_warning">%1$s работи за стандарден (формален) говор, како вести и предавања. Секојдневниот дијалектен говор е многу полош: околу две третини од зborовите беа погрешни во нашиот тест со египетски дијалект.</string>
+    <string name="language_search_hint">Пребарај јазици</string>
+    <string name="language_search_no_match">Ниеден јазик не одговара на вашето пребарување.</string>
+</resources>

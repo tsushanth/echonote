@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Qeda</string>
+    <string name="summary_title_key_points">Amaphuzu abalulekile</string>
+    <string name="summary_title_ai">Isifinyezo</string>
+    <string name="summary_note_extracted">Imisho ekhethwe embhalweni</string>
+    <string name="summary_note_ai">Kubhalwe yi-AI esedivayisini</string>
+    <string name="summary_working">Iyatholo amaphuzu abalulekile…</string>
+    <string name="summary_too_short">Lo mbhalo mfushane kakhulu ukuba ufingqwe.</string>
+    <string name="summary_stale">Umbhalo ushintshile ngemuva kokwenziwa kwala maphuzu abalulekile.</string>
+    <string name="summary_update">Vuselela</string>
+    <string name="summary_copy">Kopisha amaphuzu abalulekile</string>
+    <string name="summary_copied">Amaphuzu abalulekile akopishiwe</string>
+    <string name="summary_hide">Fihla amaphuzu abalulekile</string>
+    <string name="summary_show">Bonisa amaphuzu abalulekile</string>
+</resources>

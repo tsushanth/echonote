@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">ភាសាបំលែងជាអត្ថបទ</string>
+    <string name="language_picker_close">បិទ</string>
+    <string name="language_picker_intro">និមិត្តសញ្ញាមកពីការធ្វើតេស្តលើការអានសំឡេង។ ការថតពិតដែលមានសំឡេងរំខាន ការនិយាយសំឡេងពិសេស ឬគ្រាមភាសាពិបាកជាង ដូច្នេះរំពឹងថានឹងមានកំហុសច្រើនជាងលេខដែលបង្ហាញ។</string>
+    <string name="language_section_supported">បានគាំទ្រ</string>
+    <string name="language_section_experimental">ពិសោធន៍៖ រំពឹងថាមានកំហុសច្រើន</string>
+    <string name="language_section_bigger_phone">ត្រូវការទូរសព្ទធំជាងនេះ</string>
+    <string name="language_section_not_yet">មិនទាន់គាំទ្រ</string>
+    <string name="language_badge_supported">គាំទ្រ</string>
+    <string name="language_badge_experimental">ពិសោធន៍</string>
+    <string name="language_accurate_size">ត្រឹមត្រូវ៖ %1$s ទាញយក %2$d MB តែម្តង។</string>
+    <string name="language_accurate_size_large">ត្រឹមត្រូវ៖ %1$s ទាញយក %2$d MB តែម្តង។ ការទាញយកធំ៖ សូមប្រើ Wi-Fi។</string>
+    <string name="language_fast_size">រហ័ស៖ ទាញយក %1$d MB តែម្តង។</string>
+    <string name="language_fast_unavailable">គ្មានម៉ូដែលរហ័សសម្រាប់ភាសានេះទេ។ ប្រើម៉ូដែលត្រឹមត្រូវជានិច្ច។</string>
+    <string name="language_fast_poor">ម៉ូដែលរហ័សមិនសូវត្រឹមត្រូវគ្រប់គ្រាន់សម្រាប់ភាសានេះទេ ដូច្នេះប្រើម៉ូដែលត្រឹមត្រូវជានិច្ច។</string>
+    <string name="language_ram_smaller">ទូរសព្ទនេះមានអង្គចងចាំតិចជាងអ្វីដែលម៉ូដែលល្អបំផុតត្រូវការ ដូច្នេះប្រើម៉ូដែលតូចជាងនេះ ហើយលទ្ធផលមិនសូវត្រឹមត្រូវទេ។</string>
+    <string name="language_ram_needs_bigger">ត្រូវការទូរសព្ទដែលមានអង្គចងចាំ 6 GB ឬច្រើនជាងនេះ (%1$s, %2$d MB)។ ទូរសព្ទនេះមិនអាចដំណើរការវាបានទេ។</string>
+    <string name="language_not_yet_closest">មិនទាន់គាំទ្រនៅឡើយទេ៖ ភាសានេះមានកំហុស %1$d%% ក្នុងការធ្វើតេស្តរបស់យើង។ ភាសាជិតបំផុតដែលមាន៖ %2$s។</string>
+    <string name="language_not_yet_none">មិនទាន់គាំទ្រនៅឡើយទេ៖ ភាសានេះមានកំហុស %1$d%% ក្នុងការធ្វើតេស្តរបស់យើង ច្រើនពេកមិនអាចប្រើបាន។ មិនមានភាសាណាជិតគ្នាទេ។</string>
+    <string name="settings_accurate_fast_unavailable">%1$s មិនមានម៉ូដែលរហ័សទេ ដូច្នេះប្រើម៉ូដែលត្រឹមត្រូវ (%2$s ទាញយក %3$d MB តែម្តង) ជានិច្ច។</string>
+    <string name="settings_accurate_fast_poor">ម៉ូដែលរហ័សមិនសូវត្រឹមត្រូវគ្រប់គ្រាន់សម្រាប់ %1$s ទេ ដូច្នេះប្រើម៉ូដែលត្រឹមត្រូវ (%2$s ទាញយក %3$d MB តែម្តង) ជានិច្ច។</string>
+    <string name="settings_accurate_needs_bigger">%1$s ត្រូវការទូរសព្ទដែលមានអង្គចងចាំ 6 GB ឬច្រើនជាងនេះ (%2$s, %3$d MB)។ ទូរសព្ទនេះមិនអាចដំណើរការវាបានទេ។</string>
+    <string name="settings_language_experimental_note">%1$s នៅជាកម្រិតពិសោធន៍៖ ក្នុងការធ្វើតេស្តរបស់យើង ប្រហែល %2$d%% មានកំហុស។</string>
+    <string name="language_dialect_warning">%1$s ដំណើរការបានល្អសម្រាប់ការនិយាយតាមស្តង់ដារ (ផ្លូវការ) ដូចជាព័ត៌មាន និងមេរៀន។ ការនិយាយតាមគ្រាមភាសាប្រចាំថ្ងៃអន់ជាងច្រើន៖ ប្រហែលពីរភាគបីនៃពាក្យមានកំហុសក្នុងការធ្វើតេស្តគ្រាមភាសាអេហ្ស៊ីបរបស់យើង។</string>
+    <string name="language_search_hint">ស្វែងរកភាសា</string>
+    <string name="language_search_no_match">គ្មានភាសាដែលត្រូវនឹងការស្វែងរករបស់អ្នកទេ។</string>
+</resources>

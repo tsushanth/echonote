@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Transkripti redaktə et</string>
+    <string name="edit_title">Mətni redaktə et</string>
+    <string name="edit_blank">Mətn boş ola bilməz</string>
+    <string name="edit_save">Yadda saxla</string>
+    <string name="edit_cancel">Ləğv et</string>
+    <string name="edit_retranscribe_title">Redaktələriniz əvəz edilsin?</string>
+    <string name="edit_retranscribe_body">Yenidən mətnə çevirmə düzəltdiyiniz mətni əvəz edir.</string>
+    <string name="edit_retranscribe_confirm">Yenidən mətnə çevir</string>
+</resources>

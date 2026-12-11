@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Transkriptim në %1$s</string>
+    <string name="first_run_language_body">Çdo gjuhë shkarkohet një herë, pastaj transkriptohet në telefonin tuaj pa internet.</string>
+    <string name="first_run_language_change">Ndrysho</string>
+    <string name="first_run_language_ok">Duket në rregull</string>
+    <string name="first_run_engine_hint">Për %1$s, Saktë bën shumë më pak gabime: rreth %3$d%% gabime ndaj %2$d%% për Shpejt në testin tonë. Është një shkarkim prej %4$d MB, vetëm një herë.</string>
+    <string name="first_run_engine_use">Përdor Saktë</string>
+    <string name="first_run_engine_on">Saktë është aktiv. Shkarkon %1$d MB herën e parë që transkriptoni, vetëm një herë.</string>
+</resources>

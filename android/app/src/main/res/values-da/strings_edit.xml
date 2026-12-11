@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Rediger transskription</string>
+    <string name="edit_title">Rediger tekst</string>
+    <string name="edit_blank">Teksten må ikke være tom</string>
+    <string name="edit_save">Gem</string>
+    <string name="edit_cancel">Annuller</string>
+    <string name="edit_retranscribe_title">Erstat dine rettelser?</string>
+    <string name="edit_retranscribe_body">Ved gentransskription erstattes den tekst, du har rettet.</string>
+    <string name="edit_retranscribe_confirm">Transskriber igen</string>
+</resources>

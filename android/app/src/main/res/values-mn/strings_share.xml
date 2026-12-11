@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice-оор бичвэр болгох</string>
+    <string name="share_preparing">Таны аудиог бэлдэж байна…</string>
+    <string name="share_retry">Дахин оролдох</string>
+    <string name="share_close">Хаах</string>
+    <string name="share_continue">Үргэлжлүүлэх</string>
+    <string name="share_partial">%1$d нэмэгдсэн, %2$d нээгдэж чадсангүй.</string>
+    <string name="share_added_many">Нэмсэн аудио файл: %1$d</string>
+    <string name="share_err_copy">ClearVoice хуваалцсан файлыг уншиж чадсангүй. Дахин хуваалцаж үзнэ үү.</string>
+    <string name="share_err_no_space">Энэ аудиог нээхэд утсанд хангалттай сул зай алга.</string>
+    <string name="share_err_too_long">Энэ аудио нээхэд хэт урт байна. ClearVoice 2 цаг, 300 MB хүртэлх файл хүлээн авна.</string>
+    <string name="share_err_no_audio">Энэ файлд аудио алга.</string>
+    <string name="share_err_unreadable">ClearVoice энэ аудиог тоглуулж чадсангүй. Эвдэрсэн эсвэл энэ утасны дэмждэггүй форматтай байж болзошгүй.</string>
+</resources>

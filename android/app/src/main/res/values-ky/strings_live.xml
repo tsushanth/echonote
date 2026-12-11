@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="live_transcript_label">Түз эфирдеги транскрипция</string>
+    <string name="live_transcript_starting">Даярдалууда...</string>
+    <string name="live_transcript_listening">Угуп жатат...</string>
+    <string name="live_transcript_no_model">Түз транскрипция үчүн Ыкчам модель керек. Аны жүктөө үчүн Ыкчам транскрипцияны бир жолу иштетиңиз. Жаздыруу уланат.</string>
+    <string name="live_transcript_not_for_language">Түз сөздөр бул тил үчүн жеткиликтүү эмес. Жаздырууңуз токтотконуңузда транскрипцияланат.</string>
+    <string name="live_transcript_unavailable">Түз транскрипция токтоду. Жаздыруу уланат.</string>
+    <string name="settings_live_transcript_title">Жаздырып жатканда түз транскрипция</string>
+    <string name="settings_live_transcript_subtitle">Сүйлөгөн сайын сөздөрдү көрсөтөт. Батареяны көбүрөөк тытат. Тилиңиз үчүн Ыкчам модель керек (Android 10 же жаңыраак).</string>
+</resources>

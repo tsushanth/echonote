@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">बाद में</string>
     <string name="recording_error_permission">ऑडियो रिकॉर्ड करने के लिए माइक्रोफ़ोन की अनुमति ज़रूरी है।</string>
     <string name="widget_description">ClearVoice विजेट</string>
+    <string name="recording_state_recovered">रुकावट के बाद पुनर्स्थापित</string>
+    <string name="recording_state_interrupted">बाधित: ऑडियो क्षतिग्रस्त हो सकता है</string>
 </resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Transkribeer in %1$s</string>
+    <string name="first_run_language_body">Elke taal word een keer afgelaai en transkribeer dan op jou foon sonder internet.</string>
+    <string name="first_run_language_change">Verander</string>
+    <string name="first_run_language_ok">Lyk reg</string>
+    <string name="first_run_engine_hint">Vir %1$s maak Akkuraat baie minder foute: ongeveer %3$d%% foute teenoor %2$d%% vir Vinnig in ons toets. Dit is \'n aflaai van %4$d MB, een keer.</string>
+    <string name="first_run_engine_use">Gebruik Akkuraat</string>
+    <string name="first_run_engine_on">Akkuraat is aan. Dit laai %1$d MB af die eerste keer wat jy transkribeer, een keer.</string>
+</resources>

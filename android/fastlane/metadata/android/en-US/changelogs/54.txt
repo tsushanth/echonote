@@ -1,0 +1,1 @@
+Recordings are now saved while you record, and a recording that was interrupted is recovered the next time you open the app

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Mətnə çevirmə dili</string>
+    <string name="language_picker_close">Bağla</string>
+    <string name="language_picker_intro">Nişanlar oxunan nitq üzərində aparılan testlərə əsaslanır. Küy, aksent və ya dialekt olan real yazılar daha çətindir, ona görə rəqəmlərin göstərdiyindən çox səhv gözləyin.</string>
+    <string name="language_section_supported">Dəstəklənir</string>
+    <string name="language_section_experimental">Eksperimental: çoxlu səhv gözləyin</string>
+    <string name="language_section_bigger_phone">Daha güclü telefon lazımdır</string>
+    <string name="language_section_not_yet">Hələlik dəstəklənmir</string>
+    <string name="language_badge_supported">Dəstəklənir</string>
+    <string name="language_badge_experimental">Eksperimental</string>
+    <string name="language_accurate_size">Dəqiq: %1$s, %2$d MB yükləmə, bir dəfə.</string>
+    <string name="language_accurate_size_large">Dəqiq: %1$s, %2$d MB yükləmə, bir dəfə. Böyük yükləmə: Wi-Fi istifadə edin.</string>
+    <string name="language_fast_size">Sürətli: %1$d MB yükləmə, bir dəfə.</string>
+    <string name="language_fast_unavailable">Bu dil üçün Sürətli model yoxdur. Həmişə Dəqiq model istifadə olunur.</string>
+    <string name="language_fast_poor">Sürətli model bu dil üçün kifayət qədər dəqiq deyil, ona görə həmişə Dəqiq model istifadə olunur.</string>
+    <string name="language_ram_smaller">Bu telefonun yaddaşı ən yaxşı modelin tələb etdiyindən azdır, ona görə daha kiçik model istifadə olunur və nəticələr daha az dəqiq olur.</string>
+    <string name="language_ram_needs_bigger">6 GB və ya daha çox yaddaşı olan telefon lazımdır (%1$s, %2$d MB). Bu telefon onu işlədə bilmir.</string>
+    <string name="language_not_yet_closest">Hələ dəstəklənmir: testimizdə %1$d%% xəta göstərdi. Ən yaxın mövcud dil: %2$s.</string>
+    <string name="language_not_yet_none">Hələ dəstəklənmir: testimizdə %1$d%% xəta göstərdi, bu da faydalı olmaq üçün çox yüksəkdir. Yaxın variant mövcud deyil.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s üçün Sürətli model yoxdur, ona görə həmişə Dəqiq model (%2$s, %3$d MB yükləmə, bir dəfə) istifadə olunur.</string>
+    <string name="settings_accurate_fast_poor">Sürətli model %1$s üçün kifayət qədər dəqiq deyil, ona görə həmişə Dəqiq model (%2$s, %3$d MB yükləmə, bir dəfə) istifadə olunur.</string>
+    <string name="settings_accurate_needs_bigger">%1$s üçün 6 GB və ya daha çox yaddaşı olan telefon lazımdır (%2$s, %3$d MB). Bu telefon onu işlədə bilmir.</string>
+    <string name="settings_language_experimental_note">%1$s eksperimentaldır: testimizdə nəticənin təxminən %2$d%% səhv çıxdı.</string>
+    <string name="language_dialect_warning">%1$s xəbərlər və mühazirələr kimi standart (rəsmi) nitq üçün işləyir. Gündəlik dialekt nitqində nəticə xeyli pisdir: Misir dialekti testimizdə sözlərin təxminən üçdə ikisi səhv idi.</string>
+    <string name="language_search_hint">Dillərdə axtarın</string>
+    <string name="language_search_no_match">Axtarışınıza uyğun dil tapılmadı.</string>
+</resources>

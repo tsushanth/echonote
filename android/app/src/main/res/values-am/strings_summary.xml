@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">አጭር ማጠቃለያ</string>
+    <string name="summary_title_key_points">ዋና ነጥቦች</string>
+    <string name="summary_title_ai">ማጠቃለያ</string>
+    <string name="summary_note_extracted">ከጽሑፍ ቅጂው የተመረጡ ዓረፍተ ነገሮች</string>
+    <string name="summary_note_ai">በመሣሪያ ላይ ባለ AI የተጻፈ</string>
+    <string name="summary_working">ዋና ነጥቦችን በመፈለግ ላይ…</string>
+    <string name="summary_too_short">ይህ ጽሑፍ ቅጂ ለማጠቃለል በጣም አጭር ነው።</string>
+    <string name="summary_stale">እነዚህ ዋና ነጥቦች ከተዘጋጁ በኋላ ጽሑፍ ቅጂው ተቀይሯል።</string>
+    <string name="summary_update">አዘምን</string>
+    <string name="summary_copy">ዋና ነጥቦችን ቅዳ</string>
+    <string name="summary_copied">ዋና ነጥቦች ተቀድተዋል</string>
+    <string name="summary_hide">ዋና ነጥቦችን ደብቅ</string>
+    <string name="summary_show">ዋና ነጥቦችን አሳይ</string>
+</resources>

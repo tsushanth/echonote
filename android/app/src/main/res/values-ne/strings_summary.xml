@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">सारांश बनाउनुहोस्</string>
+    <string name="summary_title_key_points">मुख्य बुँदाहरू</string>
+    <string name="summary_title_ai">सारांश</string>
+    <string name="summary_note_extracted">ट्रान्सक्रिप्टबाट छानिएका वाक्यहरू</string>
+    <string name="summary_note_ai">यन्त्रमै चल्ने AI ले लेखेको</string>
+    <string name="summary_working">मुख्य बुँदाहरू खोज्दैछ…</string>
+    <string name="summary_too_short">यो ट्रान्सक्रिप्ट सारांश बनाउन धेरै छोटो छ।</string>
+    <string name="summary_stale">यी मुख्य बुँदाहरू बनेपछि ट्रान्सक्रिप्ट परिवर्तन भयो।</string>
+    <string name="summary_update">अपडेट गर्नुहोस्</string>
+    <string name="summary_copy">मुख्य बुँदाहरू कपी गर्नुहोस्</string>
+    <string name="summary_copied">मुख्य बुँदाहरू कपी गरियो</string>
+    <string name="summary_hide">मुख्य बुँदाहरू लुकाउनुहोस्</string>
+    <string name="summary_show">मुख्य बुँदाहरू देखाउनुहोस्</string>
+</resources>

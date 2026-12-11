@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Editatu transkripzioa</string>
+    <string name="edit_title">Editatu testua</string>
+    <string name="edit_blank">Testua ezin da hutsik egon</string>
+    <string name="edit_save">Gorde</string>
+    <string name="edit_cancel">Utzi</string>
+    <string name="edit_retranscribe_title">Zure editatutakoa ordezkatu nahi duzu?</string>
+    <string name="edit_retranscribe_body">Berriro transkribatzeak zuzendu duzun testua ordezkatuko du.</string>
+    <string name="edit_retranscribe_confirm">Transkribatu berriro</string>
+</resources>

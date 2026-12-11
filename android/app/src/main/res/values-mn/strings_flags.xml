@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="flags_setting_title">Эргэлзээтэй үгийг тэмдэглэх</string>
+    <string name="flags_setting_desc">Хоёр дахь шалгалтаар зөрсөн үгсийг доогуур нь зурна. Нарийвчлалтай чанар шаардах ба ойролцоогоор 45 MB-ын (Хурдан загвар) нэг удаагийн татаалт хийж, боловсруулах хугацааг нэмэгдүүлнэ. Таны төхөөрөмж дээр ажиллана.</string>
+    <string name="flags_setting_unsupported">%1$s хэлэнд боломжгүй тул үг тэмдэглэгдэхгүй.</string>
+    <string name="flags_a11y_unsure">эргэлзээтэй</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">ಸಾರಾಂಶ ಮಾಡಿ</string>
+    <string name="summary_title_key_points">ಮುಖ್ಯ ಅಂಶಗಳು</string>
+    <string name="summary_title_ai">ಸಾರಾಂಶ</string>
+    <string name="summary_note_extracted">ಪ್ರತಿಲಿಪಿಯಿಂದ ಆರಿಸಿದ ವಾಕ್ಯಗಳು</string>
+    <string name="summary_note_ai">ಸಾಧನದಲ್ಲಿರುವ AI ಬರೆದದ್ದು</string>
+    <string name="summary_working">ಮುಖ್ಯ ಅಂಶಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ…</string>
+    <string name="summary_too_short">ಸಾರಾಂಶ ಮಾಡಲು ಈ ಪ್ರತಿಲಿಪಿ ತುಂಬಾ ಚಿಕ್ಕದಾಗಿದೆ.</string>
+    <string name="summary_stale">ಈ ಮುಖ್ಯ ಅಂಶಗಳನ್ನು ರಚಿಸಿದ ನಂತರ ಪ್ರತಿಲಿಪಿ ಬದಲಾಗಿದೆ.</string>
+    <string name="summary_update">ನವೀಕರಿಸಿ</string>
+    <string name="summary_copy">ಮುಖ್ಯ ಅಂಶಗಳನ್ನು ನಕಲಿಸಿ</string>
+    <string name="summary_copied">ಮುಖ್ಯ ಅಂಶಗಳನ್ನು ನಕಲಿಸಲಾಗಿದೆ</string>
+    <string name="summary_hide">ಮುಖ್ಯ ಅಂಶಗಳನ್ನು ಮರೆಮಾಡಿ</string>
+    <string name="summary_show">ಮುಖ್ಯ ಅಂಶಗಳನ್ನು ತೋರಿಸಿ</string>
+</resources>

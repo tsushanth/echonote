@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ClearVoice арқылы транскрипциялау</string>
+    <string name="share_preparing">Аудиоңыз дайындалуда…</string>
+    <string name="share_retry">Қайталау</string>
+    <string name="share_close">Жабу</string>
+    <string name="share_continue">Жалғастыру</string>
+    <string name="share_partial">%1$d қосылды, %2$d ашылмады.</string>
+    <string name="share_added_many">Қосылған аудио файлдар: %1$d</string>
+    <string name="share_err_copy">ClearVoice ортақтасылған файлды оқи алмады. Оны қайта ортақтасып көріңіз.</string>
+    <string name="share_err_no_space">Бұл аудионы ашуға телефонда бос орын жеткіліксіз.</string>
+    <string name="share_err_too_long">Бұл аудио ашуға тым ұзақ. ClearVoice 2 сағатқа дейінгі және 300 MB файлдарды қабылдайды.</string>
+    <string name="share_err_no_audio">Бұл файлда аудио жоқ.</string>
+    <string name="share_err_unreadable">ClearVoice бұл аудионы ойната алмады. Ол зақымдалған немесе бұл телефон қолдамайтын пішімде болуы мүмкін.</string>
+</resources>

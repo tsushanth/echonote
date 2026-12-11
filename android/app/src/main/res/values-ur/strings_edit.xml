@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">ٹرانسکرپٹ میں ترمیم کریں</string>
+    <string name="edit_title">متن میں ترمیم کریں</string>
+    <string name="edit_blank">متن خالی نہیں ہو سکتا</string>
+    <string name="edit_save">محفوظ کریں</string>
+    <string name="edit_cancel">منسوخ کریں</string>
+    <string name="edit_retranscribe_title">آپ کی ترامیم بدل دیں؟</string>
+    <string name="edit_retranscribe_body">دوبارہ ٹرانسکرائب کرنے سے آپ کا درست کیا ہوا متن بدل جائے گا۔</string>
+    <string name="edit_retranscribe_confirm">دوبارہ ٹرانسکرائب کریں</string>
+</resources>

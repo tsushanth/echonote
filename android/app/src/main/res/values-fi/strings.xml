@@ -186,4 +186,6 @@
     <string name="acknowledgments_view_licenses">Näytä lisenssien koko teksti</string>
     <string name="acknowledgments_nemo_desc">Tarkka litterointi saksalle, espanjalle ja ranskalle. CC BY 4.0 tai Apache 2.0.</string>
     <string name="licenses_title">Avoimen lähdekoodin lisenssit</string>
+    <string name="recording_state_recovered">Palautettu keskeytyksen jälkeen</string>
+    <string name="recording_state_interrupted">Keskeytyi: ääni voi olla vioittunut</string>
 </resources>

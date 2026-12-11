@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">အကျဉ်းချုပ်ရန်</string>
+    <string name="summary_title_key_points">အဓိကအချက်များ</string>
+    <string name="summary_title_ai">အကျဉ်းချုပ်</string>
+    <string name="summary_note_extracted">စာသားမှ ရွေးထုတ်ထားသော ဝါကျများ</string>
+    <string name="summary_note_ai">စက်ထဲရှိ AI က ရေးသားထားသည်</string>
+    <string name="summary_working">အဓိကအချက်များ ရှာနေသည်…</string>
+    <string name="summary_too_short">ဤစာသားသည် အကျဉ်းချုပ်ရန် တိုလွန်းပါသည်။</string>
+    <string name="summary_stale">ဤအဓိကအချက်များ ပြုလုပ်ပြီးနောက် စာသား ပြောင်းလဲသွားပါသည်။</string>
+    <string name="summary_update">အပ်ဒိတ်လုပ်ရန်</string>
+    <string name="summary_copy">အဓိကအချက်များ ကူးရန်</string>
+    <string name="summary_copied">အဓိကအချက်များ ကူးပြီးပါပြီ</string>
+    <string name="summary_hide">အဓိကအချက်များ ဝှက်ရန်</string>
+    <string name="summary_show">အဓိကအချက်များ ပြရန်</string>
+</resources>

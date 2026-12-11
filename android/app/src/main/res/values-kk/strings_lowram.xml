@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">Дәл модельге бұл телефондағыдан көп жад қажет, сондықтан %1$s тілі үшін Жылдам модель қолданылады. Спикер белгілері қолжетімсіз.</string>
+    <string name="settings_accurate_lowram_smaller">Бұл телефонның жады ең жақсы модельге қажет жадтан аз, сондықтан Дәл режим кішірек модельді қолданады (%1$d MB жүктеу, бір рет). Ол жады көп телефондарға қарағанда сәл азырақ дәл. Спикер белгілері жұмыс істейді.</string>
+</resources>

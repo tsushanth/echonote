@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Matnni tahrirlash</string>
+    <string name="edit_title">Matnni tahrirlash</string>
+    <string name="edit_blank">Matn bo\'sh bo\'lishi mumkin emas</string>
+    <string name="edit_save">Saqlash</string>
+    <string name="edit_cancel">Bekor qilish</string>
+    <string name="edit_retranscribe_title">Tahrirlaringiz almashtirilsinmi?</string>
+    <string name="edit_retranscribe_body">Qayta matnga o\'girish siz to\'g\'rilagan matnni almashtiradi.</string>
+    <string name="edit_retranscribe_confirm">Qayta matnga o\'girish</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">Prepis v jazyku: %1$s</string>
+    <string name="first_run_language_body">Každý jazyk sa stiahne raz a potom sa prepisuje vo vašom telefóne bez internetu.</string>
+    <string name="first_run_language_change">Zmeniť</string>
+    <string name="first_run_language_ok">Vyzerá dobre</string>
+    <string name="first_run_engine_hint">Pre jazyk %1$s robí režim Presný oveľa menej chýb: v našom teste približne %3$d%% chýb oproti %2$d%% pri režime Rýchly. Ide o jednorazové stiahnutie %4$d MB.</string>
+    <string name="first_run_engine_use">Použiť Presný</string>
+    <string name="first_run_engine_on">Režim Presný je zapnutý. Pri prvom prepise sa jednorazovo stiahne %1$d MB.</string>
+</resources>

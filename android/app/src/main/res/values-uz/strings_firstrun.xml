@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="first_run_language_title">%1$s tilida matnga o\'girish</string>
+    <string name="first_run_language_body">Har bir til bir marta yuklab olinadi, so\'ng telefoningizda internetsiz matnga o\'giriladi.</string>
+    <string name="first_run_language_change">O\'zgartirish</string>
+    <string name="first_run_language_ok">To\'g\'ri</string>
+    <string name="first_run_engine_hint">%1$s uchun Aniq rejim ancha kam xato qiladi: sinovimizda xatolar taxminan %3$d%%, Tezkor rejimda esa %2$d%%. Yuklab olish hajmi %4$d MB, bir marta.</string>
+    <string name="first_run_engine_use">Aniq rejimni ishlatish</string>
+    <string name="first_run_engine_on">Aniq rejim yoqilgan. U birinchi matnga o\'girishda %1$d MB yuklab oladi, bir marta.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">خلاصه‌سازی</string>
+    <string name="summary_title_key_points">نکات کلیدی</string>
+    <string name="summary_title_ai">خلاصه</string>
+    <string name="summary_note_extracted">جمله‌های انتخاب‌شده از متن رونویسی</string>
+    <string name="summary_note_ai">نوشته‌شده با هوش مصنوعی روی دستگاه</string>
+    <string name="summary_working">در حال یافتن نکات کلیدی…</string>
+    <string name="summary_too_short">این متن رونویسی برای خلاصه‌سازی بیش از حد کوتاه است.</string>
+    <string name="summary_stale">متن رونویسی پس از تهیهٔ این نکات کلیدی تغییر کرده است.</string>
+    <string name="summary_update">به‌روزرسانی</string>
+    <string name="summary_copy">کپی نکات کلیدی</string>
+    <string name="summary_copied">نکات کلیدی کپی شد</string>
+    <string name="summary_hide">پنهان کردن نکات کلیدی</string>
+    <string name="summary_show">نمایش نکات کلیدی</string>
+</resources>

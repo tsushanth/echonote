@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">Бичвэр засах</string>
+    <string name="edit_title">Текст засах</string>
+    <string name="edit_blank">Текст хоосон байж болохгүй</string>
+    <string name="edit_save">Хадгалах</string>
+    <string name="edit_cancel">Цуцлах</string>
+    <string name="edit_retranscribe_title">Таны засварыг солих уу?</string>
+    <string name="edit_retranscribe_body">Дахин бичвэр болгоход таны зассан текст солигдоно.</string>
+    <string name="edit_retranscribe_confirm">Дахин бичвэр болгох</string>
+</resources>

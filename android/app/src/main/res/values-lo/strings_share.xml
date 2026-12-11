@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="share_target_label">ຖອດຄວາມດ້ວຍ ClearVoice</string>
+    <string name="share_preparing">ກຳລັງກະກຽມສຽງຂອງທ່ານ…</string>
+    <string name="share_retry">ລອງໃໝ່</string>
+    <string name="share_close">ປິດ</string>
+    <string name="share_continue">ສືບຕໍ່</string>
+    <string name="share_partial">ເພີ່ມແລ້ວ %1$d, ເປີດບໍ່ໄດ້ %2$d.</string>
+    <string name="share_added_many">ເພີ່ມໄຟລ໌ສຽງແລ້ວ: %1$d</string>
+    <string name="share_err_copy">ClearVoice ອ່ານໄຟລ໌ທີ່ແບ່ງປັນບໍ່ໄດ້. ກະລຸນາລອງແບ່ງປັນອີກຄັ້ງ.</string>
+    <string name="share_err_no_space">ພື້ນທີ່ວ່າງໃນໂທລະສັບເຄື່ອງນີ້ບໍ່ພໍທີ່ຈະເປີດສຽງນີ້.</string>
+    <string name="share_err_too_long">ສຽງນີ້ຍາວເກີນໄປທີ່ຈະເປີດ. ClearVoice ຮັບໄຟລ໌ສູງສຸດ 2 ຊົ່ວໂມງ ແລະ 300 MB.</string>
+    <string name="share_err_no_audio">ບໍ່ມີສຽງໃນໄຟລ໌ນີ້.</string>
+    <string name="share_err_unreadable">ClearVoice ຫຼິ້ນສຽງນີ້ບໍ່ໄດ້. ອາດເສຍຫາຍ ຫຼື ເປັນຮູບແບບທີ່ໂທລະສັບເຄື່ອງນີ້ບໍ່ຮອງຮັບ.</string>
+</resources>

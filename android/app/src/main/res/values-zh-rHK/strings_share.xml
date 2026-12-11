@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation, needs native-speaker review. -->
+<resources>
+    <string name="share_target_label">用 ClearVoice 轉錄</string>
+    <string name="share_preparing">正在準備音訊…</string>
+    <string name="share_retry">重試</string>
+    <string name="share_close">關閉</string>
+    <string name="share_continue">繼續</string>
+    <string name="share_partial">已新增 %1$d 個，%2$d 個無法開啟。</string>
+    <string name="share_added_many">已新增的音訊檔案：%1$d</string>
+    <string name="share_err_copy">ClearVoice 無法讀取分享的檔案。請重新分享。</string>
+    <string name="share_err_no_space">手機可用空間不足，無法開啟此音訊。</string>
+    <string name="share_err_too_long">此音訊太長，無法開啟。ClearVoice 支援最長 2 小時、300 MB 的檔案。</string>
+    <string name="share_err_no_audio">此檔案中沒有音訊。</string>
+    <string name="share_err_unreadable">ClearVoice 無法播放此音訊。檔案可能已損毀，或格式不受此手機支援。</string>
+</resources>

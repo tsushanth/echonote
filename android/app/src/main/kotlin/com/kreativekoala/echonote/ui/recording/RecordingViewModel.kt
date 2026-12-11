@@ -14,12 +14,13 @@ import com.kreativekoala.echonote.R
 import com.kreativekoala.echonote.data.model.AudioFormat
 import com.kreativekoala.echonote.data.model.Recording
 import com.kreativekoala.echonote.data.model.RecordingQuality
-import com.kreativekoala.echonote.data.repository.RecordingRepository
 import com.kreativekoala.echonote.data.repository.LiveTranscriptSettings
 import com.kreativekoala.echonote.data.repository.SettingsRepository
 import com.kreativekoala.echonote.service.LiveTranscriber
 import com.kreativekoala.echonote.service.AudioRecorderService
 import com.kreativekoala.echonote.service.LocationService
+import com.kreativekoala.echonote.recovery.RecordingJournal
+import com.kreativekoala.echonote.service.ForegroundStart
 import com.kreativekoala.echonote.service.RecordingForegroundService
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
@@ -42,10 +43,10 @@ class RecordingViewModel @Inject constructor(
     @ApplicationContext private val context: Context,
     private val recorderService: AudioRecorderService,
     private val locationService: LocationService,
-    private val recordingRepository: RecordingRepository,
     private val settingsRepository: SettingsRepository,
     private val liveTranscriber: LiveTranscriber,
-    private val liveSettings: LiveTranscriptSettings
+    private val liveSettings: LiveTranscriptSettings,
+    private val journal: RecordingJournal
 ) : ViewModel() {
 
     val isRecording = recorderService.isRecording
@@ -118,14 +119,27 @@ class RecordingViewModel @Inject constructor(
             return
         }
 
+        // The row goes into the database now, not at Save, so a crash or kill from here on cannot lose the recording.
+        journal.begin(
+            filePath = filePath,
+            title = defaultTitle,
+            format = _selectedFormat.value,
+            quality = _selectedQuality.value,
+            isStereo = _isStereo.value,
+            elapsedMs = { recorderService.elapsedTimeMs.value }
+        )
+
         Funnel.recordingStarted()
 
         // Start foreground service so recording survives screen lock
         val serviceIntent = RecordingForegroundService.startIntent(context)
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            context.startForegroundService(serviceIntent)
-        } else {
-            context.startService(serviceIntent)
+        // A refusal by the system (app not allowed to start a foreground service) must not crash a recording that is running.
+        ForegroundStart.attempt {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                context.startForegroundService(serviceIntent)
+            } else {
+                context.startService(serviceIntent)
+            }
         }
 
         startLiveTranscript()
@@ -180,8 +194,13 @@ class RecordingViewModel @Inject constructor(
         pendingResult = recorderService.stopRecording()
         // Stop the foreground service
         context.stopService(RecordingForegroundService.startIntent(context))
-        if (pendingResult != null) {
+        val result = pendingResult
+        if (result != null) {
+            // Finished and in the list before the name dialog opens; the dialog only renames it.
+            journal.complete(result.durationMs, result.fileSize)
             _showSaveDialog.value = true
+        } else {
+            journal.interrupted()
         }
     }
 
@@ -200,7 +219,8 @@ class RecordingViewModel @Inject constructor(
                 isStereo = _isStereo.value,
                 locationName = pendingLocationName
             )
-            recordingRepository.insertRecording(recording)
+            // Renames the row written at start; inserts it only if that write never landed.
+            journal.name(recording, title, pendingLocationName)
             Funnel.recordingCompleted(result.durationMs)
             _showSaveDialog.value = false
             pendingResult = null
@@ -212,6 +232,7 @@ class RecordingViewModel @Inject constructor(
         pendingResult?.let { result ->
             java.io.File(result.filePath).delete()
         }
+        journal.discard()
         pendingResult = null
         pendingLocationName = null
         _showSaveDialog.value = false
@@ -220,6 +241,7 @@ class RecordingViewModel @Inject constructor(
     fun cancelRecording() {
         liveTranscriber.stop()
         recorderService.cancelRecording()
+        journal.discard()
         context.stopService(RecordingForegroundService.startIntent(context))
     }
 

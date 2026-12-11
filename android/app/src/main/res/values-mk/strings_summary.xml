@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Резимирај</string>
+    <string name="summary_title_key_points">Клучни точки</string>
+    <string name="summary_title_ai">Резиме</string>
+    <string name="summary_note_extracted">Реченици одбрани од транскриптот</string>
+    <string name="summary_note_ai">Напишано од вештачка интелигенција на уредот</string>
+    <string name="summary_working">Се бараат клучни точки…</string>
+    <string name="summary_too_short">Овој транскрипт е прекраток за резимирање.</string>
+    <string name="summary_stale">Транскриптот е променет откако беа направени овие клучни точки.</string>
+    <string name="summary_update">Освежи</string>
+    <string name="summary_copy">Копирај клучни точки</string>
+    <string name="summary_copied">Клучните точки се копирани</string>
+    <string name="summary_hide">Скриј клучни точки</string>
+    <string name="summary_show">Прикажи клучни точки</string>
+</resources>

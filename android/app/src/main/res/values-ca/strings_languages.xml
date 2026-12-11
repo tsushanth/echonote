@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Idioma de transcripció</string>
+    <string name="language_picker_close">Tanca</string>
+    <string name="language_picker_intro">Les insígnies provenen de proves amb veu llegida. Els enregistraments reals amb soroll, accents o dialectes són més difícils, així que espereu més errors dels que suggereixen les xifres.</string>
+    <string name="language_section_supported">Compatibles</string>
+    <string name="language_section_experimental">Experimental: espereu molts errors</string>
+    <string name="language_section_bigger_phone">Requereix un telèfon més potent</string>
+    <string name="language_section_not_yet">Encara no compatible</string>
+    <string name="language_badge_supported">Compatible</string>
+    <string name="language_badge_experimental">Experimental</string>
+    <string name="language_accurate_size">Precís: %1$s, descàrrega de %2$d MB, una sola vegada.</string>
+    <string name="language_accurate_size_large">Precís: %1$s, descàrrega de %2$d MB, una sola vegada. Descàrrega gran: useu el Wi-Fi.</string>
+    <string name="language_fast_size">Ràpid: descàrrega de %1$d MB, una sola vegada.</string>
+    <string name="language_fast_unavailable">No hi ha cap model Ràpid per a aquest idioma. Sempre s\'usa el Precís.</string>
+    <string name="language_fast_poor">El model Ràpid no és prou precís per a aquest idioma, així que sempre s\'usa el Precís.</string>
+    <string name="language_ram_smaller">Aquest telèfon té menys memòria de la que necessita el millor model, així que se n\'usa un de més petit i els resultats són menys precisos.</string>
+    <string name="language_ram_needs_bigger">Cal un telèfon amb 6 GB de memòria o més (%1$s, %2$d MB). Aquest telèfon no el pot executar.</string>
+    <string name="language_not_yet_closest">Encara no és compatible: ha obtingut un %1$d%% d\'errors a la nostra prova. L\'opció més propera disponible: %2$s.</string>
+    <string name="language_not_yet_none">Encara no és compatible: ha obtingut un %1$d%% d\'errors a la nostra prova, massa per ser útil. No hi ha cap opció propera disponible.</string>
+    <string name="settings_accurate_fast_unavailable">%1$s no té cap model Ràpid, així que sempre s\'usa el Precís (%2$s, descàrrega de %3$d MB, una sola vegada).</string>
+    <string name="settings_accurate_fast_poor">El model Ràpid no és prou precís per a %1$s, així que sempre s\'usa el Precís (%2$s, descàrrega de %3$d MB, una sola vegada).</string>
+    <string name="settings_accurate_needs_bigger">%1$s necessita un telèfon amb 6 GB de memòria o més (%2$s, %3$d MB). Aquest telèfon no el pot executar.</string>
+    <string name="settings_language_experimental_note">%1$s és experimental: a la nostra prova, aproximadament un %2$d%% va sortir malament.</string>
+    <string name="language_dialect_warning">%1$s funciona per a la parla estàndard (formal), com ara notícies i conferències. La parla dialectal quotidiana és molt pitjor: a la nostra prova de dialecte egipci, unes dues terceres parts de les paraules eren incorrectes.</string>
+    <string name="language_search_hint">Cerca idiomes</string>
+    <string name="language_search_no_match">Cap idioma coincideix amb la cerca.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="edit_menu">စာသားမှတ်တမ်း တည်းဖြတ်ရန်</string>
+    <string name="edit_title">စာသား တည်းဖြတ်ရန်</string>
+    <string name="edit_blank">စာသား ဗလာမဖြစ်ရပါ</string>
+    <string name="edit_save">သိမ်းရန်</string>
+    <string name="edit_cancel">မလုပ်တော့ပါ</string>
+    <string name="edit_retranscribe_title">သင်၏ တည်းဖြတ်ချက်များကို အစားထိုးမလား။</string>
+    <string name="edit_retranscribe_body">စာသားပြန်ပြောင်းလျှင် သင်ပြင်ထားသော စာသားကို အစားထိုးမည်။</string>
+    <string name="edit_retranscribe_confirm">စာသားပြန်ပြောင်းရန်</string>
+</resources>

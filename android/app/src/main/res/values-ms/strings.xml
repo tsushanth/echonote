@@ -231,4 +231,6 @@
     <string name="battery_opt_dismiss">Kemudian</string>
     <string name="recording_error_permission">Kebenaran mikrofon diperlukan untuk merakam audio.</string>
     <string name="widget_description">Widget ClearVoice</string>
+    <string name="recording_state_recovered">Dipulihkan selepas gangguan</string>
+    <string name="recording_state_interrupted">Terganggu: audio mungkin rosak</string>
 </resources>

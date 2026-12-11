@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_accurate_lowram_fast">O modo Preciso necesita máis memoria da que ten este teléfono, así que %1$s usa o Rápido. As etiquetas de falante non están dispoñibles.</string>
+    <string name="settings_accurate_lowram_smaller">Este teléfono ten menos memoria da que necesita o mellor modelo, así que o modo Preciso usa un modelo máis pequeno (descarga de %1$d MB, só unha vez). É un pouco menos preciso que nos teléfonos con máis memoria. As etiquetas de falante seguen funcionando.</string>
+</resources>

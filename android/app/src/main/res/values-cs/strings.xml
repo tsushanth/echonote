@@ -186,4 +186,6 @@
     <string name="acknowledgments_view_licenses">Zobrazit úplné texty licencí</string>
     <string name="acknowledgments_nemo_desc">Přesný přepis pro němčinu, španělštinu a francouzštinu. CC BY 4.0 nebo Apache 2.0.</string>
     <string name="licenses_title">Open-source licence</string>
+    <string name="recording_state_recovered">Obnoveno po přerušení</string>
+    <string name="recording_state_interrupted">Přerušeno: zvuk může být poškozen</string>
 </resources>

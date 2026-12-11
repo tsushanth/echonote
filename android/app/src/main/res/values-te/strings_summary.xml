@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">సారాంశం చేయండి</string>
+    <string name="summary_title_key_points">ముఖ్యాంశాలు</string>
+    <string name="summary_title_ai">సారాంశం</string>
+    <string name="summary_note_extracted">ట్రాన్స్‌క్రిప్ట్ నుండి ఎంచుకున్న వాక్యాలు</string>
+    <string name="summary_note_ai">పరికరంలోని AI రాసినది</string>
+    <string name="summary_working">ముఖ్యాంశాలను కనుగొంటోంది…</string>
+    <string name="summary_too_short">సారాంశం చేయడానికి ఈ ట్రాన్స్‌క్రిప్ట్ చాలా చిన్నదిగా ఉంది.</string>
+    <string name="summary_stale">ఈ ముఖ్యాంశాలు తయారైన తర్వాత ట్రాన్స్‌క్రిప్ట్ మారింది.</string>
+    <string name="summary_update">నవీకరించండి</string>
+    <string name="summary_copy">ముఖ్యాంశాలను కాపీ చేయండి</string>
+    <string name="summary_copied">ముఖ్యాంశాలు కాపీ అయ్యాయి</string>
+    <string name="summary_hide">ముఖ్యాంశాలను దాచండి</string>
+    <string name="summary_show">ముఖ్యాంశాలను చూపించండి</string>
+</resources>

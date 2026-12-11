@@ -2,8 +2,14 @@ package com.kreativekoala.echonote
 
 import android.Manifest
 import android.content.pm.PackageManager
+import android.content.Intent
 import android.os.Build
 import android.os.Bundle
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import com.kreativekoala.echonote.service.Funnel
+import com.kreativekoala.echonote.ui.navigation.OpenRequest
 import androidx.appcompat.app.AppCompatActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -21,16 +27,43 @@ class MainActivity : AppCompatActivity() {
         ActivityResultContracts.RequestMultiplePermissions()
     ) { _ -> }
 
+    /** What the share target just added; the navigation shows it, then clears this. */
+    private var openRequest by mutableStateOf<OpenRequest?>(null)
+
+    private fun Intent.toOpenRequest(): OpenRequest? = when {
+        hasExtra(EXTRA_OPEN_RECORDING_ID) -> OpenRequest(getStringExtra(EXTRA_OPEN_RECORDING_ID))
+        getBooleanExtra(EXTRA_OPEN_LIST, false) -> OpenRequest(null)
+        else -> null
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         RatingKit.trackAppOpen(this)
+        Funnel.mainOpened()
         requestPermissionsIfNeeded()
+        // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
+        if (savedInstanceState == null) openRequest = intent?.toOpenRequest()
         setContent {
             EchoNoteTheme {
-                EchoNoteNavigation()
+                EchoNoteNavigation(
+                    openRequest = openRequest,
+                    onOpenRequestHandled = { openRequest = null }
+                )
             }
         }
+    }
+
+    /** The share target brings an already open app to the front with the new recording. */
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        intent.toOpenRequest()?.let { openRequest = it }
+    }
+
+    companion object {
+        const val EXTRA_OPEN_RECORDING_ID = "com.kreativekoala.echonote.OPEN_RECORDING_ID"
+        const val EXTRA_OPEN_LIST = "com.kreativekoala.echonote.OPEN_LIST"
     }
 
     private fun requestPermissionsIfNeeded() {

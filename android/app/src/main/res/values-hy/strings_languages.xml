@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="language_picker_title">Վերծանման լեզու</string>
+    <string name="language_picker_close">Փակել</string>
+    <string name="language_picker_intro">Նշանները ստացվել են կարդացված խոսքի թեստերից։ Աղմուկով, առոգանությամբ կամ բարբառներով իրական ձայնագրությունները ավելի դժվար են, ուստի սպասեք թվերից ավելի շատ սխալների։</string>
+    <string name="language_section_supported">Աջակցվող</string>
+    <string name="language_section_experimental">Փորձնական․ սպասեք շատ սխալների</string>
+    <string name="language_section_bigger_phone">Պահանջվում է ավելի հզոր հեռախոս</string>
+    <string name="language_section_not_yet">Դեռ չի աջակցվում</string>
+    <string name="language_badge_supported">Աջակցվում է</string>
+    <string name="language_badge_experimental">Փորձարարական</string>
+    <string name="language_accurate_size">Ճշգրիտ՝ %1$s, %2$d MB ներբեռնում, մեկ անգամ։</string>
+    <string name="language_accurate_size_large">Ճշգրիտ՝ %1$s, %2$d MB ներբեռնում, մեկ անգամ։ Մեծ ներբեռնում․ օգտագործեք Wi-Fi։</string>
+    <string name="language_fast_size">Արագ՝ %1$d MB ներբեռնում, մեկ անգամ։</string>
+    <string name="language_fast_unavailable">Այս լեզվի համար Արագ մոդել չկա։ Միշտ օգտագործվում է Ճշգրիտը։</string>
+    <string name="language_fast_poor">Արագը բավականաչափ ճշգրիտ չէ այս լեզվի համար, ուստի միշտ օգտագործվում է Ճշգրիտը։</string>
+    <string name="language_ram_smaller">Այս հեռախոսն ավելի քիչ հիշողություն ունի, քան պահանջում է լավագույն մոդելը, ուստի օգտագործվում է ավելի փոքր մոդել, և արդյունքներն ավելի քիչ ճշգրիտ են։</string>
+    <string name="language_ram_needs_bigger">Պահանջվում է 6 GB կամ ավելի հիշողությամբ հեռախոս (%1$s, %2$d MB)։ Այս հեռախոսը չի կարող այն աշխատեցնել։</string>
+    <string name="language_not_yet_closest">Դեռ չի աջակցվում․ մեր թեստում սխալների մակարդակը եղել է %1$d%%։ Ամենամոտ հասանելիը՝ %2$s։</string>
+    <string name="language_not_yet_none">Դեռ չի աջակցվում․ մեր թեստում սխալների մակարդակը եղել է %1$d%%, ինչը չափազանց շատ է օգտակար լինելու համար։ Մոտ տարբերակ հասանելի չէ։</string>
+    <string name="settings_accurate_fast_unavailable">%1$s լեզվի համար Արագ մոդել չկա, ուստի միշտ օգտագործվում է Ճշգրիտը (%2$s, %3$d MB ներբեռնում, մեկ անգամ)։</string>
+    <string name="settings_accurate_fast_poor">Արագը բավականաչափ ճշգրիտ չէ %1$s լեզվի համար, ուստի միշտ օգտագործվում է Ճշգրիտը (%2$s, %3$d MB ներբեռնում, մեկ անգամ)։</string>
+    <string name="settings_accurate_needs_bigger">%1$s լեզվի համար պահանջվում է 6 GB կամ ավելի հիշողությամբ հեռախոս (%2$s, %3$d MB)։ Այս հեռախոսը չի կարող այն աշխատեցնել։</string>
+    <string name="settings_language_experimental_note">%1$s լեզուն փորձարարական է․ մեր թեստում դրա մոտ %2$d%%-ը սխալ է ստացվել։</string>
+    <string name="language_dialect_warning">%1$s լավ է աշխատում ստանդարտ (պաշտոնական) խոսքի դեպքում, օրինակ՝ նորություններում և դասախոսություններում։ Առօրյա բարբառային խոսքի դեպքում արդյունքը շատ ավելի վատ է․ եգիպտական բարբառի մեր թեստում բառերի մոտ երկու երրորդը սխալ էր։</string>
+    <string name="language_search_hint">Որոնել լեզուներ</string>
+    <string name="language_search_no_match">Ձեր որոնմանը համապատասխանող լեզու չկա։</string>
+</resources>

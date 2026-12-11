@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="summary_action">Ամփոփել</string>
+    <string name="summary_title_key_points">Հիմնական կետեր</string>
+    <string name="summary_title_ai">Ամփոփում</string>
+    <string name="summary_note_extracted">Տառադարձությունից ընտրված նախադասություններ</string>
+    <string name="summary_note_ai">Գրվել է սարքի վրա աշխատող արհեստական բանականությամբ</string>
+    <string name="summary_working">Հիմնական կետերը որոնվում են…</string>
+    <string name="summary_too_short">Այս տառադարձությունը չափազանց կարճ է ամփոփելու համար։</string>
+    <string name="summary_stale">Տառադարձությունը փոխվել է այս հիմնական կետերը ստեղծելուց հետո։</string>
+    <string name="summary_update">Թարմացնել</string>
+    <string name="summary_copy">Պատճենել հիմնական կետերը</string>
+    <string name="summary_copied">Հիմնական կետերը պատճենվեցին</string>
+    <string name="summary_hide">Թաքցնել հիմնական կետերը</string>
+    <string name="summary_show">Ցույց տալ հիմնական կետերը</string>
+</resources>
