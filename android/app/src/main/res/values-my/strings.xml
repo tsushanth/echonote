@@ -19,7 +19,6 @@
     <string name="recording_resume">ဆက်လုပ်ရန်</string>
     <string name="recording_pause">ခဏရပ်ရန်</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">စတီရီယို</string>
     <string name="recording_new_default_title">အသံဖမ်းချက် အသစ်</string>
     <string name="playback_back">နောက်သို့</string>

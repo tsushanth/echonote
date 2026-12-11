@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Hljóðbrellur</string>
     <string name="settings_haptic">Snertisvörun</string>
     <string name="settings_contribute_voice">Leggja til raddgögn</string>
+    <string name="settings_section_feedback">Endurgjöf</string>
+    <string name="settings_section_privacy">Persónuvernd</string>
+    <string name="settings_label_speakers_desc">Merkir hver er að tala í hverri málsgrein. Krefst nákvæmra gæða (Nákvæm), einskiptis niðurhals upp á %1$d MB og upptaka allt að 30 mínútna.</string>
+    <string name="settings_auto_copy_desc">Afrita umritanir sjálfkrafa á klippispjald</string>
+    <string name="settings_auto_delete_audio_desc">Eyða hljóðskrá eftir árangursríka umritun til að spara pláss</string>
+    <string name="settings_sound_effects_desc">Spila hljóð þegar upptaka hefst og lýkur</string>
+    <string name="settings_haptic_desc">Titra þegar upptaka hefst og lýkur</string>
+    <string name="settings_contribute_voice_desc">Deila hljóði upptöku, umritun og tungumáli til að hjálpa við þjálfun talgreiningar. Slökkt sjálfgefið, algjörlega valfrjálst.</string>
     <string name="storage_used">Notað</string>
     <string name="storage_recordings">Upptökur</string>
     <string name="storage_total_time">Heildartími</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Lítið niðurhal, minni nákvæmni.</string>
     <string name="engine_accurate">Nákvæm</string>
     <string name="engine_accurate_summary">Stærra líkan valið fyrir tungumálið þitt. 60-490 MB niðurhal eftir tungumáli, hægara.</string>
-    <string name="format_uncompressed">Óþjappað (M4A)</string>
-    <string name="format_compressed">Þjappað (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitahraði fylgir gæðum)</string>
     <string name="quality_low">Lág</string>
     <string name="quality_medium">Miðlungs</string>
     <string name="quality_high">Há</string>

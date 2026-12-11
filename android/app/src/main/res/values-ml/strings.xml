@@ -19,7 +19,6 @@
     <string name="recording_resume">തുടരുക</string>
     <string name="recording_pause">താൽക്കാലികമായി നിർത്തുക</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">സ്റ്റീരിയോ</string>
     <string name="recording_new_default_title">പുതിയ റെക്കോർഡിംഗ്</string>
     <string name="playback_back">മടങ്ങുക</string>

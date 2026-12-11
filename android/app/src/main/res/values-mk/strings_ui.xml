@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Звучни ефекти</string>
     <string name="settings_haptic">Допирна повратна информација</string>
     <string name="settings_contribute_voice">Придонеси со гласовни податоци</string>
+    <string name="settings_section_feedback">Повратна информација</string>
+    <string name="settings_section_privacy">Приватност</string>
+    <string name="settings_label_speakers_desc">Означи кој зборува во секој пасус. Бара Прецизен квалитет, еднократно преземање од %1$d MB и снимки до 30 минути.</string>
+    <string name="settings_auto_copy_desc">Автоматски копирај ги транскриптите во клипбордот</string>
+    <string name="settings_auto_delete_audio_desc">Избриши ја аудио датотеката по успешна транскрипција за да се зачува простор</string>
+    <string name="settings_sound_effects_desc">Пушти звуци при почеток/крај на снимањето</string>
+    <string name="settings_haptic_desc">Вибрирај при почеток/крај на снимањето</string>
+    <string name="settings_contribute_voice_desc">Сподели аудио од снимката, транскрипт и јазик за да помогнеш во обуката на препознавањето говор. Стандардно исклучено, целосно по избор.</string>
     <string name="storage_used">Искористено</string>
     <string name="storage_recordings">Снимки</string>
     <string name="storage_total_time">Вкупно време</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Мало преземање, помала прецизност.</string>
     <string name="engine_accurate">Прецизен</string>
     <string name="engine_accurate_summary">Поголем модел избран за вашиот јазик. Преземање од 60-490 MB зависно од јазикот, побавно.</string>
-    <string name="format_uncompressed">Некомпресиран (M4A)</string>
-    <string name="format_compressed">Компресиран (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, брзината на битови следи го квалитетот)</string>
     <string name="quality_low">Низок</string>
     <string name="quality_medium">Среден</string>
     <string name="quality_high">Висок</string>

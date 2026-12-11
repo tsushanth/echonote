@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Lydeffekter</string>
     <string name="settings_haptic">Haptisk tilbakemelding</string>
     <string name="settings_contribute_voice">Bidra med stemmedata</string>
+    <string name="settings_section_feedback">Tilbakemelding</string>
+    <string name="settings_section_privacy">Personvern</string>
+    <string name="settings_label_speakers_desc">Merk hvem som snakker i hvert avsnitt. Krever Nøyaktig kvalitet, en engangsnedlasting på %1$d MB og opptak på opptil 30 minutter.</string>
+    <string name="settings_auto_copy_desc">Kopier transkripsjoner automatisk til utklippstavlen</string>
+    <string name="settings_auto_delete_audio_desc">Slett lydfilen etter vellykket transkripsjon for å spare plass</string>
+    <string name="settings_sound_effects_desc">Spill av lyder når opptaket starter og stopper</string>
+    <string name="settings_haptic_desc">Vibrer når opptaket starter og stopper</string>
+    <string name="settings_contribute_voice_desc">Del opptakslyd, transkripsjon og språk for å hjelpe med å trene talegjenkjenning. Av som standard, helt valgfritt.</string>
     <string name="storage_used">Brukt</string>
     <string name="storage_recordings">Opptak</string>
     <string name="storage_total_time">Total tid</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Liten nedlasting, lavere nøyaktighet.</string>
     <string name="engine_accurate">Nøyaktig</string>
     <string name="engine_accurate_summary">En større modell valgt for språket ditt. 60-490 MB nedlasting avhengig av språk, tregere.</string>
-    <string name="format_uncompressed">Ukomprimert (M4A)</string>
-    <string name="format_compressed">Komprimert (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitraten følger kvaliteten)</string>
     <string name="quality_low">Lav</string>
     <string name="quality_medium">Middels</string>
     <string name="quality_high">Høy</string>

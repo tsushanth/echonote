@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">جلوه‌های صوتی</string>
     <string name="settings_haptic">بازخورد لمسی</string>
     <string name="settings_contribute_voice">مشارکت با داده‌های صوتی</string>
+    <string name="settings_section_feedback">بازخورد</string>
+    <string name="settings_section_privacy">حریم خصوصی</string>
+    <string name="settings_label_speakers_desc">مشخص کنید در هر پاراگراف چه کسی صحبت می‌کند. به کیفیت دقیق، یک بار دانلود %1$d MB و ضبط‌هایی تا ۳۰ دقیقه نیاز دارد.</string>
+    <string name="settings_auto_copy_desc">رونویسی‌ها به‌طور خودکار در کلیپ‌بورد کپی می‌شوند</string>
+    <string name="settings_auto_delete_audio_desc">پس از رونویسی موفق، فایل صوتی برای صرفه‌جویی در فضا حذف می‌شود</string>
+    <string name="settings_sound_effects_desc">پخش صدا هنگام شروع/توقف ضبط</string>
+    <string name="settings_haptic_desc">لرزش هنگام شروع/توقف ضبط</string>
+    <string name="settings_contribute_voice_desc">صدای ضبط‌شده، رونویسی و زبان را برای کمک به آموزش تشخیص گفتار به اشتراک بگذارید. به‌طور پیش‌فرض خاموش و کاملاً اختیاری است.</string>
     <string name="storage_used">استفاده‌شده</string>
     <string name="storage_recordings">ضبط‌ها</string>
     <string name="storage_total_time">زمان کل</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">دانلود کم‌حجم، دقت کمتر.</string>
     <string name="engine_accurate">دقیق</string>
     <string name="engine_accurate_summary">مدلی بزرگ‌تر که برای زبان شما انتخاب شده است. دانلود 60 تا 490 MB بسته به زبان، کندتر.</string>
-    <string name="format_uncompressed">بدون فشرده‌سازی (M4A)</string>
-    <string name="format_compressed">فشرده (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC، نرخ بیت بر اساس کیفیت)</string>
     <string name="quality_low">کم</string>
     <string name="quality_medium">متوسط</string>
     <string name="quality_high">زیاد</string>

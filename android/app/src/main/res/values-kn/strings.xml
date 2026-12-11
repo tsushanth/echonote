@@ -19,7 +19,6 @@
     <string name="recording_resume">ಮುಂದುವರಿಸಿ</string>
     <string name="recording_pause">ವಿರಾಮ</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">ಸ್ಟೀರಿಯೊ</string>
     <string name="recording_new_default_title">ಹೊಸ ರೆಕಾರ್ಡಿಂಗ್</string>
     <string name="playback_back">ಹಿಂದೆ</string>

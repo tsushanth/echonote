@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">အသံeffect များ</string>
     <string name="settings_haptic">တုန်ခါမှု တုံ့ပြန်ချက်</string>
     <string name="settings_contribute_voice">အသံဒေတာ ပံ့ပိုးရန်</string>
+    <string name="settings_section_feedback">တုံ့ပြန်ချက်</string>
+    <string name="settings_section_privacy">ကိုယ်ရေးကိုယ်တာ</string>
+    <string name="settings_label_speakers_desc">စာပိုဒ်တစ်ခုစီတွင် ဘယ်သူပြောနေသည်ကို အမှတ်အသားပြုပါ။ တိကျမှု အရည်အသွေး၊ တစ်ကြိမ်သာ ဒေါင်းလုဒ်လုပ်ရသော %1$d MB နှင့် မိနစ် ၃၀ အထိ အသံသွင်းချက်များ လိုအပ်သည်။</string>
+    <string name="settings_auto_copy_desc">စာသားမှတ်တမ်းများကို ကလစ်ဘုတ်သို့ အလိုအလျောက် ကူးပါမည်</string>
+    <string name="settings_auto_delete_audio_desc">နေရာချွေတာရန် စာသားပြောင်းပြီးနောက် အသံဖိုင်ကို ဖျက်ပါမည်</string>
+    <string name="settings_sound_effects_desc">အသံသွင်းစတင်/ရပ်တန့်ချိန်တွင် အသံထွက်ပါမည်</string>
+    <string name="settings_haptic_desc">အသံသွင်းစတင်/ရပ်တန့်ချိန်တွင် တုန်ခါပါမည်</string>
+    <string name="settings_contribute_voice_desc">စကားသံ အသိအမှတ်ပြုမှုကို လေ့ကျင့်ရာတွင် ကူညီရန် အသံသွင်းချက်၊ စာသားမှတ်တမ်းနှင့် ဘာသာစကားကို မျှဝေပါ။ မူလအားဖြင့် ပိတ်ထားသည်၊ လုံးဝ ရွေးချယ်နိုင်သည်။</string>
     <string name="storage_used">အသုံးပြုပြီး</string>
     <string name="storage_recordings">အသံသွင်းချက်များ</string>
     <string name="storage_total_time">စုစုပေါင်းအချိန်</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ဒေါင်းလုဒ်သေးသည်၊ တိကျမှု နိမ့်သည်။</string>
     <string name="engine_accurate">တိကျမှု</string>
     <string name="engine_accurate_summary">သင့်ဘာသာစကားအတွက် ရွေးထားသော ပိုကြီးသည့်မော်ဒယ်။ ဘာသာစကားပေါ်မူတည်၍ 60-490 MB ဒေါင်းလုဒ်၊ ပိုနှေးသည်။</string>
-    <string name="format_uncompressed">မဖိသိပ်ထားသော (M4A)</string>
-    <string name="format_compressed">ဖိသိပ်ထားသော (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, အရည်အသွေးအတိုင်း ဘစ်ရိတ်ပြောင်းသည်)</string>
     <string name="quality_low">နိမ့်</string>
     <string name="quality_medium">အလယ်အလတ်</string>
     <string name="quality_high">မြင့်</string>

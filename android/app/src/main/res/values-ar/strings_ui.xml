@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">المؤثرات الصوتية</string>
     <string name="settings_haptic">الاستجابة اللمسية</string>
     <string name="settings_contribute_voice">المساهمة ببيانات الصوت</string>
+    <string name="settings_section_feedback">الملاحظات</string>
+    <string name="settings_section_privacy">الخصوصية</string>
+    <string name="settings_label_speakers_desc">يحدد من يتحدث في كل فقرة. يتطلب جودة دقيقة، وتنزيلًا لمرة واحدة بحجم %1$d ميغابايت، وتسجيلات لا تتجاوز 30 دقيقة.</string>
+    <string name="settings_auto_copy_desc">نسخ النصوص المكتوبة تلقائيًا إلى الحافظة</string>
+    <string name="settings_auto_delete_audio_desc">حذف ملف الصوت بعد نجاح التفريغ النصي لتوفير المساحة</string>
+    <string name="settings_sound_effects_desc">تشغيل أصوات عند بدء التسجيل وإيقافه</string>
+    <string name="settings_haptic_desc">الاهتزاز عند بدء التسجيل وإيقافه</string>
+    <string name="settings_contribute_voice_desc">شارك صوت التسجيل والنص واللغة للمساعدة في تدريب التعرف على الكلام. متوقف افتراضيًا واختياري بالكامل.</string>
     <string name="storage_used">المستخدم</string>
     <string name="storage_recordings">التسجيلات</string>
     <string name="storage_total_time">المدة الإجمالية</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">حجم تنزيل صغير ودقة أقل.</string>
     <string name="engine_accurate">دقيق</string>
     <string name="engine_accurate_summary">نموذج أكبر يُختار حسب لغتك. حجم التنزيل من 60 إلى 490 ميغابايت حسب اللغة، وهو أبطأ.</string>
-    <string name="format_uncompressed">غير مضغوط (M4A)</string>
-    <string name="format_compressed">مضغوط (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC، 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC، معدل البت حسب الجودة)</string>
     <string name="quality_low">منخفضة</string>
     <string name="quality_medium">متوسطة</string>
     <string name="quality_high">عالية</string>

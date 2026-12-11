@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">ხმოვანი ეფექტები</string>
     <string name="settings_haptic">ვიბრაციული უკუკავშირი</string>
     <string name="settings_contribute_voice">ხმის მონაცემების გაზიარება</string>
+    <string name="settings_section_feedback">უკუკავშირი</string>
+    <string name="settings_section_privacy">კონფიდენციალურობა</string>
+    <string name="settings_label_speakers_desc">მონიშნეთ, ვინ საუბრობს თითოეულ აბზაცში. საჭიროა ზუსტი ხარისხი, ერთჯერადი ჩამოტვირთვა (%1$d MB) და ჩანაწერები 30 წუთამდე.</string>
+    <string name="settings_auto_copy_desc">ტრანსკრიპტების ავტომატურად კოპირება ბუფერში</string>
+    <string name="settings_auto_delete_audio_desc">წარმატებული ტრანსკრიფციის შემდეგ აუდიოფაილის წაშლა ადგილის დასაზოგად</string>
+    <string name="settings_sound_effects_desc">ჩაწერის დაწყებისას/შეჩერებისას ხმის დაკვრა</string>
+    <string name="settings_haptic_desc">ჩაწერის დაწყებისას/შეჩერებისას ვიბრაცია</string>
+    <string name="settings_contribute_voice_desc">გააზიარეთ ჩანაწერის აუდიო, ტრანსკრიპტი და ენა, რათა დაეხმაროთ მეტყველების ამოცნობის სწავლებას. ნაგულისხმევად გამორთულია, სრულიად არასავალდებულოა.</string>
     <string name="storage_used">გამოყენებული</string>
     <string name="storage_recordings">ჩანაწერები</string>
     <string name="storage_total_time">ჯამური დრო</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">მცირე ჩამოტვირთვა, დაბალი სიზუსტე.</string>
     <string name="engine_accurate">ზუსტი</string>
     <string name="engine_accurate_summary">თქვენი ენისთვის შერჩეული უფრო დიდი მოდელი. ჩამოტვირთვა 60-490 MB ენის მიხედვით, უფრო ნელია.</string>
-    <string name="format_uncompressed">შეუკუმშავი (M4A)</string>
-    <string name="format_compressed">შეკუმშული (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, ბიტრეიტი ხარისხის მიხედვით)</string>
     <string name="quality_low">დაბალი</string>
     <string name="quality_medium">საშუალო</string>
     <string name="quality_high">მაღალი</string>

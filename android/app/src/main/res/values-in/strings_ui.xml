@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Efek Suara</string>
     <string name="settings_haptic">Umpan Balik Haptik</string>
     <string name="settings_contribute_voice">Kontribusi Data Suara</string>
+    <string name="settings_section_feedback">Umpan Balik</string>
+    <string name="settings_section_privacy">Privasi</string>
+    <string name="settings_label_speakers_desc">Tandai siapa yang berbicara di setiap paragraf. Memerlukan kualitas Akurat, unduhan satu kali sebesar %1$d MB, dan rekaman hingga 30 menit.</string>
+    <string name="settings_auto_copy_desc">Salin transkrip ke papan klip secara otomatis</string>
+    <string name="settings_auto_delete_audio_desc">Hapus file audio setelah transkripsi berhasil untuk menghemat ruang</string>
+    <string name="settings_sound_effects_desc">Putar suara saat rekaman dimulai/dihentikan</string>
+    <string name="settings_haptic_desc">Bergetar saat rekaman dimulai/dihentikan</string>
+    <string name="settings_contribute_voice_desc">Bagikan audio rekaman, transkrip, dan bahasa untuk membantu melatih pengenalan suara. Nonaktif secara default, sepenuhnya opsional.</string>
     <string name="storage_used">Terpakai</string>
     <string name="storage_recordings">Rekaman</string>
     <string name="storage_total_time">Total Waktu</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Unduhan kecil, akurasi lebih rendah.</string>
     <string name="engine_accurate">Akurat</string>
     <string name="engine_accurate_summary">Model yang lebih besar yang dipilih untuk bahasa Anda. Unduhan 60-490 MB tergantung bahasa, lebih lambat.</string>
-    <string name="format_uncompressed">Tanpa kompresi (M4A)</string>
-    <string name="format_compressed">Terkompresi (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrate mengikuti kualitas)</string>
     <string name="quality_low">Rendah</string>
     <string name="quality_medium">Sedang</string>
     <string name="quality_high">Tinggi</string>

@@ -19,7 +19,6 @@
     <string name="recording_resume">නැවත ආරම්භ කරන්න</string>
     <string name="recording_pause">විරාම කරන්න</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">ස්ටීරියෝ</string>
     <string name="recording_new_default_title">නව පටිගත කිරීම</string>
     <string name="playback_back">ආපසු</string>

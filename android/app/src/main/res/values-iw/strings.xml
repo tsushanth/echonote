@@ -19,7 +19,6 @@
     <string name="recording_resume">המשך</string>
     <string name="recording_pause">השהיה</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">סטריאו</string>
     <string name="recording_new_default_title">הקלטה חדשה</string>
     <string name="playback_back">חזרה</string>

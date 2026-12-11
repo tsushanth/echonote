@@ -92,9 +92,14 @@ enum class TranscriptionLanguage(
     }
 }
 
-enum class AudioFormat(val extension: String, val displayName: String, @StringRes val displayRes: Int) {
-    UNCOMPRESSED("m4a", "Uncompressed (M4A)", R.string.format_uncompressed),
-    COMPRESSED("m4a", "Compressed (M4A)", R.string.format_compressed)
+/**
+ * Both entries record AAC in an MPEG-4 (.m4a) file; neither is uncompressed or WAV. COMPRESSED uses the bitrate of the
+ * chosen [RecordingQuality]; UNCOMPRESSED (the name is kept because it is stored in settings and recordings) always
+ * encodes at 320 kbps. [chipRes] is the short label for a chip and must differ between entries.
+ */
+enum class AudioFormat(val extension: String, val displayName: String, @StringRes val displayRes: Int, @StringRes val chipRes: Int) {
+    UNCOMPRESSED("m4a", "M4A (AAC, 320 kbps)", R.string.format_uncompressed, R.string.recording_format_m4a_320),
+    COMPRESSED("m4a", "M4A (AAC, bitrate follows quality)", R.string.format_compressed, R.string.recording_format_m4a)
 }
 
 enum class RecordingQuality(

@@ -19,7 +19,6 @@
     <string name="recording_resume">បន្ត</string>
     <string name="recording_pause">ផ្អាក</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">ស្តេរ៉េអូ</string>
     <string name="recording_new_default_title">ការថតថ្មី</string>
     <string name="playback_back">ត្រឡប់ក្រោយ</string>

@@ -19,7 +19,6 @@
     <string name="recording_resume">Folytatás</string>
     <string name="recording_pause">Szünet</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">Sztereó</string>
     <string name="recording_new_default_title">Új felvétel</string>
     <string name="playback_back">Vissza</string>

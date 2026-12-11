@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">ಧ್ವನಿ ಪರಿಣಾಮಗಳು</string>
     <string name="settings_haptic">ಹ್ಯಾಪ್ಟಿಕ್ ಪ್ರತಿಕ್ರಿಯೆ</string>
     <string name="settings_contribute_voice">ಧ್ವನಿ ಡೇಟಾ ಕೊಡುಗೆ ನೀಡಿ</string>
+    <string name="settings_section_feedback">ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="settings_section_privacy">ಗೌಪ್ಯತೆ</string>
+    <string name="settings_label_speakers_desc">ಪ್ರತಿ ಪ್ಯಾರಾಗ್ರಾಫ್‌ನಲ್ಲಿ ಯಾರು ಮಾತನಾಡುತ್ತಿದ್ದಾರೆ ಎಂದು ಗುರುತಿಸಿ. ನಿಖರ ಗುಣಮಟ್ಟ, ಒಮ್ಮೆ %1$d MB ಡೌನ್‌ಲೋಡ್ ಮತ್ತು 30 ನಿಮಿಷಗಳವರೆಗಿನ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು ಅಗತ್ಯ.</string>
+    <string name="settings_auto_copy_desc">ಪ್ರತಿಲಿಪಿಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಿ</string>
+    <string name="settings_auto_delete_audio_desc">ಜಾಗ ಉಳಿಸಲು ಯಶಸ್ವಿ ಪ್ರತಿಲೇಖನದ ನಂತರ ಆಡಿಯೊ ಫೈಲ್ ಅಳಿಸಿ</string>
+    <string name="settings_sound_effects_desc">ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭ/ನಿಲುಗಡೆಯಲ್ಲಿ ಧ್ವನಿಗಳನ್ನು ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="settings_haptic_desc">ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭ/ನಿಲುಗಡೆಯಲ್ಲಿ ಕಂಪಿಸಿ</string>
+    <string name="settings_contribute_voice_desc">ಮಾತಿನ ಗುರುತಿಸುವಿಕೆಗೆ ತರಬೇತಿ ನೀಡಲು ರೆಕಾರ್ಡಿಂಗ್ ಆಡಿಯೊ, ಪ್ರತಿಲಿಪಿ ಮತ್ತು ಭಾಷೆಯನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ಡೀಫಾಲ್ಟ್ ಆಗಿ ಆಫ್, ಸಂಪೂರ್ಣ ಐಚ್ಛಿಕ.</string>
     <string name="storage_used">ಬಳಸಿದ್ದು</string>
     <string name="storage_recordings">ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು</string>
     <string name="storage_total_time">ಒಟ್ಟು ಸಮಯ</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ಸಣ್ಣ ಡೌನ್‌ಲೋಡ್, ಕಡಿಮೆ ನಿಖರತೆ.</string>
     <string name="engine_accurate">ನಿಖರ</string>
     <string name="engine_accurate_summary">ನಿಮ್ಮ ಭಾಷೆಗಾಗಿ ಆರಿಸಿದ ದೊಡ್ಡ ಮಾದರಿ. ಭಾಷೆಯನ್ನು ಅವಲಂಬಿಸಿ 60-490 MB ಡೌನ್‌ಲೋಡ್, ನಿಧಾನ.</string>
-    <string name="format_uncompressed">ಸಂಕುಚಿತಗೊಳಿಸದ (M4A)</string>
-    <string name="format_compressed">ಸಂಕುಚಿತ (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, ಬಿಟ್‌ರೇಟ್ ಗುಣಮಟ್ಟವನ್ನು ಅನುಸರಿಸುತ್ತದೆ)</string>
     <string name="quality_low">ಕಡಿಮೆ</string>
     <string name="quality_medium">ಮಧ್ಯಮ</string>
     <string name="quality_high">ಹೆಚ್ಚು</string>

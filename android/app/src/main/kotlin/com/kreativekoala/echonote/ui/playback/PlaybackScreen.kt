@@ -21,6 +21,9 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import com.kreativekoala.echonote.service.AudioPlayerService
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
@@ -688,10 +691,10 @@ private fun PlayerBar(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     IconButton(onClick = onSkipBack) {
-                        Icon(
-                            Icons.Default.Replay,
-                            contentDescription = stringResource(R.string.playback_skip_back),
-                            modifier = Modifier.size(28.dp)
+                        SkipIcon(
+                            forward = false,
+                            seconds = (AudioPlayerService.SKIP_BACK_MS / 1000).toInt(),
+                            contentDescription = stringResource(R.string.playback_skip_back)
                         )
                     }
                     FilledIconButton(
@@ -706,15 +709,40 @@ private fun PlayerBar(
                         )
                     }
                     IconButton(onClick = onSkipForward) {
-                        Icon(
-                            Icons.Default.Forward30,
-                            contentDescription = stringResource(R.string.playback_skip_forward),
-                            modifier = Modifier.size(28.dp)
+                        SkipIcon(
+                            forward = true,
+                            seconds = (AudioPlayerService.SKIP_FORWARD_MS / 1000).toInt(),
+                            contentDescription = stringResource(R.string.playback_skip_forward)
                         )
                     }
                 }
                 Spacer(Modifier.width(64.dp))
             }
         }
+    }
+}
+
+/**
+ * Circular skip arrow with the number of seconds inside, so the icon always says what the button does.
+ * (The Material set only has 5, 10 and 30 second variants; the skip is 15.)
+ */
+@Composable
+private fun SkipIcon(forward: Boolean, seconds: Int, contentDescription: String) {
+    Box(modifier = Modifier.size(28.dp), contentAlignment = Alignment.Center) {
+        Icon(
+            Icons.Default.Replay,
+            contentDescription = contentDescription,
+            modifier = Modifier
+                .size(28.dp)
+                .graphicsLayer { scaleX = if (forward) -1f else 1f }
+        )
+        Text(
+            text = seconds.toString(),
+            fontSize = 9.sp,
+            fontWeight = FontWeight.Bold,
+            modifier = Modifier
+                .padding(top = 1.dp)
+                .clearAndSetSemantics { }
+        )
     }
 }

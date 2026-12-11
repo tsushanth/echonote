@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Soundeffekte</string>
     <string name="settings_haptic">Haptisches Feedback</string>
     <string name="settings_contribute_voice">Sprachdaten beitragen</string>
+    <string name="settings_section_feedback">Feedback</string>
+    <string name="settings_section_privacy">Datenschutz</string>
+    <string name="settings_label_speakers_desc">Kennzeichnet in jedem Absatz, wer spricht. Erfordert die Qualität Genau, einen einmaligen Download von %1$d MB und Aufnahmen von bis zu 30 Minuten.</string>
+    <string name="settings_auto_copy_desc">Transkripte automatisch in die Zwischenablage kopieren</string>
+    <string name="settings_auto_delete_audio_desc">Audiodatei nach erfolgreicher Transkription löschen, um Speicherplatz zu sparen</string>
+    <string name="settings_sound_effects_desc">Töne beim Start und Ende der Aufnahme abspielen</string>
+    <string name="settings_haptic_desc">Beim Start und Ende der Aufnahme vibrieren</string>
+    <string name="settings_contribute_voice_desc">Teilen Sie Aufnahmeaudio, Transkript und Sprache, um das Training der Spracherkennung zu unterstützen. Standardmäßig aus, völlig freiwillig.</string>
     <string name="storage_used">Belegt</string>
     <string name="storage_recordings">Aufnahmen</string>
     <string name="storage_total_time">Gesamtdauer</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Kleiner Download, geringere Genauigkeit.</string>
     <string name="engine_accurate">Genau</string>
     <string name="engine_accurate_summary">Ein größeres, für Ihre Sprache gewähltes Modell. Download von 60 bis 490 MB je nach Sprache, langsamer.</string>
-    <string name="format_uncompressed">Unkomprimiert (M4A)</string>
-    <string name="format_compressed">Komprimiert (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, Bitrate folgt der Qualität)</string>
     <string name="quality_low">Niedrig</string>
     <string name="quality_medium">Mittel</string>
     <string name="quality_high">Hoch</string>

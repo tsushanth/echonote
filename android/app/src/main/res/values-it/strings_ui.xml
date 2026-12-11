@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Effetti sonori</string>
     <string name="settings_haptic">Feedback aptico</string>
     <string name="settings_contribute_voice">Contribuisci con dati vocali</string>
+    <string name="settings_section_feedback">Feedback</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_label_speakers_desc">Indica chi sta parlando in ogni paragrafo. Richiede la qualità Accurata, un download una tantum di %1$d MB e registrazioni fino a 30 minuti.</string>
+    <string name="settings_auto_copy_desc">Copia automaticamente le trascrizioni negli appunti</string>
+    <string name="settings_auto_delete_audio_desc">Elimina il file audio dopo la trascrizione riuscita per risparmiare spazio</string>
+    <string name="settings_sound_effects_desc">Riproduci suoni all\'avvio e all\'arresto della registrazione</string>
+    <string name="settings_haptic_desc">Vibra all\'avvio e all\'arresto della registrazione</string>
+    <string name="settings_contribute_voice_desc">Condividi audio, trascrizione e lingua della registrazione per contribuire ad addestrare il riconoscimento vocale. Disattivato per impostazione predefinita, del tutto facoltativo.</string>
     <string name="storage_used">Usato</string>
     <string name="storage_recordings">Registrazioni</string>
     <string name="storage_total_time">Durata totale</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Download piccolo, precisione inferiore.</string>
     <string name="engine_accurate">Accurata</string>
     <string name="engine_accurate_summary">Un modello più grande scelto per la tua lingua. Download da 60 a 490 MB a seconda della lingua, più lento.</string>
-    <string name="format_uncompressed">Non compresso (M4A)</string>
-    <string name="format_compressed">Compresso (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrate in base alla qualità)</string>
     <string name="quality_low">Bassa</string>
     <string name="quality_medium">Media</string>
     <string name="quality_high">Alta</string>

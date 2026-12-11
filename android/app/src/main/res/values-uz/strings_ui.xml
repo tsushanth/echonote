@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Ovoz effektlari</string>
     <string name="settings_haptic">Tebranish aloqasi</string>
     <string name="settings_contribute_voice">Ovoz ma\'lumotlarini ulashish</string>
+    <string name="settings_section_feedback">Qayta aloqa</string>
+    <string name="settings_section_privacy">Maxfiylik</string>
+    <string name="settings_label_speakers_desc">Har bir xatboshida kim gapirayotganini belgilaydi. Aniq sifat, bir martalik %1$d MB yuklab olish va 30 daqiqagacha bo\'lgan yozuvlar talab etiladi.</string>
+    <string name="settings_auto_copy_desc">Transkriptlarni avtomatik ravishda vaqtinchalik xotiraga nusxalash</string>
+    <string name="settings_auto_delete_audio_desc">Joy tejash uchun muvaffaqiyatli transkripsiyadan keyin audio faylni o\'chirish</string>
+    <string name="settings_sound_effects_desc">Yozuv boshlanganda/to\'xtaganda ovoz chalish</string>
+    <string name="settings_haptic_desc">Yozuv boshlanganda/to\'xtaganda tebranish</string>
+    <string name="settings_contribute_voice_desc">Nutqni aniqlashni o\'rgatishga yordam berish uchun yozuv audiosi, transkript va tilni ulashing. Sukut bo\'yicha o\'chiq, butunlay ixtiyoriy.</string>
     <string name="storage_used">Band</string>
     <string name="storage_recordings">Yozuvlar</string>
     <string name="storage_total_time">Umumiy vaqt</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Kichik yuklab olish, past aniqlik.</string>
     <string name="engine_accurate">Aniq</string>
     <string name="engine_accurate_summary">Tilingiz uchun tanlangan kattaroq model. Tilga qarab 60-490 MB yuklab olish, sekinroq.</string>
-    <string name="format_uncompressed">Siqilmagan (M4A)</string>
-    <string name="format_compressed">Siqilgan (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitreyt sifatga mos)</string>
     <string name="quality_low">Past</string>
     <string name="quality_medium">O\'rta</string>
     <string name="quality_high">Yuqori</string>

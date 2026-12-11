@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Imisindo Yemiphumela</string>
     <string name="settings_haptic">Impendulo Yokuthinta</string>
     <string name="settings_contribute_voice">Nikela Ngedatha Yezwi</string>
+    <string name="settings_section_feedback">Impendulo</string>
+    <string name="settings_section_privacy">Ubumfihlo</string>
+    <string name="settings_label_speakers_desc">Maka ukuthi ubani okhulumayo endimeni ngayinye. Idinga ikhwalithi Okunembile, ukulanda kanye kuphela okungu-%1$d MB, nokurekhoda okufika emizuzwini engu-30.</string>
+    <string name="settings_auto_copy_desc">Kopisha imibhalo ngokuzenzakalelayo uye ku-clipboard</string>
+    <string name="settings_auto_delete_audio_desc">Susa ifayela lomsindo ngemuva kokubhala okuyimpumelelo ukonga isikhala</string>
+    <string name="settings_sound_effects_desc">Dlala imisindo lapho ukurekhoda kuqala/kuphela</string>
+    <string name="settings_haptic_desc">Dlidliza lapho ukurekhoda kuqala/kuphela</string>
+    <string name="settings_contribute_voice_desc">Yabelana ngomsindo wokurekhoda, umbhalo, nolimi ukusiza ukuqeqesha ukubonwa kwenkulumo. Kuvaliwe ngokuzenzakalelayo, akuphoqelekile neze.</string>
     <string name="storage_used">Kusetshenzisiwe</string>
     <string name="storage_recordings">Ukuqoshwa</string>
     <string name="storage_total_time">Isikhathi Sonke</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Ukulanda okuncane, ukunemba okuphansi.</string>
     <string name="engine_accurate">Okunembile</string>
     <string name="engine_accurate_summary">Imodeli enkulu ekhethelwe ulimi lwakho. Ukulanda okungu-60-490 MB kuye ngolimi, kunensa.</string>
-    <string name="format_uncompressed">Akucindezelwe (M4A)</string>
-    <string name="format_compressed">Kucindezelwe (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, i-bitrate ilandela ikhwalithi)</string>
     <string name="quality_low">Phansi</string>
     <string name="quality_medium">Maphakathi</string>
     <string name="quality_high">Phezulu</string>

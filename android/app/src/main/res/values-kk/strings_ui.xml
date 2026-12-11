@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Дыбыс әсерлері</string>
     <string name="settings_haptic">Тактильді кері байланыс</string>
     <string name="settings_contribute_voice">Дауыс деректерімен бөлісу</string>
+    <string name="settings_section_feedback">Кері байланыс</string>
+    <string name="settings_section_privacy">Құпиялылық</string>
+    <string name="settings_label_speakers_desc">Әр абзацта кім сөйлеп тұрғанын белгілеңіз. Дәл сапа режимі, бір реттік %1$d MB жүктеу және ұзақтығы 30 минутқа дейінгі жазбалар қажет.</string>
+    <string name="settings_auto_copy_desc">Транскрипттерді буферге автоматты түрде көшіру</string>
+    <string name="settings_auto_delete_audio_desc">Орын үнемдеу үшін транскрипция сәтті аяқталған соң аудио файлды жою</string>
+    <string name="settings_sound_effects_desc">Жазба басталғанда/тоқтағанда дыбыстарды ойнату</string>
+    <string name="settings_haptic_desc">Жазба басталғанда/тоқтағанда діріл беру</string>
+    <string name="settings_contribute_voice_desc">Сөйлеуді тануды оқытуға көмектесу үшін жазба аудиосымен, транскриптімен және тілімен бөлісіңіз. Әдепкіде өшірулі, толықтай міндетті емес.</string>
     <string name="storage_used">Қолданылған</string>
     <string name="storage_recordings">Жазбалар</string>
     <string name="storage_total_time">Жалпы уақыт</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Шағын жүктеме, дәлдігі төмен.</string>
     <string name="engine_accurate">Дәл</string>
     <string name="engine_accurate_summary">Тіліңіз үшін таңдалған үлкенірек модель. Тілге байланысты 60-490 MB жүктеу, баяуырақ.</string>
-    <string name="format_uncompressed">Сығылмаған (M4A)</string>
-    <string name="format_compressed">Сығылған (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, битрейт сапаға байланысты)</string>
     <string name="quality_low">Төмен</string>
     <string name="quality_medium">Орташа</string>
     <string name="quality_high">Жоғары</string>

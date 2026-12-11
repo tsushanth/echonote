@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Ääniefektit</string>
     <string name="settings_haptic">Haptinen palaute</string>
     <string name="settings_contribute_voice">Lahjoita puhedataa</string>
+    <string name="settings_section_feedback">Palaute</string>
+    <string name="settings_section_privacy">Tietosuoja</string>
+    <string name="settings_label_speakers_desc">Merkitse, kuka puhuu kussakin kappaleessa. Vaatii Tarkka-laadun, kertaluonteisen %1$d Mt:n latauksen ja enintään 30 minuutin pituiset tallenteet.</string>
+    <string name="settings_auto_copy_desc">Kopioi litteraatit automaattisesti leikepöydälle</string>
+    <string name="settings_auto_delete_audio_desc">Poista äänitiedosto onnistuneen litteroinnin jälkeen tilan säästämiseksi</string>
+    <string name="settings_sound_effects_desc">Toista äänet tallennuksen alkaessa ja päättyessä</string>
+    <string name="settings_haptic_desc">Värise tallennuksen alkaessa ja päättyessä</string>
+    <string name="settings_contribute_voice_desc">Jaa tallenteen ääni, litteraatti ja kieli puheentunnistuksen kouluttamiseksi. Oletuksena pois päältä, täysin valinnainen.</string>
     <string name="storage_used">Käytössä</string>
     <string name="storage_recordings">Äänitteet</string>
     <string name="storage_total_time">Kokonaisaika</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Pieni lataus, heikompi tarkkuus.</string>
     <string name="engine_accurate">Tarkka</string>
     <string name="engine_accurate_summary">Suurempi malli, joka valitaan kielesi mukaan. Lataus 60-490 Mt kielestä riippuen, hitaampi.</string>
-    <string name="format_uncompressed">Pakkaamaton (M4A)</string>
-    <string name="format_compressed">Pakattu (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bittinopeus mukautuu laatuun)</string>
     <string name="quality_low">Matala</string>
     <string name="quality_medium">Keskitaso</string>
     <string name="quality_high">Korkea</string>

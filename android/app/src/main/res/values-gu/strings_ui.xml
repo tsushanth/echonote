@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">સાઉન્ડ ઇફેક્ટ્સ</string>
     <string name="settings_haptic">હૅપ્ટિક ફીડબૅક</string>
     <string name="settings_contribute_voice">વૉઇસ ડેટાનું યોગદાન આપો</string>
+    <string name="settings_section_feedback">ફીડબૅક</string>
+    <string name="settings_section_privacy">ગોપનીયતા</string>
+    <string name="settings_label_speakers_desc">દરેક ફકરામાં કોણ બોલી રહ્યું છે તે ચિહ્નિત કરો. માટે સચોટ ગુણવત્તા, એક વખતનું %1$d MB ડાઉનલોડ અને 30 મિનિટ સુધીનાં રેકોર્ડિંગ જરૂરી છે.</string>
+    <string name="settings_auto_copy_desc">ટ્રાન્સ્ક્રિપ્ટ આપમેળે ક્લિપબોર્ડ પર કૉપિ કરો</string>
+    <string name="settings_auto_delete_audio_desc">જગ્યા બચાવવા માટે સફળ ટ્રાન્સ્ક્રિપ્શન પછી ઓડિયો ફાઇલ કાઢી નાખો</string>
+    <string name="settings_sound_effects_desc">રેકોર્ડિંગ શરૂ/બંધ થવા પર અવાજ વગાડો</string>
+    <string name="settings_haptic_desc">રેકોર્ડિંગ શરૂ/બંધ થવા પર વાઇબ્રેટ કરો</string>
+    <string name="settings_contribute_voice_desc">સ્પીચ રેકગ્નિશનને તાલીમ આપવામાં મદદ કરવા રેકોર્ડિંગ ઓડિયો, ટ્રાન્સ્ક્રિપ્ટ અને ભાષા શેર કરો. ડિફૉલ્ટ રૂપે બંધ, સંપૂર્ણપણે વૈકલ્પિક.</string>
     <string name="storage_used">વપરાયેલ</string>
     <string name="storage_recordings">રેકોર્ડિંગ</string>
     <string name="storage_total_time">કુલ સમય</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">નાનું ડાઉનલોડ, ઓછી સચોટતા.</string>
     <string name="engine_accurate">સચોટ</string>
     <string name="engine_accurate_summary">તમારી ભાષા માટે પસંદ કરેલું મોટું મોડેલ. ભાષા પ્રમાણે 60-490 MB ડાઉનલોડ, ધીમું.</string>
-    <string name="format_uncompressed">અસંકુચિત (M4A)</string>
-    <string name="format_compressed">સંકુચિત (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, બિટરેટ ગુણવત્તા મુજબ)</string>
     <string name="quality_low">ઓછી</string>
     <string name="quality_medium">મધ્યમ</string>
     <string name="quality_high">ઉચ્ચ</string>

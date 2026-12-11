@@ -25,7 +25,6 @@
     <string name="recording_resume">ดำเนินการต่อ</string>
     <string name="recording_pause">หยุดชั่วคราว</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">สเตอริโอ</string>
     <string name="recording_new_default_title">การบันทึกใหม่</string>
 

@@ -19,7 +19,6 @@
     <string name="recording_resume">Davam et</string>
     <string name="recording_pause">Fasilə</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Yeni yazı</string>
     <string name="playback_back">Geri</string>

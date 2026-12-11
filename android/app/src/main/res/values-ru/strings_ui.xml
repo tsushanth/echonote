@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Звуковые эффекты</string>
     <string name="settings_haptic">Виброотклик</string>
     <string name="settings_contribute_voice">Передавать голосовые данные</string>
+    <string name="settings_section_feedback">Отклик</string>
+    <string name="settings_section_privacy">Конфиденциальность</string>
+    <string name="settings_label_speakers_desc">Отмечать, кто говорит, в каждом абзаце. Требуется качество «Точное», однократная загрузка %1$d МБ и записи длительностью до 30 минут.</string>
+    <string name="settings_auto_copy_desc">Автоматически копировать расшифровки в буфер обмена</string>
+    <string name="settings_auto_delete_audio_desc">Удалять аудиофайл после успешной расшифровки, чтобы сэкономить место</string>
+    <string name="settings_sound_effects_desc">Воспроизводить звуки при начале и остановке записи</string>
+    <string name="settings_haptic_desc">Вибрировать при начале и остановке записи</string>
+    <string name="settings_contribute_voice_desc">Передавайте аудио записи, расшифровку и язык, чтобы помочь обучать распознавание речи. По умолчанию выключено, полностью по желанию.</string>
     <string name="storage_used">Занято</string>
     <string name="storage_recordings">Записи</string>
     <string name="storage_total_time">Общая длительность</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Небольшая загрузка, точность ниже.</string>
     <string name="engine_accurate">Точное</string>
     <string name="engine_accurate_summary">Более крупная модель, подобранная для вашего языка. Загрузка 60–490 МБ в зависимости от языка, работает медленнее.</string>
-    <string name="format_uncompressed">Без сжатия (M4A)</string>
-    <string name="format_compressed">Со сжатием (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, битрейт зависит от качества)</string>
     <string name="quality_low">Низкое</string>
     <string name="quality_medium">Среднее</string>
     <string name="quality_high">Высокое</string>

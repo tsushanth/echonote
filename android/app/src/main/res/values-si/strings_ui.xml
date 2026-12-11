@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">ශබ්ද ප්‍රයෝග</string>
     <string name="settings_haptic">ස්පර්ශ ප්‍රතිචාර</string>
     <string name="settings_contribute_voice">හඬ දත්ත දායක කරන්න</string>
+    <string name="settings_section_feedback">ප්‍රතිචාර</string>
+    <string name="settings_section_privacy">පෞද්ගලිකත්වය</string>
+    <string name="settings_label_speakers_desc">එක් එක් ඡේදයේ කතා කරන්නේ කවුදැයි සලකුණු කරන්න. නිවැරදි ගුණත්වය, එක්වරක් %1$d MB බාගැනීමක් සහ විනාඩි 30 දක්වා පටිගත කිරීම් අවශ්‍ය වේ.</string>
+    <string name="settings_auto_copy_desc">පිටපත් ස්වයංක්‍රීයව ක්ලිප්බෝඩ් එකට පිටපත් කරන්න</string>
+    <string name="settings_auto_delete_audio_desc">ඉඩ ඉතිරි කිරීමට සාර්ථක පිටපත් කිරීමෙන් පසු ශ්‍රව්‍ය ගොනුව මකන්න</string>
+    <string name="settings_sound_effects_desc">පටිගත කිරීම ආරම්භ/නැවැත්වීමේදී ශබ්ද වාදනය කරන්න</string>
+    <string name="settings_haptic_desc">පටිගත කිරීම ආරම්භ/නැවැත්වීමේදී කම්පනය කරන්න</string>
+    <string name="settings_contribute_voice_desc">කථන හඳුනාගැනීම පුහුණු කිරීමට උදව් වීම සඳහා පටිගත ශ්‍රව්‍ය, පිටපත සහ භාෂාව බෙදාගන්න. පෙරනිමියෙන් ක්‍රියාවිරහිතයි, සම්පූර්ණයෙන්ම විකල්පයි.</string>
     <string name="storage_used">භාවිත කළ</string>
     <string name="storage_recordings">පටිගත කිරීම්</string>
     <string name="storage_total_time">මුළු කාලය</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">කුඩා බාගැනීමක්, අඩු නිවැරදි බවක්.</string>
     <string name="engine_accurate">නිවැරදි</string>
     <string name="engine_accurate_summary">ඔබේ භාෂාව සඳහා තෝරාගත් විශාල ආකෘතියක්. භාෂාව අනුව 60-490 MB බාගැනීමක්, මන්දගාමීයි.</string>
-    <string name="format_uncompressed">සම්පීඩනය නොකළ (M4A)</string>
-    <string name="format_compressed">සම්පීඩිත (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, බිට්රේටය ගුණත්වයට අනුව)</string>
     <string name="quality_low">අඩු</string>
     <string name="quality_medium">මධ්‍යම</string>
     <string name="quality_high">ඉහළ</string>

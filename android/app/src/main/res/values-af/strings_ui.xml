@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Klankeffekte</string>
     <string name="settings_haptic">Haptiese terugvoer</string>
     <string name="settings_contribute_voice">Dra stemdata by</string>
+    <string name="settings_section_feedback">Terugvoer</string>
+    <string name="settings_section_privacy">Privaatheid</string>
+    <string name="settings_label_speakers_desc">Merk wie in elke paragraaf praat. Vereis Akkurate gehalte, \'n eenmalige aflaai van %1$d MB, en opnames van tot 30 minute.</string>
+    <string name="settings_auto_copy_desc">Kopieer transkripsies outomaties na die knipbord</string>
+    <string name="settings_auto_delete_audio_desc">Vee die oudiolêer uit ná suksesvolle transkripsie om spasie te bespaar</string>
+    <string name="settings_sound_effects_desc">Speel klanke wanneer opname begin/stop</string>
+    <string name="settings_haptic_desc">Vibreer wanneer opname begin/stop</string>
+    <string name="settings_contribute_voice_desc">Deel opname-oudio, transkripsie en taal om spraakherkenning te help oplei. By verstek af, heeltemal opsioneel.</string>
     <string name="storage_used">Gebruik</string>
     <string name="storage_recordings">Opnames</string>
     <string name="storage_total_time">Totale tyd</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Klein aflaai, laer akkuraatheid.</string>
     <string name="engine_accurate">Akkuraat</string>
     <string name="engine_accurate_summary">\'n Groter model wat vir jou taal gekies is. 60-490 MB-aflaai, afhangend van die taal, stadiger.</string>
-    <string name="format_uncompressed">Ongekomprimeer (M4A)</string>
-    <string name="format_compressed">Gekomprimeer (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bistempo volg gehalte)</string>
     <string name="quality_low">Laag</string>
     <string name="quality_medium">Medium</string>
     <string name="quality_high">Hoog</string>

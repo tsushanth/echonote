@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Səs effektləri</string>
     <string name="settings_haptic">Vibrasiya cavabı</string>
     <string name="settings_contribute_voice">Səs məlumatları ilə töhfə ver</string>
+    <string name="settings_section_feedback">Rəy</string>
+    <string name="settings_section_privacy">Məxfilik</string>
+    <string name="settings_label_speakers_desc">Hər paraqrafda kimin danışdığını qeyd edin. Dəqiq keyfiyyət, birdəfəlik %1$d MB endirmə və 30 dəqiqəyə qədər qeydlər tələb olunur.</string>
+    <string name="settings_auto_copy_desc">Transkriptləri avtomatik olaraq mübadilə buferinə kopyala</string>
+    <string name="settings_auto_delete_audio_desc">Yer qənaət etmək üçün uğurlu transkripsiyadan sonra audio faylı sil</string>
+    <string name="settings_sound_effects_desc">Qeydin başlanğıcında/dayandırılmasında səs çal</string>
+    <string name="settings_haptic_desc">Qeydin başlanğıcında/dayandırılmasında vibrasiya et</string>
+    <string name="settings_contribute_voice_desc">Nitq tanımanın təliminə kömək etmək üçün qeyd audiosunu, transkripti və dili paylaş. Standart olaraq söndürülüb, tamamilə könüllüdür.</string>
     <string name="storage_used">İstifadə olunan</string>
     <string name="storage_recordings">Yazılar</string>
     <string name="storage_total_time">Ümumi vaxt</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Kiçik yükləmə, aşağı dəqiqlik.</string>
     <string name="engine_accurate">Dəqiq</string>
     <string name="engine_accurate_summary">Diliniz üçün seçilmiş daha böyük model. Dildən asılı olaraq 60-490 MB yükləmə, daha yavaş.</string>
-    <string name="format_uncompressed">Sıxılmamış (M4A)</string>
-    <string name="format_compressed">Sıxılmış (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrat keyfiyyətə uyğundur)</string>
     <string name="quality_low">Aşağı</string>
     <string name="quality_medium">Orta</string>
     <string name="quality_high">Yüksək</string>

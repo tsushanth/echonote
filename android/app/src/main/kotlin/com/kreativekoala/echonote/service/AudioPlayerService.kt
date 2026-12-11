@@ -65,7 +65,7 @@ class AudioPlayerService @Inject constructor(
                         _isPlaying.value = false
                         _currentPositionMs.value = 0L
                         stopPositionUpdates()
-                        player.seekTo(0)
+                        stayPausedAtStart(player)
                         onPlaybackEnded?.invoke()
                     }
                 }
@@ -134,12 +134,12 @@ class AudioPlayerService @Inject constructor(
         exoPlayer?.skipSilenceEnabled = enabled
     }
 
-    fun skipForward(ms: Long = 15_000L) {
+    fun skipForward(ms: Long = SKIP_FORWARD_MS) {
         val newPos = (_currentPositionMs.value + ms).coerceAtMost(_durationMs.value)
         seekTo(newPos)
     }
 
-    fun skipBackward(ms: Long = 15_000L) {
+    fun skipBackward(ms: Long = SKIP_BACK_MS) {
         val newPos = (_currentPositionMs.value - ms).coerceAtLeast(0L)
         seekTo(newPos)
     }
@@ -290,8 +290,21 @@ class AudioPlayerService @Inject constructor(
     }
 
     companion object {
+        /** Length of the skip buttons. The icons and the "Skip forward 15s" labels say 15; change them together. */
+        const val SKIP_FORWARD_MS = 15_000L
+        const val SKIP_BACK_MS = 15_000L
+
         /** Keeps a speed within the 0.5x to 2.0x the player offers; a stored NaN falls back to 1.0x. */
         fun clampSpeed(speed: Float): Float = if (speed.isNaN()) 1.0f else speed.coerceIn(0.5f, 2.0f)
+
+        /**
+         * What to do when a recording plays to its end: pause first, then go back to the start. Seeking to 0 alone
+         * leaves playWhenReady true, so the player starts the recording again and plays it in a loop.
+         */
+        fun stayPausedAtStart(player: Player) {
+            player.pause()
+            player.seekTo(0)
+        }
     }
 }
 

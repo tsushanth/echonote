@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Дууны эффект</string>
     <string name="settings_haptic">Чичиргээт хариу</string>
     <string name="settings_contribute_voice">Дууны өгөгдөл хандивлах</string>
+    <string name="settings_section_feedback">Хариу үйлдэл</string>
+    <string name="settings_section_privacy">Нууцлал</string>
+    <string name="settings_label_speakers_desc">Догол мөр бүрт хэн ярьж байгааг тэмдэглэнэ. Нарийвчлалтай чанар, нэг удаагийн %1$d MB татаалт, 30 минутаас ихгүй бичлэг шаардлагатай.</string>
+    <string name="settings_auto_copy_desc">Бичвэрийг автоматаар санах ойн самбарт хуулна</string>
+    <string name="settings_auto_delete_audio_desc">Амжилттай бичвэрлэсний дараа аудио файлыг устгаж, зай хэмнэнэ</string>
+    <string name="settings_sound_effects_desc">Бичлэг эхлэх/зогсох үед дуу гаргана</string>
+    <string name="settings_haptic_desc">Бичлэг эхлэх/зогсох үед чичирнэ</string>
+    <string name="settings_contribute_voice_desc">Яриа таних системийг сургахад туслахын тулд бичлэгийн аудио, бичвэр болон хэлийг хуваалцана. Анхдагчаар унтраалттай, бүрэн сонголттой.</string>
     <string name="storage_used">Ашигласан</string>
     <string name="storage_recordings">Бичлэгүүд</string>
     <string name="storage_total_time">Нийт хугацаа</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Бага татаж авалт, нарийвчлал багатай.</string>
     <string name="engine_accurate">Нарийвчлалтай</string>
     <string name="engine_accurate_summary">Таны хэлэнд зориулан сонгосон илүү том загвар. Хэлнээс хамааран 60-490 MB татаж авалт, удаан.</string>
-    <string name="format_uncompressed">Шахаагүй (M4A)</string>
-    <string name="format_compressed">Шахсан (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, битрейт чанарыг дагана)</string>
     <string name="quality_low">Бага</string>
     <string name="quality_medium">Дунд</string>
     <string name="quality_high">Өндөр</string>
