@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Tusaidie kurekebisha matatizo?</string>
-    <string name="lifecycle_consent_body">Ruhusu ClearVoice itume taarifa zisizotambulisha za matumizi kwenye seva yetu wenyewe mara moja kwa siku: kitambulisho cha nasibu kilichotengenezwa kwenye simu yako, toleo la programu, siku uliyoisakinisha, modeli ya simu yako na toleo la Android, mipangilio ya nchi na lugha, idadi ya mara ulizofungua programu, na skrini ya mwisho au msimbo wa hitilafu. Tunazitumia kutafuta na kurekebisha matatizo. Hatutumi kamwe rekodi zako, nakala za maandishi, majina ya rekodi wala eneo ulipo. Likitokea tatizo, tunaweza pia kukuuliza swali moja fupi ambalo unaweza kuliruka. Unaweza kuzima hili katika Mipangilio wakati wowote.</string>
     <string name="lifecycle_consent_allow">Ruhusu</string>
-    <string name="lifecycle_consent_decline">Hapana, asante</string>
     <string name="lifecycle_setting_title">Shiriki taarifa zisizotambulisha za matumizi</string>
     <string name="lifecycle_setting_desc">Mara moja kwa siku, hutuma kitambulisho cha nasibu, toleo la programu, modeli ya simu, toleo la Android, nchi, lugha, mara ngapi unafungua programu na skrini ya mwisho au msimbo wa hitilafu kwenye seva yetu. Kamwe rekodi au nakala zako za maandishi. Pia inaruhusu swali moja fupi baada ya tatizo.</string>
     <string name="lifecycle_prompt_title">Kuna kitu hakifanyi kazi?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Haikuwa ikifanya kazi vizuri</string>
     <string name="lifecycle_chip_other_app">Natumia programu nyingine</string>
     <string name="lifecycle_chip_not_needed">Sikuihitaji</string>
+    <string name="lifecycle_notice_title">Taarifa zisizo na jina za matumizi</string>
+    <string name="lifecycle_notice_body_info">Mara moja kwa siku, ClearVoice hutuma taarifa zisizo na jina za matumizi kwenye seva yetu wenyewe: kitambulisho cha nasibu kilichotengenezwa kwenye simu yako, toleo la programu, siku uliyoisakinisha, modeli ya simu yako na toleo la Android, mipangilio ya nchi na lugha, idadi ya mara ulizofungua programu, na skrini ya mwisho au msimbo wa hitilafu. Tunazitumia kutafuta na kurekebisha matatizo. Hatutumi kamwe rekodi zako, nakala za maandishi, vichwa vya rekodi au eneo lako. Jambo likienda vibaya, huenda pia tukakuuliza swali moja fupi ambalo unaweza kulirukia. Unaweza kuzima hili wakati wowote katika Mipangilio.</string>
+    <string name="lifecycle_notice_body_ask">Ruhusu ClearVoice itume taarifa zisizo na jina za matumizi kwenye seva yetu wenyewe mara moja kwa siku: kitambulisho cha nasibu kilichotengenezwa kwenye simu yako, toleo la programu, siku uliyoisakinisha, modeli ya simu yako na toleo la Android, mipangilio ya nchi na lugha, idadi ya mara ulizofungua programu, na skrini ya mwisho au msimbo wa hitilafu. Tunazitumia kutafuta na kurekebisha matatizo. Hatutumi kamwe rekodi zako, nakala za maandishi, vichwa vya rekodi au eneo lako. Hakuna kitakachotumwa isipokuwa ukigusa Ruhusu. Jambo likienda vibaya, huenda pia tukakuuliza swali moja fupi ambalo unaweza kulirukia. Unaweza kubadilisha hili wakati wowote katika Mipangilio.</string>
+    <string name="lifecycle_notice_ok">Sawa</string>
 </resources>

@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Pomożesz nam naprawiać problemy?</string>
-    <string name="lifecycle_consent_body">Zezwól, aby ClearVoice raz dziennie wysyłał anonimowe informacje o użytkowaniu na nasz własny serwer: losowy identyfikator utworzony na Twoim telefonie, wersję aplikacji, dzień instalacji, model telefonu i wersję systemu Android, ustawienia kraju i języka, liczbę otwarć aplikacji oraz ostatni ekran lub kod błędu. Używamy ich do wykrywania i naprawiania problemów. Nigdy nie wysyłamy Twoich nagrań, transkrypcji, tytułów ani lokalizacji. Jeśli coś pójdzie nie tak, możemy też zadać Ci jedno krótkie pytanie, które możesz pominąć. W każdej chwili możesz to wyłączyć w Ustawieniach.</string>
     <string name="lifecycle_consent_allow">Zezwól</string>
-    <string name="lifecycle_consent_decline">Nie, dziękuję</string>
     <string name="lifecycle_setting_title">Udostępniaj anonimowe informacje o użytkowaniu</string>
     <string name="lifecycle_setting_desc">Raz dziennie wysyła na nasz serwer losowy identyfikator, wersję aplikacji, model telefonu, wersję systemu Android, kraj, język, informację o tym, jak często otwierasz aplikację, oraz ostatni ekran lub kod błędu. Nigdy Twoich nagrań ani transkrypcji. Pozwala też zadać jedno krótkie pytanie po wystąpieniu problemu.</string>
     <string name="lifecycle_prompt_title">Coś nie działa?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Działało niedobrze</string>
     <string name="lifecycle_chip_other_app">Używam innej aplikacji</string>
     <string name="lifecycle_chip_not_needed">To nie było mi potrzebne</string>
+    <string name="lifecycle_notice_title">Anonimowe informacje o użyciu</string>
+    <string name="lifecycle_notice_body_info">Raz dziennie ClearVoice wysyła anonimowe informacje o użyciu na nasz własny serwer: losowy identyfikator utworzony na Twoim telefonie, wersję aplikacji, dzień instalacji, model telefonu i wersję systemu Android, ustawienia kraju i języka, liczbę otwarć aplikacji oraz ostatni ekran lub kod błędu. Używamy ich do wykrywania i naprawiania problemów. Nigdy nie wysyłamy Twoich nagrań, transkrypcji, tytułów ani lokalizacji. Jeśli coś pójdzie nie tak, możemy też zadać Ci jedno krótkie pytanie, które możesz pominąć. Możesz to wyłączyć w dowolnym momencie w Ustawieniach.</string>
+    <string name="lifecycle_notice_body_ask">Zezwól aplikacji ClearVoice na wysyłanie raz dziennie anonimowych informacji o użyciu na nasz własny serwer: losowy identyfikator utworzony na Twoim telefonie, wersję aplikacji, dzień instalacji, model telefonu i wersję systemu Android, ustawienia kraju i języka, liczbę otwarć aplikacji oraz ostatni ekran lub kod błędu. Używamy ich do wykrywania i naprawiania problemów. Nigdy nie wysyłamy Twoich nagrań, transkrypcji, tytułów ani lokalizacji. Nic nie jest wysyłane, dopóki nie klikniesz Zezwól. Jeśli coś pójdzie nie tak, możemy też zadać Ci jedno krótkie pytanie, które możesz pominąć. Możesz to zmienić w dowolnym momencie w Ustawieniach.</string>
+    <string name="lifecycle_notice_ok">OK</string>
 </resources>

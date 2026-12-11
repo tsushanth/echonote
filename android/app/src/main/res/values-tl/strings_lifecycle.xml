@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Tulungan kaming ayusin ang mga problema?</string>
-    <string name="lifecycle_consent_body">Payagan ang ClearVoice na magpadala ng hindi nakikilalang impormasyon sa paggamit sa sarili naming server isang beses kada araw: isang random na ID na ginawa sa iyong telepono, ang bersyon ng app, ang araw na na-install mo ito, ang modelo ng iyong telepono at bersyon ng Android, ang mga setting ng bansa at wika, kung ilang beses mong binuksan ang app, at ang huling screen o error code. Ginagamit namin ito upang maghanap at mag-ayos ng mga problema. Hindi namin kailanman ipinapadala ang iyong mga recording, transcript, pamagat o lokasyon. Kung may magkamali, maaari ka rin naming tanungin ng isang maikling tanong na maaari mong laktawan. Maaari mo itong i-off sa Settings anumang oras.</string>
     <string name="lifecycle_consent_allow">Payagan</string>
-    <string name="lifecycle_consent_decline">Hindi, salamat</string>
     <string name="lifecycle_setting_title">Magbahagi ng hindi nakikilalang impormasyon sa paggamit</string>
     <string name="lifecycle_setting_desc">Isang beses kada araw, nagpapadala ng random na ID, bersyon ng app, modelo ng telepono, bersyon ng Android, bansa, wika, kung gaano mo kadalas buksan ang app at ang huling screen o error code sa aming server. Hindi kailanman ang iyong mga recording o transcript. Pinapayagan din ang isang maikling tanong pagkatapos ng problema.</string>
     <string name="lifecycle_prompt_title">May hindi gumagana?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Hindi ito gumagana nang maayos</string>
     <string name="lifecycle_chip_other_app">Gumagamit ako ng ibang app</string>
     <string name="lifecycle_chip_not_needed">Hindi ko ito kailangan</string>
+    <string name="lifecycle_notice_title">Anonymous na impormasyon sa paggamit</string>
+    <string name="lifecycle_notice_body_info">Isang beses kada araw, nagpapadala ang ClearVoice ng anonymous na impormasyon sa paggamit sa sarili naming server: isang random na ID na ginawa sa iyong telepono, ang bersyon ng app, ang araw na na-install mo ito, ang modelo ng iyong telepono at bersyon ng Android, ang iyong mga setting ng bansa at wika, kung ilang beses mong binuksan ang app, at ang huling screen o error code. Ginagamit namin ito para maghanap at mag-ayos ng mga problema. Hindi namin kailanman ipinapadala ang iyong mga recording, transcript, pamagat, o lokasyon. Kung may magkamali, maaari ka rin naming tanungin ng isang maikling tanong na puwede mong laktawan. Maaari mo itong i-off anumang oras sa Mga Setting.</string>
+    <string name="lifecycle_notice_body_ask">Payagan ang ClearVoice na magpadala ng anonymous na impormasyon sa paggamit sa sarili naming server isang beses kada araw: isang random na ID na ginawa sa iyong telepono, ang bersyon ng app, ang araw na na-install mo ito, ang modelo ng iyong telepono at bersyon ng Android, ang iyong mga setting ng bansa at wika, kung ilang beses mong binuksan ang app, at ang huling screen o error code. Ginagamit namin ito para maghanap at mag-ayos ng mga problema. Hindi namin kailanman ipinapadala ang iyong mga recording, transcript, pamagat, o lokasyon. Walang ipapadala maliban kung tatapikin mo ang Payagan. Kung may magkamali, maaari ka rin naming tanungin ng isang maikling tanong na puwede mong laktawan. Maaari mo itong baguhin anumang oras sa Mga Setting.</string>
+    <string name="lifecycle_notice_ok">OK</string>
 </resources>

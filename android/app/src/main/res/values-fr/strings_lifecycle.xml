@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Aidez-nous à résoudre les problèmes ?</string>
-    <string name="lifecycle_consent_body">Autorisez ClearVoice à envoyer des informations d\'utilisation anonymes à notre propre serveur une fois par jour : un identifiant aléatoire créé sur votre téléphone, la version de l\'application, le jour de l\'installation, le modèle de votre téléphone et la version d\'Android, vos paramètres de pays et de langue, le nombre de fois où vous avez ouvert l\'application, ainsi que le dernier écran ou code d\'erreur. Nous les utilisons pour trouver et corriger les problèmes. Nous n\'envoyons jamais vos enregistrements, transcriptions, titres ni votre position. En cas de problème, nous pouvons aussi vous poser une courte question à laquelle vous pouvez ne pas répondre. Vous pouvez désactiver cette option à tout moment dans les Paramètres.</string>
     <string name="lifecycle_consent_allow">Autoriser</string>
-    <string name="lifecycle_consent_decline">Non merci</string>
     <string name="lifecycle_setting_title">Partager des informations d\'utilisation anonymes</string>
     <string name="lifecycle_setting_desc">Une fois par jour, envoie à notre serveur un identifiant aléatoire, la version de l\'application, le modèle du téléphone, la version d\'Android, le pays, la langue, la fréquence d\'ouverture de l\'application et le dernier écran ou code d\'erreur. Jamais vos enregistrements ni vos transcriptions. Autorise aussi une courte question après un problème.</string>
     <string name="lifecycle_prompt_title">Quelque chose ne fonctionne pas ?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Cela ne fonctionnait pas bien</string>
     <string name="lifecycle_chip_other_app">J\'utilise une autre application</string>
     <string name="lifecycle_chip_not_needed">Je n\'en avais pas besoin</string>
+    <string name="lifecycle_notice_title">Informations d\'utilisation anonymes</string>
+    <string name="lifecycle_notice_body_info">Une fois par jour, ClearVoice envoie des informations d\'utilisation anonymes à notre propre serveur : un identifiant aléatoire créé sur votre téléphone, la version de l\'application, le jour de l\'installation, le modèle de votre téléphone et la version d\'Android, vos paramètres de pays et de langue, le nombre d\'ouvertures de l\'application, ainsi que le dernier écran affiché ou le dernier code d\'erreur. Nous les utilisons pour détecter et corriger les problèmes. Nous n\'envoyons jamais vos enregistrements, vos transcriptions, vos titres ni votre position. En cas de problème, nous pouvons aussi vous poser une courte question, à laquelle vous pouvez ne pas répondre. Vous pouvez désactiver cette option à tout moment dans les Paramètres.</string>
+    <string name="lifecycle_notice_body_ask">Autorisez-vous ClearVoice à envoyer une fois par jour des informations d\'utilisation anonymes à notre propre serveur : un identifiant aléatoire créé sur votre téléphone, la version de l\'application, le jour de l\'installation, le modèle de votre téléphone et la version d\'Android, vos paramètres de pays et de langue, le nombre d\'ouvertures de l\'application, ainsi que le dernier écran affiché ou le dernier code d\'erreur. Nous les utilisons pour détecter et corriger les problèmes. Nous n\'envoyons jamais vos enregistrements, vos transcriptions, vos titres ni votre position. Rien n\'est envoyé tant que vous n\'appuyez pas sur Autoriser. En cas de problème, nous pouvons aussi vous poser une courte question, à laquelle vous pouvez ne pas répondre. Vous pouvez modifier ce choix à tout moment dans les Paramètres.</string>
+    <string name="lifecycle_notice_ok">OK</string>
 </resources>

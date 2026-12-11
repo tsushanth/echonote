@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">幫我們解決問題？</string>
-    <string name="lifecycle_consent_body">允許 ClearVoice 每日向我們自家的伺服器發送一次匿名使用資料：在您手機上產生的隨機 ID、應用程式版本、安裝日期、手機型號及 Android 版本、國家／地區及語言設定、開啟應用程式的次數，以及最後所在的畫面或錯誤代碼。我們會利用這些資料找出並修正問題。我們絕不會發送您的錄音、逐字稿、標題或位置。如果出現問題，我們也可能向您提出一個可略過的簡短問題。您可隨時在設定中關閉此功能。</string>
     <string name="lifecycle_consent_allow">允許</string>
-    <string name="lifecycle_consent_decline">不用了</string>
     <string name="lifecycle_setting_title">分享匿名使用資料</string>
     <string name="lifecycle_setting_desc">每日一次，向我們的伺服器發送隨機 ID、應用程式版本、手機型號、Android 版本、國家／地區、語言、開啟應用程式的頻率，以及最後所在的畫面或錯誤代碼。絕不會發送您的錄音或逐字稿。同時容許在出現問題後詢問一個簡短問題。</string>
     <string name="lifecycle_prompt_title">有東西未能正常運作嗎？</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">運作欠佳</string>
     <string name="lifecycle_chip_other_app">我用另一個應用程式</string>
     <string name="lifecycle_chip_not_needed">我不需要它</string>
+    <string name="lifecycle_notice_title">匿名使用資料</string>
+    <string name="lifecycle_notice_body_info">ClearVoice 每日會向我們自己的伺服器傳送一次匿名使用資料：在你手機上產生的隨機 ID、應用程式版本、安裝日期、手機型號和 Android 版本、國家／地區及語言設定、開啟應用程式的次數，以及最後一個畫面或錯誤代碼。我們會利用這些資料找出並修正問題。我們絕不會傳送你的錄音、文字記錄、標題或位置。如果出現問題，我們亦可能向你提出一條可以略過的簡短問題。你可隨時在「設定」中關閉此功能。</string>
+    <string name="lifecycle_notice_body_ask">允許 ClearVoice 每日向我們自己的伺服器傳送一次匿名使用資料：在你手機上產生的隨機 ID、應用程式版本、安裝日期、手機型號和 Android 版本、國家／地區及語言設定、開啟應用程式的次數，以及最後一個畫面或錯誤代碼。我們會利用這些資料找出並修正問題。我們絕不會傳送你的錄音、文字記錄、標題或位置。除非你點按「允許」，否則不會傳送任何資料。如果出現問題，我們亦可能向你提出一條可以略過的簡短問題。你可隨時在「設定」中更改此選項。</string>
+    <string name="lifecycle_notice_ok">好</string>
 </resources>

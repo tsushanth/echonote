@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Pomůžete nám opravit problémy?</string>
-    <string name="lifecycle_consent_body">Povolte aplikaci ClearVoice jednou denně odesílat anonymní informace o používání na náš vlastní server: náhodné ID vytvořené ve vašem telefonu, verzi aplikace, den instalace, model telefonu a verzi systému Android, nastavení země a jazyka, kolikrát jste aplikaci otevřeli a poslední obrazovku nebo kód chyby. Používáme je k nalezení a opravě problémů. Nikdy neodesíláme vaše nahrávky, přepisy, názvy ani polohu. Pokud se něco pokazí, můžeme vám také položit jednu krátkou otázku, kterou můžete přeskočit. Toto můžete kdykoli vypnout v Nastavení.</string>
     <string name="lifecycle_consent_allow">Povolit</string>
-    <string name="lifecycle_consent_decline">Ne, děkuji</string>
     <string name="lifecycle_setting_title">Sdílet anonymní informace o používání</string>
     <string name="lifecycle_setting_desc">Jednou denně odešle na náš server náhodné ID, verzi aplikace, model telefonu, verzi systému Android, zemi, jazyk, jak často aplikaci otevíráte a poslední obrazovku nebo kód chyby. Nikdy vaše nahrávky ani přepisy. Umožňuje také jednu krátkou otázku po problému.</string>
     <string name="lifecycle_prompt_title">Něco nefunguje?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Nefungovalo to dobře</string>
     <string name="lifecycle_chip_other_app">Používám jinou aplikaci</string>
     <string name="lifecycle_chip_not_needed">Nepotřeboval(a) jsem to</string>
+    <string name="lifecycle_notice_title">Anonymní informace o používání</string>
+    <string name="lifecycle_notice_body_info">Jednou denně ClearVoice odesílá anonymní informace o používání na náš vlastní server: náhodné ID vytvořené ve vašem telefonu, verzi aplikace, den instalace, model telefonu a verzi systému Android, nastavení země a jazyka, kolikrát jste aplikaci otevřeli a poslední obrazovku nebo kód chyby. Používáme je k hledání a opravě problémů. Nikdy neodesíláme vaše nahrávky, přepisy, názvy ani polohu. Pokud se něco pokazí, můžeme vám také položit jednu krátkou otázku, kterou můžete přeskočit. Můžete to kdykoli vypnout v Nastavení.</string>
+    <string name="lifecycle_notice_body_ask">Povolte aplikaci ClearVoice jednou denně odesílat anonymní informace o používání na náš vlastní server: náhodné ID vytvořené ve vašem telefonu, verzi aplikace, den instalace, model telefonu a verzi systému Android, nastavení země a jazyka, kolikrát jste aplikaci otevřeli a poslední obrazovku nebo kód chyby. Používáme je k hledání a opravě problémů. Nikdy neodesíláme vaše nahrávky, přepisy, názvy ani polohu. Dokud nepoklepete na Povolit, nic se neodesílá. Pokud se něco pokazí, můžeme vám také položit jednu krátkou otázku, kterou můžete přeskočit. Můžete to kdykoli změnit v Nastavení.</string>
+    <string name="lifecycle_notice_ok">Rozumím</string>
 </resources>

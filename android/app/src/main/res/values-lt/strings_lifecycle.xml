@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Padėkite mums taisyti problemas?</string>
-    <string name="lifecycle_consent_body">Leiskite ClearVoice kartą per dieną siųsti anoniminę naudojimo informaciją į mūsų pačių serverį: telefone sukurtą atsitiktinį ID, programos versiją, įdiegimo dieną, telefono modelį ir Android versiją, šalies ir kalbos nustatymus, kiek kartų atidarėte programą ir paskutinį ekraną arba klaidos kodą. Naudojame tai problemoms rasti ir taisyti. Niekada nesiunčiame jūsų įrašų, transkripcijų, pavadinimų ar buvimo vietos. Jei kas nors nepavyks, galime paklausti ir vieno trumpo klausimo, į kurį galite neatsakyti. Šią funkciją bet kada galite išjungti nustatymuose.</string>
     <string name="lifecycle_consent_allow">Leisti</string>
-    <string name="lifecycle_consent_decline">Ne, ačiū</string>
     <string name="lifecycle_setting_title">Dalytis anonimine naudojimo informacija</string>
     <string name="lifecycle_setting_desc">Kartą per dieną į mūsų serverį siunčia atsitiktinį ID, programos versiją, telefono modelį, Android versiją, šalį, kalbą, kaip dažnai atidarote programą ir paskutinį ekraną arba klaidos kodą. Niekada nesiunčia jūsų įrašų ar transkripcijų. Taip pat leidžia po problemos užduoti vieną trumpą klausimą.</string>
     <string name="lifecycle_prompt_title">Kažkas neveikia?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Veikė prastai</string>
     <string name="lifecycle_chip_other_app">Naudoju kitą programą</string>
     <string name="lifecycle_chip_not_needed">Man to nereikėjo</string>
+    <string name="lifecycle_notice_title">Anoniminė naudojimo informacija</string>
+    <string name="lifecycle_notice_body_info">Kartą per dieną ClearVoice siunčia anoniminę naudojimo informaciją į mūsų pačių serverį: atsitiktinį ID, sukurtą jūsų telefone, programos versiją, įdiegimo dieną, telefono modelį ir Android versiją, šalies ir kalbos nustatymus, kiek kartų atidarėte programą, ir paskutinį ekraną arba klaidos kodą. Naudojame tai problemoms rasti ir taisyti. Niekada nesiunčiame jūsų įrašų, transkripcijų, pavadinimų ar vietos. Jei kas nors nepavyksta, taip pat galime užduoti vieną trumpą klausimą, į kurį galite neatsakyti. Tai galite bet kada išjungti Nustatymuose.</string>
+    <string name="lifecycle_notice_body_ask">Leiskite ClearVoice kartą per dieną siųsti anoniminę naudojimo informaciją į mūsų pačių serverį: atsitiktinį ID, sukurtą jūsų telefone, programos versiją, įdiegimo dieną, telefono modelį ir Android versiją, šalies ir kalbos nustatymus, kiek kartų atidarėte programą, ir paskutinį ekraną arba klaidos kodą. Naudojame tai problemoms rasti ir taisyti. Niekada nesiunčiame jūsų įrašų, transkripcijų, pavadinimų ar vietos. Niekas nesiunčiama, nebent palieskite Leisti. Jei kas nors nepavyksta, taip pat galime užduoti vieną trumpą klausimą, į kurį galite neatsakyti. Tai galite bet kada pakeisti Nustatymuose.</string>
+    <string name="lifecycle_notice_ok">Gerai</string>
 </resources>

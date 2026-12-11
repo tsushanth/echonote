@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Optional anonymous usage information (lifecycle capture). Shown only when the feature is switched on remotely. -->
-    <string name="lifecycle_consent_title">Help us fix problems?</string>
-    <string name="lifecycle_consent_body">Allow ClearVoice to send anonymous usage information to our own server once a day: a random ID made on your phone, the app version, the day you installed it, your phone model and Android version, your country and language settings, how many times you opened the app, and the last screen or error code. We use it to find and fix problems. We never send your recordings, transcripts, titles or location. If something goes wrong, we may also ask you one short question that you can skip. You can turn this off in Settings at any time.</string>
     <string name="lifecycle_consent_allow">Allow</string>
-    <string name="lifecycle_consent_decline">No thanks</string>
     <string name="lifecycle_setting_title">Share anonymous usage information</string>
     <string name="lifecycle_setting_desc">Once a day, sends a random ID, app version, phone model, Android version, country, language, how often you open the app and the last screen or error code to our server. Never your recordings or transcripts. Also allows one short question after a problem.</string>
     <string name="lifecycle_prompt_title">Is something not working?</string>
@@ -21,4 +18,8 @@
     <string name="lifecycle_chip_not_working">It was not working well</string>
     <string name="lifecycle_chip_other_app">I use another app</string>
     <string name="lifecycle_chip_not_needed">I did not need it</string>
+    <string name="lifecycle_notice_title">Anonymous usage information</string>
+    <string name="lifecycle_notice_body_info">Once a day, ClearVoice sends anonymous usage information to our own server: a random ID made on your phone, the app version, the day you installed it, your phone model and Android version, your country and language settings, how many times you opened the app, and the last screen or error code. We use it to find and fix problems. We never send your recordings, transcripts, titles or location. If something goes wrong, we may also ask you one short question that you can skip. You can turn this off at any time in Settings.</string>
+    <string name="lifecycle_notice_body_ask">Allow ClearVoice to send anonymous usage information to our own server once a day: a random ID made on your phone, the app version, the day you installed it, your phone model and Android version, your country and language settings, how many times you opened the app, and the last screen or error code. We use it to find and fix problems. We never send your recordings, transcripts, titles or location. Nothing is sent unless you tap Allow. If something goes wrong, we may also ask you one short question that you can skip. You can change this at any time in Settings.</string>
+    <string name="lifecycle_notice_ok">OK</string>
 </resources>

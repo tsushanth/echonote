@@ -47,10 +47,10 @@ class LifecycleGateTest {
         assertFalse(on(testEnv = true, remote = true, default = true))
     }
 
-    @Test fun nothingRunsWithoutTheAnswerAllow() {
-        for (c in listOf(ConsentChoice.UNSET, ConsentChoice.DECLINED)) assertFalse(LifecycleGate.active(true, c))
-        assertTrue(LifecycleGate.active(true, ConsentChoice.GRANTED))
-        assertFalse("switch off beats a stored Allow", LifecycleGate.active(false, ConsentChoice.GRANTED))
+    @Test fun theSwitchAndConsentBothHaveToHold() {
+        assertTrue(LifecycleGate.active(true, true))
+        assertFalse(LifecycleGate.active(true, false))
+        assertFalse("switch off beats any consent", LifecycleGate.active(false, true))
     }
 
     @Test fun theStoredRemoteValueIsThreeStateAndMatchesWhatAppFlagsWrites() {
@@ -76,7 +76,7 @@ class LifecycleGateTest {
         assertTrue(gradle.contains("clearvoice.lifecycleUrl") && gradle.contains("clearvoice.lifecycleKey"))
     }
 
-    // ---- consent -----------------------------------------------------------------------------------------------------------
+    // ---- consent store -----------------------------------------------------------------------------------------------------
 
     private class MapStore : KeyValueStore {
         val map = HashMap<String, String>()
@@ -84,27 +84,22 @@ class LifecycleGateTest {
         override fun putString(key: String, value: String) { map[key] = value }
     }
 
-    @Test fun consentStartsUnsetAndRemembersTheAnswer() {
+    @Test fun consentStartsUnsetAndRemembersTheAnswerAndTheNotice() {
         val s = MapStore(); val c = LifecycleConsent(s)
-        assertEquals(ConsentChoice.UNSET, c.choice())
-        c.grant(); assertEquals(ConsentChoice.GRANTED, c.choice())
+        assertEquals(ConsentChoice.UNSET, c.choice()); assertFalse(c.noticeSeen())
+        c.markNoticeSeen(); assertTrue(c.noticeSeen()); assertEquals(ConsentChoice.UNSET, c.choice())
+        c.grant(); assertEquals(ConsentChoice.GRANTED, c.choice()); assertTrue(c.noticeSeen())
         c.decline(); assertEquals(ConsentChoice.DECLINED, c.choice())
     }
 
     @Test fun anAnswerGivenUnderOlderWordingCountsAsUnanswered() {
         val s = MapStore()
-        s.putString("consent_choice", "granted"); s.putString("consent_version", (LifecycleConsent.VERSION - 1).toString())
-        assertEquals(ConsentChoice.UNSET, LifecycleConsent(s).choice())
+        s.putString("consent_choice", "granted"); s.putString("notice_seen", "1"); s.putString("consent_version", (LifecycleConsent.VERSION - 1).toString())
+        val c = LifecycleConsent(s)
+        assertEquals(ConsentChoice.UNSET, c.choice()); assertFalse(c.noticeSeen())
+        c.markNoticeSeen()
+        assertEquals("the old choice does not come back", ConsentChoice.UNSET, c.choice())
         s.map.remove("consent_version")
         assertEquals(ConsentChoice.UNSET, LifecycleConsent(s).choice())
-    }
-
-    @Test fun theQuestionIsAskedOnlyWhenEverythingFits() {
-        assertTrue(ConsentAsk.shouldAsk(true, ConsentChoice.UNSET, 2, false))
-        assertFalse("feature off", ConsentAsk.shouldAsk(false, ConsentChoice.UNSET, 5, false))
-        assertFalse("first ever open", ConsentAsk.shouldAsk(true, ConsentChoice.UNSET, 1, false))
-        assertFalse("same session as the voice-contribution screen", ConsentAsk.shouldAsk(true, ConsentChoice.UNSET, 2, true))
-        assertFalse("already answered", ConsentAsk.shouldAsk(true, ConsentChoice.DECLINED, 9, false))
-        assertFalse("already answered", ConsentAsk.shouldAsk(true, ConsentChoice.GRANTED, 9, false))
     }
 }

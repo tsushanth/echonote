@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Help je ons problemen op te lossen?</string>
-    <string name="lifecycle_consent_body">Sta toe dat ClearVoice één keer per dag anonieme gebruiksgegevens naar onze eigen server stuurt: een willekeurige ID die op je telefoon is gemaakt, de appversie, de dag waarop je de app hebt geïnstalleerd, je telefoonmodel en Android-versie, je land- en taalinstellingen, hoe vaak je de app hebt geopend en het laatste scherm of de laatste foutcode. Daarmee vinden en verhelpen we problemen. We sturen nooit je opnamen, transcripties, titels of locatie. Als er iets misgaat, stellen we je mogelijk ook één korte vraag die je kunt overslaan. Je kunt dit op elk moment uitzetten in Instellingen.</string>
     <string name="lifecycle_consent_allow">Toestaan</string>
-    <string name="lifecycle_consent_decline">Nee, bedankt</string>
     <string name="lifecycle_setting_title">Anonieme gebruiksgegevens delen</string>
     <string name="lifecycle_setting_desc">Stuurt één keer per dag een willekeurige ID, appversie, telefoonmodel, Android-versie, land, taal, hoe vaak je de app opent en het laatste scherm of de laatste foutcode naar onze server. Nooit je opnamen of transcripties. Staat ook één korte vraag na een probleem toe.</string>
     <string name="lifecycle_prompt_title">Werkt er iets niet?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Het werkte niet goed</string>
     <string name="lifecycle_chip_other_app">Ik gebruik een andere app</string>
     <string name="lifecycle_chip_not_needed">Ik had het niet nodig</string>
+    <string name="lifecycle_notice_title">Anonieme gebruiksgegevens</string>
+    <string name="lifecycle_notice_body_info">Eén keer per dag stuurt ClearVoice anonieme gebruiksgegevens naar onze eigen server: een willekeurige ID die op je telefoon is gemaakt, de appversie, de dag waarop je de app hebt geïnstalleerd, je telefoonmodel en Android-versie, je land- en taalinstellingen, hoe vaak je de app hebt geopend en het laatste scherm of de laatste foutcode. We gebruiken dit om problemen te vinden en op te lossen. We sturen nooit je opnamen, transcripties, titels of locatie. Als er iets misgaat, kunnen we je ook één korte vraag stellen die je mag overslaan. Je kunt dit op elk moment uitzetten in Instellingen.</string>
+    <string name="lifecycle_notice_body_ask">Sta toe dat ClearVoice één keer per dag anonieme gebruiksgegevens naar onze eigen server stuurt: een willekeurige ID die op je telefoon is gemaakt, de appversie, de dag waarop je de app hebt geïnstalleerd, je telefoonmodel en Android-versie, je land- en taalinstellingen, hoe vaak je de app hebt geopend en het laatste scherm of de laatste foutcode. We gebruiken dit om problemen te vinden en op te lossen. We sturen nooit je opnamen, transcripties, titels of locatie. Er wordt niets verstuurd tenzij je op Toestaan tikt. Als er iets misgaat, kunnen we je ook één korte vraag stellen die je mag overslaan. Je kunt dit op elk moment wijzigen in Instellingen.</string>
+    <string name="lifecycle_notice_ok">OK</string>
 </resources>

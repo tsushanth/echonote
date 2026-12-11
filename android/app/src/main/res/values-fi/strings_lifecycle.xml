@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Autatko meitä korjaamaan ongelmia?</string>
-    <string name="lifecycle_consent_body">Salli, että ClearVoice lähettää anonyymeja käyttötietoja omalle palvelimellemme kerran päivässä: puhelimellasi luotu satunnainen tunnus, sovelluksen versio, asennuspäivä, puhelimen malli ja Android-versio, maa- ja kieliasetukset, kuinka monta kertaa olet avannut sovelluksen sekä viimeisin näkymä tai virhekoodi. Käytämme tietoja ongelmien löytämiseen ja korjaamiseen. Emme koskaan lähetä tallenteitasi, litteraattejasi, otsikoitasi emmekä sijaintiasi. Jos jokin menee pieleen, saatamme esittää sinulle myös yhden lyhyen kysymyksen, jonka voit ohittaa. Voit poistaa tämän käytöstä milloin tahansa Asetuksissa.</string>
     <string name="lifecycle_consent_allow">Salli</string>
-    <string name="lifecycle_consent_decline">Ei kiitos</string>
     <string name="lifecycle_setting_title">Jaa anonyymit käyttötiedot</string>
     <string name="lifecycle_setting_desc">Kerran päivässä lähettää palvelimellemme satunnaisen tunnuksen, sovelluksen version, puhelimen mallin, Android-version, maan, kielen, kuinka usein avaat sovelluksen sekä viimeisimmän näkymän tai virhekoodin. Ei koskaan tallenteitasi tai litteraattejasi. Sallii myös yhden lyhyen kysymyksen ongelman jälkeen.</string>
     <string name="lifecycle_prompt_title">Eikö jokin toimi?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Se ei toiminut hyvin</string>
     <string name="lifecycle_chip_other_app">Käytän toista sovellusta</string>
     <string name="lifecycle_chip_not_needed">En tarvinnut sitä</string>
+    <string name="lifecycle_notice_title">Anonyymit käyttötiedot</string>
+    <string name="lifecycle_notice_body_info">Kerran päivässä ClearVoice lähettää anonyymejä käyttötietoja omalle palvelimellemme: puhelimessasi luotu satunnainen tunnus, sovelluksen versio, asennuspäivä, puhelimesi malli ja Android-versio, maa- ja kieliasetuksesi, kuinka monta kertaa olet avannut sovelluksen sekä viimeisin näkymä tai virhekoodi. Käytämme tietoja ongelmien löytämiseen ja korjaamiseen. Emme koskaan lähetä äänitteitäsi, litterointejasi, otsikoitasi tai sijaintiasi. Jos jokin menee pieleen, voimme myös esittää sinulle yhden lyhyen kysymyksen, jonka voit ohittaa. Voit poistaa tämän käytöstä milloin tahansa Asetuksissa.</string>
+    <string name="lifecycle_notice_body_ask">Salli ClearVoicen lähettää anonyymejä käyttötietoja omalle palvelimellemme kerran päivässä: puhelimessasi luotu satunnainen tunnus, sovelluksen versio, asennuspäivä, puhelimesi malli ja Android-versio, maa- ja kieliasetuksesi, kuinka monta kertaa olet avannut sovelluksen sekä viimeisin näkymä tai virhekoodi. Käytämme tietoja ongelmien löytämiseen ja korjaamiseen. Emme koskaan lähetä äänitteitäsi, litterointejasi, otsikoitasi tai sijaintiasi. Mitään ei lähetetä, ellet napauta Salli. Jos jokin menee pieleen, voimme myös esittää sinulle yhden lyhyen kysymyksen, jonka voit ohittaa. Voit muuttaa tätä milloin tahansa Asetuksissa.</string>
+    <string name="lifecycle_notice_ok">Selvä</string>
 </resources>

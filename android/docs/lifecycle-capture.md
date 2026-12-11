@@ -1,4 +1,4 @@
-# ClearVoice Android: optional anonymous usage information (switch `lifecycle_capture`, default OFF)
+# ClearVoice Android: anonymous usage information with a notice (switch `lifecycle_capture`, default OFF)
 
 Why: Android never tells an app it is being uninstalled and gives it no chance to show a screen or send a request at that
 moment, so an uninstall cannot be captured directly. What works: (1) a daily heartbeat whose absence suggests "probably gone",
@@ -6,7 +6,7 @@ tied to the last screen and last error, and (2) one short question asked while t
 problem or after a long absence. Silent leavers are structurally unreachable; treat "probably gone" counts as an upper bound.
 
 Code: `lifecycle/` (pure logic and Android glue), `ui/lifecycle/LifecycleDialogs.kt` (consent dialog, question dialog, Settings
-row, screen tracker). Strings: `res/values*/strings_lifecycle.xml` (20 strings; the 74 translations are machine-written and
+row, screen tracker). Strings: `res/values*/strings_lifecycle.xml` (21 strings; the 74 translations are machine-written and
 need a native read before the switch is turned on).
 
 ## Switch (all must hold, `LifecycleGate`)
@@ -22,13 +22,19 @@ need a native read before the switch is turned on).
    `lifecycle_capture` value: no second request exists. A remote `false` also turns a `-PlifecycleDefault=true` build off.
 3. Not a debug build (unless built with `-PlifecycleDefault=true`), not a monkey run or test lab (same check as the failure
    reporter, so Play's pre-launch report never registers a fake install or answers a question).
-4. The person said Allow. The app has no analytics opt-in (Firebase, Meta and TikTok run without a switch; the only existing
-   consent is the voice-data contribution screen, which is about audio for model training and is NOT reused), so this adds its own:
-   a one-time dialog (not on the first open, not in the same session as the voice-contribution screen, no outside-tap or back
-   answer, Allow and No thanks equally weighted) and a Settings switch. Both are invisible while the switch is off. "No thanks" or
-   switching off stops everything and deletes the on-phone record. `LifecycleConsent.VERSION` re-asks if the wording changes.
+4. Consent is effective (`ConsentPolicy`, owner decision 2026-12-11: notice only, not a blocking dialog):
+   - **Outside the EEA, UK and Switzerland:** once the flag is on, the first launch shows a small, dismissible, non-blocking card
+     (what is sent, why, how to turn it off in Settings; one OK button). Showing it starts the daily record. The Settings switch
+     (visible only while the flag is on) reads ON; turning it off stops all sends and deletes the on-phone record, and it is not asked again.
+   - **Inside them, or when the country cannot be told:** nothing is sent until the person taps Allow on the same card (Allow / Not
+     now, equally weighted, shown until answered). "Not now" is the same as switching off. The Settings switch reads OFF there.
+   - Region test (`RegionGate`, all on the phone, none of it sent): the phone's region setting, the SIM country and the network
+     country. Any one in the list (EU 27, IS, LI, NO, GB, CH, EU outermost regions, Gibraltar, Jersey, Guernsey, Isle of Man) means
+     restricted; no usable signal at all fails closed to restricted. Known gap: a phone or Wi-Fi tablet with no SIM whose region setting
+     is outside the list but which is physically in the EEA is treated as outside. The voice-data contribution consent is NOT reused.
+   - `LifecycleConsent.VERSION` makes older answers count as unanswered if the wording changes.
 
-While any condition fails nothing is sent, scheduled or stored. Unit tests pin the parts that can run on the JVM: the gate (blank address or key, http, debug, test lab, remote false, no Allow), the sender (an unconfigured sender never calls the network) and the committed flag value. The Android glue (`LifecycleReporter`) is not unit tested.
+While any condition fails nothing is sent, scheduled or stored. Unit tests pin the parts that can run on the JVM: the gate (blank address or key, http, debug, test lab, remote false, consent policy for both regions), the sender (an unconfigured sender never calls the network) and the committed flag value. The Android glue (`LifecycleReporter`) is not unit tested.
 
 ## What is sent
 
@@ -43,7 +49,7 @@ cold start if the day's heartbeat is due; back-off 6/12/24 h; silent on failure)
 | `ver`, `vc`, `os`, `model` | app version name and code, Android SDK level, `Build.MODEL` |
 | `country`, `lang` | the phone's locale region and language (not location) |
 | `installed_day` | `PackageInfo.firstInstallTime`, day precision |
-| `sessions` | cold starts counted on the phone since Allow |
+| `sessions` | cold starts counted on the phone since the record started |
 | `last_screen` | one of `recordings folders favorites settings recording playback` |
 | `last_error` | one of `crash tx_run tx_speakers tx_uncertain tx_live model_dl model_verify model_load rec_start rec_write rec_pause rec_stop billing rec_recovered` |
 
@@ -72,28 +78,28 @@ NOT registered, so a build that sends today gets 403 and backs off. Registering 
 
 ## Play Data safety (draft; applies once the switch is on)
 
-Placement of fields in the Play form could not be checked from here; verify in Play Console before submitting.
+Placement of fields in the Play form could not be checked from here; verify in Play Console before submitting. Play's "optional"
+means the person can choose whether the data is collected; here that is the Settings switch (on by default outside the EEA, UK and
+Switzerland, and Allow-first inside them). Confirm in Play Console that this default-on arrangement can be declared as optional.
 
-| Data | Play type (best match) | Collected | Shared | Optional | Purposes |
+| Data | Play type (best match) | Collected | Shared | Optional (user can turn off) | Purposes |
 |---|---|---|---|---|---|
-| Random install ID (daily and with answers) | Device or other IDs | Yes | No (Supabase is our processor) | Yes, only after Allow | Analytics, App functionality |
+| Random install ID (daily and with answers) | Device or other IDs | Yes | No (Supabase is our processor) | Yes (switch in Settings) | Analytics, App functionality |
 | Last screen, number of opens | App activity: App interactions | Yes | No | Yes | Analytics |
 | Last error code | App info and performance: Diagnostics | Yes | No | Yes | Analytics, App functionality |
 | App version, phone model, Android version, country and language from settings, install day | App info and performance: Diagnostics | Yes | No | Yes | Analytics |
 | Chosen answer | App activity: Other actions | Yes, only if answered | No | Yes | App functionality, Analytics |
 | Optional typed note | App activity: Other user-generated content | Yes, only if typed | No | Yes | App functionality |
 
-Country is the phone's region setting, not Location. Encrypted in transit: Yes (https only). Deletion request: answer "No in-app way;
+Country is the phone's region setting, not Location. The SIM and network country codes are read only on the phone for the region test and are not sent. Encrypted in transit: Yes (https only). Deletion request: answer "No in-app way;
 records expire 400 days after the last record, answers after 540 days" until a delete-by-install-id path exists (open item); do
 not tick Yes before. Not used for advertising, not sold. Existing declarations for Firebase, Meta, TikTok and crash reports are unchanged.
 Draft privacy text: kreative-koala-legal PR (section 15, two new list items); do not merge before the switch is on.
 
 ## Before the switch is turned on (owner decisions)
 
-1. Approve the consent wording (English text in `values/strings_lifecycle.xml`) and get a native read of the 74 translations.
-2. Choose: opt-in as built (low opt-in rate, honest) versus no new consent. The app today has no analytics consent at all; an
-   always-on random id sent to our own server would need the privacy text and Data safety changes anyway, and consent is the
-   safer reading under EU rules. Not decided for the owner.
+1. Approve the notice wording (English text in `values/strings_lifecycle.xml`: `lifecycle_notice_*`) and get a native read of the 74 translations.
+2. Confirm the region list and the fail-closed rule, and the known gap for phones without a SIM.
 3. Register `clearvoice` + key in the Supabase project; put `clearvoice.lifecycleUrl`/`lifecycleKey` and `clearvoice.funnelFlagUrl`
    in local.properties for the release build; ship; then set `lifecycle_capture` to true in `app-flags.json`.
 4. Publish the privacy text and update the Data safety form first; decide whether a delete-my-data path is needed first.

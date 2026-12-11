@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Problemləri həll etməyə kömək edirsiniz?</string>
-    <string name="lifecycle_consent_body">ClearVoice-un öz serverimizə gündə bir dəfə anonim istifadə məlumatları göndərməsinə icazə verin: telefonunuzda yaradılmış təsadüfi identifikator, tətbiq versiyası, quraşdırdığınız gün, telefon modeliniz və Android versiyası, ölkə və dil parametrləriniz, tətbiqi neçə dəfə açdığınız və sonuncu ekran və ya xəta kodu. Bunlardan problemləri tapıb həll etmək üçün istifadə edirik. Heç vaxt səs yazılarınızı, transkriptlərinizi, başlıqlarınızı və ya məkanınızı göndərmirik. Nəsə səhv getsə, sizə keçə biləcəyiniz bir qısa sual da verə bilərik. Bunu istənilən vaxt Parametrlərdən söndürə bilərsiniz.</string>
     <string name="lifecycle_consent_allow">İcazə ver</string>
-    <string name="lifecycle_consent_decline">Xeyr, təşəkkürlər</string>
     <string name="lifecycle_setting_title">Anonim istifadə məlumatlarını paylaşın</string>
     <string name="lifecycle_setting_desc">Gündə bir dəfə serverimizə təsadüfi identifikator, tətbiq versiyası, telefon modeli, Android versiyası, ölkə, dil, tətbiqi nə qədər tez-tez açdığınız və sonuncu ekran və ya xəta kodu göndərilir. Heç vaxt səs yazılarınız və ya transkriptləriniz göndərilmir. Problemdən sonra bir qısa suala da icazə verir.</string>
     <string name="lifecycle_prompt_title">Nəsə işləmir?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Yaxşı işləmirdi</string>
     <string name="lifecycle_chip_other_app">Başqa tətbiqdən istifadə edirəm</string>
     <string name="lifecycle_chip_not_needed">Mənə lazım olmadı</string>
+    <string name="lifecycle_notice_title">Anonim istifadə məlumatları</string>
+    <string name="lifecycle_notice_body_info">Gündə bir dəfə ClearVoice öz serverimizə anonim istifadə məlumatları göndərir: telefonunuzda yaradılmış təsadüfi ID, tətbiqin versiyası, quraşdırdığınız gün, telefonunuzun modeli və Android versiyası, ölkə və dil ayarlarınız, tətbiqi neçə dəfə açdığınız, son ekran və ya xəta kodu. Bundan problemləri tapıb həll etmək üçün istifadə edirik. Səs yazılarınızı, transkriptlərinizi, başlıqlarınızı və ya məkanınızı heç vaxt göndərmirik. Nəsə səhv getsə, sizə keçə biləcəyiniz bir qısa sual da verə bilərik. Bunu istənilən vaxt Ayarlarda söndürə bilərsiniz.</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice tətbiqinin gündə bir dəfə öz serverimizə anonim istifadə məlumatları göndərməsinə icazə verin: telefonunuzda yaradılmış təsadüfi ID, tətbiqin versiyası, quraşdırdığınız gün, telefonunuzun modeli və Android versiyası, ölkə və dil ayarlarınız, tətbiqi neçə dəfə açdığınız, son ekran və ya xəta kodu. Bundan problemləri tapıb həll etmək üçün istifadə edirik. Səs yazılarınızı, transkriptlərinizi, başlıqlarınızı və ya məkanınızı heç vaxt göndərmirik. İcazə ver düyməsinə toxunmayana qədər heç nə göndərilmir. Nəsə səhv getsə, sizə keçə biləcəyiniz bir qısa sual da verə bilərik. Bunu istənilən vaxt Ayarlarda dəyişə bilərsiniz.</string>
+    <string name="lifecycle_notice_ok">Aydındır</string>
 </resources>

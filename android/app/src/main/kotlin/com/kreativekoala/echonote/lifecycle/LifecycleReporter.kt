@@ -50,10 +50,13 @@ object LifecycleReporter {
     private const val WORK_NOW = "lifecycle_heartbeat_now"
     private const val TAG_SIGNAL = "lifecycle_signal"
 
-    /** What the dialogs need: is the feature switched on, and what did the person answer. */
-    data class UiState(val featureOn: Boolean, val consent: ConsentChoice)
+    /**
+     * What the screens need: is the feature switched on, which one-time notice (if any) to show, and whether the Settings switch
+     * reads on. [restricted] = EEA, UK, Switzerland or unknown.
+     */
+    data class UiState(val featureOn: Boolean, val notice: NoticeKind, val switchOn: Boolean, val restricted: Boolean)
 
-    private val _ui = MutableStateFlow(UiState(false, ConsentChoice.UNSET))
+    private val _ui = MutableStateFlow(UiState(false, NoticeKind.NONE, false, true))
     val ui: StateFlow<UiState> = _ui.asStateFlow()
 
     private val _prompt = MutableStateFlow<PromptRequest?>(null)
@@ -107,6 +110,16 @@ object LifecycleReporter {
 
     // ---- consent (called from the dialogs) ---------------------------------------------------------------------------------
 
+    /** The one-time notice is on screen. Outside the restricted countries this is what starts the daily record. */
+    fun noticeShown(kind: NoticeKind) = submit {
+        val c = appCtx ?: return@submit
+        if (kind != NoticeKind.INFO) return@submit
+        LifecycleConsent(kv(c, CONSENT_PREFS)).markNoticeSeen()
+        refreshNow()
+        if (on) sessionStartNow() // the app is open right now: that is the first session of this record
+    }
+
+    /** Allow on the notice, or the Settings switch turned on. */
     fun grantConsent() = submit {
         val c = appCtx ?: return@submit
         LifecycleConsent(kv(c, CONSENT_PREFS)).grant()
@@ -114,7 +127,7 @@ object LifecycleReporter {
         if (on) sessionStartNow() // the app is open right now: that is the first session of this record
     }
 
-    /** "No thanks" and switching the Settings row off: nothing more is sent, the on-phone record is deleted. */
+    /** "Not now" on the notice, or the Settings switch turned off: nothing more is sent, the on-phone record is deleted. */
     fun declineConsent() = submit {
         val c = appCtx ?: return@submit
         LifecycleConsent(kv(c, CONSENT_PREFS)).decline()
@@ -163,9 +176,12 @@ object LifecycleReporter {
             BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY, BuildConfig.DEBUG,
             testEnvironment = FailureReporter.isTestEnvironment(c), remote = remote, buildDefault = BuildConfig.LIFECYCLE_DEFAULT,
         )
-        val choice = LifecycleConsent(kv(c, CONSENT_PREFS)).choice()
-        on = LifecycleGate.active(featureOn, choice)
-        _ui.value = UiState(featureOn, choice)
+        val consent = LifecycleConsent(kv(c, CONSENT_PREFS))
+        val choice = consent.choice()
+        val seen = consent.noticeSeen()
+        val restricted = RegionGate.restricted(countrySignals(c))
+        on = LifecycleGate.active(featureOn, ConsentPolicy.effective(choice, seen, restricted))
+        _ui.value = UiState(featureOn, ConsentPolicy.notice(featureOn, choice, seen, restricted), ConsentPolicy.switchOn(choice, restricted), restricted)
         try {
             if (on) {
                 WorkManager.getInstance(c).enqueueUniquePeriodicWork(
@@ -176,8 +192,8 @@ object LifecycleReporter {
             } else {
                 _prompt.value = null
                 controller?.clear()
-                // Only a phone that said Allow can have anything scheduled; WorkManager is not touched on any other phone.
-                if (choice == ConsentChoice.GRANTED) cancelWork(c)
+                // Only a phone that was recording can have anything scheduled; WorkManager is not touched on any other phone.
+                if (choice == ConsentChoice.GRANTED || seen || recorderFile(c).exists()) cancelWork(c)
             }
         } catch (t: Throwable) {
             Log.d(TAG, "scheduling failed: ${t.message}")
@@ -272,6 +288,13 @@ object LifecycleReporter {
                     .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 30, TimeUnit.MINUTES).build()
             )
         }
+    }
+
+    /** Phone region setting, SIM country and network country, read on the phone only (no permission needed); none of the SIM or network codes is sent. */
+    private fun countrySignals(c: Context): List<String?> {
+        val tm = try { c.getSystemService(Context.TELEPHONY_SERVICE) as? android.telephony.TelephonyManager } catch (_: Throwable) { null }
+        fun safe(f: () -> String?): String? = try { f() } catch (_: Throwable) { null }
+        return listOf(Locale.getDefault().country, safe { tm?.simCountryIso }, safe { tm?.networkCountryIso })
     }
 
     private fun facts(c: Context): DeviceFacts {

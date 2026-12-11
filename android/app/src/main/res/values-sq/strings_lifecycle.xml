@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Na ndihmoni të zgjidhim problemet?</string>
-    <string name="lifecycle_consent_body">Lejoni ClearVoice të dërgojë një herë në ditë informacione anonime përdorimi te serveri ynë: një ID të rastësishme të krijuar në telefonin tuaj, versionin e aplikacionit, ditën e instalimit, modelin e telefonit dhe versionin e Android, cilësimet e shtetit dhe gjuhës, sa herë e keni hapur aplikacionin dhe ekranin e fundit ose kodin e gabimit. I përdorim për të gjetur dhe rregulluar problemet. Nuk dërgojmë kurrë regjistrimet, transkriptimet, titujt ose vendndodhjen tuaj. Nëse diçka shkon keq, mund t\'ju bëjmë edhe një pyetje të shkurtër që mund ta kaloni. Këtë mund ta çaktivizoni në Cilësime në çdo kohë.</string>
     <string name="lifecycle_consent_allow">Lejo</string>
-    <string name="lifecycle_consent_decline">Jo, faleminderit</string>
     <string name="lifecycle_setting_title">Ndaj informacione anonime përdorimi</string>
     <string name="lifecycle_setting_desc">Një herë në ditë dërgon te serveri ynë një ID të rastësishme, versionin e aplikacionit, modelin e telefonit, versionin e Android, shtetin, gjuhën, sa shpesh e hapni aplikacionin dhe ekranin e fundit ose kodin e gabimit. Kurrë regjistrimet ose transkriptimet tuaja. Lejon gjithashtu një pyetje të shkurtër pas një problemi.</string>
     <string name="lifecycle_prompt_title">Diçka nuk funksionon?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Nuk funksiononte mirë</string>
     <string name="lifecycle_chip_other_app">Përdor një aplikacion tjetër</string>
     <string name="lifecycle_chip_not_needed">Nuk kisha nevojë për të</string>
+    <string name="lifecycle_notice_title">Informacione anonime për përdorimin</string>
+    <string name="lifecycle_notice_body_info">Një herë në ditë, ClearVoice dërgon informacione anonime për përdorimin në serverin tonë: një ID të rastësishme të krijuar në telefonin tuaj, versionin e aplikacionit, ditën e instalimit, modelin e telefonit dhe versionin e Android, cilësimet e shtetit dhe të gjuhës, sa herë e keni hapur aplikacionin dhe ekranin e fundit ose kodin e gabimit. I përdorim për të gjetur dhe rregulluar problemet. Nuk dërgojmë kurrë regjistrimet, transkriptet, titujt ose vendndodhjen tuaj. Nëse diçka shkon keq, mund t\'ju bëjmë edhe një pyetje të shkurtër, të cilën mund ta kapërceni. Mund ta çaktivizoni këtë në çdo kohë te Cilësimet.</string>
+    <string name="lifecycle_notice_body_ask">Lejoni që ClearVoice të dërgojë një herë në ditë informacione anonime për përdorimin në serverin tonë: një ID të rastësishme të krijuar në telefonin tuaj, versionin e aplikacionit, ditën e instalimit, modelin e telefonit dhe versionin e Android, cilësimet e shtetit dhe të gjuhës, sa herë e keni hapur aplikacionin dhe ekranin e fundit ose kodin e gabimit. I përdorim për të gjetur dhe rregulluar problemet. Nuk dërgojmë kurrë regjistrimet, transkriptet, titujt ose vendndodhjen tuaj. Asgjë nuk dërgohet nëse nuk trokitni te Lejo. Nëse diçka shkon keq, mund t\'ju bëjmë edhe një pyetje të shkurtër, të cilën mund ta kapërceni. Mund ta ndryshoni këtë në çdo kohë te Cilësimet.</string>
+    <string name="lifecycle_notice_ok">Në rregull</string>
 </resources>

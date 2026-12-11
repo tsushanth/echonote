@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Palīdziet mums labot problēmas?</string>
-    <string name="lifecycle_consent_body">Atļaujiet ClearVoice reizi dienā nosūtīt anonīmu lietošanas informāciju uz mūsu pašu serveri: tālrunī izveidotu nejaušu ID, lietotnes versiju, instalēšanas dienu, tālruņa modeli un Android versiju, valsts un valodas iestatījumus, cik reižu esat atvēris lietotni, kā arī pēdējo ekrānu vai kļūdas kodu. Mēs to izmantojam, lai atrastu un novērstu problēmas. Mēs nekad nesūtām jūsu ierakstus, transkriptus, nosaukumus vai atrašanās vietu. Ja kaut kas noiet greizi, mēs varam jums uzdot arī vienu īsu jautājumu, uz kuru varat neatbildēt. Šo opciju varat jebkurā brīdī izslēgt iestatījumos.</string>
     <string name="lifecycle_consent_allow">Atļaut</string>
-    <string name="lifecycle_consent_decline">Nē, paldies</string>
     <string name="lifecycle_setting_title">Kopīgot anonīmu lietošanas informāciju</string>
     <string name="lifecycle_setting_desc">Reizi dienā uz mūsu serveri nosūta nejaušu ID, lietotnes versiju, tālruņa modeli, Android versiju, valsti, valodu, cik bieži atverat lietotni, un pēdējo ekrānu vai kļūdas kodu. Nekad nesūta jūsu ierakstus vai transkriptus. Ļauj arī pēc problēmas uzdot vienu īsu jautājumu.</string>
     <string name="lifecycle_prompt_title">Kaut kas nedarbojas?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Tas darbojās slikti</string>
     <string name="lifecycle_chip_other_app">Es lietoju citu lietotni</string>
     <string name="lifecycle_chip_not_needed">Man tas nebija vajadzīgs</string>
+    <string name="lifecycle_notice_title">Anonīma lietošanas informācija</string>
+    <string name="lifecycle_notice_body_info">Reizi dienā ClearVoice nosūta anonīmu lietošanas informāciju uz mūsu pašu serveri: nejaušu ID, kas izveidots jūsu tālrunī, lietotnes versiju, uzstādīšanas dienu, tālruņa modeli un Android versiju, valsts un valodas iestatījumus, cik reižu esat atvēris lietotni, un pēdējo ekrānu vai kļūdas kodu. Mēs to izmantojam, lai atrastu un novērstu problēmas. Mēs nekad nesūtām jūsu ierakstus, transkripcijas, nosaukumus vai atrašanās vietu. Ja kaut kas noiet greizi, mēs varam arī uzdot vienu īsu jautājumu, uz kuru varat neatbildēt. To var jebkurā laikā izslēgt iestatījumos.</string>
+    <string name="lifecycle_notice_body_ask">Atļaujiet ClearVoice reizi dienā sūtīt anonīmu lietošanas informāciju uz mūsu pašu serveri: nejaušu ID, kas izveidots jūsu tālrunī, lietotnes versiju, uzstādīšanas dienu, tālruņa modeli un Android versiju, valsts un valodas iestatījumus, cik reižu esat atvēris lietotni, un pēdējo ekrānu vai kļūdas kodu. Mēs to izmantojam, lai atrastu un novērstu problēmas. Mēs nekad nesūtām jūsu ierakstus, transkripcijas, nosaukumus vai atrašanās vietu. Nekas netiek sūtīts, ja nepieskaraties Atļaut. Ja kaut kas noiet greizi, mēs varam arī uzdot vienu īsu jautājumu, uz kuru varat neatbildēt. To var jebkurā laikā mainīt iestatījumos.</string>
+    <string name="lifecycle_notice_ok">Labi</string>
 </resources>

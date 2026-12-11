@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Kas aitate meil probleeme parandada?</string>
-    <string name="lifecycle_consent_body">Lubage rakendusel ClearVoice saata kord päevas anonüümset kasutusteavet meie enda serverisse: teie telefonis loodud juhuslik ID, rakenduse versioon, paigaldamise päev, telefoni mudel ja Android-versioon, riigi- ja keeleseaded, mitu korda olete rakenduse avanud ning viimane ekraan või veakood. Kasutame seda probleemide leidmiseks ja parandamiseks. Me ei saada kunagi teie salvestisi, transkriptsioone, pealkirju ega asukohta. Kui midagi läheb valesti, võime teilt küsida ka ühe lühikese küsimuse, mille võite vahele jätta. Seda saab igal ajal seadetes välja lülitada.</string>
     <string name="lifecycle_consent_allow">Luba</string>
-    <string name="lifecycle_consent_decline">Ei, aitäh</string>
     <string name="lifecycle_setting_title">Jaga anonüümset kasutusteavet</string>
     <string name="lifecycle_setting_desc">Kord päevas saadab meie serverisse juhusliku ID, rakenduse versiooni, telefoni mudeli, Android-versiooni, riigi, keele, kui sageli rakenduse avate ning viimase ekraani või veakoodi. Mitte kunagi teie salvestisi ega transkriptsioone. Lubab ka ühe lühikese küsimuse pärast probleemi.</string>
     <string name="lifecycle_prompt_title">Kas miski ei tööta?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">See ei töötanud hästi</string>
     <string name="lifecycle_chip_other_app">Kasutan teist rakendust</string>
     <string name="lifecycle_chip_not_needed">Ma ei vajanud seda</string>
+    <string name="lifecycle_notice_title">Anonüümne kasutusteave</string>
+    <string name="lifecycle_notice_body_info">Kord päevas saadab ClearVoice meie enda serverisse anonüümset kasutusteavet: telefonis loodud juhuslik ID, rakenduse versioon, installimise päev, telefoni mudel ja Android-versioon, riigi- ja keeleseaded, mitu korda olete rakenduse avanud ning viimane ekraanivaade või veakood. Kasutame seda probleemide leidmiseks ja parandamiseks. Me ei saada kunagi teie salvestisi, transkriptsioone, pealkirju ega asukohta. Kui midagi läheb valesti, võime teilt küsida ka ühe lühikese küsimuse, mille võite vahele jätta. Saate selle igal ajal seadetes välja lülitada.</string>
+    <string name="lifecycle_notice_body_ask">Lubage rakendusel ClearVoice saata meie enda serverisse kord päevas anonüümset kasutusteavet: telefonis loodud juhuslik ID, rakenduse versioon, installimise päev, telefoni mudel ja Android-versioon, riigi- ja keeleseaded, mitu korda olete rakenduse avanud ning viimane ekraanivaade või veakood. Kasutame seda probleemide leidmiseks ja parandamiseks. Me ei saada kunagi teie salvestisi, transkriptsioone, pealkirju ega asukohta. Midagi ei saadeta, kui te ei puuduta nuppu Luba. Kui midagi läheb valesti, võime teilt küsida ka ühe lühikese küsimuse, mille võite vahele jätta. Saate seda igal ajal seadetes muuta.</string>
+    <string name="lifecycle_notice_ok">Selge</string>
 </resources>

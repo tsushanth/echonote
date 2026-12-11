@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Viltu hjálpa okkur að laga vandamál?</string>
-    <string name="lifecycle_consent_body">Leyfðu ClearVoice að senda nafnlausar notkunarupplýsingar á okkar eigin netþjón einu sinni á dag: tilviljanakennt auðkenni sem er búið til í símanum þínum, útgáfu forritsins, daginn sem þú settir það upp, gerð símans og útgáfu Android, land- og tungumálastillingar, hversu oft þú hefur opnað forritið og síðasta skjá eða villukóða. Við notum þetta til að finna og laga vandamál. Við sendum aldrei upptökur þínar, afrit, titla eða staðsetningu. Ef eitthvað fer úrskeiðis gætum við einnig spurt þig einnar stuttrar spurningar sem þú getur sleppt. Þú getur slökkt á þessu hvenær sem er í Stillingum.</string>
     <string name="lifecycle_consent_allow">Leyfa</string>
-    <string name="lifecycle_consent_decline">Nei takk</string>
     <string name="lifecycle_setting_title">Deila nafnlausum notkunarupplýsingum</string>
     <string name="lifecycle_setting_desc">Sendir einu sinni á dag tilviljanakennt auðkenni, útgáfu forritsins, gerð símans, útgáfu Android, land, tungumál, hversu oft þú opnar forritið og síðasta skjá eða villukóða á netþjóninn okkar. Aldrei upptökur þínar eða afrit. Leyfir einnig eina stutta spurningu eftir vandamál.</string>
     <string name="lifecycle_prompt_title">Virkar eitthvað ekki?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Það virkaði ekki vel</string>
     <string name="lifecycle_chip_other_app">Ég nota annað forrit</string>
     <string name="lifecycle_chip_not_needed">Ég þurfti þess ekki</string>
+    <string name="lifecycle_notice_title">Nafnlausar notkunarupplýsingar</string>
+    <string name="lifecycle_notice_body_info">Einu sinni á dag sendir ClearVoice nafnlausar notkunarupplýsingar á okkar eigin netþjón: tilviljanakennt auðkenni sem er búið til í símanum þínum, útgáfu forritsins, daginn sem þú settir það upp, símagerðina og Android-útgáfuna, land- og tungumálastillingar, hversu oft þú opnaðir forritið og síðasta skjá eða villukóða. Við notum þetta til að finna og laga vandamál. Við sendum aldrei upptökurnar þínar, uppskriftir, titla eða staðsetningu. Ef eitthvað fer úrskeiðis gætum við einnig spurt þig einnar stuttrar spurningar sem þú getur sleppt. Þú getur slökkt á þessu hvenær sem er í Stillingum.</string>
+    <string name="lifecycle_notice_body_ask">Leyfa ClearVoice að senda nafnlausar notkunarupplýsingar á okkar eigin netþjón einu sinni á dag: tilviljanakennt auðkenni sem er búið til í símanum þínum, útgáfu forritsins, daginn sem þú settir það upp, símagerðina og Android-útgáfuna, land- og tungumálastillingar, hversu oft þú opnaðir forritið og síðasta skjá eða villukóða. Við notum þetta til að finna og laga vandamál. Við sendum aldrei upptökurnar þínar, uppskriftir, titla eða staðsetningu. Ekkert er sent nema þú pikkir á Leyfa. Ef eitthvað fer úrskeiðis gætum við einnig spurt þig einnar stuttrar spurningar sem þú getur sleppt. Þú getur breytt þessu hvenær sem er í Stillingum.</string>
+    <string name="lifecycle_notice_ok">Í lagi</string>
 </resources>

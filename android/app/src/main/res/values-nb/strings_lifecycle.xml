@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Vil du hjelpe oss å rette problemer?</string>
-    <string name="lifecycle_consent_body">La ClearVoice sende anonym bruksinformasjon til vår egen server én gang om dagen: en tilfeldig ID laget på telefonen din, appversjonen, dagen du installerte den, telefonmodellen og Android-versjonen, land- og språkinnstillinger, hvor mange ganger du har åpnet appen, og siste skjermbilde eller feilkode. Vi bruker dette til å finne og rette problemer. Vi sender aldri opptakene, transkripsjonene, titlene eller posisjonen din. Hvis noe går galt, kan vi også stille deg ett kort spørsmål som du kan hoppe over. Du kan slå dette av i Innstillinger når som helst.</string>
     <string name="lifecycle_consent_allow">Tillat</string>
-    <string name="lifecycle_consent_decline">Nei takk</string>
     <string name="lifecycle_setting_title">Del anonym bruksinformasjon</string>
     <string name="lifecycle_setting_desc">Sender én gang om dagen en tilfeldig ID, appversjon, telefonmodell, Android-versjon, land, språk, hvor ofte du åpner appen og siste skjermbilde eller feilkode til serveren vår. Aldri opptakene eller transkripsjonene dine. Tillater også ett kort spørsmål etter et problem.</string>
     <string name="lifecycle_prompt_title">Er det noe som ikke fungerer?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Det fungerte ikke bra</string>
     <string name="lifecycle_chip_other_app">Jeg bruker en annen app</string>
     <string name="lifecycle_chip_not_needed">Jeg trengte det ikke</string>
+    <string name="lifecycle_notice_title">Anonym bruksinformasjon</string>
+    <string name="lifecycle_notice_body_info">Én gang om dagen sender ClearVoice anonym bruksinformasjon til vår egen server: en tilfeldig ID laget på telefonen din, appversjonen, dagen du installerte den, telefonmodellen og Android-versjonen din, land- og språkinnstillingene dine, hvor mange ganger du har åpnet appen, og den siste skjermen eller feilkoden. Vi bruker dette til å finne og fikse problemer. Vi sender aldri opptakene, transkripsjonene, titlene eller posisjonen din. Hvis noe går galt, kan vi også stille deg ett kort spørsmål som du kan hoppe over. Du kan slå dette av når som helst i Innstillinger.</string>
+    <string name="lifecycle_notice_body_ask">Tillat at ClearVoice sender anonym bruksinformasjon til vår egen server én gang om dagen: en tilfeldig ID laget på telefonen din, appversjonen, dagen du installerte den, telefonmodellen og Android-versjonen din, land- og språkinnstillingene dine, hvor mange ganger du har åpnet appen, og den siste skjermen eller feilkoden. Vi bruker dette til å finne og fikse problemer. Vi sender aldri opptakene, transkripsjonene, titlene eller posisjonen din. Ingenting sendes med mindre du trykker på Tillat. Hvis noe går galt, kan vi også stille deg ett kort spørsmål som du kan hoppe over. Du kan endre dette når som helst i Innstillinger.</string>
+    <string name="lifecycle_notice_ok">OK</string>
 </resources>

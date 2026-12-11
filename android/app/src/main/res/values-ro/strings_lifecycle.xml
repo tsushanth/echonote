@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Ne ajutați să remediem problemele?</string>
-    <string name="lifecycle_consent_body">Permiteți ca ClearVoice să trimită o dată pe zi informații anonime de utilizare către propriul nostru server: un ID aleatoriu creat pe telefonul dvs., versiunea aplicației, ziua în care ați instalat-o, modelul telefonului și versiunea Android, setările de țară și limbă, de câte ori ați deschis aplicația și ultimul ecran sau cod de eroare. Folosim aceste informații pentru a găsi și remedia problemele. Nu trimitem niciodată înregistrările, transcrierile, titlurile sau locația dvs. Dacă ceva nu merge bine, vă putem pune și o întrebare scurtă, la care puteți să nu răspundeți. Puteți dezactiva această opțiune oricând din Setări.</string>
     <string name="lifecycle_consent_allow">Permite</string>
-    <string name="lifecycle_consent_decline">Nu, mulțumesc</string>
     <string name="lifecycle_setting_title">Trimite informații anonime de utilizare</string>
     <string name="lifecycle_setting_desc">O dată pe zi, trimite serverului nostru un ID aleatoriu, versiunea aplicației, modelul telefonului, versiunea Android, țara, limba, cât de des deschideți aplicația și ultimul ecran sau cod de eroare. Niciodată înregistrările sau transcrierile dvs. Permite și o întrebare scurtă după o problemă.</string>
     <string name="lifecycle_prompt_title">Ceva nu funcționează?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Nu funcționa bine</string>
     <string name="lifecycle_chip_other_app">Folosesc altă aplicație</string>
     <string name="lifecycle_chip_not_needed">Nu am avut nevoie de ea</string>
+    <string name="lifecycle_notice_title">Informații anonime de utilizare</string>
+    <string name="lifecycle_notice_body_info">O dată pe zi, ClearVoice trimite informații anonime de utilizare către propriul nostru server: un ID aleatoriu creat pe telefonul tău, versiunea aplicației, ziua în care ai instalat-o, modelul telefonului și versiunea de Android, setările de țară și de limbă, de câte ori ai deschis aplicația și ultimul ecran sau cod de eroare. Folosim aceste informații pentru a găsi și a remedia probleme. Nu trimitem niciodată înregistrările, transcrierile, titlurile sau locația ta. Dacă ceva nu merge bine, putem să-ți punem și o întrebare scurtă la care poți să nu răspunzi. Poți dezactiva acest lucru oricând în Setări.</string>
+    <string name="lifecycle_notice_body_ask">Permite ca ClearVoice să trimită informații anonime de utilizare către propriul nostru server o dată pe zi: un ID aleatoriu creat pe telefonul tău, versiunea aplicației, ziua în care ai instalat-o, modelul telefonului și versiunea de Android, setările de țară și de limbă, de câte ori ai deschis aplicația și ultimul ecran sau cod de eroare. Folosim aceste informații pentru a găsi și a remedia probleme. Nu trimitem niciodată înregistrările, transcrierile, titlurile sau locația ta. Nu se trimite nimic dacă nu atingi Permite. Dacă ceva nu merge bine, putem să-ți punem și o întrebare scurtă la care poți să nu răspunzi. Poți modifica acest lucru oricând în Setări.</string>
+    <string name="lifecycle_notice_ok">OK</string>
 </resources>

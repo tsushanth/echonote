@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Arazoak konpontzen lagunduko diguzu?</string>
-    <string name="lifecycle_consent_body">Baimendu ClearVoice-k erabilera-informazio anonimoa gure zerbitzarira egunean behin bidaltzea: zure telefonoan sortutako ausazko ID bat, aplikazioaren bertsioa, instalatu zenuen eguna, telefonoaren eredua eta Android bertsioa, herrialde- eta hizkuntza-ezarpenak, aplikazioa zenbat aldiz ireki duzun eta azken pantaila edo errore-kodea. Arazoak aurkitzeko eta konpontzeko erabiltzen dugu. Ez dugu inoiz bidaltzen zure grabaketarik, transkripziorik, izenbururik edo kokapenik. Zerbait gaizki ateratzen bada, saltatu dezakezun galdera labur bat ere egin diezazukegu. Edonoiz desaktiba dezakezu Ezarpenak atalean.</string>
     <string name="lifecycle_consent_allow">Baimendu</string>
-    <string name="lifecycle_consent_decline">Ez, eskerrik asko</string>
     <string name="lifecycle_setting_title">Partekatu erabilera-informazio anonimoa</string>
     <string name="lifecycle_setting_desc">Egunean behin, ausazko ID bat, aplikazioaren bertsioa, telefonoaren eredua, Android bertsioa, herrialdea, hizkuntza, aplikazioa zenbatetan irekitzen duzun eta azken pantaila edo errore-kodea bidaltzen ditu gure zerbitzarira. Inoiz ez zure grabaketak edo transkripzioak. Arazo baten ondoren galdera labur bat egitea ere baimentzen du.</string>
     <string name="lifecycle_prompt_title">Zerbait ez dabil?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Ez zebilen ondo</string>
     <string name="lifecycle_chip_other_app">Beste aplikazio bat erabiltzen dut</string>
     <string name="lifecycle_chip_not_needed">Ez nuen behar</string>
+    <string name="lifecycle_notice_title">Erabilerari buruzko informazio anonimoa</string>
+    <string name="lifecycle_notice_body_info">Egunean behin, ClearVoice-k erabilerari buruzko informazio anonimoa bidaltzen dio gure zerbitzari propioari: telefonoan sortutako ausazko ID bat, aplikazioaren bertsioa, instalatu zenuen eguna, telefonoaren modeloa eta Android bertsioa, herrialde- eta hizkuntza-ezarpenak, aplikazioa zenbat aldiz ireki duzun eta azken pantaila edo errore-kodea. Arazoak aurkitu eta konpontzeko erabiltzen dugu. Ez dugu inoiz bidaltzen zure grabaketarik, transkripziorik, izenbururik edo kokapenik. Zerbait gaizki ateratzen bada, galdera labur bat ere egin diezazukegu, saltatu dezakezuna. Edonoiz desaktibatu dezakezu Ezarpenetan.</string>
+    <string name="lifecycle_notice_body_ask">Baimendu ClearVoice-k egunean behin erabilerari buruzko informazio anonimoa gure zerbitzari propioari bidaltzea: telefonoan sortutako ausazko ID bat, aplikazioaren bertsioa, instalatu zenuen eguna, telefonoaren modeloa eta Android bertsioa, herrialde- eta hizkuntza-ezarpenak, aplikazioa zenbat aldiz ireki duzun eta azken pantaila edo errore-kodea. Arazoak aurkitu eta konpontzeko erabiltzen dugu. Ez dugu inoiz bidaltzen zure grabaketarik, transkripziorik, izenbururik edo kokapenik. Ez da ezer bidaltzen Baimendu sakatzen ez baduzu. Zerbait gaizki ateratzen bada, galdera labur bat ere egin diezazukegu, saltatu dezakezuna. Edonoiz alda dezakezu Ezarpenetan.</string>
+    <string name="lifecycle_notice_ok">Ados</string>
 </resources>

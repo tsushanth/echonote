@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Sisize silungise izinkinga?</string>
-    <string name="lifecycle_consent_body">Vumela i-ClearVoice ithumele ulwazi lokusetshenziswa olungaziwa ukuthi ngolwabani kuseva yethu kanye ngosuku: i-ID engahleliwe eyenziwe efonini yakho, inguqulo ye-app, usuku oyifake ngalo, imodeli yefoni yakho kanye nenguqulo ye-Android, izilungiselelo zezwe nolimi, ukuthi uyivule kangaki i-app, kanye nesikrini sokugcina noma ikhodi yephutha. Siyisebenzisela ukuthola nokulungisa izinkinga. Asikaze sithumele amarekhodi akho, imibhalo yokulotshwa, izihloko noma indawo yakho. Uma kukhona okungahambi kahle, singase futhi sikubuze umbuzo owodwa omfushane ongawweqa. Ungakucisha lokhu kuSetting noma nini.</string>
     <string name="lifecycle_consent_allow">Vumela</string>
-    <string name="lifecycle_consent_decline">Cha, ngiyabonga</string>
     <string name="lifecycle_setting_title">Yabelana ngolwazi lokusetshenziswa olungaziwa ukuthi ngolwabani</string>
     <string name="lifecycle_setting_desc">Kanye ngosuku, kuthumela i-ID engahleliwe, inguqulo ye-app, imodeli yefoni, inguqulo ye-Android, izwe, ulimi, ukuthi uyivula kangaki i-app kanye nesikrini sokugcina noma ikhodi yephutha kuseva yethu. Akuze kuthumele amarekhodi akho noma imibhalo yokulotshwa. Futhi kuvumela umbuzo owodwa omfushane ngemuva kwenkinga.</string>
     <string name="lifecycle_prompt_title">Kukhona okungasebenzi?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Besingasebenzi kahle</string>
     <string name="lifecycle_chip_other_app">Ngisebenzisa enye i-app</string>
     <string name="lifecycle_chip_not_needed">Bengingakudingi</string>
+    <string name="lifecycle_notice_title">Ulwazi olungaziwa lokusetshenziswa</string>
+    <string name="lifecycle_notice_body_info">Kanye ngosuku, i-ClearVoice ithumela ulwazi lokusetshenziswa olungaziwa kuseva yethu uqobo: i-ID engahleliwe eyenziwe efonini yakho, inguqulo ye-app, usuku olifake ngalo, imodeli yefoni yakho kanye nenguqulo ye-Android, izilungiselelo zezwe nolimi lwakho, isibalo sezikhathi ovule ngazo i-app, kanye nesikrini sokugcina noma ikhodi yephutha. Siyisebenzisela ukuthola nokulungisa izinkinga. Asilokothi sithumele amarekhodi akho, imibhalo ebhaliwe, izihloko noma indawo yakho. Uma kukhona okungahambi kahle, singase futhi sikubuze umbuzo owodwa omfushane ongawweqa. Ungakuvala lokhu noma nini kuzilungiselelo.</string>
+    <string name="lifecycle_notice_body_ask">Vumela i-ClearVoice ithumele ulwazi lokusetshenziswa olungaziwa kuseva yethu uqobo kanye ngosuku: i-ID engahleliwe eyenziwe efonini yakho, inguqulo ye-app, usuku olifake ngalo, imodeli yefoni yakho kanye nenguqulo ye-Android, izilungiselelo zezwe nolimi lwakho, isibalo sezikhathi ovule ngazo i-app, kanye nesikrini sokugcina noma ikhodi yephutha. Siyisebenzisela ukuthola nokulungisa izinkinga. Asilokothi sithumele amarekhodi akho, imibhalo ebhaliwe, izihloko noma indawo yakho. Akukho okuzothunyelwa uma ungathinti Vumela. Uma kukhona okungahambi kahle, singase futhi sikubuze umbuzo owodwa omfushane ongawweqa. Ungakushintsha lokhu noma nini kuzilungiselelo.</string>
+    <string name="lifecycle_notice_ok">Kulungile</string>
 </resources>

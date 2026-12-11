@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Bantu kami memperbaiki masalah?</string>
-    <string name="lifecycle_consent_body">Izinkan ClearVoice mengirim informasi penggunaan anonim ke server kami sendiri sekali sehari: ID acak yang dibuat di ponsel Anda, versi aplikasi, hari Anda memasangnya, model ponsel dan versi Android Anda, pengaturan negara dan bahasa Anda, berapa kali Anda membuka aplikasi, serta layar terakhir atau kode kesalahan. Kami menggunakannya untuk menemukan dan memperbaiki masalah. Kami tidak pernah mengirim rekaman, transkrip, judul, atau lokasi Anda. Jika terjadi masalah, kami juga dapat mengajukan satu pertanyaan singkat yang boleh Anda lewati. Anda dapat menonaktifkannya kapan saja di Pengaturan.</string>
     <string name="lifecycle_consent_allow">Izinkan</string>
-    <string name="lifecycle_consent_decline">Tidak, terima kasih</string>
     <string name="lifecycle_setting_title">Bagikan informasi penggunaan anonim</string>
     <string name="lifecycle_setting_desc">Sekali sehari, mengirim ID acak, versi aplikasi, model ponsel, versi Android, negara, bahasa, seberapa sering Anda membuka aplikasi, serta layar terakhir atau kode kesalahan ke server kami. Tidak pernah rekaman atau transkrip Anda. Juga mengizinkan satu pertanyaan singkat setelah terjadi masalah.</string>
     <string name="lifecycle_prompt_title">Ada yang tidak berfungsi?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Tidak berfungsi dengan baik</string>
     <string name="lifecycle_chip_other_app">Saya memakai aplikasi lain</string>
     <string name="lifecycle_chip_not_needed">Saya tidak membutuhkannya</string>
+    <string name="lifecycle_notice_title">Informasi penggunaan anonim</string>
+    <string name="lifecycle_notice_body_info">Sekali sehari, ClearVoice mengirim informasi penggunaan anonim ke server kami sendiri: ID acak yang dibuat di ponsel Anda, versi aplikasi, hari Anda menginstalnya, model ponsel dan versi Android Anda, pengaturan negara dan bahasa Anda, berapa kali Anda membuka aplikasi, serta layar terakhir atau kode error. Kami menggunakannya untuk menemukan dan memperbaiki masalah. Kami tidak pernah mengirim rekaman, transkrip, judul, atau lokasi Anda. Jika terjadi masalah, kami juga dapat mengajukan satu pertanyaan singkat yang boleh Anda lewati. Anda dapat menonaktifkannya kapan saja di Setelan.</string>
+    <string name="lifecycle_notice_body_ask">Izinkan ClearVoice mengirim informasi penggunaan anonim ke server kami sendiri sekali sehari: ID acak yang dibuat di ponsel Anda, versi aplikasi, hari Anda menginstalnya, model ponsel dan versi Android Anda, pengaturan negara dan bahasa Anda, berapa kali Anda membuka aplikasi, serta layar terakhir atau kode error. Kami menggunakannya untuk menemukan dan memperbaiki masalah. Kami tidak pernah mengirim rekaman, transkrip, judul, atau lokasi Anda. Tidak ada yang dikirim kecuali Anda mengetuk Izinkan. Jika terjadi masalah, kami juga dapat mengajukan satu pertanyaan singkat yang boleh Anda lewati. Anda dapat mengubahnya kapan saja di Setelan.</string>
+    <string name="lifecycle_notice_ok">Oke</string>
 </resources>

@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">Želite li nam pomoći da popravimo probleme?</string>
-    <string name="lifecycle_consent_body">Dozvolite aplikaciji ClearVoice da jednom dnevno šalje anonimne podatke o korištenju na naš vlastiti server: nasumični ID napravljen na vašem telefonu, verziju aplikacije, dan instalacije, model telefona i verziju sistema Android, postavke zemlje i jezika, koliko ste puta otvorili aplikaciju te posljednji ekran ili šifru greške. Koristimo ih za pronalaženje i popravljanje problema. Nikada ne šaljemo vaše snimke, transkripte, naslove niti lokaciju. Ako nešto pođe po zlu, možemo vam postaviti i jedno kratko pitanje koje možete preskočiti. Ovo možete isključiti u Postavkama u bilo kojem trenutku.</string>
     <string name="lifecycle_consent_allow">Dozvoli</string>
-    <string name="lifecycle_consent_decline">Ne, hvala</string>
     <string name="lifecycle_setting_title">Dijeli anonimne podatke o korištenju</string>
     <string name="lifecycle_setting_desc">Jednom dnevno šalje na naš server nasumični ID, verziju aplikacije, model telefona, verziju sistema Android, zemlju, jezik, koliko često otvarate aplikaciju te posljednji ekran ili šifru greške. Nikada vaše snimke ili transkripte. Također dozvoljava jedno kratko pitanje nakon problema.</string>
     <string name="lifecycle_prompt_title">Nešto ne radi?</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">Nije dobro radilo</string>
     <string name="lifecycle_chip_other_app">Koristim drugu aplikaciju</string>
     <string name="lifecycle_chip_not_needed">Nije mi trebalo</string>
+    <string name="lifecycle_notice_title">Anonimni podaci o korištenju</string>
+    <string name="lifecycle_notice_body_info">Jednom dnevno ClearVoice šalje anonimne podatke o korištenju na naš vlastiti server: nasumični ID napravljen na vašem telefonu, verziju aplikacije, dan instalacije, model telefona i Android verziju, postavke zemlje i jezika, koliko ste puta otvorili aplikaciju te posljednji ekran ili šifru greške. Koristimo ih da pronađemo i ispravimo probleme. Nikada ne šaljemo vaše snimke, transkripte, naslove ni lokaciju. Ako nešto pođe po zlu, možemo vam postaviti i jedno kratko pitanje koje možete preskočiti. Ovo možete isključiti bilo kada u Postavkama.</string>
+    <string name="lifecycle_notice_body_ask">Dozvolite aplikaciji ClearVoice da jednom dnevno šalje anonimne podatke o korištenju na naš vlastiti server: nasumični ID napravljen na vašem telefonu, verziju aplikacije, dan instalacije, model telefona i Android verziju, postavke zemlje i jezika, koliko ste puta otvorili aplikaciju te posljednji ekran ili šifru greške. Koristimo ih da pronađemo i ispravimo probleme. Nikada ne šaljemo vaše snimke, transkripte, naslove ni lokaciju. Ništa se ne šalje osim ako ne dodirnete Dozvoli. Ako nešto pođe po zlu, možemo vam postaviti i jedno kratko pitanje koje možete preskočiti. Ovo možete promijeniti bilo kada u Postavkama.</string>
+    <string name="lifecycle_notice_ok">U redu</string>
 </resources>

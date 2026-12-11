@@ -2,7 +2,10 @@ package com.kreativekoala.echonote.ui.lifecycle
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
@@ -21,6 +24,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -35,43 +39,69 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.window.DialogProperties
 import com.kreativekoala.echonote.R
-import com.kreativekoala.echonote.lifecycle.ConsentAsk
-import com.kreativekoala.echonote.lifecycle.ConsentChoice
+import com.kreativekoala.echonote.lifecycle.NoticeKind
 import com.kreativekoala.echonote.lifecycle.LifecycleReporter
 import com.kreativekoala.echonote.lifecycle.PromptRequest
 import com.kreativekoala.echonote.lifecycle.RiskPromptPayload
 
 /**
- * Everything the optional usage-information feature shows on the main screens: the one-time question that names the data, and
- * the one short question after a real problem. Draws nothing while the feature is off (the default). It is placed on the
- * list screens only, so it never covers a recording or a playing recording.
+ * Everything the optional usage-information feature shows on the main screens: the one-time notice, and the one short question
+ * after a real problem. Draws nothing while the feature is off (the default). It is placed on the list screens only, so it never
+ * covers a recording or a playing recording. The notice is a small dismissible card, not a dialog: it blocks nothing.
  */
 @Composable
-fun LifecycleDialogsHost(openCount: Int, voiceConsentShownThisSession: Boolean, blocked: Boolean) {
+fun LifecycleDialogsHost(blocked: Boolean) {
     if (blocked) return
     val ui by LifecycleReporter.ui.collectAsState()
     val request by LifecycleReporter.prompt.collectAsState()
     if (!ui.featureOn) return
-    if (ConsentAsk.shouldAsk(ui.featureOn, ui.consent, openCount, voiceConsentShownThisSession)) {
-        ConsentDialog()
+    // The notice that is on screen is remembered here, so that marking it "seen" (which makes ui.notice NONE) does not remove it.
+    var visible by remember { mutableStateOf(NoticeKind.NONE) }
+    var closed by remember { mutableStateOf(false) }
+    LaunchedEffect(ui.notice) {
+        if (ui.notice != NoticeKind.NONE && visible == NoticeKind.NONE && !closed) {
+            visible = ui.notice
+            LifecycleReporter.noticeShown(ui.notice)
+        }
+    }
+    if (visible != NoticeKind.NONE) {
+        Box(Modifier.fillMaxSize()) {
+            NoticeCard(
+                kind = visible,
+                onAllow = { LifecycleReporter.grantConsent(); visible = NoticeKind.NONE; closed = true },
+                onNotNow = { LifecycleReporter.declineConsent(); visible = NoticeKind.NONE; closed = true },
+                onOk = { visible = NoticeKind.NONE; closed = true },
+                modifier = Modifier.align(Alignment.BottomCenter).padding(start = 12.dp, end = 12.dp, bottom = 88.dp),
+            )
+        }
         return
     }
-    if (ui.consent == ConsentChoice.GRANTED) request?.let { QuestionDialog(it) }
+    request?.let { QuestionDialog(it) }
 }
 
-/** Both answers carry the same weight; there is no outside-tap or back-button answer, because silence is not consent. */
+/** INFO: one OK button. ASK: Allow and Not now, equally weighted; nothing is sent until Allow. */
 @Composable
-private fun ConsentDialog() {
-    AlertDialog(
-        onDismissRequest = {},
-        properties = DialogProperties(dismissOnBackPress = false, dismissOnClickOutside = false),
-        title = { Text(stringResource(R.string.lifecycle_consent_title)) },
-        text = { Column(Modifier.verticalScroll(rememberScrollState())) { Text(stringResource(R.string.lifecycle_consent_body)) } },
-        confirmButton = { TextButton(onClick = { LifecycleReporter.grantConsent() }) { Text(stringResource(R.string.lifecycle_consent_allow)) } },
-        dismissButton = { TextButton(onClick = { LifecycleReporter.declineConsent() }) { Text(stringResource(R.string.lifecycle_consent_decline)) } },
-    )
+private fun NoticeCard(kind: NoticeKind, onAllow: () -> Unit, onNotNow: () -> Unit, onOk: () -> Unit, modifier: Modifier) {
+    Surface(modifier = modifier.fillMaxWidth(), shape = MaterialTheme.shapes.large, tonalElevation = 6.dp, shadowElevation = 6.dp) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(stringResource(R.string.lifecycle_notice_title), style = MaterialTheme.typography.titleMedium)
+            Column(Modifier.heightIn(max = 220.dp).verticalScroll(rememberScrollState())) {
+                Text(
+                    stringResource(if (kind == NoticeKind.ASK) R.string.lifecycle_notice_body_ask else R.string.lifecycle_notice_body_info),
+                    style = MaterialTheme.typography.bodySmall,
+                )
+            }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+                if (kind == NoticeKind.ASK) {
+                    TextButton(onClick = onNotNow) { Text(stringResource(R.string.lifecycle_prompt_not_now)) }
+                    TextButton(onClick = onAllow) { Text(stringResource(R.string.lifecycle_consent_allow)) }
+                } else {
+                    TextButton(onClick = onOk) { Text(stringResource(R.string.lifecycle_notice_ok)) }
+                }
+            }
+        }
+    }
 }
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -137,7 +167,7 @@ fun LifecycleScreenEffect(route: String?, recording: Boolean, playback: Boolean)
 fun LifecycleSettingRow() {
     val ui by LifecycleReporter.ui.collectAsState()
     if (!ui.featureOn) return
-    val granted = ui.consent == ConsentChoice.GRANTED
+    val granted = ui.switchOn
     fun set(on: Boolean) { if (on) LifecycleReporter.grantConsent() else LifecycleReporter.declineConsent() }
     HorizontalDivider(modifier = Modifier.padding(start = 56.dp))
     Row(

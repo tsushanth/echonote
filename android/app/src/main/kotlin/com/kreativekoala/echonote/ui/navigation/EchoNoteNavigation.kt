@@ -120,8 +120,6 @@ fun EchoNoteNavigation(
         mutableStateOf(!contributionConsentShown && appOpenTracker.getOpenCount() == 2)
     }
 
-    val voiceConsentAskedThisSession = remember { showConsentScreen }
-
     val navController = rememberNavController()
     val items = listOf(
         BottomNavItem.Recordings,
@@ -319,11 +317,7 @@ fun EchoNoteNavigation(
         }
 
         // Optional usage information (lifecycle/): the one-time question and the rare short question. Draws nothing while off.
-        com.kreativekoala.echonote.ui.lifecycle.LifecycleDialogsHost(
-            openCount = appOpenTracker.getOpenCount(),
-            voiceConsentShownThisSession = voiceConsentAskedThisSession,
-            blocked = showConsentScreen
-        )
+        com.kreativekoala.echonote.ui.lifecycle.LifecycleDialogsHost(blocked = showConsentScreen)
 
         // Voice-data contribution consent: shown once ever, on the second app open.
         if (showConsentScreen) {

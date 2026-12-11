@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lifecycle_consent_title">問題の改善にご協力いただけますか？</string>
-    <string name="lifecycle_consent_body">ClearVoiceが、匿名の利用情報を1日に1回、当社独自のサーバーに送信することを許可してください。送信するのは、お使いのスマートフォンで生成されたランダムなID、アプリのバージョン、インストールした日、機種名とAndroidのバージョン、国と言語の設定、アプリを開いた回数、最後の画面またはエラーコードです。これらは問題の発見と修正のために使用します。録音、文字起こし、タイトル、位置情報は一切送信しません。問題が発生した場合は、スキップできる短い質問を1つお尋ねすることがあります。この設定は、いつでも設定画面からオフにできます。</string>
     <string name="lifecycle_consent_allow">許可</string>
-    <string name="lifecycle_consent_decline">許可しない</string>
     <string name="lifecycle_setting_title">匿名の利用情報を共有</string>
     <string name="lifecycle_setting_desc">1日に1回、ランダムなID、アプリのバージョン、機種名、Androidのバージョン、国、言語、アプリを開く頻度、最後の画面またはエラーコードを当社のサーバーに送信します。録音や文字起こしは一切送信されません。問題の発生後に短い質問を1つ表示することも許可します。</string>
     <string name="lifecycle_prompt_title">うまく動かない点はありますか？</string>
@@ -20,4 +17,8 @@
     <string name="lifecycle_chip_not_working">うまく動かなかった</string>
     <string name="lifecycle_chip_other_app">他のアプリを使っている</string>
     <string name="lifecycle_chip_not_needed">必要なかった</string>
+    <string name="lifecycle_notice_title">匿名の利用情報</string>
+    <string name="lifecycle_notice_body_info">ClearVoiceは1日に1回、匿名の利用情報を当社のサーバーに送信します。送信する内容は、お使いのスマートフォンで作成されたランダムなID、アプリのバージョン、インストールした日、スマートフォンの機種とAndroidのバージョン、国と言語の設定、アプリを開いた回数、最後に表示した画面またはエラーコードです。これらは問題の発見と修正のために使用します。録音、文字起こし、タイトル、位置情報は一切送信しません。問題が発生した場合は、スキップできる短い質問を1つお尋ねすることがあります。この設定は、いつでも「設定」からオフにできます。</string>
+    <string name="lifecycle_notice_body_ask">ClearVoiceが1日に1回、匿名の利用情報を当社のサーバーに送信することを許可しますか？送信する内容は、お使いのスマートフォンで作成されたランダムなID、アプリのバージョン、インストールした日、スマートフォンの機種とAndroidのバージョン、国と言語の設定、アプリを開いた回数、最後に表示した画面またはエラーコードです。これらは問題の発見と修正のために使用します。録音、文字起こし、タイトル、位置情報は一切送信しません。「許可」をタップするまで、何も送信されません。問題が発生した場合は、スキップできる短い質問を1つお尋ねすることがあります。この設定は、いつでも「設定」から変更できます。</string>
+    <string name="lifecycle_notice_ok">OK</string>
 </resources>
