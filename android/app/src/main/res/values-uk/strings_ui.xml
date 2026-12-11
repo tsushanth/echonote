@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Звукові ефекти</string>
     <string name="settings_haptic">Тактильний відгук</string>
     <string name="settings_contribute_voice">Надавати голосові дані</string>
+    <string name="settings_section_feedback">Відгук</string>
+    <string name="settings_section_privacy">Конфіденційність</string>
+    <string name="settings_label_speakers_desc">Позначайте, хто говорить у кожному абзаці. Потрібна якість «Точний», одноразове завантаження %1$d МБ і записи до 30 хвилин.</string>
+    <string name="settings_auto_copy_desc">Автоматично копіювати розшифровки в буфер обміну</string>
+    <string name="settings_auto_delete_audio_desc">Видаляти аудіофайл після успішної розшифровки, щоб заощадити місце</string>
+    <string name="settings_sound_effects_desc">Відтворювати звуки на початку й наприкінці запису</string>
+    <string name="settings_haptic_desc">Вібрувати на початку й наприкінці запису</string>
+    <string name="settings_contribute_voice_desc">Діліться аудіо запису, розшифровкою та мовою, щоб допомогти навчати розпізнавання мовлення. За замовчуванням вимкнено, повністю необов\'язково.</string>
     <string name="storage_used">Використано</string>
     <string name="storage_recordings">Записи</string>
     <string name="storage_total_time">Загальний час</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Невелике завантаження, нижча точність.</string>
     <string name="engine_accurate">Точний</string>
     <string name="engine_accurate_summary">Більша модель, вибрана для вашої мови. Завантаження 60-490 МБ залежно від мови, повільніше.</string>
-    <string name="format_uncompressed">Без стиснення (M4A)</string>
-    <string name="format_compressed">Зі стисненням (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, бітрейт залежить від якості)</string>
     <string name="quality_low">Низька</string>
     <string name="quality_medium">Середня</string>
     <string name="quality_high">Висока</string>

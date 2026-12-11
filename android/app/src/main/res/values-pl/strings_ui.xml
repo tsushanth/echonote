@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Efekty dźwiękowe</string>
     <string name="settings_haptic">Wibracje przy dotyku</string>
     <string name="settings_contribute_voice">Udostępniaj dane głosowe</string>
+    <string name="settings_section_feedback">Reakcje</string>
+    <string name="settings_section_privacy">Prywatność</string>
+    <string name="settings_label_speakers_desc">Oznaczaj, kto mówi w każdym akapicie. Wymaga jakości Dokładna, jednorazowego pobrania %1$d MB oraz nagrań do 30 minut.</string>
+    <string name="settings_auto_copy_desc">Automatycznie kopiuj transkrypcje do schowka</string>
+    <string name="settings_auto_delete_audio_desc">Usuwaj plik audio po udanej transkrypcji, aby oszczędzać miejsce</string>
+    <string name="settings_sound_effects_desc">Odtwarzaj dźwięki po rozpoczęciu i zakończeniu nagrywania</string>
+    <string name="settings_haptic_desc">Wibruj po rozpoczęciu i zakończeniu nagrywania</string>
+    <string name="settings_contribute_voice_desc">Udostępniaj dźwięk nagrania, transkrypcję i język, aby pomóc w trenowaniu rozpoznawania mowy. Domyślnie wyłączone, w pełni opcjonalne.</string>
     <string name="storage_used">Zajęte</string>
     <string name="storage_recordings">Nagrania</string>
     <string name="storage_total_time">Łączny czas</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Mały rozmiar pobierania, niższa dokładność.</string>
     <string name="engine_accurate">Dokładna</string>
     <string name="engine_accurate_summary">Większy model dobrany do Twojego języka. Pobieranie 60–490 MB zależnie od języka, wolniejsza.</string>
-    <string name="format_uncompressed">Bez kompresji (M4A)</string>
-    <string name="format_compressed">Skompresowany (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrate zależy od jakości)</string>
     <string name="quality_low">Niska</string>
     <string name="quality_medium">Średnia</string>
     <string name="quality_high">Wysoka</string>

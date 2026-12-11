@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Mga Sound Effect</string>
     <string name="settings_haptic">Haptic Feedback</string>
     <string name="settings_contribute_voice">Mag-ambag ng Voice Data</string>
+    <string name="settings_section_feedback">Feedback</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_label_speakers_desc">Markahan kung sino ang nagsasalita sa bawat talata. Nangangailangan ng Tumpak na kalidad, isang beses na pag-download na %1$d MB, at mga recording na hanggang 30 minuto.</string>
+    <string name="settings_auto_copy_desc">Awtomatikong kopyahin ang mga transcript sa clipboard</string>
+    <string name="settings_auto_delete_audio_desc">Burahin ang audio file pagkatapos ng matagumpay na transkripsyon para makatipid ng espasyo</string>
+    <string name="settings_sound_effects_desc">Mag-play ng mga tunog sa pagsisimula/pagtigil ng recording</string>
+    <string name="settings_haptic_desc">Mag-vibrate sa pagsisimula/pagtigil ng recording</string>
+    <string name="settings_contribute_voice_desc">Ibahagi ang audio ng recording, transcript, at wika para makatulong sa pagsasanay ng speech recognition. Naka-off bilang default, ganap na opsyonal.</string>
     <string name="storage_used">Nagamit</string>
     <string name="storage_recordings">Mga Recording</string>
     <string name="storage_total_time">Kabuuang Oras</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Maliit na download, mas mababang katumpakan.</string>
     <string name="engine_accurate">Tumpak</string>
     <string name="engine_accurate_summary">Mas malaking model na pinili para sa wika mo. 60-490 MB na download depende sa wika, mas mabagal.</string>
-    <string name="format_uncompressed">Hindi naka-compress (M4A)</string>
-    <string name="format_compressed">Naka-compress (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, ang bitrate ay sumusunod sa kalidad)</string>
     <string name="quality_low">Mababa</string>
     <string name="quality_medium">Katamtaman</string>
     <string name="quality_high">Mataas</string>

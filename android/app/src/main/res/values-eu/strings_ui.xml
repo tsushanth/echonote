@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Soinu-efektuak</string>
     <string name="settings_haptic">Feedback haptikoa</string>
     <string name="settings_contribute_voice">Lagundu ahots-datuekin</string>
+    <string name="settings_section_feedback">Feedbacka</string>
+    <string name="settings_section_privacy">Pribatutasuna</string>
+    <string name="settings_label_speakers_desc">Markatu nor ari den hizketan paragrafo bakoitzean. Kalitate zehatza behar du, behin bakarrik egiten den %1$d MB-ko deskarga eta 30 minutura arteko grabazioak.</string>
+    <string name="settings_auto_copy_desc">Kopiatu transkripzioak automatikoki arbelera</string>
+    <string name="settings_auto_delete_audio_desc">Ezabatu audio-fitxategia transkripzioa behar bezala egin ondoren, lekua aurrezteko</string>
+    <string name="settings_sound_effects_desc">Erreproduzitu soinuak grabaketa hastean eta amaitzean</string>
+    <string name="settings_haptic_desc">Dardara egin grabaketa hastean eta amaitzean</string>
+    <string name="settings_contribute_voice_desc">Partekatu grabazioaren audioa, transkripzioa eta hizkuntza ahots-ezagutza entrenatzen laguntzeko. Desaktibatuta dago modu lehenetsian, erabat aukerakoa.</string>
     <string name="storage_used">Erabilita</string>
     <string name="storage_recordings">Grabaketak</string>
     <string name="storage_total_time">Denbora osoa</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Deskarga txikia, zehaztasun txikiagoa.</string>
     <string name="engine_accurate">Zehatza</string>
     <string name="engine_accurate_summary">Zure hizkuntzarako aukeratutako eredu handiago bat. 60-490 MB deskargatu hizkuntzaren arabera, motelagoa.</string>
-    <string name="format_uncompressed">Konprimatu gabea (M4A)</string>
-    <string name="format_compressed">Konprimatua (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bit-tasa kalitatearen araberakoa)</string>
     <string name="quality_low">Baxua</string>
     <string name="quality_medium">Ertaina</string>
     <string name="quality_high">Altua</string>

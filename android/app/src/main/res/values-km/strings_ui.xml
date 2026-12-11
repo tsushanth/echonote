@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">បែបផែនសំឡេង</string>
     <string name="settings_haptic">ការឆ្លើយតបដោយការញ័រ</string>
     <string name="settings_contribute_voice">ចូលរួមចំណែកទិន្នន័យសំឡេង</string>
+    <string name="settings_section_feedback">ការឆ្លើយតប</string>
+    <string name="settings_section_privacy">ឯកជនភាព</string>
+    <string name="settings_label_speakers_desc">សម្គាល់អ្នកកំពុងនិយាយក្នុងកថាខណ្ឌនីមួយៗ។ ត្រូវការគុណភាពត្រឹមត្រូវ ការទាញយកម្ដងគត់ %1$d MB និងការថតរហូតដល់ ៣០ នាទី។</string>
+    <string name="settings_auto_copy_desc">ចម្លងប្រតិចារិកទៅក្ដារតម្បៀតខ្ទាស់ដោយស្វ័យប្រវត្តិ</string>
+    <string name="settings_auto_delete_audio_desc">លុបឯកសារសំឡេងបន្ទាប់ពីការបម្លែងជាអក្សរជោគជ័យ ដើម្បីសន្សំទំហំផ្ទុក</string>
+    <string name="settings_sound_effects_desc">ចាក់សំឡេងពេលចាប់ផ្តើម/បញ្ចប់ការថត</string>
+    <string name="settings_haptic_desc">ញ័រពេលចាប់ផ្តើម/បញ្ចប់ការថត</string>
+    <string name="settings_contribute_voice_desc">ចែករំលែកសំឡេងដែលបានថត ប្រតិចារិក និងភាសា ដើម្បីជួយបង្ហាត់ការសម្គាល់សំដី។ បិទតាមលំនាំដើម ហើយជាជម្រើសទាំងស្រុង។</string>
     <string name="storage_used">បានប្រើ</string>
     <string name="storage_recordings">ការថត</string>
     <string name="storage_total_time">ពេលវេលាសរុប</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ទាញយកតិច ភាពត្រឹមត្រូវទាបជាង។</string>
     <string name="engine_accurate">ត្រឹមត្រូវ</string>
     <string name="engine_accurate_summary">ម៉ូដែលធំជាងដែលបានជ្រើសសម្រាប់ភាសារបស់អ្នក។ ទាញយក 60-490 MB អាស្រ័យលើភាសា យឺតជាង។</string>
-    <string name="format_uncompressed">មិនបានបង្ហាប់ (M4A)</string>
-    <string name="format_compressed">បានបង្ហាប់ (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, អត្រាប៊ីតតាមគុណភាព)</string>
     <string name="quality_low">ទាប</string>
     <string name="quality_medium">មធ្យម</string>
     <string name="quality_high">ខ្ពស់</string>

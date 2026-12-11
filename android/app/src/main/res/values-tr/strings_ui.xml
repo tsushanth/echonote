@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Ses Efektleri</string>
     <string name="settings_haptic">Dokunsal Geri Bildirim</string>
     <string name="settings_contribute_voice">Ses Verisi Katkısı</string>
+    <string name="settings_section_feedback">Geri Bildirim</string>
+    <string name="settings_section_privacy">Gizlilik</string>
+    <string name="settings_label_speakers_desc">Her paragrafta kimin konuştuğunu işaretler. Doğru kalite, bir kerelik %1$d MB indirme ve en fazla 30 dakikalık kayıtlar gerekir.</string>
+    <string name="settings_auto_copy_desc">Metinleri otomatik olarak panoya kopyala</string>
+    <string name="settings_auto_delete_audio_desc">Yer açmak için başarılı transkripsiyondan sonra ses dosyasını sil</string>
+    <string name="settings_sound_effects_desc">Kayıt başlarken/dururken ses çal</string>
+    <string name="settings_haptic_desc">Kayıt başlarken/dururken titret</string>
+    <string name="settings_contribute_voice_desc">Konuşma tanımanın eğitilmesine yardımcı olmak için kayıt sesini, metni ve dili paylaşın. Varsayılan olarak kapalıdır, tamamen isteğe bağlıdır.</string>
     <string name="storage_used">Kullanılan</string>
     <string name="storage_recordings">Kayıtlar</string>
     <string name="storage_total_time">Toplam Süre</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Küçük indirme, daha düşük doğruluk.</string>
     <string name="engine_accurate">Doğru</string>
     <string name="engine_accurate_summary">Diliniz için seçilen daha büyük bir model. Dile bağlı olarak 60-490 MB indirme, daha yavaş.</string>
-    <string name="format_uncompressed">Sıkıştırılmamış (M4A)</string>
-    <string name="format_compressed">Sıkıştırılmış (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bit hızı kaliteye göre)</string>
     <string name="quality_low">Düşük</string>
     <string name="quality_medium">Orta</string>
     <string name="quality_high">Yüksek</string>

@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">효과음</string>
     <string name="settings_haptic">햅틱 피드백</string>
     <string name="settings_contribute_voice">음성 데이터 기여</string>
+    <string name="settings_section_feedback">피드백</string>
+    <string name="settings_section_privacy">개인정보</string>
+    <string name="settings_label_speakers_desc">각 문단에서 누가 말하는지 표시합니다. 정확 품질, 한 번만 하는 %1$d MB 다운로드, 최대 30분 길이의 녹음이 필요합니다.</string>
+    <string name="settings_auto_copy_desc">녹취록을 클립보드에 자동으로 복사합니다</string>
+    <string name="settings_auto_delete_audio_desc">전사가 완료되면 공간 절약을 위해 오디오 파일을 삭제합니다</string>
+    <string name="settings_sound_effects_desc">녹음을 시작하거나 중지할 때 소리를 재생합니다</string>
+    <string name="settings_haptic_desc">녹음을 시작하거나 중지할 때 진동합니다</string>
+    <string name="settings_contribute_voice_desc">음성 인식 학습을 돕기 위해 녹음 오디오, 녹취록, 언어를 공유합니다. 기본적으로 꺼져 있으며 완전히 선택 사항입니다.</string>
     <string name="storage_used">사용 중</string>
     <string name="storage_recordings">녹음</string>
     <string name="storage_total_time">총 시간</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">다운로드 용량이 작고 정확도는 낮습니다.</string>
     <string name="engine_accurate">정확</string>
     <string name="engine_accurate_summary">언어에 맞게 선택되는 더 큰 모델입니다. 언어에 따라 60~490MB를 다운로드해야 하며 더 느립니다.</string>
-    <string name="format_uncompressed">비압축 (M4A)</string>
-    <string name="format_compressed">압축 (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, 비트레이트는 품질에 따름)</string>
     <string name="quality_low">낮음</string>
     <string name="quality_medium">보통</string>
     <string name="quality_high">높음</string>

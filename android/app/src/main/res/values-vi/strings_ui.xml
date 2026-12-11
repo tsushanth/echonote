@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Hiệu ứng âm thanh</string>
     <string name="settings_haptic">Phản hồi rung</string>
     <string name="settings_contribute_voice">Đóng góp dữ liệu giọng nói</string>
+    <string name="settings_section_feedback">Phản hồi</string>
+    <string name="settings_section_privacy">Quyền riêng tư</string>
+    <string name="settings_label_speakers_desc">Đánh dấu ai đang nói trong từng đoạn. Cần chất lượng Chính xác, tải xuống một lần %1$d MB và bản ghi dài tối đa 30 phút.</string>
+    <string name="settings_auto_copy_desc">Tự động sao chép bản ghi chép vào bộ nhớ tạm</string>
+    <string name="settings_auto_delete_audio_desc">Xóa tệp âm thanh sau khi chuyển thành văn bản thành công để tiết kiệm dung lượng</string>
+    <string name="settings_sound_effects_desc">Phát âm thanh khi bắt đầu/dừng ghi âm</string>
+    <string name="settings_haptic_desc">Rung khi bắt đầu/dừng ghi âm</string>
+    <string name="settings_contribute_voice_desc">Chia sẻ âm thanh ghi âm, bản ghi chép và ngôn ngữ để giúp huấn luyện nhận dạng giọng nói. Mặc định đang tắt, hoàn toàn tùy chọn.</string>
     <string name="storage_used">Đã dùng</string>
     <string name="storage_recordings">Bản ghi âm</string>
     <string name="storage_total_time">Tổng thời gian</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Tải xuống nhỏ, độ chính xác thấp hơn.</string>
     <string name="engine_accurate">Chính xác</string>
     <string name="engine_accurate_summary">Một mô hình lớn hơn được chọn cho ngôn ngữ của bạn. Tải xuống 60-490 MB tùy ngôn ngữ, chậm hơn.</string>
-    <string name="format_uncompressed">Không nén (M4A)</string>
-    <string name="format_compressed">Nén (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, tốc độ bit theo chất lượng)</string>
     <string name="quality_low">Thấp</string>
     <string name="quality_medium">Trung bình</string>
     <string name="quality_high">Cao</string>

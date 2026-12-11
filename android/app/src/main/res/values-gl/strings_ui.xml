@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Efectos de son</string>
     <string name="settings_haptic">Resposta háptica</string>
     <string name="settings_contribute_voice">Contribuír con datos de voz</string>
+    <string name="settings_section_feedback">Resposta</string>
+    <string name="settings_section_privacy">Privacidade</string>
+    <string name="settings_label_speakers_desc">Marca quen fala en cada parágrafo. Precisa calidade Precisa, unha descarga única de %1$d MB e gravacións de ata 30 minutos.</string>
+    <string name="settings_auto_copy_desc">Copiar automaticamente as transcricións ao portapapeis</string>
+    <string name="settings_auto_delete_audio_desc">Eliminar o ficheiro de audio despois de transcribir correctamente para aforrar espazo</string>
+    <string name="settings_sound_effects_desc">Reproducir sons ao iniciar e parar a gravación</string>
+    <string name="settings_haptic_desc">Vibrar ao iniciar e parar a gravación</string>
+    <string name="settings_contribute_voice_desc">Comparte o audio da gravación, a transcrición e o idioma para axudar a adestrar o recoñecemento de voz. Desactivado por defecto, totalmente opcional.</string>
     <string name="storage_used">Usado</string>
     <string name="storage_recordings">Gravacións</string>
     <string name="storage_total_time">Tempo total</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Descarga pequena, menor precisión.</string>
     <string name="engine_accurate">Preciso</string>
     <string name="engine_accurate_summary">Un modelo máis grande escollido para o teu idioma. Descarga de 60-490 MB segundo o idioma, máis lento.</string>
-    <string name="format_uncompressed">Sen comprimir (M4A)</string>
-    <string name="format_compressed">Comprimido (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, a taxa de bits segue a calidade)</string>
     <string name="quality_low">Baixa</string>
     <string name="quality_medium">Media</string>
     <string name="quality_high">Alta</string>

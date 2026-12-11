@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">เสียงเอฟเฟกต์</string>
     <string name="settings_haptic">การตอบสนองแบบสัมผัส</string>
     <string name="settings_contribute_voice">ช่วยสนับสนุนข้อมูลเสียง</string>
+    <string name="settings_section_feedback">การตอบสนอง</string>
+    <string name="settings_section_privacy">ความเป็นส่วนตัว</string>
+    <string name="settings_label_speakers_desc">ระบุว่าใครกำลังพูดในแต่ละย่อหน้า ต้องใช้คุณภาพแบบแม่นยำ ดาวน์โหลดครั้งเดียว %1$d MB และการบันทึกยาวไม่เกิน 30 นาที</string>
+    <string name="settings_auto_copy_desc">คัดลอกบทถอดเสียงไปยังคลิปบอร์ดโดยอัตโนมัติ</string>
+    <string name="settings_auto_delete_audio_desc">ลบไฟล์เสียงหลังถอดเสียงสำเร็จเพื่อประหยัดพื้นที่</string>
+    <string name="settings_sound_effects_desc">เล่นเสียงเมื่อเริ่ม/หยุดบันทึก</string>
+    <string name="settings_haptic_desc">สั่นเมื่อเริ่ม/หยุดบันทึก</string>
+    <string name="settings_contribute_voice_desc">แชร์เสียงที่บันทึก บทถอดเสียง และภาษา เพื่อช่วยฝึกการรู้จำเสียงพูด ปิดอยู่เป็นค่าเริ่มต้น และเป็นทางเลือกทั้งหมด</string>
     <string name="storage_used">ใช้แล้ว</string>
     <string name="storage_recordings">การบันทึก</string>
     <string name="storage_total_time">เวลารวม</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ดาวน์โหลดขนาดเล็ก ความแม่นยำต่ำกว่า</string>
     <string name="engine_accurate">แม่นยำ</string>
     <string name="engine_accurate_summary">โมเดลที่ใหญ่ขึ้นซึ่งเลือกให้เหมาะกับภาษาของคุณ ดาวน์โหลด 60-490 MB ขึ้นอยู่กับภาษา ช้ากว่า</string>
-    <string name="format_uncompressed">ไม่บีบอัด (M4A)</string>
-    <string name="format_compressed">บีบอัด (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, บิตเรตตามคุณภาพ)</string>
     <string name="quality_low">ต่ำ</string>
     <string name="quality_medium">ปานกลาง</string>
     <string name="quality_high">สูง</string>

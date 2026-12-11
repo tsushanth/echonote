@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Efectes de so</string>
     <string name="settings_haptic">Resposta hàptica</string>
     <string name="settings_contribute_voice">Contribueix amb dades de veu</string>
+    <string name="settings_section_feedback">Resposta</string>
+    <string name="settings_section_privacy">Privadesa</string>
+    <string name="settings_label_speakers_desc">Marca qui parla a cada paràgraf. Requereix qualitat Precís, una baixada única de %1$d MB i enregistraments de fins a 30 minuts.</string>
+    <string name="settings_auto_copy_desc">Copia automàticament les transcripcions al porta-retalls</string>
+    <string name="settings_auto_delete_audio_desc">Elimina el fitxer d\'àudio després d\'una transcripció correcta per estalviar espai</string>
+    <string name="settings_sound_effects_desc">Reprodueix sons en iniciar i aturar l\'enregistrament</string>
+    <string name="settings_haptic_desc">Vibra en iniciar i aturar l\'enregistrament</string>
+    <string name="settings_contribute_voice_desc">Comparteix l\'àudio, la transcripció i l\'idioma de l\'enregistrament per ajudar a entrenar el reconeixement de veu. Desactivat de manera predeterminada, totalment opcional.</string>
     <string name="storage_used">Usat</string>
     <string name="storage_recordings">Enregistraments</string>
     <string name="storage_total_time">Temps total</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Descàrrega petita, menys precisió.</string>
     <string name="engine_accurate">Precís</string>
     <string name="engine_accurate_summary">Un model més gran triat per al vostre idioma. Descàrrega de 60-490 MB segons l\'idioma, més lent.</string>
-    <string name="format_uncompressed">Sense comprimir (M4A)</string>
-    <string name="format_compressed">Comprimit (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, la taxa de bits segueix la qualitat)</string>
     <string name="quality_low">Baixa</string>
     <string name="quality_medium">Mitjana</string>
     <string name="quality_high">Alta</string>

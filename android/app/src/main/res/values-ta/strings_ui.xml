@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">ஒலி விளைவுகள்</string>
     <string name="settings_haptic">அதிர்வு பின்னூட்டம்</string>
     <string name="settings_contribute_voice">குரல் தரவை வழங்கு</string>
+    <string name="settings_section_feedback">பின்னூட்டம்</string>
+    <string name="settings_section_privacy">தனியுரிமை</string>
+    <string name="settings_label_speakers_desc">ஒவ்வொரு பத்தியிலும் யார் பேசுகிறார் என்பதைக் குறிக்கும். துல்லியம் தரம், ஒருமுறை %1$d MB பதிவிறக்கம், மற்றும் 30 நிமிடங்கள் வரையிலான பதிவுகள் தேவை.</string>
+    <string name="settings_auto_copy_desc">எழுத்துப்படிகளைத் தானாக கிளிப்போர்டுக்கு நகலெடுக்கும்</string>
+    <string name="settings_auto_delete_audio_desc">இடத்தை சேமிக்க, வெற்றிகரமான எழுத்துப்படிக்குப் பிறகு ஆடியோ கோப்பை நீக்கும்</string>
+    <string name="settings_sound_effects_desc">பதிவு தொடங்கும்/நிறுத்தும் போது ஒலிகளை இயக்கும்</string>
+    <string name="settings_haptic_desc">பதிவு தொடங்கும்/நிறுத்தும் போது அதிரும்</string>
+    <string name="settings_contribute_voice_desc">பேச்சு அறிதலுக்கு பயிற்சி அளிக்க உதவ, பதிவு ஆடியோ, எழுத்துப்படி மற்றும் மொழியைப் பகிரும். இயல்பாக முடக்கப்பட்டிருக்கும், முற்றிலும் விருப்பத்திற்குரியது.</string>
     <string name="storage_used">பயன்படுத்தியது</string>
     <string name="storage_recordings">பதிவுகள்</string>
     <string name="storage_total_time">மொத்த நேரம்</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">சிறிய பதிவிறக்கம், குறைவான துல்லியம்.</string>
     <string name="engine_accurate">துல்லியம்</string>
     <string name="engine_accurate_summary">உங்கள் மொழிக்காகத் தேர்ந்தெடுக்கப்பட்ட பெரிய மாடல். மொழியைப் பொறுத்து 60-490 MB பதிவிறக்கம், மெதுவானது.</string>
-    <string name="format_uncompressed">சுருக்கப்படாதது (M4A)</string>
-    <string name="format_compressed">சுருக்கப்பட்டது (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, பிட்ரேட் தரத்தைப் பின்பற்றும்)</string>
     <string name="quality_low">குறைவு</string>
     <string name="quality_medium">நடுத்தரம்</string>
     <string name="quality_high">அதிகம்</string>

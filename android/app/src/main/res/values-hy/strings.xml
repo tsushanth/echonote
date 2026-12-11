@@ -19,7 +19,6 @@
     <string name="recording_resume">Շարունակել</string>
     <string name="recording_pause">Դադար</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">Ստերեո</string>
     <string name="recording_new_default_title">Նոր ձայնագրություն</string>
     <string name="playback_back">Հետ</string>

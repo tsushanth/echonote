@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Үн эффекттери</string>
     <string name="settings_haptic">Титирөө жооп кайтаруусу</string>
     <string name="settings_contribute_voice">Үн маалыматтары менен салым кошуу</string>
+    <string name="settings_section_feedback">Жооп кайтаруу</string>
+    <string name="settings_section_privacy">Купуялык</string>
+    <string name="settings_label_speakers_desc">Ар бир абзацта ким сүйлөгөнүн белгилейт. Так сапатты, бир жолку %1$d MB жүктөп алууну жана 30 мүнөткө чейинки жазууларды талап кылат.</string>
+    <string name="settings_auto_copy_desc">Транскрипцияларды буфер обменине автоматтык түрдө көчүрүү</string>
+    <string name="settings_auto_delete_audio_desc">Ордун үнөмдөө үчүн ийгиликтүү транскрипциядан кийин аудио файлды өчүрүү</string>
+    <string name="settings_sound_effects_desc">Жазууну баштоодо/токтотууда үндөрдү ойнотуу</string>
+    <string name="settings_haptic_desc">Жазууну баштоодо/токтотууда титирөө</string>
+    <string name="settings_contribute_voice_desc">Кеп таануу моделин окутууга жардам берүү үчүн жазуунун аудиосун, транскрипциясын жана тилин бөлүшүү. Демейки боюнча өчүк, толугу менен ыктыярдуу.</string>
     <string name="storage_used">Колдонулган</string>
     <string name="storage_recordings">Жаздырууlar</string>
     <string name="storage_total_time">Жалпы убакыт</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Кичине жүктөө, төмөнкү тактык.</string>
     <string name="engine_accurate">Так</string>
     <string name="engine_accurate_summary">Тилиңиз үчүн тандалган чоңураак модель. Тилге жараша 60-490 MB жүктөө, жайыраак.</string>
-    <string name="format_uncompressed">Кысылбаган (M4A)</string>
-    <string name="format_compressed">Кысылган (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, битрейт сапатка жараша)</string>
     <string name="quality_low">Төмөн</string>
     <string name="quality_medium">Орто</string>
     <string name="quality_high">Жогору</string>

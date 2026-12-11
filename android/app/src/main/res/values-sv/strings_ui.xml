@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Ljudeffekter</string>
     <string name="settings_haptic">Haptisk återkoppling</string>
     <string name="settings_contribute_voice">Bidra med röstdata</string>
+    <string name="settings_section_feedback">Återkoppling</string>
+    <string name="settings_section_privacy">Integritet</string>
+    <string name="settings_label_speakers_desc">Markera vem som pratar i varje stycke. Kräver kvaliteten Exakt, en engångsnedladdning på %1$d MB och inspelningar på upp till 30 minuter.</string>
+    <string name="settings_auto_copy_desc">Kopiera transkriptioner till Urklipp automatiskt</string>
+    <string name="settings_auto_delete_audio_desc">Ta bort ljudfilen efter lyckad transkription för att spara utrymme</string>
+    <string name="settings_sound_effects_desc">Spela upp ljud när inspelningen startar och stoppas</string>
+    <string name="settings_haptic_desc">Vibrera när inspelningen startar och stoppas</string>
+    <string name="settings_contribute_voice_desc">Dela inspelningens ljud, transkription och språk för att hjälpa till att träna taligenkänning. Avstängt som standard och helt valfritt.</string>
     <string name="storage_used">Använt</string>
     <string name="storage_recordings">Inspelningar</string>
     <string name="storage_total_time">Total tid</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Liten nedladdning, lägre noggrannhet.</string>
     <string name="engine_accurate">Exakt</string>
     <string name="engine_accurate_summary">En större modell vald för ditt språk. 60-490 MB nedladdning beroende på språk, långsammare.</string>
-    <string name="format_uncompressed">Okomprimerat (M4A)</string>
-    <string name="format_compressed">Komprimerat (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bithastigheten följer kvaliteten)</string>
     <string name="quality_low">Låg</string>
     <string name="quality_medium">Medel</string>
     <string name="quality_high">Hög</string>

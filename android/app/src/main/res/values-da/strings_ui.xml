@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Lydeffekter</string>
     <string name="settings_haptic">Haptisk feedback</string>
     <string name="settings_contribute_voice">Bidrag med stemmedata</string>
+    <string name="settings_section_feedback">Feedback</string>
+    <string name="settings_section_privacy">Anonymitet</string>
+    <string name="settings_label_speakers_desc">Marker, hvem der taler i hvert afsnit. Kræver kvaliteten Nøjagtig, en engangsdownload på %1$d MB og optagelser på op til 30 minutter.</string>
+    <string name="settings_auto_copy_desc">Kopiér automatisk transskriptioner til udklipsholderen</string>
+    <string name="settings_auto_delete_audio_desc">Slet lydfilen efter vellykket transskription for at spare plads</string>
+    <string name="settings_sound_effects_desc">Afspil lyde, når optagelsen starter/stopper</string>
+    <string name="settings_haptic_desc">Vibrér, når optagelsen starter/stopper</string>
+    <string name="settings_contribute_voice_desc">Del optagelsens lyd, transskription og sprog for at hjælpe med at træne talegenkendelse. Slået fra som standard, helt valgfrit.</string>
     <string name="storage_used">Brugt</string>
     <string name="storage_recordings">Optagelser</string>
     <string name="storage_total_time">Samlet tid</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Lille download, lavere nøjagtighed.</string>
     <string name="engine_accurate">Nøjagtig</string>
     <string name="engine_accurate_summary">En større model valgt til dit sprog. 60-490 MB download afhængigt af sproget, langsommere.</string>
-    <string name="format_uncompressed">Ukomprimeret (M4A)</string>
-    <string name="format_compressed">Komprimeret (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrate følger kvaliteten)</string>
     <string name="quality_low">Lav</string>
     <string name="quality_medium">Mellem</string>
     <string name="quality_high">Høj</string>

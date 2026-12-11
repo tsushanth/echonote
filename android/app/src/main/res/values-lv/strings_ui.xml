@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Skaņas efekti</string>
     <string name="settings_haptic">Vibroatbilde</string>
     <string name="settings_contribute_voice">Dalīties ar balss datiem</string>
+    <string name="settings_section_feedback">Atbilde</string>
+    <string name="settings_section_privacy">Privātums</string>
+    <string name="settings_label_speakers_desc">Atzīmē, kas runā katrā rindkopā. Nepieciešama precīzā kvalitāte, vienreizēja lejupielāde (%1$d MB) un ieraksti līdz 30 minūtēm.</string>
+    <string name="settings_auto_copy_desc">Automātiski kopēt atšifrējumus starpliktuvē</string>
+    <string name="settings_auto_delete_audio_desc">Pēc sekmīgas atšifrēšanas dzēst audio failu, lai ietaupītu vietu</string>
+    <string name="settings_sound_effects_desc">Atskaņot skaņas, sākot un beidzot ierakstu</string>
+    <string name="settings_haptic_desc">Vibrēt, sākot un beidzot ierakstu</string>
+    <string name="settings_contribute_voice_desc">Kopīgot ieraksta audio, atšifrējumu un valodu, lai palīdzētu apmācīt runas atpazīšanu. Pēc noklusējuma izslēgts, pilnīgi neobligāts.</string>
     <string name="storage_used">Izmantots</string>
     <string name="storage_recordings">Ieraksti</string>
     <string name="storage_total_time">Kopējais ilgums</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Neliela lejupielāde, zemāka precizitāte.</string>
     <string name="engine_accurate">Precīzais</string>
     <string name="engine_accurate_summary">Lielāks modelis, kas izvēlēts jūsu valodai. Lejupielāde 60–490 MB atkarībā no valodas, lēnāks.</string>
-    <string name="format_uncompressed">Nesaspiests (M4A)</string>
-    <string name="format_compressed">Saspiests (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitreits atbilst kvalitātei)</string>
     <string name="quality_low">Zema</string>
     <string name="quality_medium">Vidēja</string>
     <string name="quality_high">Augsta</string>

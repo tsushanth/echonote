@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Garso efektai</string>
     <string name="settings_haptic">Vibracijos atsakas</string>
     <string name="settings_contribute_voice">Dalytis balso duomenimis</string>
+    <string name="settings_section_feedback">Atsakas</string>
+    <string name="settings_section_privacy">Privatumas</string>
+    <string name="settings_label_speakers_desc">Pažymėkite, kas kalba kiekvienoje pastraipoje. Reikia Tikslios kokybės, vienkartinio %1$d MB atsisiuntimo ir iki 30 minučių trukmės įrašų.</string>
+    <string name="settings_auto_copy_desc">Automatiškai kopijuoti transkripcijas į iškarpinę</string>
+    <string name="settings_auto_delete_audio_desc">Sėkmingai transkribavus ištrinti garso failą, kad būtų sutaupyta vietos</string>
+    <string name="settings_sound_effects_desc">Paleisti garsus pradedant ir baigiant įrašymą</string>
+    <string name="settings_haptic_desc">Vibruoti pradedant ir baigiant įrašymą</string>
+    <string name="settings_contribute_voice_desc">Dalytis įrašo garsu, transkripcija ir kalba, kad padėtumėte mokyti kalbos atpažinimą. Pagal numatytuosius nustatymus išjungta, visiškai neprivaloma.</string>
     <string name="storage_used">Naudojama</string>
     <string name="storage_recordings">Įrašai</string>
     <string name="storage_total_time">Bendra trukmė</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Mažas atsisiuntimas, mažesnis tikslumas.</string>
     <string name="engine_accurate">Tikslus</string>
     <string name="engine_accurate_summary">Didesnis modelis, parinktas jūsų kalbai. 60-490 MB atsisiuntimas, priklausomai nuo kalbos, lėtesnis.</string>
-    <string name="format_uncompressed">Nesuspaustas (M4A)</string>
-    <string name="format_compressed">Suspaustas (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitrate priklauso nuo kokybės)</string>
     <string name="quality_low">Žema</string>
     <string name="quality_medium">Vidutinė</string>
     <string name="quality_high">Aukšta</string>

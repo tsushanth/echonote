@@ -40,7 +40,7 @@ import androidx.compose.ui.graphics.Color
 import com.kreativekoala.crosspromokit.models.AppId
 import com.kreativekoala.crosspromokit.view.CrossPromoSection
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun SettingsScreen(
     viewModel: SettingsViewModel = hiltViewModel()
@@ -88,12 +88,15 @@ fun SettingsScreen(
                 title = stringResource(R.string.settings_default_format),
                 subtitle = stringResource(selectedFormat.displayRes)
             ) {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     AudioFormat.entries.forEach { format ->
                         FilterChip(
                             selected = selectedFormat == format,
                             onClick = { viewModel.setFormat(format) },
-                            label = { Text(format.extension.uppercase()) }
+                            label = { Text(stringResource(format.chipRes), maxLines = 1) }
                         )
                     }
                 }
@@ -106,12 +109,16 @@ fun SettingsScreen(
                 title = stringResource(R.string.settings_default_quality),
                 subtitle = stringResource(selectedQuality.displayRes)
             ) {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                // Wraps onto a second line when the labels of a language do not fit, so no label is cut or broken mid-word.
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     RecordingQuality.entries.forEach { quality ->
                         FilterChip(
                             selected = selectedQuality == quality,
                             onClick = { viewModel.setQuality(quality) },
-                            label = { Text(stringResource(quality.displayRes)) }
+                            label = { Text(stringResource(quality.displayRes), maxLines = 1) }
                         )
                     }
                 }
@@ -280,7 +287,7 @@ fun SettingsScreen(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(stringResource(R.string.settings_label_speakers), style = MaterialTheme.typography.bodyLarge)
                     Text(
-                        "Mark who is talking in each paragraph. Needs Accurate quality, a one-time 46 MB download, and recordings up to 30 minutes.",
+                        stringResource(R.string.settings_label_speakers_desc, 46),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -340,7 +347,7 @@ fun SettingsScreen(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(stringResource(R.string.settings_auto_copy), style = MaterialTheme.typography.bodyLarge)
                     Text(
-                        "Automatically copy transcripts to clipboard",
+                        stringResource(R.string.settings_auto_copy_desc),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -367,7 +374,7 @@ fun SettingsScreen(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(stringResource(R.string.settings_auto_delete_audio), style = MaterialTheme.typography.bodyLarge)
                     Text(
-                        "Delete audio file after successful transcription to save space",
+                        stringResource(R.string.settings_auto_delete_audio_desc),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -425,7 +432,7 @@ fun SettingsScreen(
 
             Spacer(modifier = Modifier.height(16.dp))
 
-            SettingsSectionHeader("Feedback")
+            SettingsSectionHeader(stringResource(R.string.settings_section_feedback))
 
             Row(
                 modifier = Modifier
@@ -444,7 +451,7 @@ fun SettingsScreen(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(stringResource(R.string.settings_sound_effects), style = MaterialTheme.typography.bodyLarge)
                     Text(
-                        "Play sounds on recording start/stop",
+                        stringResource(R.string.settings_sound_effects_desc),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -471,7 +478,7 @@ fun SettingsScreen(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(stringResource(R.string.settings_haptic), style = MaterialTheme.typography.bodyLarge)
                     Text(
-                        "Vibrate on recording start/stop",
+                        stringResource(R.string.settings_haptic_desc),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -481,7 +488,7 @@ fun SettingsScreen(
 
             Spacer(modifier = Modifier.height(16.dp))
 
-            SettingsSectionHeader("Privacy")
+            SettingsSectionHeader(stringResource(R.string.settings_section_privacy))
 
             Row(
                 modifier = Modifier
@@ -500,7 +507,7 @@ fun SettingsScreen(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(stringResource(R.string.settings_contribute_voice), style = MaterialTheme.typography.bodyLarge)
                     Text(
-                        "Share recording audio, transcript, and language to help train speech recognition. Off by default, fully optional.",
+                        stringResource(R.string.settings_contribute_voice_desc),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )

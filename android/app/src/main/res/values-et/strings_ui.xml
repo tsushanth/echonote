@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Heliefektid</string>
     <string name="settings_haptic">Haptiline tagasiside</string>
     <string name="settings_contribute_voice">Panusta häälandmeid</string>
+    <string name="settings_section_feedback">Tagasiside</string>
+    <string name="settings_section_privacy">Privaatsus</string>
+    <string name="settings_label_speakers_desc">Märgi, kes igas lõigus räägib. Vajab täpset kvaliteeti, ühekordset %1$d MB allalaadimist ja kuni 30-minutilisi salvestisi.</string>
+    <string name="settings_auto_copy_desc">Kopeeri transkriptsioonid automaatselt lõikelauale</string>
+    <string name="settings_auto_delete_audio_desc">Kustuta helifail pärast edukat transkribeerimist, et ruumi säästa</string>
+    <string name="settings_sound_effects_desc">Esita helisid salvestuse alustamisel ja lõpetamisel</string>
+    <string name="settings_haptic_desc">Vibreeri salvestuse alustamisel ja lõpetamisel</string>
+    <string name="settings_contribute_voice_desc">Jaga salvestuse heli, transkriptsiooni ja keelt, et aidata kõnetuvastust treenida. Vaikimisi väljas, täiesti valikuline.</string>
     <string name="storage_used">Kasutatud</string>
     <string name="storage_recordings">Salvestised</string>
     <string name="storage_total_time">Koguaeg</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Väike allalaadimine, madalam täpsus.</string>
     <string name="engine_accurate">Täpne</string>
     <string name="engine_accurate_summary">Suurem mudel, mis on valitud teie keele jaoks. 60–490 MB allalaadimine sõltuvalt keelest, aeglasem.</string>
-    <string name="format_uncompressed">Tihendamata (M4A)</string>
-    <string name="format_compressed">Tihendatud (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, bitikiirus järgib kvaliteeti)</string>
     <string name="quality_low">Madal</string>
     <string name="quality_medium">Keskmine</string>
     <string name="quality_high">Kõrge</string>

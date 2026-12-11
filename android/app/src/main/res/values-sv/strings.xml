@@ -19,7 +19,6 @@
     <string name="recording_resume">Återuppta</string>
     <string name="recording_pause">Pausa</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Ny inspelning</string>
     <string name="playback_back">Tillbaka</string>

@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">אפקטים קוליים</string>
     <string name="settings_haptic">משוב haptic</string>
     <string name="settings_contribute_voice">תרומת נתוני קול</string>
+    <string name="settings_section_feedback">משוב</string>
+    <string name="settings_section_privacy">פרטיות</string>
+    <string name="settings_label_speakers_desc">מסמן מי מדבר בכל פסקה. דורש איכות מדויקת, הורדה חד-פעמית של %1$d MB והקלטות של עד 30 דקות.</string>
+    <string name="settings_auto_copy_desc">העתקה אוטומטית של תמלולים ללוח</string>
+    <string name="settings_auto_delete_audio_desc">מחיקת קובץ האודיו לאחר תמלול מוצלח כדי לחסוך מקום</string>
+    <string name="settings_sound_effects_desc">השמעת צלילים בתחילת ההקלטה ובסיומה</string>
+    <string name="settings_haptic_desc">רטט בתחילת ההקלטה ובסיומה</string>
+    <string name="settings_contribute_voice_desc">שיתוף אודיו ההקלטה, התמלול והשפה לסיוע באימון זיהוי דיבור. כבוי כברירת מחדל, ולגמרי אופציונלי.</string>
     <string name="storage_used">בשימוש</string>
     <string name="storage_recordings">הקלטות</string>
     <string name="storage_total_time">זמן כולל</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">הורדה קטנה, דיוק נמוך יותר.</string>
     <string name="engine_accurate">מדויק</string>
     <string name="engine_accurate_summary">מודל גדול יותר שנבחר עבור השפה שלכם. הורדה של 60-490 MB בהתאם לשפה, איטי יותר.</string>
-    <string name="format_uncompressed">לא דחוס (M4A)</string>
-    <string name="format_compressed">דחוס (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, קצב הסיביות לפי האיכות)</string>
     <string name="quality_low">נמוכה</string>
     <string name="quality_medium">בינונית</string>
     <string name="quality_high">גבוהה</string>

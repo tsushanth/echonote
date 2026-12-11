@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">効果音</string>
     <string name="settings_haptic">触覚フィードバック</string>
     <string name="settings_contribute_voice">音声データを提供</string>
+    <string name="settings_section_feedback">フィードバック</string>
+    <string name="settings_section_privacy">プライバシー</string>
+    <string name="settings_label_speakers_desc">各段落で誰が話しているかを表示します。高精度の品質、1回のみの %1$d MB のダウンロード、30分までの録音が必要です。</string>
+    <string name="settings_auto_copy_desc">文字起こしを自動的にクリップボードにコピーします</string>
+    <string name="settings_auto_delete_audio_desc">文字起こしが成功したら音声ファイルを削除して容量を節約します</string>
+    <string name="settings_sound_effects_desc">録音の開始/停止時に音を鳴らします</string>
+    <string name="settings_haptic_desc">録音の開始/停止時に振動します</string>
+    <string name="settings_contribute_voice_desc">録音の音声、文字起こし、言語を共有して、音声認識の学習に協力します。初期設定ではオフで、完全に任意です。</string>
     <string name="storage_used">使用中</string>
     <string name="storage_recordings">録音</string>
     <string name="storage_total_time">合計時間</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">ダウンロードが小さく、精度は低めです。</string>
     <string name="engine_accurate">高精度</string>
     <string name="engine_accurate_summary">言語に合わせて選ばれる大きめのモデルです。言語により60〜490 MBのダウンロードが必要で、処理は遅くなります。</string>
-    <string name="format_uncompressed">非圧縮 (M4A)</string>
-    <string name="format_compressed">圧縮 (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC、320 kbps)</string>
+    <string name="format_compressed">M4A (AAC、ビットレートは品質に連動)</string>
     <string name="quality_low">低</string>
     <string name="quality_medium">中</string>
     <string name="quality_high">高</string>

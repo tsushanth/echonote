@@ -19,7 +19,6 @@
     <string name="recording_resume">გაგრძელება</string>
     <string name="recording_pause">პაუზა</string>
     <string name="recording_format_m4a">M4A</string>
-    <string name="recording_format_wav">WAV</string>
     <string name="recording_stereo">სტერეო</string>
     <string name="recording_new_default_title">ახალი ჩანაწერი</string>
     <string name="playback_back">უკან</string>

@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">Athari za Sauti</string>
     <string name="settings_haptic">Mtetemo wa Mguso</string>
     <string name="settings_contribute_voice">Changia Data ya Sauti</string>
+    <string name="settings_section_feedback">Mrejesho</string>
+    <string name="settings_section_privacy">Faragha</string>
+    <string name="settings_label_speakers_desc">Weka alama ya anayezungumza katika kila aya. Inahitaji ubora Sahihi, upakuaji wa mara moja wa MB %1$d, na rekodi hadi dakika 30.</string>
+    <string name="settings_auto_copy_desc">Nakili manukuu kiotomatiki kwenye ubao wa kunakili</string>
+    <string name="settings_auto_delete_audio_desc">Futa faili ya sauti baada ya unukuzi kukamilika ili kuokoa nafasi</string>
+    <string name="settings_sound_effects_desc">Cheza sauti rekodi inapoanza/inaposimama</string>
+    <string name="settings_haptic_desc">Tetema rekodi inapoanza/inaposimama</string>
+    <string name="settings_contribute_voice_desc">Shiriki sauti ya rekodi, manukuu, na lugha ili kusaidia kufundisha utambuzi wa usemi. Imezimwa kwa chaguo-msingi, ni hiari kabisa.</string>
     <string name="storage_used">Iliyotumika</string>
     <string name="storage_recordings">Rekodi</string>
     <string name="storage_total_time">Muda Wote</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">Upakuaji mdogo, usahihi wa chini.</string>
     <string name="engine_accurate">Sahihi</string>
     <string name="engine_accurate_summary">Modeli kubwa zaidi iliyochaguliwa kwa lugha yako. Upakuaji wa MB 60-490 kulingana na lugha, polepole zaidi.</string>
-    <string name="format_uncompressed">Isiyobanwa (M4A)</string>
-    <string name="format_compressed">Iliyobanwa (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC, kasi ya biti hufuata ubora)</string>
     <string name="quality_low">Chini</string>
     <string name="quality_medium">Wastani</string>
     <string name="quality_high">Juu</string>

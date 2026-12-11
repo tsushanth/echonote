@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">音效</string>
     <string name="settings_haptic">觸感反饋</string>
     <string name="settings_contribute_voice">貢獻語音數據</string>
+    <string name="settings_section_feedback">反饋</string>
+    <string name="settings_section_privacy">隱私</string>
+    <string name="settings_label_speakers_desc">標示每個段落的説話人。需要「精確」品質、一次性下載 %1$d MB，以及最長 30 分鐘的錄音。</string>
+    <string name="settings_auto_copy_desc">自動將文字記錄複製到剪貼板</string>
+    <string name="settings_auto_delete_audio_desc">轉錄成功後刪除音頻檔案以節省空間</string>
+    <string name="settings_sound_effects_desc">開始/停止錄音時播放音效</string>
+    <string name="settings_haptic_desc">開始/停止錄音時震動</string>
+    <string name="settings_contribute_voice_desc">分享錄音音頻、文字記錄和語言，以協助訓練語音識別。默認關閉，完全自願。</string>
     <string name="storage_used">已用</string>
     <string name="storage_recordings">錄音</string>
     <string name="storage_total_time">總時長</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">下載體積小，準確度較低。</string>
     <string name="engine_accurate">精確</string>
     <string name="engine_accurate_summary">根據您的語言選擇的較大模型。根據語言不同，需下載 60-490 MB，速度較慢。</string>
-    <string name="format_uncompressed">未壓縮 (M4A)</string>
-    <string name="format_compressed">壓縮 (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC, 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC，比特率跟隨品質)</string>
     <string name="quality_low">低</string>
     <string name="quality_medium">中</string>
     <string name="quality_high">高</string>

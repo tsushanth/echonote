@@ -24,6 +24,14 @@
     <string name="settings_sound_effects">صوتی اثرات</string>
     <string name="settings_haptic">ہیپٹک فیڈبیک</string>
     <string name="settings_contribute_voice">آواز کا ڈیٹا شیئر کریں</string>
+    <string name="settings_section_feedback">فیڈبیک</string>
+    <string name="settings_section_privacy">پرائیویسی</string>
+    <string name="settings_label_speakers_desc">ہر پیراگراف میں نشان زد کریں کہ کون بول رہا ہے۔ اس کے لیے درست کوالٹی، ایک بار %1$d MB ڈاؤن لوڈ، اور 30 منٹ تک کی ریکارڈنگز درکار ہیں۔</string>
+    <string name="settings_auto_copy_desc">ٹرانسکرپٹ خودکار طور پر کلپ بورڈ پر کاپی کریں</string>
+    <string name="settings_auto_delete_audio_desc">کامیاب ٹرانسکرپشن کے بعد جگہ بچانے کے لیے آڈیو فائل حذف کریں</string>
+    <string name="settings_sound_effects_desc">ریکارڈنگ شروع/بند ہونے پر آواز چلائیں</string>
+    <string name="settings_haptic_desc">ریکارڈنگ شروع/بند ہونے پر وائبریٹ کریں</string>
+    <string name="settings_contribute_voice_desc">اسپیچ ریکگنیشن کی تربیت میں مدد کے لیے ریکارڈنگ کی آڈیو، ٹرانسکرپٹ اور زبان شیئر کریں۔ یہ ڈیفالٹ طور پر بند ہے، مکمل طور پر اختیاری۔</string>
     <string name="storage_used">استعمال شدہ</string>
     <string name="storage_recordings">ریکارڈنگز</string>
     <string name="storage_total_time">کل وقت</string>
@@ -32,8 +40,8 @@
     <string name="engine_fast_summary">چھوٹا ڈاؤن لوڈ، کم درستگی۔</string>
     <string name="engine_accurate">درست</string>
     <string name="engine_accurate_summary">آپ کی زبان کے لیے منتخب کردہ بڑا ماڈل۔ زبان کے مطابق 60-490 MB ڈاؤن لوڈ، سست۔</string>
-    <string name="format_uncompressed">غیر کمپریسڈ (M4A)</string>
-    <string name="format_compressed">کمپریسڈ (M4A)</string>
+    <string name="format_uncompressed">M4A (AAC، 320 kbps)</string>
+    <string name="format_compressed">M4A (AAC، بٹ ریٹ کوالٹی کے مطابق)</string>
     <string name="quality_low">کم</string>
     <string name="quality_medium">درمیانہ</string>
     <string name="quality_high">اعلیٰ</string>
