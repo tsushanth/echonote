@@ -60,8 +60,21 @@ import kotlinx.coroutines.launch
 private const val CONSENT_PREFS = "consent_prefs"
 private const val KEY_CONTRIBUTION_CONSENT_SHOWN = "contribution_consent_shown"
 
-/** Asks the navigation to show something the share target added: one recording's player, or (null id) the list. */
-data class OpenRequest(val recordingId: String?)
+/**
+ * Asks the navigation to show something: the recorder (the widget's "Tap to record"), or what the share target
+ * added — one recording's player, or (null id) the list.
+ */
+data class OpenRequest(val recordingId: String?, val startRecording: Boolean = false) {
+    companion object {
+        /** Maps a launch intent's extras to a request; null when it asks for nothing (e.g. the app icon). */
+        fun fromExtras(recordingId: String?, hasRecordingId: Boolean, openList: Boolean, startRecording: Boolean): OpenRequest? = when {
+            hasRecordingId -> OpenRequest(recordingId)
+            openList -> OpenRequest(null)
+            startRecording -> OpenRequest(null, startRecording = true)
+            else -> null
+        }
+    }
+}
 
 @EntryPoint
 @InstallIn(SingletonComponent::class)
@@ -138,7 +151,14 @@ fun EchoNoteNavigation(
     // Audio shared into the app: open it in the player. A recording in progress is never interrupted; this waits for it.
     LaunchedEffect(openRequest, showRecordingSheet) {
         val request = openRequest
-        if (request != null && !showRecordingSheet) {
+        if (request != null && request.startRecording) {
+            // Widget "Tap to record": open the recorder; if it is already open, there is nothing more to do.
+            if (!showRecordingSheet) {
+                showPlaybackScreen = false; showRecycleBin = false; showFind = false
+                showRecordingSheet = true
+            }
+            onOpenRequestHandled()
+        } else if (request != null && !showRecordingSheet) {
             showRecycleBin = false; showFind = false; showFolderDetail = false
             val id = request.recordingId
             if (id != null) {
