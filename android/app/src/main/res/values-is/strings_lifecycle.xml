@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Einu sinni á dag sendir ClearVoice nafnlausar notkunarupplýsingar á okkar eigin netþjón: tilviljanakennt auðkenni sem er búið til í símanum þínum, útgáfu forritsins, daginn sem þú settir það upp, símagerðina og Android-útgáfuna, land- og tungumálastillingar, hversu oft þú opnaðir forritið og síðasta skjá eða villukóða. Við notum þetta til að finna og laga vandamál. Við sendum aldrei upptökurnar þínar, uppskriftir, titla eða staðsetningu. Ef eitthvað fer úrskeiðis gætum við einnig spurt þig einnar stuttrar spurningar sem þú getur sleppt. Þú getur slökkt á þessu hvenær sem er í Stillingum.</string>
     <string name="lifecycle_notice_body_ask">Leyfa ClearVoice að senda nafnlausar notkunarupplýsingar á okkar eigin netþjón einu sinni á dag: tilviljanakennt auðkenni sem er búið til í símanum þínum, útgáfu forritsins, daginn sem þú settir það upp, símagerðina og Android-útgáfuna, land- og tungumálastillingar, hversu oft þú opnaðir forritið og síðasta skjá eða villukóða. Við notum þetta til að finna og laga vandamál. Við sendum aldrei upptökurnar þínar, uppskriftir, titla eða staðsetningu. Ekkert er sent nema þú pikkir á Leyfa. Ef eitthvað fer úrskeiðis gætum við einnig spurt þig einnar stuttrar spurningar sem þú getur sleppt. Þú getur breytt þessu hvenær sem er í Stillingum.</string>
     <string name="lifecycle_notice_ok">Í lagi</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Eyða notkunargögnum mínum</string>
+    <string name="lifecycle_delete_subtitle">Fjarlægir nafnlausu notkunarskrána sem við geymum fyrir þessa uppsetningu og slekkur á deilingu notkunar.</string>
+    <string name="lifecycle_delete_id">Auðkenni uppsetningar: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Eyða notkunargögnum?</string>
+    <string name="lifecycle_delete_confirm_body">Þetta eyðir notkunarskránni og svörum sem við geymum fyrir auðkenni uppsetningar %1$s á netþjóni okkar og slekkur á deilingu notkunar í þessum síma. Ekki er hægt að afturkalla þetta.</string>
+    <string name="lifecycle_delete_confirm_ok">Eyða</string>
+    <string name="lifecycle_delete_cancel">Hætta við</string>
+    <string name="lifecycle_delete_done">Notkunargögnunum þínum var eytt. Slökkt er á deilingu notkunar.</string>
+    <string name="lifecycle_delete_failed">Ekki tókst að eyða núna. Engu var breytt. Reyndu aftur síðar.</string>
 </resources>

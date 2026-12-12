@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">A ClearVoice naponta egyszer névtelen használati adatokat küld a saját szerverünkre: a telefonján létrehozott véletlen azonosítót, az alkalmazás verzióját, a telepítés napját, a telefon típusát és az Android-verziót, az országra és a nyelvre vonatkozó beállításokat, hogy hányszor nyitotta meg az alkalmazást, valamint az utolsó képernyőt vagy hibakódot. Ezeket a problémák megtalálására és javítására használjuk. A felvételeit, átiratait, címeit és tartózkodási helyét soha nem küldjük el. Ha valami probléma adódik, feltehetünk Önnek egy rövid kérdést is, amelyet átugorhat. Ezt bármikor kikapcsolhatja a Beállításokban.</string>
     <string name="lifecycle_notice_body_ask">Engedélyezi, hogy a ClearVoice naponta egyszer névtelen használati adatokat küldjön a saját szerverünkre: a telefonján létrehozott véletlen azonosítót, az alkalmazás verzióját, a telepítés napját, a telefon típusát és az Android-verziót, az országra és a nyelvre vonatkozó beállításokat, hogy hányszor nyitotta meg az alkalmazást, valamint az utolsó képernyőt vagy hibakódot. Ezeket a problémák megtalálására és javítására használjuk. A felvételeit, átiratait, címeit és tartózkodási helyét soha nem küldjük el. Semmi nem kerül elküldésre, amíg nem koppint az Engedélyezés gombra. Ha valami probléma adódik, feltehetünk Önnek egy rövid kérdést is, amelyet átugorhat. Ezt bármikor módosíthatja a Beállításokban.</string>
     <string name="lifecycle_notice_ok">Rendben</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Használati adataim törlése</string>
+    <string name="lifecycle_delete_subtitle">Eltávolítja a telepítéshez tárolt névtelen használati rekordot, és kikapcsolja a használati adatok megosztását.</string>
+    <string name="lifecycle_delete_id">Telepítési azonosító: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Törli a használati adatokat?</string>
+    <string name="lifecycle_delete_confirm_body">Ez törli a szerverünkről a(z) %1$s telepítési azonosítóhoz tárolt használati rekordot és minden választ, és kikapcsolja a használati adatok megosztását ezen a telefonon. Ez nem vonható vissza.</string>
+    <string name="lifecycle_delete_confirm_ok">Törlés</string>
+    <string name="lifecycle_delete_cancel">Mégse</string>
+    <string name="lifecycle_delete_done">A használati adataid törölve lettek. A megosztás ki van kapcsolva.</string>
+    <string name="lifecycle_delete_failed">Most nem sikerült törölni. Semmi sem változott. Próbáld újra később.</string>
 </resources>

@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Mara moja kwa siku, ClearVoice hutuma taarifa zisizo na jina za matumizi kwenye seva yetu wenyewe: kitambulisho cha nasibu kilichotengenezwa kwenye simu yako, toleo la programu, siku uliyoisakinisha, modeli ya simu yako na toleo la Android, mipangilio ya nchi na lugha, idadi ya mara ulizofungua programu, na skrini ya mwisho au msimbo wa hitilafu. Tunazitumia kutafuta na kurekebisha matatizo. Hatutumi kamwe rekodi zako, nakala za maandishi, vichwa vya rekodi au eneo lako. Jambo likienda vibaya, huenda pia tukakuuliza swali moja fupi ambalo unaweza kulirukia. Unaweza kuzima hili wakati wowote katika Mipangilio.</string>
     <string name="lifecycle_notice_body_ask">Ruhusu ClearVoice itume taarifa zisizo na jina za matumizi kwenye seva yetu wenyewe mara moja kwa siku: kitambulisho cha nasibu kilichotengenezwa kwenye simu yako, toleo la programu, siku uliyoisakinisha, modeli ya simu yako na toleo la Android, mipangilio ya nchi na lugha, idadi ya mara ulizofungua programu, na skrini ya mwisho au msimbo wa hitilafu. Tunazitumia kutafuta na kurekebisha matatizo. Hatutumi kamwe rekodi zako, nakala za maandishi, vichwa vya rekodi au eneo lako. Hakuna kitakachotumwa isipokuwa ukigusa Ruhusu. Jambo likienda vibaya, huenda pia tukakuuliza swali moja fupi ambalo unaweza kulirukia. Unaweza kubadilisha hili wakati wowote katika Mipangilio.</string>
     <string name="lifecycle_notice_ok">Sawa</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Futa data yangu ya matumizi</string>
+    <string name="lifecycle_delete_subtitle">Huondoa rekodi ya matumizi isiyo na jina tunayoshikilia kwa usakinishaji huu na kuzima kushiriki matumizi.</string>
+    <string name="lifecycle_delete_id">Kitambulisho cha usakinishaji: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Ufute data ya matumizi?</string>
+    <string name="lifecycle_delete_confirm_body">Hii inafuta rekodi ya matumizi na majibu yoyote tunayoshikilia kwa kitambulisho cha usakinishaji %1$s kutoka kwenye seva yetu na kuzima kushiriki matumizi kwenye simu hii. Haiwezi kutenduliwa.</string>
+    <string name="lifecycle_delete_confirm_ok">Futa</string>
+    <string name="lifecycle_delete_cancel">Ghairi</string>
+    <string name="lifecycle_delete_done">Data yako ya matumizi imefutwa. Kushiriki matumizi kumezimwa.</string>
+    <string name="lifecycle_delete_failed">Haikuweza kufuta sasa. Hakuna kilichobadilishwa. Tafadhali jaribu tena baadaye.</string>
 </resources>

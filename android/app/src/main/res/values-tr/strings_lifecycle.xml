@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">ClearVoice, günde bir kez kendi sunucumuza anonim kullanım bilgileri gönderir: telefonunuzda oluşturulan rastgele bir kimlik, uygulama sürümü, uygulamayı yüklediğiniz gün, telefon modeliniz ve Android sürümünüz, ülke ve dil ayarlarınız, uygulamayı kaç kez açtığınız ve son ekran veya hata kodu. Bunları sorunları bulup düzeltmek için kullanırız. Kayıtlarınızı, transkriptlerinizi, başlıklarınızı veya konumunuzu asla göndermeyiz. Bir şeyler ters giderse, atlayabileceğiniz tek bir kısa soru da sorabiliriz. Bunu istediğiniz zaman Ayarlar bölümünden kapatabilirsiniz.</string>
     <string name="lifecycle_notice_body_ask">ClearVoice uygulamasının günde bir kez kendi sunucumuza anonim kullanım bilgileri göndermesine izin verin: telefonunuzda oluşturulan rastgele bir kimlik, uygulama sürümü, uygulamayı yüklediğiniz gün, telefon modeliniz ve Android sürümünüz, ülke ve dil ayarlarınız, uygulamayı kaç kez açtığınız ve son ekran veya hata kodu. Bunları sorunları bulup düzeltmek için kullanırız. Kayıtlarınızı, transkriptlerinizi, başlıklarınızı veya konumunuzu asla göndermeyiz. İzin Ver düğmesine dokunmadığınız sürece hiçbir şey gönderilmez. Bir şeyler ters giderse, atlayabileceğiniz tek bir kısa soru da sorabiliriz. Bunu istediğiniz zaman Ayarlar bölümünden değiştirebilirsiniz.</string>
     <string name="lifecycle_notice_ok">Tamam</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Kullanım verilerimi sil</string>
+    <string name="lifecycle_delete_subtitle">Bu yükleme için tuttuğumuz anonim kullanım kaydını kaldırır ve kullanım paylaşımını kapatır.</string>
+    <string name="lifecycle_delete_id">Yükleme kimliği: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Kullanım verileri silinsin mi?</string>
+    <string name="lifecycle_delete_confirm_body">Bu işlem, %1$s yükleme kimliği için sunucumuzda tuttuğumuz kullanım kaydını ve yanıtları siler ve bu telefonda kullanım paylaşımını kapatır. Geri alınamaz.</string>
+    <string name="lifecycle_delete_confirm_ok">Sil</string>
+    <string name="lifecycle_delete_cancel">İptal</string>
+    <string name="lifecycle_delete_done">Kullanım verileriniz silindi. Kullanım paylaşımı kapalı.</string>
+    <string name="lifecycle_delete_failed">Şu anda silinemedi. Hiçbir şey değişmedi. Lütfen daha sonra tekrar deneyin.</string>
 </resources>

@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Një herë në ditë, ClearVoice dërgon informacione anonime për përdorimin në serverin tonë: një ID të rastësishme të krijuar në telefonin tuaj, versionin e aplikacionit, ditën e instalimit, modelin e telefonit dhe versionin e Android, cilësimet e shtetit dhe të gjuhës, sa herë e keni hapur aplikacionin dhe ekranin e fundit ose kodin e gabimit. I përdorim për të gjetur dhe rregulluar problemet. Nuk dërgojmë kurrë regjistrimet, transkriptet, titujt ose vendndodhjen tuaj. Nëse diçka shkon keq, mund t\'ju bëjmë edhe një pyetje të shkurtër, të cilën mund ta kapërceni. Mund ta çaktivizoni këtë në çdo kohë te Cilësimet.</string>
     <string name="lifecycle_notice_body_ask">Lejoni që ClearVoice të dërgojë një herë në ditë informacione anonime për përdorimin në serverin tonë: një ID të rastësishme të krijuar në telefonin tuaj, versionin e aplikacionit, ditën e instalimit, modelin e telefonit dhe versionin e Android, cilësimet e shtetit dhe të gjuhës, sa herë e keni hapur aplikacionin dhe ekranin e fundit ose kodin e gabimit. I përdorim për të gjetur dhe rregulluar problemet. Nuk dërgojmë kurrë regjistrimet, transkriptet, titujt ose vendndodhjen tuaj. Asgjë nuk dërgohet nëse nuk trokitni te Lejo. Nëse diçka shkon keq, mund t\'ju bëjmë edhe një pyetje të shkurtër, të cilën mund ta kapërceni. Mund ta ndryshoni këtë në çdo kohë te Cilësimet.</string>
     <string name="lifecycle_notice_ok">Në rregull</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Fshi të dhënat e mia të përdorimit</string>
+    <string name="lifecycle_delete_subtitle">Heq regjistrimin anonim të përdorimit që mbajmë për këtë instalim dhe çaktivizon ndarjen e përdorimit.</string>
+    <string name="lifecycle_delete_id">ID e instalimit: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Të fshihen të dhënat e përdorimit?</string>
+    <string name="lifecycle_delete_confirm_body">Kjo fshin nga serveri ynë regjistrimin e përdorimit dhe çdo përgjigje që mbajmë për ID-në e instalimit %1$s dhe çaktivizon ndarjen e përdorimit në këtë telefon. Nuk mund të zhbëhet.</string>
+    <string name="lifecycle_delete_confirm_ok">Fshi</string>
+    <string name="lifecycle_delete_cancel">Anulo</string>
+    <string name="lifecycle_delete_done">Të dhënat e tua të përdorimit u fshinë. Ndarja e përdorimit është çaktivizuar.</string>
+    <string name="lifecycle_delete_failed">Tani nuk u fshi dot. Asgjë nuk u ndryshua. Provo përsëri më vonë.</string>
 </resources>

@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Kuniga bir marta ClearVoice bizning serverimizga anonim foydalanish maʼlumotlarini yuboradi: telefoningizda yaratilgan tasodifiy ID, ilova versiyasi, oʻrnatgan kuningiz, telefon modeli va Android versiyasi, mamlakat va til sozlamalari, ilovani necha marta ochganingiz hamda oxirgi ekran yoki xato kodi. Biz bundan muammolarni topish va tuzatish uchun foydalanamiz. Yozuvlaringiz, transkriptlaringiz, sarlavhalaringiz yoki joylashuvingizni hech qachon yubormaymiz. Biror narsa notoʻgʻri ketsa, oʻtkazib yuborishingiz mumkin boʻlgan bitta qisqa savol ham berishimiz mumkin. Buni istalgan vaqtda Sozlamalarda oʻchirib qoʻyishingiz mumkin.</string>
     <string name="lifecycle_notice_body_ask">ClearVoice kuniga bir marta bizning serverimizga anonim foydalanish maʼlumotlarini yuborishiga ruxsat bering: telefoningizda yaratilgan tasodifiy ID, ilova versiyasi, oʻrnatgan kuningiz, telefon modeli va Android versiyasi, mamlakat va til sozlamalari, ilovani necha marta ochganingiz hamda oxirgi ekran yoki xato kodi. Biz bundan muammolarni topish va tuzatish uchun foydalanamiz. Yozuvlaringiz, transkriptlaringiz, sarlavhalaringiz yoki joylashuvingizni hech qachon yubormaymiz. Ruxsat berish tugmasini bosmaguningizcha hech narsa yuborilmaydi. Biror narsa notoʻgʻri ketsa, oʻtkazib yuborishingiz mumkin boʻlgan bitta qisqa savol ham berishimiz mumkin. Buni istalgan vaqtda Sozlamalarda oʻzgartirishingiz mumkin.</string>
     <string name="lifecycle_notice_ok">Xop</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Foydalanish maʼlumotlarimni oʻchirish</string>
+    <string name="lifecycle_delete_subtitle">Ushbu oʻrnatish uchun saqlanayotgan anonim foydalanish yozuvini oʻchiradi va foydalanish maʼlumotlarini ulashishni oʻchiradi.</string>
+    <string name="lifecycle_delete_id">Oʻrnatish ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Foydalanish maʼlumotlari oʻchirilsinmi?</string>
+    <string name="lifecycle_delete_confirm_body">Bu serverimizdagi %1$s oʻrnatish ID uchun saqlangan foydalanish yozuvi va barcha javoblarni oʻchiradi hamda ushbu telefonda foydalanish maʼlumotlarini ulashishni oʻchiradi. Buni bekor qilib boʻlmaydi.</string>
+    <string name="lifecycle_delete_confirm_ok">Oʻchirish</string>
+    <string name="lifecycle_delete_cancel">Bekor qilish</string>
+    <string name="lifecycle_delete_done">Foydalanish maʼlumotlaringiz oʻchirildi. Ulashish oʻchiq.</string>
+    <string name="lifecycle_delete_failed">Hozir oʻchirib boʻlmadi. Hech narsa oʻzgarmadi. Keyinroq qayta urinib koʻring.</string>
 </resources>

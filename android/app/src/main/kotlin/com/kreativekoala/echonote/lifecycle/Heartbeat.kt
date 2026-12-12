@@ -77,6 +77,8 @@ enum class SendOutcome {
     RETRY_LATER,
     /** The server refused this body for good (400, 403, 413): trying again cannot help. */
     REJECTED,
+    /** HTTP 410: the server says this install id was deleted. The caller switches capture off on the device. */
+    DELETED,
 }
 
 /**
@@ -92,6 +94,9 @@ class LifecycleSender(baseUrl: String, private val appKey: String, private val p
 
     fun signal(body: String): SendOutcome = post("/v1/signal", body)
 
+    /** POST /v1/delete: SENT means the server confirmed the deletion (2xx); anything else is a failure. */
+    fun delete(body: String): SendOutcome = post("/v1/delete", body)
+
     private fun post(path: String, body: String): SendOutcome {
         val b = base ?: return SendOutcome.REJECTED
         if (appKey.isBlank()) return SendOutcome.REJECTED
@@ -103,6 +108,7 @@ class LifecycleSender(baseUrl: String, private val appKey: String, private val p
             )
             when (code) {
                 in 200..299 -> SendOutcome.SENT
+                410 -> SendOutcome.DELETED
                 400, 403, 413 -> SendOutcome.REJECTED
                 else -> SendOutcome.RETRY_LATER
             }

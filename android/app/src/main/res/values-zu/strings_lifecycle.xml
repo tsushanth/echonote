@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Kanye ngosuku, i-ClearVoice ithumela ulwazi lokusetshenziswa olungaziwa kuseva yethu uqobo: i-ID engahleliwe eyenziwe efonini yakho, inguqulo ye-app, usuku olifake ngalo, imodeli yefoni yakho kanye nenguqulo ye-Android, izilungiselelo zezwe nolimi lwakho, isibalo sezikhathi ovule ngazo i-app, kanye nesikrini sokugcina noma ikhodi yephutha. Siyisebenzisela ukuthola nokulungisa izinkinga. Asilokothi sithumele amarekhodi akho, imibhalo ebhaliwe, izihloko noma indawo yakho. Uma kukhona okungahambi kahle, singase futhi sikubuze umbuzo owodwa omfushane ongawweqa. Ungakuvala lokhu noma nini kuzilungiselelo.</string>
     <string name="lifecycle_notice_body_ask">Vumela i-ClearVoice ithumele ulwazi lokusetshenziswa olungaziwa kuseva yethu uqobo kanye ngosuku: i-ID engahleliwe eyenziwe efonini yakho, inguqulo ye-app, usuku olifake ngalo, imodeli yefoni yakho kanye nenguqulo ye-Android, izilungiselelo zezwe nolimi lwakho, isibalo sezikhathi ovule ngazo i-app, kanye nesikrini sokugcina noma ikhodi yephutha. Siyisebenzisela ukuthola nokulungisa izinkinga. Asilokothi sithumele amarekhodi akho, imibhalo ebhaliwe, izihloko noma indawo yakho. Akukho okuzothunyelwa uma ungathinti Vumela. Uma kukhona okungahambi kahle, singase futhi sikubuze umbuzo owodwa omfushane ongawweqa. Ungakushintsha lokhu noma nini kuzilungiselelo.</string>
     <string name="lifecycle_notice_ok">Kulungile</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Susa idatha yami yokusetshenziswa</string>
+    <string name="lifecycle_delete_subtitle">Isusa irekhodi lokusetshenziswa elingaziwa esiligcinele lokhu kufakwa futhi icishe ukwabelana ngokusetshenziswa.</string>
+    <string name="lifecycle_delete_id">I-ID yokufaka: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Susa idatha yokusetshenziswa?</string>
+    <string name="lifecycle_delete_confirm_body">Lokhu kususa irekhodi lokusetshenziswa nanoma yiziphi izimpendulo esizigcinele ku-ID yokufaka %1$s kusevisi yethu futhi kucishe ukwabelana ngokusetshenziswa kule foni. Akunakuhlehliswa.</string>
+    <string name="lifecycle_delete_confirm_ok">Susa</string>
+    <string name="lifecycle_delete_cancel">Khansela</string>
+    <string name="lifecycle_delete_done">Idatha yakho yokusetshenziswa isusiwe. Ukwabelana ngokusetshenziswa kuvaliwe.</string>
+    <string name="lifecycle_delete_failed">Ayikwazanga ukususwa manje. Akukho okushintshiwe. Sicela uzame futhi emuva kwesikhathi.</string>
 </resources>

@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Sekali sehari, ClearVoice menghantar maklumat penggunaan tanpa nama ke pelayan kami sendiri: ID rawak yang dibuat pada telefon anda, versi apl, hari anda memasangnya, model telefon dan versi Android anda, tetapan negara dan bahasa anda, berapa kali anda membuka apl, dan skrin atau kod ralat terakhir. Kami menggunakannya untuk mencari dan membaiki masalah. Kami tidak pernah menghantar rakaman, transkrip, tajuk atau lokasi anda. Jika sesuatu tidak kena, kami mungkin juga bertanya satu soalan ringkas yang boleh anda langkau. Anda boleh mematikannya pada bila-bila masa dalam Tetapan.</string>
     <string name="lifecycle_notice_body_ask">Benarkan ClearVoice menghantar maklumat penggunaan tanpa nama ke pelayan kami sendiri sekali sehari: ID rawak yang dibuat pada telefon anda, versi apl, hari anda memasangnya, model telefon dan versi Android anda, tetapan negara dan bahasa anda, berapa kali anda membuka apl, dan skrin atau kod ralat terakhir. Kami menggunakannya untuk mencari dan membaiki masalah. Kami tidak pernah menghantar rakaman, transkrip, tajuk atau lokasi anda. Tiada apa-apa yang dihantar melainkan anda mengetik Benarkan. Jika sesuatu tidak kena, kami mungkin juga bertanya satu soalan ringkas yang boleh anda langkau. Anda boleh menukarnya pada bila-bila masa dalam Tetapan.</string>
     <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Padam data penggunaan saya</string>
+    <string name="lifecycle_delete_subtitle">Mengalih keluar rekod penggunaan tanpa nama yang kami simpan untuk pemasangan ini dan mematikan perkongsian penggunaan.</string>
+    <string name="lifecycle_delete_id">ID pemasangan: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Padam data penggunaan?</string>
+    <string name="lifecycle_delete_confirm_body">Ini memadam rekod penggunaan dan sebarang jawapan yang kami simpan untuk ID pemasangan %1$s daripada pelayan kami dan mematikan perkongsian penggunaan pada telefon ini. Ia tidak boleh dibuat asal.</string>
+    <string name="lifecycle_delete_confirm_ok">Padam</string>
+    <string name="lifecycle_delete_cancel">Batal</string>
+    <string name="lifecycle_delete_done">Data penggunaan anda telah dipadam. Perkongsian penggunaan dimatikan.</string>
+    <string name="lifecycle_delete_failed">Tidak dapat memadam sekarang. Tiada apa yang diubah. Sila cuba lagi nanti.</string>
 </resources>

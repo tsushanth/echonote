@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Egunean behin, ClearVoice-k erabilerari buruzko informazio anonimoa bidaltzen dio gure zerbitzari propioari: telefonoan sortutako ausazko ID bat, aplikazioaren bertsioa, instalatu zenuen eguna, telefonoaren modeloa eta Android bertsioa, herrialde- eta hizkuntza-ezarpenak, aplikazioa zenbat aldiz ireki duzun eta azken pantaila edo errore-kodea. Arazoak aurkitu eta konpontzeko erabiltzen dugu. Ez dugu inoiz bidaltzen zure grabaketarik, transkripziorik, izenbururik edo kokapenik. Zerbait gaizki ateratzen bada, galdera labur bat ere egin diezazukegu, saltatu dezakezuna. Edonoiz desaktibatu dezakezu Ezarpenetan.</string>
     <string name="lifecycle_notice_body_ask">Baimendu ClearVoice-k egunean behin erabilerari buruzko informazio anonimoa gure zerbitzari propioari bidaltzea: telefonoan sortutako ausazko ID bat, aplikazioaren bertsioa, instalatu zenuen eguna, telefonoaren modeloa eta Android bertsioa, herrialde- eta hizkuntza-ezarpenak, aplikazioa zenbat aldiz ireki duzun eta azken pantaila edo errore-kodea. Arazoak aurkitu eta konpontzeko erabiltzen dugu. Ez dugu inoiz bidaltzen zure grabaketarik, transkripziorik, izenbururik edo kokapenik. Ez da ezer bidaltzen Baimendu sakatzen ez baduzu. Zerbait gaizki ateratzen bada, galdera labur bat ere egin diezazukegu, saltatu dezakezuna. Edonoiz alda dezakezu Ezarpenetan.</string>
     <string name="lifecycle_notice_ok">Ados</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Ezabatu nire erabilera-datuak</string>
+    <string name="lifecycle_delete_subtitle">Instalazio honetarako dugun erabilera-erregistro anonimoa kentzen du eta erabileraren partekatzea desaktibatzen du.</string>
+    <string name="lifecycle_delete_id">Instalazio IDa: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Erabilera-datuak ezabatu?</string>
+    <string name="lifecycle_delete_confirm_body">Honek %1$s instalazio IDarentzat zerbitzarian dugun erabilera-erregistroa eta erantzunak ezabatzen ditu, eta telefono honetan erabileraren partekatzea desaktibatzen du. Ezin da desegin.</string>
+    <string name="lifecycle_delete_confirm_ok">Ezabatu</string>
+    <string name="lifecycle_delete_cancel">Utzi</string>
+    <string name="lifecycle_delete_done">Zure erabilera-datuak ezabatu dira. Erabileraren partekatzea desaktibatuta dago.</string>
+    <string name="lifecycle_delete_failed">Ezin izan da orain ezabatu. Ez da ezer aldatu. Saiatu berriro geroago.</string>
 </resources>

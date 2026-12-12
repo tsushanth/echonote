@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Reizi dienā ClearVoice nosūta anonīmu lietošanas informāciju uz mūsu pašu serveri: nejaušu ID, kas izveidots jūsu tālrunī, lietotnes versiju, uzstādīšanas dienu, tālruņa modeli un Android versiju, valsts un valodas iestatījumus, cik reižu esat atvēris lietotni, un pēdējo ekrānu vai kļūdas kodu. Mēs to izmantojam, lai atrastu un novērstu problēmas. Mēs nekad nesūtām jūsu ierakstus, transkripcijas, nosaukumus vai atrašanās vietu. Ja kaut kas noiet greizi, mēs varam arī uzdot vienu īsu jautājumu, uz kuru varat neatbildēt. To var jebkurā laikā izslēgt iestatījumos.</string>
     <string name="lifecycle_notice_body_ask">Atļaujiet ClearVoice reizi dienā sūtīt anonīmu lietošanas informāciju uz mūsu pašu serveri: nejaušu ID, kas izveidots jūsu tālrunī, lietotnes versiju, uzstādīšanas dienu, tālruņa modeli un Android versiju, valsts un valodas iestatījumus, cik reižu esat atvēris lietotni, un pēdējo ekrānu vai kļūdas kodu. Mēs to izmantojam, lai atrastu un novērstu problēmas. Mēs nekad nesūtām jūsu ierakstus, transkripcijas, nosaukumus vai atrašanās vietu. Nekas netiek sūtīts, ja nepieskaraties Atļaut. Ja kaut kas noiet greizi, mēs varam arī uzdot vienu īsu jautājumu, uz kuru varat neatbildēt. To var jebkurā laikā mainīt iestatījumos.</string>
     <string name="lifecycle_notice_ok">Labi</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Dzēst manus lietojuma datus</string>
+    <string name="lifecycle_delete_subtitle">Noņem anonīmo lietojuma ierakstu, ko glabājam par šo instalāciju, un izslēdz lietojuma datu kopīgošanu.</string>
+    <string name="lifecycle_delete_id">Instalācijas ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Vai dzēst lietojuma datus?</string>
+    <string name="lifecycle_delete_confirm_body">Tas no mūsu servera izdzēš lietojuma ierakstu un visas atbildes, ko glabājam par instalācijas ID %1$s, un izslēdz lietojuma datu kopīgošanu šajā tālrunī. To nevar atsaukt.</string>
+    <string name="lifecycle_delete_confirm_ok">Dzēst</string>
+    <string name="lifecycle_delete_cancel">Atcelt</string>
+    <string name="lifecycle_delete_done">Jūsu lietojuma dati ir izdzēsti. Kopīgošana ir izslēgta.</string>
+    <string name="lifecycle_delete_failed">Šobrīd dzēst neizdevās. Nekas nav mainīts. Lūdzu, vēlāk mēģiniet vēlreiz.</string>
 </resources>

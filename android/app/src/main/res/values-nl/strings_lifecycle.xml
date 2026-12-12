@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Eén keer per dag stuurt ClearVoice anonieme gebruiksgegevens naar onze eigen server: een willekeurige ID die op je telefoon is gemaakt, de appversie, de dag waarop je de app hebt geïnstalleerd, je telefoonmodel en Android-versie, je land- en taalinstellingen, hoe vaak je de app hebt geopend en het laatste scherm of de laatste foutcode. We gebruiken dit om problemen te vinden en op te lossen. We sturen nooit je opnamen, transcripties, titels of locatie. Als er iets misgaat, kunnen we je ook één korte vraag stellen die je mag overslaan. Je kunt dit op elk moment uitzetten in Instellingen.</string>
     <string name="lifecycle_notice_body_ask">Sta toe dat ClearVoice één keer per dag anonieme gebruiksgegevens naar onze eigen server stuurt: een willekeurige ID die op je telefoon is gemaakt, de appversie, de dag waarop je de app hebt geïnstalleerd, je telefoonmodel en Android-versie, je land- en taalinstellingen, hoe vaak je de app hebt geopend en het laatste scherm of de laatste foutcode. We gebruiken dit om problemen te vinden en op te lossen. We sturen nooit je opnamen, transcripties, titels of locatie. Er wordt niets verstuurd tenzij je op Toestaan tikt. Als er iets misgaat, kunnen we je ook één korte vraag stellen die je mag overslaan. Je kunt dit op elk moment wijzigen in Instellingen.</string>
     <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Mijn gebruiksgegevens verwijderen</string>
+    <string name="lifecycle_delete_subtitle">Verwijdert het anonieme gebruiksrecord dat we voor deze installatie bewaren en schakelt het delen van gebruik uit.</string>
+    <string name="lifecycle_delete_id">Installatie-ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Gebruiksgegevens verwijderen?</string>
+    <string name="lifecycle_delete_confirm_body">Hiermee worden het gebruiksrecord en eventuele antwoorden die we voor installatie-ID %1$s op onze server bewaren verwijderd en wordt het delen van gebruik op deze telefoon uitgeschakeld. Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="lifecycle_delete_confirm_ok">Verwijderen</string>
+    <string name="lifecycle_delete_cancel">Annuleren</string>
+    <string name="lifecycle_delete_done">Je gebruiksgegevens zijn verwijderd. Het delen van gebruik staat uit.</string>
+    <string name="lifecycle_delete_failed">Verwijderen lukt nu niet. Er is niets gewijzigd. Probeer het later opnieuw.</string>
 </resources>

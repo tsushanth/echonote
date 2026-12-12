@@ -91,9 +91,8 @@ Switzerland, and Allow-first inside them). Confirm in Play Console that this def
 | Chosen answer | App activity: Other actions | Yes, only if answered | No | Yes | App functionality, Analytics |
 | Optional typed note | App activity: Other user-generated content | Yes, only if typed | No | Yes | App functionality |
 
-Country is the phone's region setting, not Location. The SIM and network country codes are read only on the phone for the region test and are not sent. Encrypted in transit: Yes (https only). Deletion request: answer "No in-app way;
-records expire 400 days after the last record, answers after 540 days" until a delete-by-install-id path exists (open item); do
-not tick Yes before. Not used for advertising, not sold. Existing declarations for Firebase, Meta, TikTok and crash reports are unchanged.
+Country is the phone's region setting, not Location. The SIM and network country codes are read only on the phone for the region test and are not sent. Encrypted in transit: Yes (https only). Deletion request: Yes, in the app
+(Settings > Delete my usage data) and by email with the install id; records also expire 400 days after the last record, answers after 540 days. Not used for advertising, not sold. Existing declarations for Firebase, Meta, TikTok and crash reports are unchanged.
 Draft privacy text: kreative-koala-legal PR (section 15, two new list items); do not merge before the switch is on.
 
 ## Before the switch is turned on (owner decisions)
@@ -102,5 +101,20 @@ Draft privacy text: kreative-koala-legal PR (section 15, two new list items); do
 2. Confirm the region list and the fail-closed rule, and the known gap for phones without a SIM.
 3. Register `clearvoice` + key in the Supabase project; put `clearvoice.lifecycleUrl`/`lifecycleKey` and `clearvoice.funnelFlagUrl`
    in local.properties for the release build; ship; then set `lifecycle_capture` to true in `app-flags.json`.
-4. Publish the privacy text and update the Data safety form first; decide whether a delete-my-data path is needed first.
+4. Publish the privacy text and update the Data safety form first (deletion: Yes, in the app). The delete-my-data path is built (see below); it is not yet phone-tested.
 5. Confirm `app_lifecycle_purge()` is scheduled (retention claims 400/540 days depend on it).
+
+## Delete my usage data and reboots (owner decisions 2026-12-11)
+
+Settings, under the usage-information switch, only while the record is being kept: shows the install id (selectable, to copy or email
+us), asks to confirm, then `POST {base}/v1/delete {"app","iid"}` with `X-Report-Key` (on the lifecycle thread). The server deletes the
+install row and every answer for that id, answers 200 (also on a repeat, so it is idempotent) and refuses the id afterwards (HTTP 410
+`{"ok":false,"deleted":true}` on the heartbeat and on answers). Only when the server confirms does the app switch capture off (the same
+path as "Not now": the Settings switch turns off, the local id, counters and queued answers are wiped). A failure changes nothing and
+can be retried. A 410 on the heartbeat or an answer does the same, so an id deleted by email also stops sending. Switching on again
+later creates a new random id with no link to the old one. Not covered: aggregate counts that carry no install id. Owner-only path by
+id: `sql/admin_delete_by_install_id.sql` in the report folder. Strings `lifecycle_delete_*` in `strings_lifecycle.xml`, English and
+all shipped locales (machine-translated, no native read).
+
+`RECEIVE_BOOT_COMPLETED` is ALLOWED: declared explicitly in the manifest (a normal permission, no prompt), so the daily check-in is
+rescheduled after a reboot. `FOREGROUND_SERVICE` was already declared for recording. `DataDeletionTest` pins the boot permission.

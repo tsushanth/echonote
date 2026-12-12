@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Enkrat na dan ClearVoice pošlje anonimne podatke o uporabi na naš lasten strežnik: naključni ID, ustvarjen v vašem telefonu, različico aplikacije, dan namestitve, model telefona in različico sistema Android, nastavitve države in jezika, število odprtij aplikacije ter zadnji zaslon ali kodo napake. Podatke uporabljamo za iskanje in odpravljanje težav. Nikoli ne pošiljamo vaših posnetkov, prepisov, naslovov ali lokacije. Če gre kaj narobe, vam lahko zastavimo tudi eno kratko vprašanje, na katerega vam ni treba odgovoriti. To lahko kadar koli izklopite v nastavitvah.</string>
     <string name="lifecycle_notice_body_ask">Ali dovolite, da ClearVoice enkrat na dan pošlje anonimne podatke o uporabi na naš lasten strežnik: naključni ID, ustvarjen v vašem telefonu, različico aplikacije, dan namestitve, model telefona in različico sistema Android, nastavitve države in jezika, število odprtij aplikacije ter zadnji zaslon ali kodo napake. Podatke uporabljamo za iskanje in odpravljanje težav. Nikoli ne pošiljamo vaših posnetkov, prepisov, naslovov ali lokacije. Nič se ne pošlje, razen če tapnete Dovoli. Če gre kaj narobe, vam lahko zastavimo tudi eno kratko vprašanje, na katerega vam ni treba odgovoriti. To lahko kadar koli spremenite v nastavitvah.</string>
     <string name="lifecycle_notice_ok">V redu</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Izbriši moje podatke o uporabi</string>
+    <string name="lifecycle_delete_subtitle">Odstrani anonimni zapis o uporabi, ki ga hranimo za to namestitev, in izklopi deljenje podatkov o uporabi.</string>
+    <string name="lifecycle_delete_id">ID namestitve: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Želite izbrisati podatke o uporabi?</string>
+    <string name="lifecycle_delete_confirm_body">S tem se z našega strežnika izbrišeta zapis o uporabi in vsi odgovori, shranjeni za ID namestitve %1$s, na tem telefonu pa se izklopi deljenje podatkov o uporabi. Tega ni mogoče razveljaviti.</string>
+    <string name="lifecycle_delete_confirm_ok">Izbriši</string>
+    <string name="lifecycle_delete_cancel">Prekliči</string>
+    <string name="lifecycle_delete_done">Vaši podatki o uporabi so izbrisani. Deljenje je izklopljeno.</string>
+    <string name="lifecycle_delete_failed">Trenutno brisanje ni uspelo. Nič ni spremenjeno. Poskusite znova pozneje.</string>
 </resources>

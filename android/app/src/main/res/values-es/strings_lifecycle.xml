@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Una vez al día, ClearVoice envía información de uso anónima a nuestro propio servidor: un ID aleatorio creado en tu teléfono, la versión de la app, el día en que la instalaste, el modelo de tu teléfono y la versión de Android, la configuración de tu país e idioma, cuántas veces abriste la app y la última pantalla o código de error. La usamos para encontrar y corregir problemas. Nunca enviamos tus grabaciones, transcripciones, títulos ni ubicación. Si algo sale mal, también podemos hacerte una pregunta breve que puedes omitir. Puedes desactivarlo en cualquier momento en Ajustes.</string>
     <string name="lifecycle_notice_body_ask">Permite que ClearVoice envíe información de uso anónima a nuestro propio servidor una vez al día: un ID aleatorio creado en tu teléfono, la versión de la app, el día en que la instalaste, el modelo de tu teléfono y la versión de Android, la configuración de tu país e idioma, cuántas veces abriste la app y la última pantalla o código de error. La usamos para encontrar y corregir problemas. Nunca enviamos tus grabaciones, transcripciones, títulos ni ubicación. No se envía nada a menos que toques Permitir. Si algo sale mal, también podemos hacerte una pregunta breve que puedes omitir. Puedes cambiarlo en cualquier momento en Ajustes.</string>
     <string name="lifecycle_notice_ok">Entendido</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Eliminar mis datos de uso</string>
+    <string name="lifecycle_delete_subtitle">Elimina el registro de uso anónimo que tenemos de esta instalación y desactiva el uso compartido de datos de uso.</string>
+    <string name="lifecycle_delete_id">ID de instalación: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">¿Eliminar los datos de uso?</string>
+    <string name="lifecycle_delete_confirm_body">Esto elimina de nuestro servidor el registro de uso y las respuestas que tenemos para el ID de instalación %1$s, y desactiva el uso compartido de datos de uso en este teléfono. No se puede deshacer.</string>
+    <string name="lifecycle_delete_confirm_ok">Eliminar</string>
+    <string name="lifecycle_delete_cancel">Cancelar</string>
+    <string name="lifecycle_delete_done">Tus datos de uso se han eliminado. El uso compartido está desactivado.</string>
+    <string name="lifecycle_delete_failed">No se pudo eliminar ahora. No se cambió nada. Inténtalo de nuevo más tarde.</string>
 </resources>

@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Kord päevas saadab ClearVoice meie enda serverisse anonüümset kasutusteavet: telefonis loodud juhuslik ID, rakenduse versioon, installimise päev, telefoni mudel ja Android-versioon, riigi- ja keeleseaded, mitu korda olete rakenduse avanud ning viimane ekraanivaade või veakood. Kasutame seda probleemide leidmiseks ja parandamiseks. Me ei saada kunagi teie salvestisi, transkriptsioone, pealkirju ega asukohta. Kui midagi läheb valesti, võime teilt küsida ka ühe lühikese küsimuse, mille võite vahele jätta. Saate selle igal ajal seadetes välja lülitada.</string>
     <string name="lifecycle_notice_body_ask">Lubage rakendusel ClearVoice saata meie enda serverisse kord päevas anonüümset kasutusteavet: telefonis loodud juhuslik ID, rakenduse versioon, installimise päev, telefoni mudel ja Android-versioon, riigi- ja keeleseaded, mitu korda olete rakenduse avanud ning viimane ekraanivaade või veakood. Kasutame seda probleemide leidmiseks ja parandamiseks. Me ei saada kunagi teie salvestisi, transkriptsioone, pealkirju ega asukohta. Midagi ei saadeta, kui te ei puuduta nuppu Luba. Kui midagi läheb valesti, võime teilt küsida ka ühe lühikese küsimuse, mille võite vahele jätta. Saate seda igal ajal seadetes muuta.</string>
     <string name="lifecycle_notice_ok">Selge</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Kustuta minu kasutusandmed</string>
+    <string name="lifecycle_delete_subtitle">Eemaldab selle installi kohta hoitava anonüümse kasutuskirje ja lülitab kasutuse jagamise välja.</string>
+    <string name="lifecycle_delete_id">Installi ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Kas kustutada kasutusandmed?</string>
+    <string name="lifecycle_delete_confirm_body">See kustutab meie serverist installi ID %1$s kasutuskirje ja kõik vastused ning lülitab selles telefonis kasutuse jagamise välja. Seda ei saa tagasi võtta.</string>
+    <string name="lifecycle_delete_confirm_ok">Kustuta</string>
+    <string name="lifecycle_delete_cancel">Tühista</string>
+    <string name="lifecycle_delete_done">Sinu kasutusandmed kustutati. Kasutuse jagamine on välja lülitatud.</string>
+    <string name="lifecycle_delete_failed">Praegu ei saanud kustutada. Midagi ei muudetud. Proovi hiljem uuesti.</string>
 </resources>

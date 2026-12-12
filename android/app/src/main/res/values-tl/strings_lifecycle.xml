@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Isang beses kada araw, nagpapadala ang ClearVoice ng anonymous na impormasyon sa paggamit sa sarili naming server: isang random na ID na ginawa sa iyong telepono, ang bersyon ng app, ang araw na na-install mo ito, ang modelo ng iyong telepono at bersyon ng Android, ang iyong mga setting ng bansa at wika, kung ilang beses mong binuksan ang app, at ang huling screen o error code. Ginagamit namin ito para maghanap at mag-ayos ng mga problema. Hindi namin kailanman ipinapadala ang iyong mga recording, transcript, pamagat, o lokasyon. Kung may magkamali, maaari ka rin naming tanungin ng isang maikling tanong na puwede mong laktawan. Maaari mo itong i-off anumang oras sa Mga Setting.</string>
     <string name="lifecycle_notice_body_ask">Payagan ang ClearVoice na magpadala ng anonymous na impormasyon sa paggamit sa sarili naming server isang beses kada araw: isang random na ID na ginawa sa iyong telepono, ang bersyon ng app, ang araw na na-install mo ito, ang modelo ng iyong telepono at bersyon ng Android, ang iyong mga setting ng bansa at wika, kung ilang beses mong binuksan ang app, at ang huling screen o error code. Ginagamit namin ito para maghanap at mag-ayos ng mga problema. Hindi namin kailanman ipinapadala ang iyong mga recording, transcript, pamagat, o lokasyon. Walang ipapadala maliban kung tatapikin mo ang Payagan. Kung may magkamali, maaari ka rin naming tanungin ng isang maikling tanong na puwede mong laktawan. Maaari mo itong baguhin anumang oras sa Mga Setting.</string>
     <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Burahin ang aking data sa paggamit</string>
+    <string name="lifecycle_delete_subtitle">Inaalis ang anonymous na talaan ng paggamit na hawak namin para sa install na ito at ino-off ang pagbabahagi ng paggamit.</string>
+    <string name="lifecycle_delete_id">Install ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Burahin ang data sa paggamit?</string>
+    <string name="lifecycle_delete_confirm_body">Buburahin nito sa aming server ang talaan ng paggamit at anumang sagot na hawak namin para sa install ID %1$s, at ino-off ang pagbabahagi ng paggamit sa teleponong ito. Hindi na ito mababawi.</string>
+    <string name="lifecycle_delete_confirm_ok">Burahin</string>
+    <string name="lifecycle_delete_cancel">Kanselahin</string>
+    <string name="lifecycle_delete_done">Nabura na ang iyong data sa paggamit. Naka-off ang pagbabahagi ng paggamit.</string>
+    <string name="lifecycle_delete_failed">Hindi makapagbura ngayon. Walang binago. Subukan ulit mamaya.</string>
 </resources>

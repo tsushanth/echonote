@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Jednou denně ClearVoice odesílá anonymní informace o používání na náš vlastní server: náhodné ID vytvořené ve vašem telefonu, verzi aplikace, den instalace, model telefonu a verzi systému Android, nastavení země a jazyka, kolikrát jste aplikaci otevřeli a poslední obrazovku nebo kód chyby. Používáme je k hledání a opravě problémů. Nikdy neodesíláme vaše nahrávky, přepisy, názvy ani polohu. Pokud se něco pokazí, můžeme vám také položit jednu krátkou otázku, kterou můžete přeskočit. Můžete to kdykoli vypnout v Nastavení.</string>
     <string name="lifecycle_notice_body_ask">Povolte aplikaci ClearVoice jednou denně odesílat anonymní informace o používání na náš vlastní server: náhodné ID vytvořené ve vašem telefonu, verzi aplikace, den instalace, model telefonu a verzi systému Android, nastavení země a jazyka, kolikrát jste aplikaci otevřeli a poslední obrazovku nebo kód chyby. Používáme je k hledání a opravě problémů. Nikdy neodesíláme vaše nahrávky, přepisy, názvy ani polohu. Dokud nepoklepete na Povolit, nic se neodesílá. Pokud se něco pokazí, můžeme vám také položit jednu krátkou otázku, kterou můžete přeskočit. Můžete to kdykoli změnit v Nastavení.</string>
     <string name="lifecycle_notice_ok">Rozumím</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Smazat moje data o používání</string>
+    <string name="lifecycle_delete_subtitle">Odstraní anonymní záznam o používání, který o této instalaci uchováváme, a vypne sdílení dat o používání.</string>
+    <string name="lifecycle_delete_id">ID instalace: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Smazat data o používání?</string>
+    <string name="lifecycle_delete_confirm_body">Tím se z našeho serveru smaže záznam o používání a všechny odpovědi uchované pro ID instalace %1$s a vypne se sdílení dat o používání v tomto telefonu. Nelze to vrátit zpět.</string>
+    <string name="lifecycle_delete_confirm_ok">Smazat</string>
+    <string name="lifecycle_delete_cancel">Zrušit</string>
+    <string name="lifecycle_delete_done">Vaše data o používání byla smazána. Sdílení je vypnuto.</string>
+    <string name="lifecycle_delete_failed">Nyní nelze smazat. Nic se nezměnilo. Zkuste to prosím později.</string>
 </resources>

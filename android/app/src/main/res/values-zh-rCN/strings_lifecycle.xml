@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">ClearVoice 每天会向我们自己的服务器发送一次匿名使用信息：在您手机上生成的随机 ID、应用版本、安装日期、手机型号和 Android 版本、国家/地区和语言设置、打开应用的次数，以及最后一个屏幕或错误代码。我们用这些信息来发现并修复问题。我们绝不会发送您的录音、转写文本、标题或位置信息。如果出现问题，我们还可能向您提出一个可以跳过的简短问题。您可以随时在“设置”中关闭此功能。</string>
     <string name="lifecycle_notice_body_ask">允许 ClearVoice 每天向我们自己的服务器发送一次匿名使用信息：在您手机上生成的随机 ID、应用版本、安装日期、手机型号和 Android 版本、国家/地区和语言设置、打开应用的次数，以及最后一个屏幕或错误代码。我们用这些信息来发现并修复问题。我们绝不会发送您的录音、转写文本、标题或位置信息。除非您点按“允许”，否则不会发送任何信息。如果出现问题，我们还可能向您提出一个可以跳过的简短问题。您可以随时在“设置”中更改此选项。</string>
     <string name="lifecycle_notice_ok">好的</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">删除我的使用数据</string>
+    <string name="lifecycle_delete_subtitle">删除我们为此次安装保存的匿名使用记录，并关闭使用数据共享。</string>
+    <string name="lifecycle_delete_id">安装 ID：%1$s</string>
+    <string name="lifecycle_delete_confirm_title">要删除使用数据吗？</string>
+    <string name="lifecycle_delete_confirm_body">这会从我们的服务器删除安装 ID %1$s 的使用记录和我们保存的所有回答，并在此手机上关闭使用数据共享。此操作无法撤销。</string>
+    <string name="lifecycle_delete_confirm_ok">删除</string>
+    <string name="lifecycle_delete_cancel">取消</string>
+    <string name="lifecycle_delete_done">你的使用数据已删除，使用数据共享已关闭。</string>
+    <string name="lifecycle_delete_failed">目前无法删除，没有任何更改。请稍后再试。</string>
 </resources>

@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Een keer per dag stuur ClearVoice anonieme gebruiksinligting na ons eie bediener: \'n ewekansige ID wat op jou foon geskep is, die toepweergawe, die dag waarop jy dit geïnstalleer het, jou foonmodel en Android-weergawe, jou land- en taalinstellings, hoeveel keer jy die toep oopgemaak het, en die laaste skerm of foutkode. Ons gebruik dit om probleme te vind en reg te stel. Ons stuur nooit jou opnames, transkripsies, titels of ligging nie. As iets skeefloop, kan ons jou ook een kort vraag vra wat jy kan oorslaan. Jy kan dit enige tyd in Instellings afskakel.</string>
     <string name="lifecycle_notice_body_ask">Laat ClearVoice toe om een keer per dag anonieme gebruiksinligting na ons eie bediener te stuur: \'n ewekansige ID wat op jou foon geskep is, die toepweergawe, die dag waarop jy dit geïnstalleer het, jou foonmodel en Android-weergawe, jou land- en taalinstellings, hoeveel keer jy die toep oopgemaak het, en die laaste skerm of foutkode. Ons gebruik dit om probleme te vind en reg te stel. Ons stuur nooit jou opnames, transkripsies, titels of ligging nie. Niks word gestuur tensy jy op Laat toe tik nie. As iets skeefloop, kan ons jou ook een kort vraag vra wat jy kan oorslaan. Jy kan dit enige tyd in Instellings verander.</string>
     <string name="lifecycle_notice_ok">Goed</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Vee my gebruiksdata uit</string>
+    <string name="lifecycle_delete_subtitle">Verwyder die anonieme gebruiksrekord wat ons vir hierdie installasie hou en skakel die deel van gebruik af.</string>
+    <string name="lifecycle_delete_id">Installasie-ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Gebruiksdata uitvee?</string>
+    <string name="lifecycle_delete_confirm_body">Dit vee die gebruiksrekord en enige antwoorde wat ons vir installasie-ID %1$s op ons bediener hou uit en skakel die deel van gebruik op hierdie foon af. Dit kan nie ongedaan gemaak word nie.</string>
+    <string name="lifecycle_delete_confirm_ok">Vee uit</string>
+    <string name="lifecycle_delete_cancel">Kanselleer</string>
+    <string name="lifecycle_delete_done">Jou gebruiksdata is uitgevee. Die deel van gebruik is af.</string>
+    <string name="lifecycle_delete_failed">Kon nie nou uitvee nie. Niks is verander nie. Probeer asseblief later weer.</string>
 </resources>

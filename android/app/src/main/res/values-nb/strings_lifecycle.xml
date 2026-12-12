@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Én gang om dagen sender ClearVoice anonym bruksinformasjon til vår egen server: en tilfeldig ID laget på telefonen din, appversjonen, dagen du installerte den, telefonmodellen og Android-versjonen din, land- og språkinnstillingene dine, hvor mange ganger du har åpnet appen, og den siste skjermen eller feilkoden. Vi bruker dette til å finne og fikse problemer. Vi sender aldri opptakene, transkripsjonene, titlene eller posisjonen din. Hvis noe går galt, kan vi også stille deg ett kort spørsmål som du kan hoppe over. Du kan slå dette av når som helst i Innstillinger.</string>
     <string name="lifecycle_notice_body_ask">Tillat at ClearVoice sender anonym bruksinformasjon til vår egen server én gang om dagen: en tilfeldig ID laget på telefonen din, appversjonen, dagen du installerte den, telefonmodellen og Android-versjonen din, land- og språkinnstillingene dine, hvor mange ganger du har åpnet appen, og den siste skjermen eller feilkoden. Vi bruker dette til å finne og fikse problemer. Vi sender aldri opptakene, transkripsjonene, titlene eller posisjonen din. Ingenting sendes med mindre du trykker på Tillat. Hvis noe går galt, kan vi også stille deg ett kort spørsmål som du kan hoppe over. Du kan endre dette når som helst i Innstillinger.</string>
     <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Slett bruksdataene mine</string>
+    <string name="lifecycle_delete_subtitle">Fjerner den anonyme bruksposten vi har for denne installasjonen, og slår av deling av bruk.</string>
+    <string name="lifecycle_delete_id">Installasjons-ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Slette bruksdata?</string>
+    <string name="lifecycle_delete_confirm_body">Dette sletter bruksposten og eventuelle svar vi har for installasjons-ID %1$s på serveren vår, og slår av deling av bruk på denne telefonen. Det kan ikke angres.</string>
+    <string name="lifecycle_delete_confirm_ok">Slett</string>
+    <string name="lifecycle_delete_cancel">Avbryt</string>
+    <string name="lifecycle_delete_done">Bruksdataene dine er slettet. Deling av bruk er slått av.</string>
+    <string name="lifecycle_delete_failed">Kunne ikke slette akkurat nå. Ingenting er endret. Prøv igjen senere.</string>
 </resources>

@@ -22,4 +22,14 @@
     <string name="lifecycle_notice_body_info">Once a day, ClearVoice sends anonymous usage information to our own server: a random ID made on your phone, the app version, the day you installed it, your phone model and Android version, your country and language settings, how many times you opened the app, and the last screen or error code. We use it to find and fix problems. We never send your recordings, transcripts, titles or location. If something goes wrong, we may also ask you one short question that you can skip. You can turn this off at any time in Settings.</string>
     <string name="lifecycle_notice_body_ask">Allow ClearVoice to send anonymous usage information to our own server once a day: a random ID made on your phone, the app version, the day you installed it, your phone model and Android version, your country and language settings, how many times you opened the app, and the last screen or error code. We use it to find and fix problems. We never send your recordings, transcripts, titles or location. Nothing is sent unless you tap Allow. If something goes wrong, we may also ask you one short question that you can skip. You can change this at any time in Settings.</string>
     <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Delete my usage data</string>
+    <string name="lifecycle_delete_subtitle">Removes the anonymous usage record we hold for this install and turns usage sharing off.</string>
+    <string name="lifecycle_delete_id">Install ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Delete usage data?</string>
+    <string name="lifecycle_delete_confirm_body">This deletes the usage record and any answers we hold for install ID %1$s from our server and turns usage sharing off on this phone. It cannot be undone.</string>
+    <string name="lifecycle_delete_confirm_ok">Delete</string>
+    <string name="lifecycle_delete_cancel">Cancel</string>
+    <string name="lifecycle_delete_done">Your usage data was deleted. Usage sharing is off.</string>
+    <string name="lifecycle_delete_failed">Could not delete right now. Nothing was changed. Please try again later.</string>
 </resources>

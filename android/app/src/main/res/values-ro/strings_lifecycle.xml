@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">O dată pe zi, ClearVoice trimite informații anonime de utilizare către propriul nostru server: un ID aleatoriu creat pe telefonul tău, versiunea aplicației, ziua în care ai instalat-o, modelul telefonului și versiunea de Android, setările de țară și de limbă, de câte ori ai deschis aplicația și ultimul ecran sau cod de eroare. Folosim aceste informații pentru a găsi și a remedia probleme. Nu trimitem niciodată înregistrările, transcrierile, titlurile sau locația ta. Dacă ceva nu merge bine, putem să-ți punem și o întrebare scurtă la care poți să nu răspunzi. Poți dezactiva acest lucru oricând în Setări.</string>
     <string name="lifecycle_notice_body_ask">Permite ca ClearVoice să trimită informații anonime de utilizare către propriul nostru server o dată pe zi: un ID aleatoriu creat pe telefonul tău, versiunea aplicației, ziua în care ai instalat-o, modelul telefonului și versiunea de Android, setările de țară și de limbă, de câte ori ai deschis aplicația și ultimul ecran sau cod de eroare. Folosim aceste informații pentru a găsi și a remedia probleme. Nu trimitem niciodată înregistrările, transcrierile, titlurile sau locația ta. Nu se trimite nimic dacă nu atingi Permite. Dacă ceva nu merge bine, putem să-ți punem și o întrebare scurtă la care poți să nu răspunzi. Poți modifica acest lucru oricând în Setări.</string>
     <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Șterge datele mele de utilizare</string>
+    <string name="lifecycle_delete_subtitle">Elimină înregistrarea anonimă de utilizare pe care o păstrăm pentru această instalare și dezactivează partajarea datelor de utilizare.</string>
+    <string name="lifecycle_delete_id">ID instalare: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Ștergi datele de utilizare?</string>
+    <string name="lifecycle_delete_confirm_body">Aceasta șterge de pe serverul nostru înregistrarea de utilizare și răspunsurile păstrate pentru ID-ul de instalare %1$s și dezactivează partajarea datelor de utilizare pe acest telefon. Nu poate fi anulată.</string>
+    <string name="lifecycle_delete_confirm_ok">Șterge</string>
+    <string name="lifecycle_delete_cancel">Anulează</string>
+    <string name="lifecycle_delete_done">Datele tale de utilizare au fost șterse. Partajarea este dezactivată.</string>
+    <string name="lifecycle_delete_failed">Acum nu s-a putut șterge. Nu s-a modificat nimic. Încearcă din nou mai târziu.</string>
 </resources>

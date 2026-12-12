@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Mỗi ngày một lần, ClearVoice gửi thông tin sử dụng ẩn danh đến máy chủ riêng của chúng tôi: một ID ngẫu nhiên được tạo trên điện thoại của bạn, phiên bản ứng dụng, ngày bạn cài đặt, kiểu điện thoại và phiên bản Android, cài đặt quốc gia và ngôn ngữ, số lần bạn mở ứng dụng, cùng màn hình cuối cùng hoặc mã lỗi. Chúng tôi dùng thông tin này để tìm và khắc phục sự cố. Chúng tôi không bao giờ gửi bản ghi âm, bản chép lời, tiêu đề hay vị trí của bạn. Nếu có sự cố, chúng tôi cũng có thể hỏi bạn một câu hỏi ngắn mà bạn có thể bỏ qua. Bạn có thể tắt tính năng này bất cứ lúc nào trong Cài đặt.</string>
     <string name="lifecycle_notice_body_ask">Cho phép ClearVoice gửi thông tin sử dụng ẩn danh đến máy chủ riêng của chúng tôi mỗi ngày một lần: một ID ngẫu nhiên được tạo trên điện thoại của bạn, phiên bản ứng dụng, ngày bạn cài đặt, kiểu điện thoại và phiên bản Android, cài đặt quốc gia và ngôn ngữ, số lần bạn mở ứng dụng, cùng màn hình cuối cùng hoặc mã lỗi. Chúng tôi dùng thông tin này để tìm và khắc phục sự cố. Chúng tôi không bao giờ gửi bản ghi âm, bản chép lời, tiêu đề hay vị trí của bạn. Sẽ không có gì được gửi trừ khi bạn nhấn Cho phép. Nếu có sự cố, chúng tôi cũng có thể hỏi bạn một câu hỏi ngắn mà bạn có thể bỏ qua. Bạn có thể thay đổi điều này bất cứ lúc nào trong Cài đặt.</string>
     <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Xóa dữ liệu sử dụng của tôi</string>
+    <string name="lifecycle_delete_subtitle">Xóa bản ghi sử dụng ẩn danh mà chúng tôi lưu cho lần cài đặt này và tắt chia sẻ dữ liệu sử dụng.</string>
+    <string name="lifecycle_delete_id">ID cài đặt: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Xóa dữ liệu sử dụng?</string>
+    <string name="lifecycle_delete_confirm_body">Thao tác này xóa khỏi máy chủ của chúng tôi bản ghi sử dụng và mọi câu trả lời được lưu cho ID cài đặt %1$s, đồng thời tắt chia sẻ dữ liệu sử dụng trên điện thoại này. Không thể hoàn tác.</string>
+    <string name="lifecycle_delete_confirm_ok">Xóa</string>
+    <string name="lifecycle_delete_cancel">Hủy</string>
+    <string name="lifecycle_delete_done">Dữ liệu sử dụng của bạn đã được xóa. Chia sẻ dữ liệu sử dụng đang tắt.</string>
+    <string name="lifecycle_delete_failed">Hiện không thể xóa. Không có gì thay đổi. Vui lòng thử lại sau.</string>
 </resources>

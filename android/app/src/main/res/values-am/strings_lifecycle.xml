@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">በቀን አንድ ጊዜ ClearVoice ማንነት የማይታወቅ የአጠቃቀም መረጃ ወደ ራሳችን አገልጋይ ይልካል፦ በስልክዎ ላይ የተፈጠረ የዘፈቀደ መታወቂያ፣ የመተግበሪያው ስሪት፣ የጫኑበት ቀን፣ የስልክዎ ሞዴል እና የAndroid ስሪት፣ የአገርዎ እና የቋንቋዎ ቅንብሮች፣ መተግበሪያውን የከፈቱባቸው ጊዜያት ብዛት፣ እና የመጨረሻው ማያ ገጽ ወይም የስህተት ኮድ። ችግሮችን ለማግኘት እና ለማስተካከል እንጠቀምበታለን። ቅጂዎችዎን፣ ግልባጮችዎን፣ ርዕሶችዎን ወይም አካባቢዎን በፍጹም አንልክም። የሆነ ችግር ከተፈጠረ መዝለል የሚችሉት አንድ አጭር ጥያቄም ልንጠይቅዎ እንችላለን። ይህን በማንኛውም ጊዜ በቅንብሮች ውስጥ ማጥፋት ይችላሉ።</string>
     <string name="lifecycle_notice_body_ask">ClearVoice በቀን አንድ ጊዜ ማንነት የማይታወቅ የአጠቃቀም መረጃ ወደ ራሳችን አገልጋይ እንዲልክ ይፍቀዱለት፦ በስልክዎ ላይ የተፈጠረ የዘፈቀደ መታወቂያ፣ የመተግበሪያው ስሪት፣ የጫኑበት ቀን፣ የስልክዎ ሞዴል እና የAndroid ስሪት፣ የአገርዎ እና የቋንቋዎ ቅንብሮች፣ መተግበሪያውን የከፈቱባቸው ጊዜያት ብዛት፣ እና የመጨረሻው ማያ ገጽ ወይም የስህተት ኮድ። ችግሮችን ለማግኘት እና ለማስተካከል እንጠቀምበታለን። ቅጂዎችዎን፣ ግልባጮችዎን፣ ርዕሶችዎን ወይም አካባቢዎን በፍጹም አንልክም። «ፍቀድ» የሚለውን እስካልነኩ ድረስ ምንም አይላክም። የሆነ ችግር ከተፈጠረ መዝለል የሚችሉት አንድ አጭር ጥያቄም ልንጠይቅዎ እንችላለን። ይህን በማንኛውም ጊዜ በቅንብሮች ውስጥ መቀየር ይችላሉ።</string>
     <string name="lifecycle_notice_ok">እሺ</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">የአጠቃቀም ውሂቤን ሰርዝ</string>
+    <string name="lifecycle_delete_subtitle">ለዚህ ጭነት የያዝነውን ስም-አልባ የአጠቃቀም መዝገብ ያስወግዳል እና የአጠቃቀም ማጋራትን ያጠፋል።</string>
+    <string name="lifecycle_delete_id">የጭነት መለያ፦ %1$s</string>
+    <string name="lifecycle_delete_confirm_title">የአጠቃቀም ውሂብ ይሰረዝ?</string>
+    <string name="lifecycle_delete_confirm_body">ይህ ለጭነት መለያ %1$s በአገልጋያችን ላይ የያዝነውን የአጠቃቀም መዝገብ እና ማንኛውንም መልስ ይሰርዛል፣ በዚህ ስልክ ላይ የአጠቃቀም ማጋራትንም ያጠፋል። ይህ ሊመለስ አይችልም።</string>
+    <string name="lifecycle_delete_confirm_ok">ሰርዝ</string>
+    <string name="lifecycle_delete_cancel">ሰርዝ ተው</string>
+    <string name="lifecycle_delete_done">የአጠቃቀም ውሂብዎ ተሰርዟል። የአጠቃቀም ማጋራት ጠፍቷል።</string>
+    <string name="lifecycle_delete_failed">አሁን መሰረዝ አልተቻለም። ምንም አልተቀየረም። እባክዎ ቆይተው እንደገና ይሞክሩ።</string>
 </resources>

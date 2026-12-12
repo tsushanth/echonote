@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">ClearVoiceは1日に1回、匿名の利用情報を当社のサーバーに送信します。送信する内容は、お使いのスマートフォンで作成されたランダムなID、アプリのバージョン、インストールした日、スマートフォンの機種とAndroidのバージョン、国と言語の設定、アプリを開いた回数、最後に表示した画面またはエラーコードです。これらは問題の発見と修正のために使用します。録音、文字起こし、タイトル、位置情報は一切送信しません。問題が発生した場合は、スキップできる短い質問を1つお尋ねすることがあります。この設定は、いつでも「設定」からオフにできます。</string>
     <string name="lifecycle_notice_body_ask">ClearVoiceが1日に1回、匿名の利用情報を当社のサーバーに送信することを許可しますか？送信する内容は、お使いのスマートフォンで作成されたランダムなID、アプリのバージョン、インストールした日、スマートフォンの機種とAndroidのバージョン、国と言語の設定、アプリを開いた回数、最後に表示した画面またはエラーコードです。これらは問題の発見と修正のために使用します。録音、文字起こし、タイトル、位置情報は一切送信しません。「許可」をタップするまで、何も送信されません。問題が発生した場合は、スキップできる短い質問を1つお尋ねすることがあります。この設定は、いつでも「設定」から変更できます。</string>
     <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">使用データを削除</string>
+    <string name="lifecycle_delete_subtitle">このインストールについて保管している匿名の使用記録を削除し、使用データの共有をオフにします。</string>
+    <string name="lifecycle_delete_id">インストール ID：%1$s</string>
+    <string name="lifecycle_delete_confirm_title">使用データを削除しますか？</string>
+    <string name="lifecycle_delete_confirm_body">インストール ID %1$s について当社サーバーに保管している使用記録と回答をすべて削除し、この端末での使用データの共有をオフにします。この操作は元に戻せません。</string>
+    <string name="lifecycle_delete_confirm_ok">削除</string>
+    <string name="lifecycle_delete_cancel">キャンセル</string>
+    <string name="lifecycle_delete_done">使用データを削除しました。使用データの共有はオフです。</string>
+    <string name="lifecycle_delete_failed">現在は削除できません。何も変更されていません。後でもう一度お試しください。</string>
 </resources>

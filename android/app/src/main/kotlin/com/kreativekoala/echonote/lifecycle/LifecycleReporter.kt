@@ -59,6 +59,10 @@ object LifecycleReporter {
     private val _ui = MutableStateFlow(UiState(false, NoticeKind.NONE, false, true))
     val ui: StateFlow<UiState> = _ui.asStateFlow()
 
+    private val _installId = MutableStateFlow<String?>(null)
+    /** The random install id while the record is being kept (so Settings can show it for copying), else null. */
+    val installId: StateFlow<String?> = _installId.asStateFlow()
+
     private val _prompt = MutableStateFlow<PromptRequest?>(null)
     /** The one question waiting for a screen to show it on, or null. */
     val prompt: StateFlow<PromptRequest?> = _prompt.asStateFlow()
@@ -128,12 +132,39 @@ object LifecycleReporter {
     }
 
     /** "Not now" on the notice, or the Settings switch turned off: nothing more is sent, the on-phone record is deleted. */
-    fun declineConsent() = submit {
-        val c = appCtx ?: return@submit
+    fun declineConsent() = submit { declineNow() }
+
+    private fun declineNow() {
+        val c = appCtx ?: return
         LifecycleConsent(kv(c, CONSENT_PREFS)).decline()
         wipeLocal(c)
         try { cancelWork(c) } catch (_: Throwable) { }
         refreshNow()
+    }
+
+    /**
+     * Settings > "Delete my usage data". Runs on the lifecycle thread (never the UI thread) and reports back on it: [onResult] must hop to
+     * the UI itself. Asks the server to delete every record for this install id; only when the server confirms does capture switch off
+     * (the Settings switch turns off, the local id, counters and queued answers are wiped). A failure changes nothing, so the person can retry.
+     */
+    fun deleteMyData(onResult: (DeleteOutcome) -> Unit) {
+        val e = exec
+        if (e == null) { onResult(DeleteOutcome.FAILED); return }
+        try {
+            e.execute {
+                val out = try {
+                    val id = if (on) rec().snapshot().installId.takeIf { it.isNotEmpty() } else null
+                    val sender = LifecycleSender(BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY)
+                    LifecycleDeletion.deleteMyData(on, id, { sender.delete(it) }, ::declineNow)
+                } catch (t: Throwable) {
+                    Log.d(TAG, "delete failed: ${t.message}")
+                    DeleteOutcome.FAILED
+                }
+                try { onResult(out) } catch (_: Throwable) { }
+            }
+        } catch (_: Throwable) {
+            onResult(DeleteOutcome.FAILED)
+        }
     }
 
     // ---- the one question -------------------------------------------------------------------------------------------------
@@ -182,6 +213,7 @@ object LifecycleReporter {
         val restricted = RegionGate.restricted(countrySignals(c))
         on = LifecycleGate.active(featureOn, ConsentPolicy.effective(choice, seen, restricted))
         _ui.value = UiState(featureOn, ConsentPolicy.notice(featureOn, choice, seen, restricted), ConsentPolicy.switchOn(choice, restricted), restricted)
+        _installId.value = if (on) rec().installId() else null
         try {
             if (on) {
                 WorkManager.getInstance(c).enqueueUniquePeriodicWork(
@@ -257,10 +289,7 @@ object LifecycleReporter {
         if (!r.heartbeatDue(now)) return
         val sender = LifecycleSender(BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY)
         if (!sender.configured) return
-        when (sender.heartbeat(HeartbeatPayload.build(r.snapshot(), facts(c)))) {
-            SendOutcome.SENT -> r.markHeartbeatSent(now)
-            SendOutcome.RETRY_LATER, SendOutcome.REJECTED -> r.markHeartbeatFailed(now)
-        }
+        LifecycleDeletion.afterHeartbeat(sender.heartbeat(HeartbeatPayload.build(r.snapshot(), facts(c))), r, now, ::declineNow)
     }
 
     /** Called by [SignalWorker]. The gate is checked again here, so withdrawing consent also stops answers that were queued. */
@@ -270,6 +299,7 @@ object LifecycleReporter {
             e.submit<SendOutcome> {
                 if (!on) SendOutcome.REJECTED
                 else LifecycleSender(BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY).signal(body)
+                    .also { if (it == SendOutcome.DELETED) declineNow() } // the server holds nothing for this install any more: capture off
             }.get(60, TimeUnit.SECONDS)
         } catch (_: Throwable) {
             SendOutcome.RETRY_LATER
@@ -334,7 +364,7 @@ class SignalWorker(context: Context, params: WorkerParameters) : Worker(context,
         val body = inputData.getString(KEY_BODY) ?: return Result.success()
         return when (try { LifecycleReporter.sendSignal(body) } catch (_: Throwable) { SendOutcome.RETRY_LATER }) {
             SendOutcome.RETRY_LATER -> if (runAttemptCount < 3) Result.retry() else Result.success()
-            SendOutcome.SENT, SendOutcome.REJECTED -> Result.success()
+            SendOutcome.SENT, SendOutcome.REJECTED, SendOutcome.DELETED -> Result.success()
         }
     }
 

@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Jednom dnevno ClearVoice šalje anonimne podatke o korištenju na naš vlastiti server: nasumični ID napravljen na vašem telefonu, verziju aplikacije, dan instalacije, model telefona i Android verziju, postavke zemlje i jezika, koliko ste puta otvorili aplikaciju te posljednji ekran ili šifru greške. Koristimo ih da pronađemo i ispravimo probleme. Nikada ne šaljemo vaše snimke, transkripte, naslove ni lokaciju. Ako nešto pođe po zlu, možemo vam postaviti i jedno kratko pitanje koje možete preskočiti. Ovo možete isključiti bilo kada u Postavkama.</string>
     <string name="lifecycle_notice_body_ask">Dozvolite aplikaciji ClearVoice da jednom dnevno šalje anonimne podatke o korištenju na naš vlastiti server: nasumični ID napravljen na vašem telefonu, verziju aplikacije, dan instalacije, model telefona i Android verziju, postavke zemlje i jezika, koliko ste puta otvorili aplikaciju te posljednji ekran ili šifru greške. Koristimo ih da pronađemo i ispravimo probleme. Nikada ne šaljemo vaše snimke, transkripte, naslove ni lokaciju. Ništa se ne šalje osim ako ne dodirnete Dozvoli. Ako nešto pođe po zlu, možemo vam postaviti i jedno kratko pitanje koje možete preskočiti. Ovo možete promijeniti bilo kada u Postavkama.</string>
     <string name="lifecycle_notice_ok">U redu</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Izbriši moje podatke o korištenju</string>
+    <string name="lifecycle_delete_subtitle">Uklanja anonimni zapis o korištenju koji čuvamo za ovu instalaciju i isključuje dijeljenje podataka o korištenju.</string>
+    <string name="lifecycle_delete_id">ID instalacije: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Izbrisati podatke o korištenju?</string>
+    <string name="lifecycle_delete_confirm_body">Ovo briše zapis o korištenju i sve odgovore koje čuvamo za ID instalacije %1$s na našem serveru i isključuje dijeljenje podataka o korištenju na ovom telefonu. Ovo se ne može poništiti.</string>
+    <string name="lifecycle_delete_confirm_ok">Izbriši</string>
+    <string name="lifecycle_delete_cancel">Otkaži</string>
+    <string name="lifecycle_delete_done">Vaši podaci o korištenju su izbrisani. Dijeljenje je isključeno.</string>
+    <string name="lifecycle_delete_failed">Trenutno nije moguće izbrisati. Ništa nije promijenjeno. Pokušajte ponovo kasnije.</string>
 </resources>

@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Un cop al dia, ClearVoice envia informació d\'ús anònima al nostre propi servidor: un identificador aleatori creat al teu telèfon, la versió de l\'aplicació, el dia que la vas instal·lar, el model del telèfon i la versió d\'Android, la configuració del país i de l\'idioma, quantes vegades has obert l\'aplicació i l\'última pantalla o codi d\'error. L\'utilitzem per detectar i resoldre problemes. Mai no enviem les teves gravacions, transcripcions, títols ni ubicació. Si alguna cosa va malament, també et podem fer una pregunta breu que pots ometre. Pots desactivar-ho en qualsevol moment a Configuració.</string>
     <string name="lifecycle_notice_body_ask">Permet que ClearVoice enviï informació d\'ús anònima al nostre propi servidor un cop al dia: un identificador aleatori creat al teu telèfon, la versió de l\'aplicació, el dia que la vas instal·lar, el model del telèfon i la versió d\'Android, la configuració del país i de l\'idioma, quantes vegades has obert l\'aplicació i l\'última pantalla o codi d\'error. L\'utilitzem per detectar i resoldre problemes. Mai no enviem les teves gravacions, transcripcions, títols ni ubicació. No s\'envia res tret que toquis Permet. Si alguna cosa va malament, també et podem fer una pregunta breu que pots ometre. Pots canviar-ho en qualsevol moment a Configuració.</string>
     <string name="lifecycle_notice_ok">D\'acord</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Elimina les meves dades d\'ús</string>
+    <string name="lifecycle_delete_subtitle">Elimina el registre d\'ús anònim que tenim d\'aquesta instal·lació i desactiva l\'intercanvi de dades d\'ús.</string>
+    <string name="lifecycle_delete_id">ID d\'instal·lació: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Vols eliminar les dades d\'ús?</string>
+    <string name="lifecycle_delete_confirm_body">Això elimina del nostre servidor el registre d\'ús i les respostes que tenim per a l\'ID d\'instal·lació %1$s i desactiva l\'intercanvi de dades d\'ús en aquest telèfon. No es pot desfer.</string>
+    <string name="lifecycle_delete_confirm_ok">Elimina</string>
+    <string name="lifecycle_delete_cancel">Cancel·la</string>
+    <string name="lifecycle_delete_done">S\'han eliminat les teves dades d\'ús. L\'intercanvi d\'ús està desactivat.</string>
+    <string name="lifecycle_delete_failed">Ara no s\'ha pogut eliminar. No s\'ha canviat res. Torna-ho a provar més tard.</string>
 </resources>

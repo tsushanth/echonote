@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Una volta al giorno, ClearVoice invia informazioni di utilizzo anonime al nostro server: un ID casuale creato sul tuo telefono, la versione dell\'app, il giorno in cui l\'hai installata, il modello del telefono e la versione di Android, le impostazioni di paese e lingua, quante volte hai aperto l\'app e l\'ultima schermata o il codice di errore. Le usiamo per individuare e risolvere i problemi. Non inviamo mai le tue registrazioni, trascrizioni, titoli o la tua posizione. Se qualcosa va storto, potremmo anche farti una breve domanda a cui puoi non rispondere. Puoi disattivare questa opzione in qualsiasi momento in Impostazioni.</string>
     <string name="lifecycle_notice_body_ask">Consenti a ClearVoice di inviare informazioni di utilizzo anonime al nostro server una volta al giorno: un ID casuale creato sul tuo telefono, la versione dell\'app, il giorno in cui l\'hai installata, il modello del telefono e la versione di Android, le impostazioni di paese e lingua, quante volte hai aperto l\'app e l\'ultima schermata o il codice di errore. Le usiamo per individuare e risolvere i problemi. Non inviamo mai le tue registrazioni, trascrizioni, titoli o la tua posizione. Non viene inviato nulla se non tocchi Consenti. Se qualcosa va storto, potremmo anche farti una breve domanda a cui puoi non rispondere. Puoi modificare questa impostazione in qualsiasi momento in Impostazioni.</string>
     <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Elimina i miei dati di utilizzo</string>
+    <string name="lifecycle_delete_subtitle">Rimuove il record di utilizzo anonimo che conserviamo per questa installazione e disattiva la condivisione dei dati di utilizzo.</string>
+    <string name="lifecycle_delete_id">ID installazione: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Eliminare i dati di utilizzo?</string>
+    <string name="lifecycle_delete_confirm_body">Questa azione elimina dal nostro server il record di utilizzo e le eventuali risposte che conserviamo per l\'ID installazione %1$s e disattiva la condivisione dei dati di utilizzo su questo telefono. Non può essere annullata.</string>
+    <string name="lifecycle_delete_confirm_ok">Elimina</string>
+    <string name="lifecycle_delete_cancel">Annulla</string>
+    <string name="lifecycle_delete_done">I tuoi dati di utilizzo sono stati eliminati. La condivisione è disattivata.</string>
+    <string name="lifecycle_delete_failed">Impossibile eliminare in questo momento. Non è cambiato nulla. Riprova più tardi.</string>
 </resources>

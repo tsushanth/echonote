@@ -21,4 +21,14 @@
     <string name="lifecycle_notice_body_info">Kerran päivässä ClearVoice lähettää anonyymejä käyttötietoja omalle palvelimellemme: puhelimessasi luotu satunnainen tunnus, sovelluksen versio, asennuspäivä, puhelimesi malli ja Android-versio, maa- ja kieliasetuksesi, kuinka monta kertaa olet avannut sovelluksen sekä viimeisin näkymä tai virhekoodi. Käytämme tietoja ongelmien löytämiseen ja korjaamiseen. Emme koskaan lähetä äänitteitäsi, litterointejasi, otsikoitasi tai sijaintiasi. Jos jokin menee pieleen, voimme myös esittää sinulle yhden lyhyen kysymyksen, jonka voit ohittaa. Voit poistaa tämän käytöstä milloin tahansa Asetuksissa.</string>
     <string name="lifecycle_notice_body_ask">Salli ClearVoicen lähettää anonyymejä käyttötietoja omalle palvelimellemme kerran päivässä: puhelimessasi luotu satunnainen tunnus, sovelluksen versio, asennuspäivä, puhelimesi malli ja Android-versio, maa- ja kieliasetuksesi, kuinka monta kertaa olet avannut sovelluksen sekä viimeisin näkymä tai virhekoodi. Käytämme tietoja ongelmien löytämiseen ja korjaamiseen. Emme koskaan lähetä äänitteitäsi, litterointejasi, otsikoitasi tai sijaintiasi. Mitään ei lähetetä, ellet napauta Salli. Jos jokin menee pieleen, voimme myös esittää sinulle yhden lyhyen kysymyksen, jonka voit ohittaa. Voit muuttaa tätä milloin tahansa Asetuksissa.</string>
     <string name="lifecycle_notice_ok">Selvä</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Poista käyttötietoni</string>
+    <string name="lifecycle_delete_subtitle">Poistaa tästä asennuksesta säilyttämämme anonyymin käyttötietueen ja poistaa käyttötietojen jakamisen käytöstä.</string>
+    <string name="lifecycle_delete_id">Asennuksen tunnus: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Poistetaanko käyttötiedot?</string>
+    <string name="lifecycle_delete_confirm_body">Tämä poistaa palvelimeltamme asennuksen tunnuksen %1$s käyttötietueen ja mahdolliset vastaukset sekä poistaa käyttötietojen jakamisen käytöstä tässä puhelimessa. Tätä ei voi peruuttaa.</string>
+    <string name="lifecycle_delete_confirm_ok">Poista</string>
+    <string name="lifecycle_delete_cancel">Peruuta</string>
+    <string name="lifecycle_delete_done">Käyttötietosi poistettiin. Käyttötietojen jakaminen on pois päältä.</string>
+    <string name="lifecycle_delete_failed">Poistaminen ei onnistunut juuri nyt. Mitään ei muutettu. Yritä myöhemmin uudelleen.</string>
 </resources>
