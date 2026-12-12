@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Luba</string>
+    <string name="lifecycle_setting_title">Jaga anonüümset kasutusteavet</string>
+    <string name="lifecycle_setting_desc">Kord päevas saadab meie serverisse juhusliku ID, rakenduse versiooni, telefoni mudeli, Android-versiooni, riigi, keele, kui sageli rakenduse avate ning viimase ekraani või veakoodi. Mitte kunagi teie salvestisi ega transkriptsioone. Lubab ka ühe lühikese küsimuse pärast probleemi.</string>
+    <string name="lifecycle_prompt_title">Kas miski ei tööta?</string>
+    <string name="lifecycle_prompt_q_failure">Vabandame, midagi läks valesti. Mis on teie jaoks suurim probleem?</string>
+    <string name="lifecycle_prompt_q_return">Tere tulemast tagasi. Mis teid eemal hoidis?</string>
+    <string name="lifecycle_prompt_note_hint">Rääkige meile rohkem (valikuline). Palun ärge lisage isikuandmeid.</string>
+    <string name="lifecycle_prompt_send">Saada</string>
+    <string name="lifecycle_prompt_not_now">Mitte praegu</string>
+    <string name="lifecycle_prompt_never">Ära enam küsi</string>
+    <string name="lifecycle_chip_lost">Kaotasin salvestise või transkriptsiooni</string>
+    <string name="lifecycle_chip_slow">See on liiga aeglane</string>
+    <string name="lifecycle_chip_language">Minu keel ei tööta hästi</string>
+    <string name="lifecycle_chip_other">Midagi muud</string>
+    <string name="lifecycle_chip_not_working">See ei töötanud hästi</string>
+    <string name="lifecycle_chip_other_app">Kasutan teist rakendust</string>
+    <string name="lifecycle_chip_not_needed">Ma ei vajanud seda</string>
+    <string name="lifecycle_notice_title">Anonüümne kasutusteave</string>
+    <string name="lifecycle_notice_body_info">Kord päevas saadab ClearVoice meie enda serverisse anonüümset kasutusteavet: telefonis loodud juhuslik ID, rakenduse versioon, installimise päev, telefoni mudel ja Android-versioon, riigi- ja keeleseaded, mitu korda olete rakenduse avanud ning viimane ekraanivaade või veakood. Kasutame seda probleemide leidmiseks ja parandamiseks. Me ei saada kunagi teie salvestisi, transkriptsioone, pealkirju ega asukohta. Kui midagi läheb valesti, võime teilt küsida ka ühe lühikese küsimuse, mille võite vahele jätta. Saate selle igal ajal seadetes välja lülitada.</string>
+    <string name="lifecycle_notice_body_ask">Lubage rakendusel ClearVoice saata meie enda serverisse kord päevas anonüümset kasutusteavet: telefonis loodud juhuslik ID, rakenduse versioon, installimise päev, telefoni mudel ja Android-versioon, riigi- ja keeleseaded, mitu korda olete rakenduse avanud ning viimane ekraanivaade või veakood. Kasutame seda probleemide leidmiseks ja parandamiseks. Me ei saada kunagi teie salvestisi, transkriptsioone, pealkirju ega asukohta. Midagi ei saadeta, kui te ei puuduta nuppu Luba. Kui midagi läheb valesti, võime teilt küsida ka ühe lühikese küsimuse, mille võite vahele jätta. Saate seda igal ajal seadetes muuta.</string>
+    <string name="lifecycle_notice_ok">Selge</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Kustuta minu kasutusandmed</string>
+    <string name="lifecycle_delete_subtitle">Eemaldab selle installi kohta hoitava anonüümse kasutuskirje ja lülitab kasutuse jagamise välja.</string>
+    <string name="lifecycle_delete_id">Installi ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Kas kustutada kasutusandmed?</string>
+    <string name="lifecycle_delete_confirm_body">See kustutab meie serverist installi ID %1$s kasutuskirje ja kõik vastused ning lülitab selles telefonis kasutuse jagamise välja. Seda ei saa tagasi võtta.</string>
+    <string name="lifecycle_delete_confirm_ok">Kustuta</string>
+    <string name="lifecycle_delete_cancel">Tühista</string>
+    <string name="lifecycle_delete_done">Sinu kasutusandmed kustutati. Kasutuse jagamine on välja lülitatud.</string>
+    <string name="lifecycle_delete_failed">Praegu ei saanud kustutada. Midagi ei muudetud. Proovi hiljem uuesti.</string>
+</resources>

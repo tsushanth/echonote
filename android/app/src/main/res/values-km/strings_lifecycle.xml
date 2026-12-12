@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">អនុញ្ញាត</string>
+    <string name="lifecycle_setting_title">ចែករំលែកព័ត៌មានប្រើប្រាស់ដោយអនាមិក</string>
+    <string name="lifecycle_setting_desc">ម្ដងក្នុងមួយថ្ងៃ ផ្ញើ ID ចៃដន្យ កំណែកម្មវិធី ម៉ូដែលទូរសព្ទ កំណែ Android ប្រទេស ភាសា ភាពញឹកញាប់នៃការបើកកម្មវិធី និងអេក្រង់ចុងក្រោយ ឬកូដកំហុសទៅកាន់ម៉ាស៊ីនមេរបស់យើង។ មិនដែលផ្ញើការថត ឬប្រតិចារិករបស់អ្នកឡើយ។ ក៏អនុញ្ញាតឱ្យមានសំណួរខ្លីមួយក្រោយមានបញ្ហាដែរ។</string>
+    <string name="lifecycle_prompt_title">មានអ្វីមួយមិនដំណើរការឬ?</string>
+    <string name="lifecycle_prompt_q_failure">សូមអភ័យទោស មានអ្វីមួយមិនប្រក្រតី។ តើបញ្ហាធំបំផុតសម្រាប់អ្នកគឺអ្វី?</string>
+    <string name="lifecycle_prompt_q_return">ស្វាគមន៍ការត្រឡប់មកវិញ។ តើអ្វីដែលធ្វើឱ្យអ្នកចាកចេញទៅ?</string>
+    <string name="lifecycle_prompt_note_hint">ប្រាប់យើងបន្ថែម (ជាជម្រើស)។ សូមកុំបញ្ចូលព័ត៌មានផ្ទាល់ខ្លួន។</string>
+    <string name="lifecycle_prompt_send">ផ្ញើ</string>
+    <string name="lifecycle_prompt_not_now">មិនមែនឥឡូវនេះ</string>
+    <string name="lifecycle_prompt_never">កុំសួរម្ដងទៀត</string>
+    <string name="lifecycle_chip_lost">ខ្ញុំបាត់ការថត ឬប្រតិចារិក</string>
+    <string name="lifecycle_chip_slow">យឺតពេក</string>
+    <string name="lifecycle_chip_language">ភាសារបស់ខ្ញុំដំណើរការមិនល្អ</string>
+    <string name="lifecycle_chip_other">អ្វីផ្សេងទៀត</string>
+    <string name="lifecycle_chip_not_working">វាដំណើរការមិនល្អ</string>
+    <string name="lifecycle_chip_other_app">ខ្ញុំប្រើកម្មវិធីផ្សេង</string>
+    <string name="lifecycle_chip_not_needed">ខ្ញុំមិនត្រូវការវាទេ</string>
+    <string name="lifecycle_notice_title">ព័ត៌មានអំពីការប្រើប្រាស់ដោយអនាមិក</string>
+    <string name="lifecycle_notice_body_info">ម្តងក្នុងមួយថ្ងៃ ClearVoice ផ្ញើព័ត៌មានអំពីការប្រើប្រាស់ដោយអនាមិកទៅកាន់ម៉ាស៊ីនមេផ្ទាល់ខ្លួនរបស់យើង៖ លេខសម្គាល់ចៃដន្យដែលបង្កើតនៅលើទូរសព្ទរបស់អ្នក កំណែកម្មវិធី ថ្ងៃដែលអ្នកដំឡើង ម៉ូដែលទូរសព្ទ និងកំណែ Android ការកំណត់ប្រទេស និងភាសា ចំនួនដងដែលអ្នកបានបើកកម្មវិធី និងអេក្រង់ចុងក្រោយ ឬកូដកំហុស។ យើងប្រើវាដើម្បីស្វែងរក និងដោះស្រាយបញ្ហា។ យើងមិនដែលផ្ញើការថតសំឡេង ប្រតិចារិក ចំណងជើង ឬទីតាំងរបស់អ្នកទេ។ ប្រសិនបើមានអ្វីមួយមិនប្រក្រតី យើងក៏អាចសួរអ្នកនូវសំណួរខ្លីមួយដែលអ្នកអាចរំលងបាន។ អ្នកអាចបិទវានៅពេលណាក៏បានក្នុងការកំណត់។</string>
+    <string name="lifecycle_notice_body_ask">អនុញ្ញាតឱ្យ ClearVoice ផ្ញើព័ត៌មានអំពីការប្រើប្រាស់ដោយអនាមិកទៅកាន់ម៉ាស៊ីនមេផ្ទាល់ខ្លួនរបស់យើងម្តងក្នុងមួយថ្ងៃឬទេ៖ លេខសម្គាល់ចៃដន្យដែលបង្កើតនៅលើទូរសព្ទរបស់អ្នក កំណែកម្មវិធី ថ្ងៃដែលអ្នកដំឡើង ម៉ូដែលទូរសព្ទ និងកំណែ Android ការកំណត់ប្រទេស និងភាសា ចំនួនដងដែលអ្នកបានបើកកម្មវិធី និងអេក្រង់ចុងក្រោយ ឬកូដកំហុស។ យើងប្រើវាដើម្បីស្វែងរក និងដោះស្រាយបញ្ហា។ យើងមិនដែលផ្ញើការថតសំឡេង ប្រតិចារិក ចំណងជើង ឬទីតាំងរបស់អ្នកទេ។ គ្មានអ្វីត្រូវបានផ្ញើទេ លុះត្រាតែអ្នកប៉ះ អនុញ្ញាត។ ប្រសិនបើមានអ្វីមួយមិនប្រក្រតី យើងក៏អាចសួរអ្នកនូវសំណួរខ្លីមួយដែលអ្នកអាចរំលងបាន។ អ្នកអាចផ្លាស់ប្តូរវានៅពេលណាក៏បានក្នុងការកំណត់។</string>
+    <string name="lifecycle_notice_ok">យល់ព្រម</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">លុបទិន្នន័យការប្រើប្រាស់របស់ខ្ញុំ</string>
+    <string name="lifecycle_delete_subtitle">លុបកំណត់ត្រាការប្រើប្រាស់អនាមិកដែលយើងរក្សាទុកសម្រាប់ការដំឡើងនេះ ហើយបិទការចែករំលែកការប្រើប្រាស់។</string>
+    <string name="lifecycle_delete_id">លេខសម្គាល់ការដំឡើង៖ %1$s</string>
+    <string name="lifecycle_delete_confirm_title">លុបទិន្នន័យការប្រើប្រាស់?</string>
+    <string name="lifecycle_delete_confirm_body">វានឹងលុបកំណត់ត្រាការប្រើប្រាស់ និងចម្លើយណាមួយដែលយើងរក្សាទុកសម្រាប់លេខសម្គាល់ការដំឡើង %1$s ពីម៉ាស៊ីនមេរបស់យើង ហើយបិទការចែករំលែកការប្រើប្រាស់លើទូរសព្ទនេះ។ មិនអាចត្រឡប់វិញបានទេ។</string>
+    <string name="lifecycle_delete_confirm_ok">លុប</string>
+    <string name="lifecycle_delete_cancel">បោះបង់</string>
+    <string name="lifecycle_delete_done">ទិន្នន័យការប្រើប្រាស់របស់អ្នកត្រូវបានលុប។ ការចែករំលែកការប្រើប្រាស់ត្រូវបានបិទ។</string>
+    <string name="lifecycle_delete_failed">មិនអាចលុបបានឥឡូវនេះទេ។ គ្មានអ្វីត្រូវបានផ្លាស់ប្តូរទេ។ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។</string>
+</resources>

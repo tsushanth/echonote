@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Engedélyezés</string>
+    <string name="lifecycle_setting_title">Névtelen használati adatok megosztása</string>
+    <string name="lifecycle_setting_desc">Naponta egyszer elküld a szerverünkre egy véletlenszerű azonosítót, az alkalmazás verzióját, a telefon típusát, az Android verzióját, az országot, a nyelvet, azt, hogy milyen gyakran nyitja meg az alkalmazást, valamint az utolsó képernyőt vagy hibakódot. A felvételeit és átiratait soha. Egy rövid kérdést is lehetővé tesz egy hiba után.</string>
+    <string name="lifecycle_prompt_title">Valami nem működik?</string>
+    <string name="lifecycle_prompt_q_failure">Sajnáljuk, valami hiba történt. Mi a legnagyobb problémája?</string>
+    <string name="lifecycle_prompt_q_return">Üdvözöljük újra. Mi tartotta távol?</string>
+    <string name="lifecycle_prompt_note_hint">Mondjon el többet (nem kötelező). Kérjük, ne adjon meg személyes adatokat.</string>
+    <string name="lifecycle_prompt_send">Küldés</string>
+    <string name="lifecycle_prompt_not_now">Most nem</string>
+    <string name="lifecycle_prompt_never">Ne kérdezzen többször</string>
+    <string name="lifecycle_chip_lost">Elveszett egy felvételem vagy átiratom</string>
+    <string name="lifecycle_chip_slow">Túl lassú</string>
+    <string name="lifecycle_chip_language">A nyelvem nem működik jól</string>
+    <string name="lifecycle_chip_other">Valami más</string>
+    <string name="lifecycle_chip_not_working">Nem működött jól</string>
+    <string name="lifecycle_chip_other_app">Másik alkalmazást használok</string>
+    <string name="lifecycle_chip_not_needed">Nem volt rá szükségem</string>
+    <string name="lifecycle_notice_title">Névtelen használati adatok</string>
+    <string name="lifecycle_notice_body_info">A ClearVoice naponta egyszer névtelen használati adatokat küld a saját szerverünkre: a telefonján létrehozott véletlen azonosítót, az alkalmazás verzióját, a telepítés napját, a telefon típusát és az Android-verziót, az országra és a nyelvre vonatkozó beállításokat, hogy hányszor nyitotta meg az alkalmazást, valamint az utolsó képernyőt vagy hibakódot. Ezeket a problémák megtalálására és javítására használjuk. A felvételeit, átiratait, címeit és tartózkodási helyét soha nem küldjük el. Ha valami probléma adódik, feltehetünk Önnek egy rövid kérdést is, amelyet átugorhat. Ezt bármikor kikapcsolhatja a Beállításokban.</string>
+    <string name="lifecycle_notice_body_ask">Engedélyezi, hogy a ClearVoice naponta egyszer névtelen használati adatokat küldjön a saját szerverünkre: a telefonján létrehozott véletlen azonosítót, az alkalmazás verzióját, a telepítés napját, a telefon típusát és az Android-verziót, az országra és a nyelvre vonatkozó beállításokat, hogy hányszor nyitotta meg az alkalmazást, valamint az utolsó képernyőt vagy hibakódot. Ezeket a problémák megtalálására és javítására használjuk. A felvételeit, átiratait, címeit és tartózkodási helyét soha nem küldjük el. Semmi nem kerül elküldésre, amíg nem koppint az Engedélyezés gombra. Ha valami probléma adódik, feltehetünk Önnek egy rövid kérdést is, amelyet átugorhat. Ezt bármikor módosíthatja a Beállításokban.</string>
+    <string name="lifecycle_notice_ok">Rendben</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Használati adataim törlése</string>
+    <string name="lifecycle_delete_subtitle">Eltávolítja a telepítéshez tárolt névtelen használati rekordot, és kikapcsolja a használati adatok megosztását.</string>
+    <string name="lifecycle_delete_id">Telepítési azonosító: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Törli a használati adatokat?</string>
+    <string name="lifecycle_delete_confirm_body">Ez törli a szerverünkről a(z) %1$s telepítési azonosítóhoz tárolt használati rekordot és minden választ, és kikapcsolja a használati adatok megosztását ezen a telefonon. Ez nem vonható vissza.</string>
+    <string name="lifecycle_delete_confirm_ok">Törlés</string>
+    <string name="lifecycle_delete_cancel">Mégse</string>
+    <string name="lifecycle_delete_done">A használati adataid törölve lettek. A megosztás ki van kapcsolva.</string>
+    <string name="lifecycle_delete_failed">Most nem sikerült törölni. Semmi sem változott. Próbáld újra később.</string>
+</resources>

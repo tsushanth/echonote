@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">İzin ver</string>
+    <string name="lifecycle_setting_title">Anonim kullanım bilgilerini paylaş</string>
+    <string name="lifecycle_setting_desc">Günde bir kez sunucumuza rastgele bir kimlik, uygulama sürümü, telefon modeli, Android sürümü, ülke, dil, uygulamayı ne sıklıkla açtığınız ve son ekran veya hata kodunu gönderir. Kayıtlarınızı veya transkriptlerinizi asla göndermez. Ayrıca bir sorundan sonra tek bir kısa soruya izin verir.</string>
+    <string name="lifecycle_prompt_title">Bir şey mi çalışmıyor?</string>
+    <string name="lifecycle_prompt_q_failure">Üzgünüz, bir şeyler ters gitti. Sizin için en büyük sorun nedir?</string>
+    <string name="lifecycle_prompt_q_return">Tekrar hoş geldiniz. Sizi uzak tutan neydi?</string>
+    <string name="lifecycle_prompt_note_hint">Bize daha fazlasını anlatın (isteğe bağlı). Lütfen kişisel bilgi eklemeyin.</string>
+    <string name="lifecycle_prompt_send">Gönder</string>
+    <string name="lifecycle_prompt_not_now">Şimdi değil</string>
+    <string name="lifecycle_prompt_never">Bir daha sorma</string>
+    <string name="lifecycle_chip_lost">Bir kaydımı veya transkriptimi kaybettim</string>
+    <string name="lifecycle_chip_slow">Çok yavaş</string>
+    <string name="lifecycle_chip_language">Dilim iyi çalışmıyor</string>
+    <string name="lifecycle_chip_other">Başka bir şey</string>
+    <string name="lifecycle_chip_not_working">İyi çalışmıyordu</string>
+    <string name="lifecycle_chip_other_app">Başka bir uygulama kullanıyorum</string>
+    <string name="lifecycle_chip_not_needed">İhtiyacım yoktu</string>
+    <string name="lifecycle_notice_title">Anonim kullanım bilgileri</string>
+    <string name="lifecycle_notice_body_info">ClearVoice, günde bir kez kendi sunucumuza anonim kullanım bilgileri gönderir: telefonunuzda oluşturulan rastgele bir kimlik, uygulama sürümü, uygulamayı yüklediğiniz gün, telefon modeliniz ve Android sürümünüz, ülke ve dil ayarlarınız, uygulamayı kaç kez açtığınız ve son ekran veya hata kodu. Bunları sorunları bulup düzeltmek için kullanırız. Kayıtlarınızı, transkriptlerinizi, başlıklarınızı veya konumunuzu asla göndermeyiz. Bir şeyler ters giderse, atlayabileceğiniz tek bir kısa soru da sorabiliriz. Bunu istediğiniz zaman Ayarlar bölümünden kapatabilirsiniz.</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice uygulamasının günde bir kez kendi sunucumuza anonim kullanım bilgileri göndermesine izin verin: telefonunuzda oluşturulan rastgele bir kimlik, uygulama sürümü, uygulamayı yüklediğiniz gün, telefon modeliniz ve Android sürümünüz, ülke ve dil ayarlarınız, uygulamayı kaç kez açtığınız ve son ekran veya hata kodu. Bunları sorunları bulup düzeltmek için kullanırız. Kayıtlarınızı, transkriptlerinizi, başlıklarınızı veya konumunuzu asla göndermeyiz. İzin Ver düğmesine dokunmadığınız sürece hiçbir şey gönderilmez. Bir şeyler ters giderse, atlayabileceğiniz tek bir kısa soru da sorabiliriz. Bunu istediğiniz zaman Ayarlar bölümünden değiştirebilirsiniz.</string>
+    <string name="lifecycle_notice_ok">Tamam</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Kullanım verilerimi sil</string>
+    <string name="lifecycle_delete_subtitle">Bu yükleme için tuttuğumuz anonim kullanım kaydını kaldırır ve kullanım paylaşımını kapatır.</string>
+    <string name="lifecycle_delete_id">Yükleme kimliği: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Kullanım verileri silinsin mi?</string>
+    <string name="lifecycle_delete_confirm_body">Bu işlem, %1$s yükleme kimliği için sunucumuzda tuttuğumuz kullanım kaydını ve yanıtları siler ve bu telefonda kullanım paylaşımını kapatır. Geri alınamaz.</string>
+    <string name="lifecycle_delete_confirm_ok">Sil</string>
+    <string name="lifecycle_delete_cancel">İptal</string>
+    <string name="lifecycle_delete_done">Kullanım verileriniz silindi. Kullanım paylaşımı kapalı.</string>
+    <string name="lifecycle_delete_failed">Şu anda silinemedi. Hiçbir şey değişmedi. Lütfen daha sonra tekrar deneyin.</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">അനുവദിക്കുക</string>
+    <string name="lifecycle_setting_title">അജ്ഞാത ഉപയോഗ വിവരങ്ങൾ പങ്കിടുക</string>
+    <string name="lifecycle_setting_desc">ദിവസത്തിൽ ഒരിക്കൽ ഞങ്ങളുടെ സെർവറിലേക്ക് ഒരു റാൻഡം ID, ആപ്പ് പതിപ്പ്, ഫോൺ മോഡൽ, Android പതിപ്പ്, രാജ്യം, ഭാഷ, ആപ്പ് എത്ര തവണ തുറക്കുന്നു, അവസാന സ്ക്രീൻ അല്ലെങ്കിൽ പിശക് കോഡ് എന്നിവ അയയ്ക്കുന്നു. നിങ്ങളുടെ റെക്കോർഡിംഗുകളോ ട്രാൻസ്ക്രിപ്റ്റുകളോ ഒരിക്കലും അയയ്ക്കില്ല. ഒരു പ്രശ്നത്തിന് ശേഷം ഒരു ചെറിയ ചോദ്യം ചോദിക്കാനും അനുവദിക്കുന്നു.</string>
+    <string name="lifecycle_prompt_title">എന്തെങ്കിലും പ്രവർത്തിക്കുന്നില്ലേ?</string>
+    <string name="lifecycle_prompt_q_failure">ക്ഷമിക്കണം, എന്തോ പിഴവ് സംഭവിച്ചു. നിങ്ങളുടെ ഏറ്റവും വലിയ പ്രശ്നം എന്താണ്?</string>
+    <string name="lifecycle_prompt_q_return">വീണ്ടും സ്വാഗതം. എന്താണ് നിങ്ങളെ അകറ്റി നിർത്തിയത്?</string>
+    <string name="lifecycle_prompt_note_hint">കൂടുതൽ പറയൂ (ഓപ്ഷണൽ). ദയവായി വ്യക്തിഗത വിവരങ്ങൾ ഉൾപ്പെടുത്തരുത്.</string>
+    <string name="lifecycle_prompt_send">അയയ്ക്കുക</string>
+    <string name="lifecycle_prompt_not_now">ഇപ്പോൾ വേണ്ട</string>
+    <string name="lifecycle_prompt_never">വീണ്ടും ചോദിക്കരുത്</string>
+    <string name="lifecycle_chip_lost">എനിക്ക് ഒരു റെക്കോർഡിംഗോ ട്രാൻസ്ക്രിപ്റ്റോ നഷ്ടപ്പെട്ടു</string>
+    <string name="lifecycle_chip_slow">ഇത് വളരെ മന്ദഗതിയിലാണ്</string>
+    <string name="lifecycle_chip_language">എന്റെ ഭാഷ നന്നായി പ്രവർത്തിക്കുന്നില്ല</string>
+    <string name="lifecycle_chip_other">മറ്റെന്തെങ്കിലും</string>
+    <string name="lifecycle_chip_not_working">ഇത് നന്നായി പ്രവർത്തിച്ചില്ല</string>
+    <string name="lifecycle_chip_other_app">ഞാൻ മറ്റൊരു ആപ്പ് ഉപയോഗിക്കുന്നു</string>
+    <string name="lifecycle_chip_not_needed">എനിക്ക് ഇത് ആവശ്യമില്ലായിരുന്നു</string>
+    <string name="lifecycle_notice_title">അജ്ഞാത ഉപയോഗ വിവരങ്ങൾ</string>
+    <string name="lifecycle_notice_body_info">ദിവസത്തിൽ ഒരിക്കൽ, ClearVoice അജ്ഞാതമായ ഉപയോഗ വിവരങ്ങൾ ഞങ്ങളുടെ സ്വന്തം സെർവറിലേക്ക് അയയ്ക്കുന്നു: നിങ്ങളുടെ ഫോണിൽ സൃഷ്ടിച്ച ഒരു റാൻഡം ID, ആപ്പ് പതിപ്പ്, നിങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്ത ദിവസം, നിങ്ങളുടെ ഫോൺ മോഡലും Android പതിപ്പും, രാജ്യ, ഭാഷാ ക്രമീകരണങ്ങൾ, നിങ്ങൾ ആപ്പ് എത്ര തവണ തുറന്നു എന്നത്, അവസാനത്തെ സ്ക്രീൻ അല്ലെങ്കിൽ പിശക് കോഡ്. പ്രശ്നങ്ങൾ കണ്ടെത്തി പരിഹരിക്കാൻ ഞങ്ങൾ ഇത് ഉപയോഗിക്കുന്നു. നിങ്ങളുടെ റെക്കോർഡിംഗുകൾ, ട്രാൻസ്ക്രിപ്റ്റുകൾ, തലക്കെട്ടുകൾ, ലൊക്കേഷൻ എന്നിവ ഞങ്ങൾ ഒരിക്കലും അയയ്ക്കില്ല. എന്തെങ്കിലും തകരാറുണ്ടായാൽ, ഒഴിവാക്കാവുന്ന ഒരു ചെറിയ ചോദ്യവും ഞങ്ങൾ ചോദിച്ചേക്കാം. ക്രമീകരണങ്ങളിൽ എപ്പോൾ വേണമെങ്കിലും ഇത് ഓഫാക്കാം.</string>
+    <string name="lifecycle_notice_body_ask">ദിവസത്തിൽ ഒരിക്കൽ അജ്ഞാതമായ ഉപയോഗ വിവരങ്ങൾ ഞങ്ങളുടെ സ്വന്തം സെർവറിലേക്ക് അയയ്ക്കാൻ ClearVoice-നെ അനുവദിക്കുക: നിങ്ങളുടെ ഫോണിൽ സൃഷ്ടിച്ച ഒരു റാൻഡം ID, ആപ്പ് പതിപ്പ്, നിങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്ത ദിവസം, നിങ്ങളുടെ ഫോൺ മോഡലും Android പതിപ്പും, രാജ്യ, ഭാഷാ ക്രമീകരണങ്ങൾ, നിങ്ങൾ ആപ്പ് എത്ര തവണ തുറന്നു എന്നത്, അവസാനത്തെ സ്ക്രീൻ അല്ലെങ്കിൽ പിശക് കോഡ്. പ്രശ്നങ്ങൾ കണ്ടെത്തി പരിഹരിക്കാൻ ഞങ്ങൾ ഇത് ഉപയോഗിക്കുന്നു. നിങ്ങളുടെ റെക്കോർഡിംഗുകൾ, ട്രാൻസ്ക്രിപ്റ്റുകൾ, തലക്കെട്ടുകൾ, ലൊക്കേഷൻ എന്നിവ ഞങ്ങൾ ഒരിക്കലും അയയ്ക്കില്ല. അനുവദിക്കുക ടാപ്പ് ചെയ്യുന്നതുവരെ ഒന്നും അയയ്ക്കില്ല. എന്തെങ്കിലും തകരാറുണ്ടായാൽ, ഒഴിവാക്കാവുന്ന ഒരു ചെറിയ ചോദ്യവും ഞങ്ങൾ ചോദിച്ചേക്കാം. ക്രമീകരണങ്ങളിൽ എപ്പോൾ വേണമെങ്കിലും ഇത് മാറ്റാം.</string>
+    <string name="lifecycle_notice_ok">ശരി</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">എന്റെ ഉപയോഗ ഡാറ്റ ഇല്ലാതാക്കുക</string>
+    <string name="lifecycle_delete_subtitle">ഈ ഇൻസ്റ്റാളിനായി ഞങ്ങൾ സൂക്ഷിക്കുന്ന അജ്ഞാത ഉപയോഗ രേഖ നീക്കം ചെയ്യുകയും ഉപയോഗം പങ്കിടൽ ഓഫാക്കുകയും ചെയ്യുന്നു.</string>
+    <string name="lifecycle_delete_id">ഇൻസ്റ്റാൾ ഐഡി: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">ഉപയോഗ ഡാറ്റ ഇല്ലാതാക്കണോ?</string>
+    <string name="lifecycle_delete_confirm_body">ഇത് ഇൻസ്റ്റാൾ ഐഡി %1$s-നായി ഞങ്ങളുടെ സെർവറിൽ സൂക്ഷിച്ചിരിക്കുന്ന ഉപയോഗ രേഖയും ഉത്തരങ്ങളും ഇല്ലാതാക്കുകയും ഈ ഫോണിൽ ഉപയോഗം പങ്കിടൽ ഓഫാക്കുകയും ചെയ്യും. ഇത് പഴയപടിയാക്കാൻ കഴിയില്ല.</string>
+    <string name="lifecycle_delete_confirm_ok">ഇല്ലാതാക്കുക</string>
+    <string name="lifecycle_delete_cancel">റദ്ദാക്കുക</string>
+    <string name="lifecycle_delete_done">നിങ്ങളുടെ ഉപയോഗ ഡാറ്റ ഇല്ലാതാക്കി. ഉപയോഗം പങ്കിടൽ ഓഫാണ്.</string>
+    <string name="lifecycle_delete_failed">ഇപ്പോൾ ഇല്ലാതാക്കാൻ കഴിഞ്ഞില്ല. ഒന്നും മാറ്റിയിട്ടില്ല. ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">허용</string>
+    <string name="lifecycle_setting_title">익명 사용 정보 공유</string>
+    <string name="lifecycle_setting_desc">하루에 한 번 무작위 ID, 앱 버전, 휴대폰 모델, Android 버전, 국가, 언어, 앱을 여는 빈도, 마지막 화면 또는 오류 코드를 서버로 보냅니다. 녹음이나 텍스트 변환 내용은 절대 보내지 않습니다. 문제가 발생한 후 짧은 질문 하나를 표시하는 것도 허용합니다.</string>
+    <string name="lifecycle_prompt_title">작동하지 않는 부분이 있나요?</string>
+    <string name="lifecycle_prompt_q_failure">죄송합니다. 문제가 발생했습니다. 가장 불편한 점은 무엇인가요?</string>
+    <string name="lifecycle_prompt_q_return">다시 오신 것을 환영합니다. 한동안 사용하지 않으신 이유가 무엇인가요?</string>
+    <string name="lifecycle_prompt_note_hint">자세히 알려 주세요(선택 사항). 개인 정보는 입력하지 마세요.</string>
+    <string name="lifecycle_prompt_send">보내기</string>
+    <string name="lifecycle_prompt_not_now">나중에</string>
+    <string name="lifecycle_prompt_never">다시 묻지 않기</string>
+    <string name="lifecycle_chip_lost">녹음 또는 텍스트 변환 내용이 사라졌어요</string>
+    <string name="lifecycle_chip_slow">너무 느려요</string>
+    <string name="lifecycle_chip_language">내 언어에서 잘 작동하지 않아요</string>
+    <string name="lifecycle_chip_other">기타</string>
+    <string name="lifecycle_chip_not_working">잘 작동하지 않았어요</string>
+    <string name="lifecycle_chip_other_app">다른 앱을 사용해요</string>
+    <string name="lifecycle_chip_not_needed">필요하지 않았어요</string>
+    <string name="lifecycle_notice_title">익명 사용 정보</string>
+    <string name="lifecycle_notice_body_info">ClearVoice는 하루에 한 번 익명 사용 정보를 자체 서버로 전송합니다. 전송하는 정보는 휴대전화에서 생성된 임의의 ID, 앱 버전, 설치한 날짜, 휴대전화 모델과 Android 버전, 국가 및 언어 설정, 앱을 연 횟수, 마지막 화면 또는 오류 코드입니다. 이 정보는 문제를 찾아 해결하는 데 사용됩니다. 녹음, 텍스트 변환 내용, 제목, 위치 정보는 절대 전송하지 않습니다. 문제가 발생하면 건너뛸 수 있는 짧은 질문을 하나 드릴 수도 있습니다. 이 기능은 언제든지 설정에서 끌 수 있습니다.</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice가 하루에 한 번 익명 사용 정보를 자체 서버로 전송하도록 허용하시겠습니까? 전송하는 정보는 휴대전화에서 생성된 임의의 ID, 앱 버전, 설치한 날짜, 휴대전화 모델과 Android 버전, 국가 및 언어 설정, 앱을 연 횟수, 마지막 화면 또는 오류 코드입니다. 이 정보는 문제를 찾아 해결하는 데 사용됩니다. 녹음, 텍스트 변환 내용, 제목, 위치 정보는 절대 전송하지 않습니다. 허용을 탭하기 전에는 아무것도 전송되지 않습니다. 문제가 발생하면 건너뛸 수 있는 짧은 질문을 하나 드릴 수도 있습니다. 이 설정은 언제든지 설정에서 변경할 수 있습니다.</string>
+    <string name="lifecycle_notice_ok">확인</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">내 사용 데이터 삭제</string>
+    <string name="lifecycle_delete_subtitle">이 설치에 대해 보관 중인 익명 사용 기록을 삭제하고 사용 데이터 공유를 끕니다.</string>
+    <string name="lifecycle_delete_id">설치 ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">사용 데이터를 삭제할까요?</string>
+    <string name="lifecycle_delete_confirm_body">설치 ID %1$s에 대해 서버에 보관 중인 사용 기록과 답변을 모두 삭제하고 이 휴대전화에서 사용 데이터 공유를 끕니다. 이 작업은 되돌릴 수 없습니다.</string>
+    <string name="lifecycle_delete_confirm_ok">삭제</string>
+    <string name="lifecycle_delete_cancel">취소</string>
+    <string name="lifecycle_delete_done">사용 데이터가 삭제되었습니다. 사용 데이터 공유가 꺼져 있습니다.</string>
+    <string name="lifecycle_delete_failed">지금은 삭제할 수 없습니다. 변경된 내용은 없습니다. 나중에 다시 시도해 주세요.</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">ಅನುಮತಿಸಿ</string>
+    <string name="lifecycle_setting_title">ಅನಾಮಧೇಯ ಬಳಕೆಯ ಮಾಹಿತಿಯನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="lifecycle_setting_desc">ದಿನಕ್ಕೆ ಒಮ್ಮೆ ನಮ್ಮ ಸರ್ವರ್‌ಗೆ ಯಾದೃಚ್ಛಿಕ ID, ಆ್ಯಪ್ ಆವೃತ್ತಿ, ಫೋನ್ ಮಾದರಿ, Android ಆವೃತ್ತಿ, ದೇಶ, ಭಾಷೆ, ನೀವು ಆ್ಯಪ್ ಅನ್ನು ಎಷ್ಟು ಬಾರಿ ತೆರೆಯುತ್ತೀರಿ ಮತ್ತು ಕೊನೆಯ ಪರದೆ ಅಥವಾ ದೋಷ ಕೋಡ್ ಅನ್ನು ಕಳುಹಿಸುತ್ತದೆ. ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು ಅಥವಾ ಲಿಪ್ಯಂತರಗಳನ್ನು ಎಂದಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಸಮಸ್ಯೆಯ ನಂತರ ಒಂದು ಚಿಕ್ಕ ಪ್ರಶ್ನೆಗೂ ಅನುಮತಿ ನೀಡುತ್ತದೆ.</string>
+    <string name="lifecycle_prompt_title">ಏನಾದರೂ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲವೇ?</string>
+    <string name="lifecycle_prompt_q_failure">ಕ್ಷಮಿಸಿ, ಏನೋ ತಪ್ಪಾಗಿದೆ. ನಿಮಗೆ ದೊಡ್ಡ ಸಮಸ್ಯೆ ಯಾವುದು?</string>
+    <string name="lifecycle_prompt_q_return">ಮತ್ತೆ ಸ್ವಾಗತ. ನಿಮ್ಮನ್ನು ದೂರ ಇರಿಸಿದ್ದು ಏನು?</string>
+    <string name="lifecycle_prompt_note_hint">ನಮಗೆ ಇನ್ನಷ್ಟು ತಿಳಿಸಿ (ಐಚ್ಛಿಕ). ದಯವಿಟ್ಟು ವೈಯಕ್ತಿಕ ವಿವರಗಳನ್ನು ಸೇರಿಸಬೇಡಿ.</string>
+    <string name="lifecycle_prompt_send">ಕಳುಹಿಸಿ</string>
+    <string name="lifecycle_prompt_not_now">ಈಗ ಬೇಡ</string>
+    <string name="lifecycle_prompt_never">ಮತ್ತೆ ಕೇಳಬೇಡಿ</string>
+    <string name="lifecycle_chip_lost">ನಾನು ರೆಕಾರ್ಡಿಂಗ್ ಅಥವಾ ಲಿಪ್ಯಂತರವನ್ನು ಕಳೆದುಕೊಂಡೆ</string>
+    <string name="lifecycle_chip_slow">ಇದು ತುಂಬಾ ನಿಧಾನವಾಗಿದೆ</string>
+    <string name="lifecycle_chip_language">ನನ್ನ ಭಾಷೆಯಲ್ಲಿ ಇದು ಚೆನ್ನಾಗಿ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ</string>
+    <string name="lifecycle_chip_other">ಬೇರೆ ಏನೋ</string>
+    <string name="lifecycle_chip_not_working">ಇದು ಚೆನ್ನಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿರಲಿಲ್ಲ</string>
+    <string name="lifecycle_chip_other_app">ನಾನು ಬೇರೆ ಆ್ಯಪ್ ಬಳಸುತ್ತೇನೆ</string>
+    <string name="lifecycle_chip_not_needed">ನನಗೆ ಇದು ಬೇಕಾಗಿರಲಿಲ್ಲ</string>
+    <string name="lifecycle_notice_title">ಅನಾಮಧೇಯ ಬಳಕೆಯ ಮಾಹಿತಿ</string>
+    <string name="lifecycle_notice_body_info">ದಿನಕ್ಕೆ ಒಮ್ಮೆ, ClearVoice ನಮ್ಮದೇ ಸರ್ವರ್‌ಗೆ ಅನಾಮಧೇಯ ಬಳಕೆಯ ಮಾಹಿತಿಯನ್ನು ಕಳುಹಿಸುತ್ತದೆ: ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ರಚಿಸಲಾದ ಯಾದೃಚ್ಛಿಕ ಐಡಿ, ಆ್ಯಪ್ ಆವೃತ್ತಿ, ನೀವು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ದಿನ, ನಿಮ್ಮ ಫೋನ್ ಮಾಡೆಲ್ ಮತ್ತು Android ಆವೃತ್ತಿ, ನಿಮ್ಮ ದೇಶ ಮತ್ತು ಭಾಷೆಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ನೀವು ಆ್ಯಪ್ ಅನ್ನು ಎಷ್ಟು ಬಾರಿ ತೆರೆದಿದ್ದೀರಿ, ಮತ್ತು ಕೊನೆಯ ಸ್ಕ್ರೀನ್ ಅಥವಾ ದೋಷ ಕೋಡ್. ಸಮಸ್ಯೆಗಳನ್ನು ಕಂಡುಹಿಡಿದು ಸರಿಪಡಿಸಲು ನಾವು ಇದನ್ನು ಬಳಸುತ್ತೇವೆ. ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು, ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್‌ಗಳು, ಶೀರ್ಷಿಕೆಗಳು ಅಥವಾ ಸ್ಥಳವನ್ನು ನಾವು ಎಂದಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಏನಾದರೂ ತಪ್ಪಾದರೆ, ನೀವು ಬಿಟ್ಟುಬಿಡಬಹುದಾದ ಒಂದು ಚಿಕ್ಕ ಪ್ರಶ್ನೆಯನ್ನು ಸಹ ನಾವು ಕೇಳಬಹುದು. ನೀವು ಇದನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆಫ್ ಮಾಡಬಹುದು.</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice ಗೆ ದಿನಕ್ಕೆ ಒಮ್ಮೆ ನಮ್ಮದೇ ಸರ್ವರ್‌ಗೆ ಅನಾಮಧೇಯ ಬಳಕೆಯ ಮಾಹಿತಿಯನ್ನು ಕಳುಹಿಸಲು ಅನುಮತಿಸುವಿರಾ: ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ರಚಿಸಲಾದ ಯಾದೃಚ್ಛಿಕ ಐಡಿ, ಆ್ಯಪ್ ಆವೃತ್ತಿ, ನೀವು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ದಿನ, ನಿಮ್ಮ ಫೋನ್ ಮಾಡೆಲ್ ಮತ್ತು Android ಆವೃತ್ತಿ, ನಿಮ್ಮ ದೇಶ ಮತ್ತು ಭಾಷೆಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ನೀವು ಆ್ಯಪ್ ಅನ್ನು ಎಷ್ಟು ಬಾರಿ ತೆರೆದಿದ್ದೀರಿ, ಮತ್ತು ಕೊನೆಯ ಸ್ಕ್ರೀನ್ ಅಥವಾ ದೋಷ ಕೋಡ್. ಸಮಸ್ಯೆಗಳನ್ನು ಕಂಡುಹಿಡಿದು ಸರಿಪಡಿಸಲು ನಾವು ಇದನ್ನು ಬಳಸುತ್ತೇವೆ. ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು, ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್‌ಗಳು, ಶೀರ್ಷಿಕೆಗಳು ಅಥವಾ ಸ್ಥಳವನ್ನು ನಾವು ಎಂದಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ. ನೀವು ಅನುಮತಿಸಿ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡದ ಹೊರತು ಏನನ್ನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ಏನಾದರೂ ತಪ್ಪಾದರೆ, ನೀವು ಬಿಟ್ಟುಬಿಡಬಹುದಾದ ಒಂದು ಚಿಕ್ಕ ಪ್ರಶ್ನೆಯನ್ನು ಸಹ ನಾವು ಕೇಳಬಹುದು. ನೀವು ಇದನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಬದಲಾಯಿಸಬಹುದು.</string>
+    <string name="lifecycle_notice_ok">ಸರಿ</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">ನನ್ನ ಬಳಕೆಯ ಡೇಟಾವನ್ನು ಅಳಿಸಿ</string>
+    <string name="lifecycle_delete_subtitle">ಈ ಇನ್‌ಸ್ಟಾಲ್‌ಗಾಗಿ ನಮ್ಮ ಬಳಿ ಇರುವ ಅನಾಮಧೇಯ ಬಳಕೆಯ ದಾಖಲೆಯನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ ಮತ್ತು ಬಳಕೆಯ ಹಂಚಿಕೆಯನ್ನು ಆಫ್ ಮಾಡುತ್ತದೆ.</string>
+    <string name="lifecycle_delete_id">ಇನ್‌ಸ್ಟಾಲ್ ಐಡಿ: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">ಬಳಕೆಯ ಡೇಟಾವನ್ನು ಅಳಿಸಬೇಕೆ?</string>
+    <string name="lifecycle_delete_confirm_body">ಇದು ಇನ್‌ಸ್ಟಾಲ್ ಐಡಿ %1$s ಗಾಗಿ ನಮ್ಮ ಸರ್ವರ್‌ನಲ್ಲಿರುವ ಬಳಕೆಯ ದಾಖಲೆ ಮತ್ತು ಯಾವುದೇ ಉತ್ತರಗಳನ್ನು ಅಳಿಸುತ್ತದೆ ಮತ್ತು ಈ ಫೋನ್‌ನಲ್ಲಿ ಬಳಕೆಯ ಹಂಚಿಕೆಯನ್ನು ಆಫ್ ಮಾಡುತ್ತದೆ. ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="lifecycle_delete_confirm_ok">ಅಳಿಸಿ</string>
+    <string name="lifecycle_delete_cancel">ರದ್ದುಗೊಳಿಸಿ</string>
+    <string name="lifecycle_delete_done">ನಿಮ್ಮ ಬಳಕೆಯ ಡೇಟಾವನ್ನು ಅಳಿಸಲಾಗಿದೆ. ಬಳಕೆಯ ಹಂಚಿಕೆ ಆಫ್ ಆಗಿದೆ.</string>
+    <string name="lifecycle_delete_failed">ಈಗ ಅಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಏನೂ ಬದಲಾಗಿಲ್ಲ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+</resources>

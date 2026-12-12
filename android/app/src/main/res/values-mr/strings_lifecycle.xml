@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">परवानगी द्या</string>
+    <string name="lifecycle_setting_title">अनामिक वापर माहिती शेअर करा</string>
+    <string name="lifecycle_setting_desc">दिवसातून एकदा आमच्या सर्व्हरवर यादृच्छिक ID, ॲपची आवृत्ती, फोन मॉडेल, Android आवृत्ती, देश, भाषा, तुम्ही ॲप किती वेळा उघडता आणि शेवटची स्क्रीन किंवा एरर कोड पाठवते. तुमची रेकॉर्डिंग किंवा ट्रान्स्क्रिप्ट कधीही पाठवत नाही. समस्येनंतर एक छोटा प्रश्न विचारण्याची परवानगीही देते.</string>
+    <string name="lifecycle_prompt_title">काही काम करत नाहीये का?</string>
+    <string name="lifecycle_prompt_q_failure">क्षमस्व, काहीतरी चुकले. तुमची सर्वात मोठी समस्या कोणती आहे?</string>
+    <string name="lifecycle_prompt_q_return">पुन्हा स्वागत आहे. तुम्हाला कशामुळे दूर ठेवले?</string>
+    <string name="lifecycle_prompt_note_hint">अधिक सांगा (ऐच्छिक). कृपया वैयक्तिक तपशील देऊ नका.</string>
+    <string name="lifecycle_prompt_send">पाठवा</string>
+    <string name="lifecycle_prompt_not_now">आत्ता नको</string>
+    <string name="lifecycle_prompt_never">पुन्हा विचारू नका</string>
+    <string name="lifecycle_chip_lost">माझे रेकॉर्डिंग किंवा ट्रान्स्क्रिप्ट हरवले</string>
+    <string name="lifecycle_chip_slow">हे खूप संथ आहे</string>
+    <string name="lifecycle_chip_language">माझी भाषा नीट काम करत नाही</string>
+    <string name="lifecycle_chip_other">दुसरे काहीतरी</string>
+    <string name="lifecycle_chip_not_working">ते नीट काम करत नव्हते</string>
+    <string name="lifecycle_chip_other_app">मी दुसरे ॲप वापरतो</string>
+    <string name="lifecycle_chip_not_needed">मला त्याची गरज नव्हती</string>
+    <string name="lifecycle_notice_title">अनामिक वापर माहिती</string>
+    <string name="lifecycle_notice_body_info">दिवसातून एकदा, ClearVoice आमच्या स्वतःच्या सर्व्हरवर अनामिक वापर माहिती पाठवते: तुमच्या फोनवर तयार केलेला यादृच्छिक ID, ॲपची आवृत्ती, तुम्ही ते इन्स्टॉल केल्याचा दिवस, तुमच्या फोनचे मॉडेल आणि Android आवृत्ती, तुमचे देश आणि भाषा सेटिंग्ज, तुम्ही ॲप किती वेळा उघडले, आणि शेवटची स्क्रीन किंवा एरर कोड. समस्या शोधून त्या सोडवण्यासाठी आम्ही याचा वापर करतो. तुमचे रेकॉर्डिंग, ट्रान्सक्रिप्ट, शीर्षके किंवा स्थान आम्ही कधीही पाठवत नाही. काही चूक झाल्यास, आम्ही तुम्हाला एक छोटा प्रश्नही विचारू शकतो, जो तुम्ही वगळू शकता. तुम्ही हे कधीही सेटिंग्जमध्ये बंद करू शकता.</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice ला दिवसातून एकदा आमच्या स्वतःच्या सर्व्हरवर अनामिक वापर माहिती पाठवण्याची परवानगी द्या: तुमच्या फोनवर तयार केलेला यादृच्छिक ID, ॲपची आवृत्ती, तुम्ही ते इन्स्टॉल केल्याचा दिवस, तुमच्या फोनचे मॉडेल आणि Android आवृत्ती, तुमचे देश आणि भाषा सेटिंग्ज, तुम्ही ॲप किती वेळा उघडले, आणि शेवटची स्क्रीन किंवा एरर कोड. समस्या शोधून त्या सोडवण्यासाठी आम्ही याचा वापर करतो. तुमचे रेकॉर्डिंग, ट्रान्सक्रिप्ट, शीर्षके किंवा स्थान आम्ही कधीही पाठवत नाही. तुम्ही परवानगी द्या वर टॅप केल्याशिवाय काहीही पाठवले जात नाही. काही चूक झाल्यास, आम्ही तुम्हाला एक छोटा प्रश्नही विचारू शकतो, जो तुम्ही वगळू शकता. तुम्ही हे कधीही सेटिंग्जमध्ये बदलू शकता.</string>
+    <string name="lifecycle_notice_ok">ठीक आहे</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">माझा वापर डेटा हटवा</string>
+    <string name="lifecycle_delete_subtitle">या इन्स्टॉलसाठी आमच्याकडे असलेला अनामिक वापर रेकॉर्ड काढून टाकते आणि वापर शेअरिंग बंद करते.</string>
+    <string name="lifecycle_delete_id">इन्स्टॉल आयडी: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">वापर डेटा हटवायचा?</string>
+    <string name="lifecycle_delete_confirm_body">हे इन्स्टॉल आयडी %1$s साठी आमच्या सर्व्हरवर असलेला वापर रेकॉर्ड आणि कोणतीही उत्तरे हटवते आणि या फोनवर वापर शेअरिंग बंद करते. हे पूर्ववत करता येत नाही.</string>
+    <string name="lifecycle_delete_confirm_ok">हटवा</string>
+    <string name="lifecycle_delete_cancel">रद्द करा</string>
+    <string name="lifecycle_delete_done">तुमचा वापर डेटा हटवला गेला. वापर शेअरिंग बंद आहे.</string>
+    <string name="lifecycle_delete_failed">आत्ता हटवता आले नाही. काहीही बदललेले नाही. कृपया नंतर पुन्हा प्रयत्न करा.</string>
+</resources>

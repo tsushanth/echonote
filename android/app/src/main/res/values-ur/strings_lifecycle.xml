@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">اجازت دیں</string>
+    <string name="lifecycle_setting_title">گمنام استعمال کی معلومات شیئر کریں</string>
+    <string name="lifecycle_setting_desc">دن میں ایک بار ہمارے سرور کو بے ترتیب شناخت، ایپ ورژن، فون ماڈل، Android ورژن، ملک، زبان، آپ ایپ کتنی بار کھولتے ہیں اور آخری اسکرین یا خرابی کا کوڈ بھیجتا ہے۔ آپ کی ریکارڈنگز یا ٹرانسکرپٹس کبھی نہیں۔ کسی مسئلے کے بعد ایک مختصر سوال کی بھی اجازت دیتا ہے۔</string>
+    <string name="lifecycle_prompt_title">کیا کچھ کام نہیں کر رہا؟</string>
+    <string name="lifecycle_prompt_q_failure">معذرت، کچھ غلط ہو گیا۔ آپ کے لیے سب سے بڑا مسئلہ کیا ہے؟</string>
+    <string name="lifecycle_prompt_q_return">خوش آمدید۔ آپ کو کس چیز نے دور رکھا؟</string>
+    <string name="lifecycle_prompt_note_hint">ہمیں مزید بتائیں (اختیاری)۔ براہ کرم ذاتی تفصیلات شامل نہ کریں۔</string>
+    <string name="lifecycle_prompt_send">بھیجیں</string>
+    <string name="lifecycle_prompt_not_now">ابھی نہیں</string>
+    <string name="lifecycle_prompt_never">دوبارہ نہ پوچھیں</string>
+    <string name="lifecycle_chip_lost">میری ایک ریکارڈنگ یا ٹرانسکرپٹ گم ہو گیا</string>
+    <string name="lifecycle_chip_slow">یہ بہت سست ہے</string>
+    <string name="lifecycle_chip_language">میری زبان ٹھیک کام نہیں کرتی</string>
+    <string name="lifecycle_chip_other">کچھ اور</string>
+    <string name="lifecycle_chip_not_working">یہ ٹھیک کام نہیں کر رہا تھا</string>
+    <string name="lifecycle_chip_other_app">دوسری ایپ میرے استعمال میں ہے</string>
+    <string name="lifecycle_chip_not_needed">مجھے اس کی ضرورت نہیں تھی</string>
+    <string name="lifecycle_notice_title">گمنام استعمال کی معلومات</string>
+    <string name="lifecycle_notice_body_info">دن میں ایک بار، ClearVoice ہمارے اپنے سرور پر گمنام استعمال کی معلومات بھیجتا ہے: آپ کے فون پر بنائی گئی ایک بے ترتیب ID، ایپ کا ورژن، انسٹال کرنے کا دن، آپ کے فون کا ماڈل اور Android ورژن، آپ کے ملک اور زبان کی ترتیبات، ایپ کتنی بار کھولی گئی، اور آخری اسکرین یا خرابی کا کوڈ۔ ہم اسے مسائل تلاش کرنے اور حل کرنے کے لیے استعمال کرتے ہیں۔ ہم آپ کی ریکارڈنگز، ٹرانسکرپٹس، عنوانات یا مقام کو کبھی نہیں بھیجتے۔ اگر کچھ غلط ہو جائے تو ہم ایک مختصر سوال بھی پوچھ سکتے ہیں جسے آپ چھوڑ سکتے ہیں۔ آپ اسے کسی بھی وقت ترتیبات میں بند کر سکتے ہیں۔</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice کو دن میں ایک بار ہمارے اپنے سرور پر گمنام استعمال کی معلومات بھیجنے کی اجازت دیں: آپ کے فون پر بنائی گئی ایک بے ترتیب ID، ایپ کا ورژن، انسٹال کرنے کا دن، آپ کے فون کا ماڈل اور Android ورژن، آپ کے ملک اور زبان کی ترتیبات، ایپ کتنی بار کھولی گئی، اور آخری اسکرین یا خرابی کا کوڈ۔ ہم اسے مسائل تلاش کرنے اور حل کرنے کے لیے استعمال کرتے ہیں۔ ہم آپ کی ریکارڈنگز، ٹرانسکرپٹس، عنوانات یا مقام کو کبھی نہیں بھیجتے۔ جب تک آپ اجازت دیں پر ٹیپ نہیں کرتے، کچھ نہیں بھیجا جاتا۔ اگر کچھ غلط ہو جائے تو ہم ایک مختصر سوال بھی پوچھ سکتے ہیں جسے آپ چھوڑ سکتے ہیں۔ آپ اسے کسی بھی وقت ترتیبات میں تبدیل کر سکتے ہیں۔</string>
+    <string name="lifecycle_notice_ok">ٹھیک ہے</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">میرا استعمال کا ڈیٹا حذف کریں</string>
+    <string name="lifecycle_delete_subtitle">اس انسٹال کے لیے ہمارے پاس موجود گمنام استعمال کا ریکارڈ ہٹاتا ہے اور استعمال کا اشتراک بند کرتا ہے۔</string>
+    <string name="lifecycle_delete_id">انسٹال آئی ڈی: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">استعمال کا ڈیٹا حذف کریں؟</string>
+    <string name="lifecycle_delete_confirm_body">یہ انسٹال آئی ڈی %1$s کے لیے ہمارے سرور پر موجود استعمال کا ریکارڈ اور کوئی بھی جوابات حذف کرتا ہے اور اس فون پر استعمال کا اشتراک بند کرتا ہے۔ اسے واپس نہیں کیا جا سکتا۔</string>
+    <string name="lifecycle_delete_confirm_ok">حذف کریں</string>
+    <string name="lifecycle_delete_cancel">منسوخ کریں</string>
+    <string name="lifecycle_delete_done">آپ کا استعمال کا ڈیٹا حذف کر دیا گیا ہے۔ استعمال کا اشتراک بند ہے۔</string>
+    <string name="lifecycle_delete_failed">ابھی حذف نہیں ہو سکا۔ کچھ تبدیل نہیں ہوا۔ براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
+</resources>

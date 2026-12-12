@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Разрешаване</string>
+    <string name="lifecycle_setting_title">Споделяне на анонимна информация за използването</string>
+    <string name="lifecycle_setting_desc">Веднъж дневно изпраща до нашия сървър случаен идентификатор, версия на приложението, модел на телефона, версия на Android, държава, език, колко често отваряте приложението и последния екран или код на грешка. Никога вашите записи или преписи. Позволява и един кратък въпрос след проблем.</string>
+    <string name="lifecycle_prompt_title">Нещо не работи ли?</string>
+    <string name="lifecycle_prompt_q_failure">Съжаляваме, нещо се обърка. Кой е най-големият проблем за вас?</string>
+    <string name="lifecycle_prompt_q_return">Добре дошли отново. Какво ви държеше настрана?</string>
+    <string name="lifecycle_prompt_note_hint">Разкажете ни повече (по избор). Моля, не включвайте лични данни.</string>
+    <string name="lifecycle_prompt_send">Изпращане</string>
+    <string name="lifecycle_prompt_not_now">Не сега</string>
+    <string name="lifecycle_prompt_never">Не питай отново</string>
+    <string name="lifecycle_chip_lost">Изгубих запис или препис</string>
+    <string name="lifecycle_chip_slow">Твърде бавно е</string>
+    <string name="lifecycle_chip_language">Езикът ми не работи добре</string>
+    <string name="lifecycle_chip_other">Нещо друго</string>
+    <string name="lifecycle_chip_not_working">Не работеше добре</string>
+    <string name="lifecycle_chip_other_app">Използвам друго приложение</string>
+    <string name="lifecycle_chip_not_needed">Не ми трябваше</string>
+    <string name="lifecycle_notice_title">Анонимна информация за използването</string>
+    <string name="lifecycle_notice_body_info">Веднъж на ден ClearVoice изпраща анонимна информация за използването до нашия собствен сървър: случаен ID, създаден на телефона ви, версията на приложението, деня на инсталиране, модела на телефона и версията на Android, настройките за държава и език, колко пъти сте отваряли приложението и последния екран или код на грешка. Използваме я, за да откриваме и отстраняваме проблеми. Никога не изпращаме вашите записи, транскрипции, заглавия или местоположение. Ако нещо се обърка, може също да ви зададем един кратък въпрос, който можете да пропуснете. Можете да изключите това по всяко време в Настройки.</string>
+    <string name="lifecycle_notice_body_ask">Разрешете на ClearVoice да изпраща веднъж на ден анонимна информация за използването до нашия собствен сървър: случаен ID, създаден на телефона ви, версията на приложението, деня на инсталиране, модела на телефона и версията на Android, настройките за държава и език, колко пъти сте отваряли приложението и последния екран или код на грешка. Използваме я, за да откриваме и отстраняваме проблеми. Никога не изпращаме вашите записи, транскрипции, заглавия или местоположение. Нищо не се изпраща, освен ако не докоснете Разреши. Ако нещо се обърка, може също да ви зададем един кратък въпрос, който можете да пропуснете. Можете да промените това по всяко време в Настройки.</string>
+    <string name="lifecycle_notice_ok">Добре</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Изтрий данните ми за използване</string>
+    <string name="lifecycle_delete_subtitle">Премахва анонимния запис за използване, който съхраняваме за тази инсталация, и изключва споделянето на данни за използване.</string>
+    <string name="lifecycle_delete_id">ИД на инсталацията: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Да се изтрият ли данните за използване?</string>
+    <string name="lifecycle_delete_confirm_body">Това изтрива от нашия сървър записа за използване и всички отговори, които съхраняваме за ИД на инсталацията %1$s, и изключва споделянето на данни за използване на този телефон. Действието не може да бъде отменено.</string>
+    <string name="lifecycle_delete_confirm_ok">Изтрий</string>
+    <string name="lifecycle_delete_cancel">Отказ</string>
+    <string name="lifecycle_delete_done">Данните ви за използване бяха изтрити. Споделянето е изключено.</string>
+    <string name="lifecycle_delete_failed">В момента не може да се изтрие. Нищо не е променено. Опитайте отново по-късно.</string>
+</resources>

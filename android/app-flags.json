@@ -1,4 +1,5 @@
 {
   "language_funnel": false,
-  "install_referrer_read": false
+  "install_referrer_read": false,
+  "lifecycle_capture": false
 }

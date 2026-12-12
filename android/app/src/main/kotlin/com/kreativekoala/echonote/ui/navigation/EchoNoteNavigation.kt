@@ -180,6 +180,12 @@ fun EchoNoteNavigation(
     val folderRecordings by folderViewModel.folderRecordings.collectAsState()
     val selectedFolderName by folderViewModel.selectedFolderName.collectAsState()
 
+    // Optional usage information (lifecycle/): which screen the person is on, as a fixed id. No-op unless the feature is on.
+    com.kreativekoala.echonote.ui.lifecycle.LifecycleScreenEffect(
+        route = navController.currentBackStackEntryAsState().value?.destination?.route,
+        recording = showRecordingSheet, playback = showPlaybackScreen
+    )
+
     // Recording screen as a full-screen overlay
     if (showRecordingSheet) {
         RecordingScreen(
@@ -309,6 +315,9 @@ fun EchoNoteNavigation(
                 composable(BottomNavItem.Settings.route) { SettingsScreen() }
             }
         }
+
+        // Optional usage information (lifecycle/): the one-time question and the rare short question. Draws nothing while off.
+        com.kreativekoala.echonote.ui.lifecycle.LifecycleDialogsHost(blocked = showConsentScreen)
 
         // Voice-data contribution consent: shown once ever, on the second app open.
         if (showConsentScreen) {

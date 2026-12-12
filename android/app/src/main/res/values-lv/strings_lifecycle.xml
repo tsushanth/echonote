@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Atļaut</string>
+    <string name="lifecycle_setting_title">Kopīgot anonīmu lietošanas informāciju</string>
+    <string name="lifecycle_setting_desc">Reizi dienā uz mūsu serveri nosūta nejaušu ID, lietotnes versiju, tālruņa modeli, Android versiju, valsti, valodu, cik bieži atverat lietotni, un pēdējo ekrānu vai kļūdas kodu. Nekad nesūta jūsu ierakstus vai transkriptus. Ļauj arī pēc problēmas uzdot vienu īsu jautājumu.</string>
+    <string name="lifecycle_prompt_title">Kaut kas nedarbojas?</string>
+    <string name="lifecycle_prompt_q_failure">Atvainojiet, radās kļūda. Kāda ir jūsu lielākā problēma?</string>
+    <string name="lifecycle_prompt_q_return">Laipni lūdzam atpakaļ. Kāpēc kādu laiku nelietojāt lietotni?</string>
+    <string name="lifecycle_prompt_note_hint">Pastāstiet vairāk (neobligāti). Lūdzu, neiekļaujiet personas datus.</string>
+    <string name="lifecycle_prompt_send">Sūtīt</string>
+    <string name="lifecycle_prompt_not_now">Ne tagad</string>
+    <string name="lifecycle_prompt_never">Vairs nejautāt</string>
+    <string name="lifecycle_chip_lost">Pazaudēju ierakstu vai transkriptu</string>
+    <string name="lifecycle_chip_slow">Tas ir pārāk lēni</string>
+    <string name="lifecycle_chip_language">Mana valoda darbojas slikti</string>
+    <string name="lifecycle_chip_other">Kas cits</string>
+    <string name="lifecycle_chip_not_working">Tas darbojās slikti</string>
+    <string name="lifecycle_chip_other_app">Es lietoju citu lietotni</string>
+    <string name="lifecycle_chip_not_needed">Man tas nebija vajadzīgs</string>
+    <string name="lifecycle_notice_title">Anonīma lietošanas informācija</string>
+    <string name="lifecycle_notice_body_info">Reizi dienā ClearVoice nosūta anonīmu lietošanas informāciju uz mūsu pašu serveri: nejaušu ID, kas izveidots jūsu tālrunī, lietotnes versiju, uzstādīšanas dienu, tālruņa modeli un Android versiju, valsts un valodas iestatījumus, cik reižu esat atvēris lietotni, un pēdējo ekrānu vai kļūdas kodu. Mēs to izmantojam, lai atrastu un novērstu problēmas. Mēs nekad nesūtām jūsu ierakstus, transkripcijas, nosaukumus vai atrašanās vietu. Ja kaut kas noiet greizi, mēs varam arī uzdot vienu īsu jautājumu, uz kuru varat neatbildēt. To var jebkurā laikā izslēgt iestatījumos.</string>
+    <string name="lifecycle_notice_body_ask">Atļaujiet ClearVoice reizi dienā sūtīt anonīmu lietošanas informāciju uz mūsu pašu serveri: nejaušu ID, kas izveidots jūsu tālrunī, lietotnes versiju, uzstādīšanas dienu, tālruņa modeli un Android versiju, valsts un valodas iestatījumus, cik reižu esat atvēris lietotni, un pēdējo ekrānu vai kļūdas kodu. Mēs to izmantojam, lai atrastu un novērstu problēmas. Mēs nekad nesūtām jūsu ierakstus, transkripcijas, nosaukumus vai atrašanās vietu. Nekas netiek sūtīts, ja nepieskaraties Atļaut. Ja kaut kas noiet greizi, mēs varam arī uzdot vienu īsu jautājumu, uz kuru varat neatbildēt. To var jebkurā laikā mainīt iestatījumos.</string>
+    <string name="lifecycle_notice_ok">Labi</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Dzēst manus lietojuma datus</string>
+    <string name="lifecycle_delete_subtitle">Noņem anonīmo lietojuma ierakstu, ko glabājam par šo instalāciju, un izslēdz lietojuma datu kopīgošanu.</string>
+    <string name="lifecycle_delete_id">Instalācijas ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Vai dzēst lietojuma datus?</string>
+    <string name="lifecycle_delete_confirm_body">Tas no mūsu servera izdzēš lietojuma ierakstu un visas atbildes, ko glabājam par instalācijas ID %1$s, un izslēdz lietojuma datu kopīgošanu šajā tālrunī. To nevar atsaukt.</string>
+    <string name="lifecycle_delete_confirm_ok">Dzēst</string>
+    <string name="lifecycle_delete_cancel">Atcelt</string>
+    <string name="lifecycle_delete_done">Jūsu lietojuma dati ir izdzēsti. Kopīgošana ir izslēgta.</string>
+    <string name="lifecycle_delete_failed">Šobrīd dzēst neizdevās. Nekas nav mainīts. Lūdzu, vēlāk mēģiniet vēlreiz.</string>
+</resources>

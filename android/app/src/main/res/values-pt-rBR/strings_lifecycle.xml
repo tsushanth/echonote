@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Permitir</string>
+    <string name="lifecycle_setting_title">Compartilhar informações de uso anônimas</string>
+    <string name="lifecycle_setting_desc">Uma vez por dia, envia ao nosso servidor um ID aleatório, a versão do app, o modelo do celular, a versão do Android, o país, o idioma, a frequência com que você abre o app e a última tela ou o último código de erro. Nunca suas gravações ou transcrições. Também permite uma pergunta curta após um problema.</string>
+    <string name="lifecycle_prompt_title">Algo não está funcionando?</string>
+    <string name="lifecycle_prompt_q_failure">Desculpe, algo deu errado. Qual é o maior problema para você?</string>
+    <string name="lifecycle_prompt_q_return">Bem-vindo de volta. O que fez você ficar longe?</string>
+    <string name="lifecycle_prompt_note_hint">Conte-nos mais (opcional). Não inclua dados pessoais.</string>
+    <string name="lifecycle_prompt_send">Enviar</string>
+    <string name="lifecycle_prompt_not_now">Agora não</string>
+    <string name="lifecycle_prompt_never">Não perguntar novamente</string>
+    <string name="lifecycle_chip_lost">Perdi uma gravação ou transcrição</string>
+    <string name="lifecycle_chip_slow">Está lento demais</string>
+    <string name="lifecycle_chip_language">Meu idioma não funciona bem</string>
+    <string name="lifecycle_chip_other">Outro motivo</string>
+    <string name="lifecycle_chip_not_working">Não estava funcionando bem</string>
+    <string name="lifecycle_chip_other_app">Uso outro app</string>
+    <string name="lifecycle_chip_not_needed">Não precisei dele</string>
+    <string name="lifecycle_notice_title">Informações de uso anônimas</string>
+    <string name="lifecycle_notice_body_info">Uma vez por dia, o ClearVoice envia informações de uso anônimas para o nosso próprio servidor: um ID aleatório criado no seu celular, a versão do app, o dia em que você o instalou, o modelo do seu celular e a versão do Android, suas configurações de país e idioma, quantas vezes você abriu o app e a última tela ou o último código de erro. Usamos essas informações para encontrar e corrigir problemas. Nunca enviamos suas gravações, transcrições, títulos ou localização. Se algo der errado, também podemos fazer uma pergunta curta que você pode pular. Você pode desativar isso a qualquer momento em Configurações.</string>
+    <string name="lifecycle_notice_body_ask">Permita que o ClearVoice envie informações de uso anônimas para o nosso próprio servidor uma vez por dia: um ID aleatório criado no seu celular, a versão do app, o dia em que você o instalou, o modelo do seu celular e a versão do Android, suas configurações de país e idioma, quantas vezes você abriu o app e a última tela ou o último código de erro. Usamos essas informações para encontrar e corrigir problemas. Nunca enviamos suas gravações, transcrições, títulos ou localização. Nada é enviado a menos que você toque em Permitir. Se algo der errado, também podemos fazer uma pergunta curta que você pode pular. Você pode alterar isso a qualquer momento em Configurações.</string>
+    <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Excluir meus dados de uso</string>
+    <string name="lifecycle_delete_subtitle">Remove o registro de uso anônimo que mantemos desta instalação e desativa o compartilhamento de dados de uso.</string>
+    <string name="lifecycle_delete_id">ID da instalação: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Excluir dados de uso?</string>
+    <string name="lifecycle_delete_confirm_body">Isso exclui do nosso servidor o registro de uso e as respostas que mantemos para o ID de instalação %1$s e desativa o compartilhamento de dados de uso neste telefone. Não é possível desfazer.</string>
+    <string name="lifecycle_delete_confirm_ok">Excluir</string>
+    <string name="lifecycle_delete_cancel">Cancelar</string>
+    <string name="lifecycle_delete_done">Seus dados de uso foram excluídos. O compartilhamento está desativado.</string>
+    <string name="lifecycle_delete_failed">Não foi possível excluir agora. Nada foi alterado. Tente novamente mais tarde.</string>
+</resources>

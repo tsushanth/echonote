@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="lifecycle_setting_title">ਗੁਮਨਾਮ ਵਰਤੋਂ ਜਾਣਕਾਰੀ ਸਾਂਝੀ ਕਰੋ</string>
+    <string name="lifecycle_setting_desc">ਦਿਨ ਵਿੱਚ ਇੱਕ ਵਾਰ ਸਾਡੇ ਸਰਵਰ ਨੂੰ ਇੱਕ ਬੇਤਰਤੀਬ ID, ਐਪ ਵਰਜਨ, ਫ਼ੋਨ ਮਾਡਲ, Android ਵਰਜਨ, ਦੇਸ਼, ਭਾਸ਼ਾ, ਤੁਸੀਂ ਐਪ ਕਿੰਨੀ ਵਾਰ ਖੋਲ੍ਹਦੇ ਹੋ ਅਤੇ ਆਖਰੀ ਸਕ੍ਰੀਨ ਜਾਂ ਗਲਤੀ ਕੋਡ ਭੇਜਦਾ ਹੈ। ਤੁਹਾਡੀਆਂ ਰਿਕਾਰਡਿੰਗਾਂ ਜਾਂ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟਾਂ ਕਦੇ ਨਹੀਂ ਭੇਜਦਾ। ਸਮੱਸਿਆ ਤੋਂ ਬਾਅਦ ਇੱਕ ਛੋਟਾ ਸਵਾਲ ਪੁੱਛਣ ਦੀ ਵੀ ਇਜਾਜ਼ਤ ਦਿੰਦਾ ਹੈ।</string>
+    <string name="lifecycle_prompt_title">ਕੀ ਕੁਝ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ?</string>
+    <string name="lifecycle_prompt_q_failure">ਮਾਫ਼ ਕਰਨਾ, ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ। ਤੁਹਾਡੇ ਲਈ ਸਭ ਤੋਂ ਵੱਡੀ ਸਮੱਸਿਆ ਕੀ ਹੈ?</string>
+    <string name="lifecycle_prompt_q_return">ਮੁੜ ਜੀ ਆਇਆਂ ਨੂੰ। ਤੁਹਾਨੂੰ ਕਿਸ ਗੱਲ ਨੇ ਦੂਰ ਰੱਖਿਆ?</string>
+    <string name="lifecycle_prompt_note_hint">ਹੋਰ ਦੱਸੋ (ਵਿਕਲਪਿਕ)। ਕਿਰਪਾ ਕਰਕੇ ਨਿੱਜੀ ਵੇਰਵੇ ਨਾ ਲਿਖੋ।</string>
+    <string name="lifecycle_prompt_send">ਭੇਜੋ</string>
+    <string name="lifecycle_prompt_not_now">ਹੁਣੇ ਨਹੀਂ</string>
+    <string name="lifecycle_prompt_never">ਦੁਬਾਰਾ ਨਾ ਪੁੱਛੋ</string>
+    <string name="lifecycle_chip_lost">ਮੇਰੀ ਰਿਕਾਰਡਿੰਗ ਜਾਂ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਗੁਆਚ ਗਈ</string>
+    <string name="lifecycle_chip_slow">ਇਹ ਬਹੁਤ ਹੌਲੀ ਹੈ</string>
+    <string name="lifecycle_chip_language">ਮੇਰੀ ਭਾਸ਼ਾ ਚੰਗੀ ਤਰ੍ਹਾਂ ਕੰਮ ਨਹੀਂ ਕਰਦੀ</string>
+    <string name="lifecycle_chip_other">ਕੁਝ ਹੋਰ</string>
+    <string name="lifecycle_chip_not_working">ਇਹ ਚੰਗੀ ਤਰ੍ਹਾਂ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ ਸੀ</string>
+    <string name="lifecycle_chip_other_app">ਮੈਂ ਕੋਈ ਹੋਰ ਐਪ ਵਰਤਦਾ ਹਾਂ</string>
+    <string name="lifecycle_chip_not_needed">ਮੈਨੂੰ ਇਸ ਦੀ ਲੋੜ ਨਹੀਂ ਸੀ</string>
+    <string name="lifecycle_notice_title">ਅਗਿਆਤ ਵਰਤੋਂ ਜਾਣਕਾਰੀ</string>
+    <string name="lifecycle_notice_body_info">ਦਿਨ ਵਿੱਚ ਇੱਕ ਵਾਰ, ClearVoice ਸਾਡੇ ਆਪਣੇ ਸਰਵਰ ਨੂੰ ਅਗਿਆਤ ਵਰਤੋਂ ਜਾਣਕਾਰੀ ਭੇਜਦਾ ਹੈ: ਤੁਹਾਡੇ ਫ਼ੋਨ ਉੱਤੇ ਬਣਾਈ ਗਈ ਇੱਕ ਬੇਤਰਤੀਬ ID, ਐਪ ਦਾ ਵਰਜਨ, ਉਹ ਦਿਨ ਜਦੋਂ ਤੁਸੀਂ ਇਸਨੂੰ ਇੰਸਟੌਲ ਕੀਤਾ, ਤੁਹਾਡੇ ਫ਼ੋਨ ਦਾ ਮਾਡਲ ਅਤੇ Android ਵਰਜਨ, ਤੁਹਾਡੀਆਂ ਦੇਸ਼ ਅਤੇ ਭਾਸ਼ਾ ਸੈਟਿੰਗਾਂ, ਤੁਸੀਂ ਐਪ ਨੂੰ ਕਿੰਨੀ ਵਾਰ ਖੋਲ੍ਹਿਆ, ਅਤੇ ਆਖਰੀ ਸਕ੍ਰੀਨ ਜਾਂ ਗਲਤੀ ਕੋਡ। ਅਸੀਂ ਇਸਨੂੰ ਸਮੱਸਿਆਵਾਂ ਲੱਭਣ ਅਤੇ ਠੀਕ ਕਰਨ ਲਈ ਵਰਤਦੇ ਹਾਂ। ਅਸੀਂ ਤੁਹਾਡੀਆਂ ਰਿਕਾਰਡਿੰਗਾਂ, ਟ੍ਰਾਂਸਕ੍ਰਿਪਟਾਂ, ਸਿਰਲੇਖ ਜਾਂ ਟਿਕਾਣਾ ਕਦੇ ਨਹੀਂ ਭੇਜਦੇ। ਜੇ ਕੁਝ ਗਲਤ ਹੋ ਜਾਵੇ, ਤਾਂ ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਕ ਛੋਟਾ ਸਵਾਲ ਵੀ ਪੁੱਛ ਸਕਦੇ ਹਾਂ, ਜਿਸਨੂੰ ਤੁਸੀਂ ਛੱਡ ਸਕਦੇ ਹੋ। ਤੁਸੀਂ ਇਸਨੂੰ ਕਿਸੇ ਵੀ ਸਮੇਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ।</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice ਨੂੰ ਦਿਨ ਵਿੱਚ ਇੱਕ ਵਾਰ ਸਾਡੇ ਆਪਣੇ ਸਰਵਰ ਨੂੰ ਅਗਿਆਤ ਵਰਤੋਂ ਜਾਣਕਾਰੀ ਭੇਜਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ: ਤੁਹਾਡੇ ਫ਼ੋਨ ਉੱਤੇ ਬਣਾਈ ਗਈ ਇੱਕ ਬੇਤਰਤੀਬ ID, ਐਪ ਦਾ ਵਰਜਨ, ਉਹ ਦਿਨ ਜਦੋਂ ਤੁਸੀਂ ਇਸਨੂੰ ਇੰਸਟੌਲ ਕੀਤਾ, ਤੁਹਾਡੇ ਫ਼ੋਨ ਦਾ ਮਾਡਲ ਅਤੇ Android ਵਰਜਨ, ਤੁਹਾਡੀਆਂ ਦੇਸ਼ ਅਤੇ ਭਾਸ਼ਾ ਸੈਟਿੰਗਾਂ, ਤੁਸੀਂ ਐਪ ਨੂੰ ਕਿੰਨੀ ਵਾਰ ਖੋਲ੍ਹਿਆ, ਅਤੇ ਆਖਰੀ ਸਕ੍ਰੀਨ ਜਾਂ ਗਲਤੀ ਕੋਡ। ਅਸੀਂ ਇਸਨੂੰ ਸਮੱਸਿਆਵਾਂ ਲੱਭਣ ਅਤੇ ਠੀਕ ਕਰਨ ਲਈ ਵਰਤਦੇ ਹਾਂ। ਅਸੀਂ ਤੁਹਾਡੀਆਂ ਰਿਕਾਰਡਿੰਗਾਂ, ਟ੍ਰਾਂਸਕ੍ਰਿਪਟਾਂ, ਸਿਰਲੇਖ ਜਾਂ ਟਿਕਾਣਾ ਕਦੇ ਨਹੀਂ ਭੇਜਦੇ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਇਜਾਜ਼ਤ ਦਿਓ ਉੱਤੇ ਟੈਪ ਨਹੀਂ ਕਰਦੇ, ਕੁਝ ਵੀ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ। ਜੇ ਕੁਝ ਗਲਤ ਹੋ ਜਾਵੇ, ਤਾਂ ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਕ ਛੋਟਾ ਸਵਾਲ ਵੀ ਪੁੱਛ ਸਕਦੇ ਹਾਂ, ਜਿਸਨੂੰ ਤੁਸੀਂ ਛੱਡ ਸਕਦੇ ਹੋ। ਤੁਸੀਂ ਇਸਨੂੰ ਕਿਸੇ ਵੀ ਸਮੇਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਬਦਲ ਸਕਦੇ ਹੋ।</string>
+    <string name="lifecycle_notice_ok">ਠੀਕ ਹੈ</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">ਮੇਰਾ ਵਰਤੋਂ ਡੇਟਾ ਮਿਟਾਓ</string>
+    <string name="lifecycle_delete_subtitle">ਇਸ ਇੰਸਟਾਲ ਲਈ ਸਾਡੇ ਕੋਲ ਮੌਜੂਦ ਅਗਿਆਤ ਵਰਤੋਂ ਰਿਕਾਰਡ ਨੂੰ ਹਟਾਉਂਦਾ ਹੈ ਅਤੇ ਵਰਤੋਂ ਸਾਂਝੀ ਕਰਨਾ ਬੰਦ ਕਰਦਾ ਹੈ।</string>
+    <string name="lifecycle_delete_id">ਇੰਸਟਾਲ ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">ਵਰਤੋਂ ਡੇਟਾ ਮਿਟਾਉਣਾ ਹੈ?</string>
+    <string name="lifecycle_delete_confirm_body">ਇਹ ਇੰਸਟਾਲ ID %1$s ਲਈ ਸਾਡੇ ਸਰਵਰ \'ਤੇ ਮੌਜੂਦ ਵਰਤੋਂ ਰਿਕਾਰਡ ਅਤੇ ਕੋਈ ਵੀ ਜਵਾਬ ਮਿਟਾਉਂਦਾ ਹੈ ਅਤੇ ਇਸ ਫ਼ੋਨ \'ਤੇ ਵਰਤੋਂ ਸਾਂਝੀ ਕਰਨਾ ਬੰਦ ਕਰਦਾ ਹੈ। ਇਸਨੂੰ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।</string>
+    <string name="lifecycle_delete_confirm_ok">ਮਿਟਾਓ</string>
+    <string name="lifecycle_delete_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="lifecycle_delete_done">ਤੁਹਾਡਾ ਵਰਤੋਂ ਡੇਟਾ ਮਿਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਵਰਤੋਂ ਸਾਂਝੀ ਕਰਨਾ ਬੰਦ ਹੈ।</string>
+    <string name="lifecycle_delete_failed">ਹੁਣ ਮਿਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਕੁਝ ਵੀ ਨਹੀਂ ਬਦਲਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+</resources>

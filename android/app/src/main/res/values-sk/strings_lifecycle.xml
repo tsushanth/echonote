@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Povoliť</string>
+    <string name="lifecycle_setting_title">Zdieľať anonymné informácie o používaní</string>
+    <string name="lifecycle_setting_desc">Raz denne odošle na náš server náhodné ID, verziu aplikácie, model telefónu, verziu systému Android, krajinu, jazyk, ako často aplikáciu otvárate a poslednú obrazovku alebo kód chyby. Nikdy nie vaše nahrávky ani prepisy. Umožňuje aj jednu krátku otázku po probléme.</string>
+    <string name="lifecycle_prompt_title">Niečo nefunguje?</string>
+    <string name="lifecycle_prompt_q_failure">Ospravedlňujeme sa, niečo sa pokazilo. Aký je váš najväčší problém?</string>
+    <string name="lifecycle_prompt_q_return">Vitajte späť. Čo vás držalo mimo?</string>
+    <string name="lifecycle_prompt_note_hint">Povedzte nám viac (nepovinné). Neuvádzajte prosím osobné údaje.</string>
+    <string name="lifecycle_prompt_send">Odoslať</string>
+    <string name="lifecycle_prompt_not_now">Teraz nie</string>
+    <string name="lifecycle_prompt_never">Už sa nepýtať</string>
+    <string name="lifecycle_chip_lost">Stratila sa mi nahrávka alebo prepis</string>
+    <string name="lifecycle_chip_slow">Je to príliš pomalé</string>
+    <string name="lifecycle_chip_language">Môj jazyk nefunguje dobre</string>
+    <string name="lifecycle_chip_other">Niečo iné</string>
+    <string name="lifecycle_chip_not_working">Nefungovalo to dobre</string>
+    <string name="lifecycle_chip_other_app">Používam inú aplikáciu</string>
+    <string name="lifecycle_chip_not_needed">Nebolo mi to potrebné</string>
+    <string name="lifecycle_notice_title">Anonymné informácie o používaní</string>
+    <string name="lifecycle_notice_body_info">Raz denne ClearVoice odosiela anonymné informácie o používaní na náš vlastný server: náhodné ID vytvorené vo vašom telefóne, verziu aplikácie, deň inštalácie, model telefónu a verziu systému Android, nastavenia krajiny a jazyka, koľkokrát ste aplikáciu otvorili a poslednú obrazovku alebo kód chyby. Používame ich na zisťovanie a opravu problémov. Nikdy neodosielame vaše nahrávky, prepisy, názvy ani polohu. Ak sa niečo pokazí, môžeme vám tiež položiť jednu krátku otázku, ktorú môžete preskočiť. Túto funkciu môžete kedykoľvek vypnúť v Nastaveniach.</string>
+    <string name="lifecycle_notice_body_ask">Povoľte aplikácii ClearVoice raz denne odosielať anonymné informácie o používaní na náš vlastný server: náhodné ID vytvorené vo vašom telefóne, verziu aplikácie, deň inštalácie, model telefónu a verziu systému Android, nastavenia krajiny a jazyka, koľkokrát ste aplikáciu otvorili a poslednú obrazovku alebo kód chyby. Používame ich na zisťovanie a opravu problémov. Nikdy neodosielame vaše nahrávky, prepisy, názvy ani polohu. Nič sa neodošle, kým neklepnete na Povoliť. Ak sa niečo pokazí, môžeme vám tiež položiť jednu krátku otázku, ktorú môžete preskočiť. Toto nastavenie môžete kedykoľvek zmeniť v Nastaveniach.</string>
+    <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Odstrániť moje údaje o používaní</string>
+    <string name="lifecycle_delete_subtitle">Odstráni anonymný záznam o používaní, ktorý o tejto inštalácii uchovávame, a vypne zdieľanie údajov o používaní.</string>
+    <string name="lifecycle_delete_id">ID inštalácie: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Odstrániť údaje o používaní?</string>
+    <string name="lifecycle_delete_confirm_body">Týmto sa z nášho servera odstráni záznam o používaní a všetky odpovede uchovávané pre ID inštalácie %1$s a vypne sa zdieľanie údajov o používaní v tomto telefóne. Nedá sa to vrátiť späť.</string>
+    <string name="lifecycle_delete_confirm_ok">Odstrániť</string>
+    <string name="lifecycle_delete_cancel">Zrušiť</string>
+    <string name="lifecycle_delete_done">Vaše údaje o používaní boli odstránené. Zdieľanie je vypnuté.</string>
+    <string name="lifecycle_delete_failed">Teraz sa nepodarilo odstrániť. Nič sa nezmenilo. Skúste to prosím neskôr.</string>
+</resources>

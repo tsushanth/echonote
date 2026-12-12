@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Leisti</string>
+    <string name="lifecycle_setting_title">Dalytis anonimine naudojimo informacija</string>
+    <string name="lifecycle_setting_desc">Kartą per dieną į mūsų serverį siunčia atsitiktinį ID, programos versiją, telefono modelį, Android versiją, šalį, kalbą, kaip dažnai atidarote programą ir paskutinį ekraną arba klaidos kodą. Niekada nesiunčia jūsų įrašų ar transkripcijų. Taip pat leidžia po problemos užduoti vieną trumpą klausimą.</string>
+    <string name="lifecycle_prompt_title">Kažkas neveikia?</string>
+    <string name="lifecycle_prompt_q_failure">Atsiprašome, kažkas nepavyko. Kokia jūsų didžiausia problema?</string>
+    <string name="lifecycle_prompt_q_return">Sveiki sugrįžę. Kodėl kurį laiką nesinaudojote?</string>
+    <string name="lifecycle_prompt_note_hint">Papasakokite daugiau (neprivaloma). Prašome nenurodyti asmens duomenų.</string>
+    <string name="lifecycle_prompt_send">Siųsti</string>
+    <string name="lifecycle_prompt_not_now">Ne dabar</string>
+    <string name="lifecycle_prompt_never">Daugiau neklausti</string>
+    <string name="lifecycle_chip_lost">Praradau įrašą ar transkripciją</string>
+    <string name="lifecycle_chip_slow">Per lėtai veikia</string>
+    <string name="lifecycle_chip_language">Mano kalba veikia prastai</string>
+    <string name="lifecycle_chip_other">Kita</string>
+    <string name="lifecycle_chip_not_working">Veikė prastai</string>
+    <string name="lifecycle_chip_other_app">Naudoju kitą programą</string>
+    <string name="lifecycle_chip_not_needed">Man to nereikėjo</string>
+    <string name="lifecycle_notice_title">Anoniminė naudojimo informacija</string>
+    <string name="lifecycle_notice_body_info">Kartą per dieną ClearVoice siunčia anoniminę naudojimo informaciją į mūsų pačių serverį: atsitiktinį ID, sukurtą jūsų telefone, programos versiją, įdiegimo dieną, telefono modelį ir Android versiją, šalies ir kalbos nustatymus, kiek kartų atidarėte programą, ir paskutinį ekraną arba klaidos kodą. Naudojame tai problemoms rasti ir taisyti. Niekada nesiunčiame jūsų įrašų, transkripcijų, pavadinimų ar vietos. Jei kas nors nepavyksta, taip pat galime užduoti vieną trumpą klausimą, į kurį galite neatsakyti. Tai galite bet kada išjungti Nustatymuose.</string>
+    <string name="lifecycle_notice_body_ask">Leiskite ClearVoice kartą per dieną siųsti anoniminę naudojimo informaciją į mūsų pačių serverį: atsitiktinį ID, sukurtą jūsų telefone, programos versiją, įdiegimo dieną, telefono modelį ir Android versiją, šalies ir kalbos nustatymus, kiek kartų atidarėte programą, ir paskutinį ekraną arba klaidos kodą. Naudojame tai problemoms rasti ir taisyti. Niekada nesiunčiame jūsų įrašų, transkripcijų, pavadinimų ar vietos. Niekas nesiunčiama, nebent palieskite Leisti. Jei kas nors nepavyksta, taip pat galime užduoti vieną trumpą klausimą, į kurį galite neatsakyti. Tai galite bet kada pakeisti Nustatymuose.</string>
+    <string name="lifecycle_notice_ok">Gerai</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Ištrinti mano naudojimo duomenis</string>
+    <string name="lifecycle_delete_subtitle">Pašalina anoniminį naudojimo įrašą, kurį saugome apie šį įdiegimą, ir išjungia naudojimo duomenų bendrinimą.</string>
+    <string name="lifecycle_delete_id">Įdiegimo ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Ištrinti naudojimo duomenis?</string>
+    <string name="lifecycle_delete_confirm_body">Tai ištrina mūsų serveryje saugomą naudojimo įrašą ir visus atsakymus, susijusius su įdiegimo ID %1$s, ir išjungia naudojimo duomenų bendrinimą šiame telefone. Šio veiksmo atšaukti negalima.</string>
+    <string name="lifecycle_delete_confirm_ok">Ištrinti</string>
+    <string name="lifecycle_delete_cancel">Atšaukti</string>
+    <string name="lifecycle_delete_done">Jūsų naudojimo duomenys ištrinti. Bendrinimas išjungtas.</string>
+    <string name="lifecycle_delete_failed">Šiuo metu ištrinti nepavyko. Niekas nepakeista. Bandykite vėliau.</string>
+</resources>

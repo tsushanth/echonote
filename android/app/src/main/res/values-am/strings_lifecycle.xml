@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">ፍቀድ</string>
+    <string name="lifecycle_setting_title">ስም-አልባ የአጠቃቀም መረጃ አጋራ</string>
+    <string name="lifecycle_setting_desc">በቀን አንድ ጊዜ የዘፈቀደ መታወቂያ፣ የመተግበሪያ ስሪት፣ የስልክ ሞዴል፣ የAndroid ስሪት፣ አገር፣ ቋንቋ፣ መተግበሪያውን ምን ያህል ጊዜ እንደሚከፍቱ እና የመጨረሻውን ማያ ገጽ ወይም የስህተት ኮድ ወደ አገልጋያችን ይልካል። ቅጂዎችዎን ወይም ጽሁፍ ግልባጮችዎን ፈጽሞ አይልክም። ከችግር በኋላ አንድ አጭር ጥያቄም ይፈቅዳል።</string>
+    <string name="lifecycle_prompt_title">የሆነ ነገር እየሰራ አይደለም?</string>
+    <string name="lifecycle_prompt_q_failure">ይቅርታ፣ የሆነ ችግር ተፈጥሯል። ለእርስዎ ትልቁ ችግር ምንድን ነው?</string>
+    <string name="lifecycle_prompt_q_return">እንኳን ደህና ተመለሱ። ምን አራቀዎት?</string>
+    <string name="lifecycle_prompt_note_hint">ተጨማሪ ይንገሩን (አማራጭ)። እባክዎ የግል ዝርዝሮችን አያካትቱ።</string>
+    <string name="lifecycle_prompt_send">ላክ</string>
+    <string name="lifecycle_prompt_not_now">አሁን አይደለም</string>
+    <string name="lifecycle_prompt_never">ዳግም አትጠይቅ</string>
+    <string name="lifecycle_chip_lost">ቅጂ ወይም ጽሁፍ ግልባጭ አጥቻለሁ</string>
+    <string name="lifecycle_chip_slow">በጣም ቀርፋፋ ነው</string>
+    <string name="lifecycle_chip_language">ቋንቋዬ በደንብ አይሰራም</string>
+    <string name="lifecycle_chip_other">ሌላ ነገር</string>
+    <string name="lifecycle_chip_not_working">በደንብ አልሰራም ነበር</string>
+    <string name="lifecycle_chip_other_app">ሌላ መተግበሪያ እጠቀማለሁ</string>
+    <string name="lifecycle_chip_not_needed">አያስፈልገኝም ነበር</string>
+    <string name="lifecycle_notice_title">ማንነት የማይታወቅ የአጠቃቀም መረጃ</string>
+    <string name="lifecycle_notice_body_info">በቀን አንድ ጊዜ ClearVoice ማንነት የማይታወቅ የአጠቃቀም መረጃ ወደ ራሳችን አገልጋይ ይልካል፦ በስልክዎ ላይ የተፈጠረ የዘፈቀደ መታወቂያ፣ የመተግበሪያው ስሪት፣ የጫኑበት ቀን፣ የስልክዎ ሞዴል እና የAndroid ስሪት፣ የአገርዎ እና የቋንቋዎ ቅንብሮች፣ መተግበሪያውን የከፈቱባቸው ጊዜያት ብዛት፣ እና የመጨረሻው ማያ ገጽ ወይም የስህተት ኮድ። ችግሮችን ለማግኘት እና ለማስተካከል እንጠቀምበታለን። ቅጂዎችዎን፣ ግልባጮችዎን፣ ርዕሶችዎን ወይም አካባቢዎን በፍጹም አንልክም። የሆነ ችግር ከተፈጠረ መዝለል የሚችሉት አንድ አጭር ጥያቄም ልንጠይቅዎ እንችላለን። ይህን በማንኛውም ጊዜ በቅንብሮች ውስጥ ማጥፋት ይችላሉ።</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice በቀን አንድ ጊዜ ማንነት የማይታወቅ የአጠቃቀም መረጃ ወደ ራሳችን አገልጋይ እንዲልክ ይፍቀዱለት፦ በስልክዎ ላይ የተፈጠረ የዘፈቀደ መታወቂያ፣ የመተግበሪያው ስሪት፣ የጫኑበት ቀን፣ የስልክዎ ሞዴል እና የAndroid ስሪት፣ የአገርዎ እና የቋንቋዎ ቅንብሮች፣ መተግበሪያውን የከፈቱባቸው ጊዜያት ብዛት፣ እና የመጨረሻው ማያ ገጽ ወይም የስህተት ኮድ። ችግሮችን ለማግኘት እና ለማስተካከል እንጠቀምበታለን። ቅጂዎችዎን፣ ግልባጮችዎን፣ ርዕሶችዎን ወይም አካባቢዎን በፍጹም አንልክም። «ፍቀድ» የሚለውን እስካልነኩ ድረስ ምንም አይላክም። የሆነ ችግር ከተፈጠረ መዝለል የሚችሉት አንድ አጭር ጥያቄም ልንጠይቅዎ እንችላለን። ይህን በማንኛውም ጊዜ በቅንብሮች ውስጥ መቀየር ይችላሉ።</string>
+    <string name="lifecycle_notice_ok">እሺ</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">የአጠቃቀም ውሂቤን ሰርዝ</string>
+    <string name="lifecycle_delete_subtitle">ለዚህ ጭነት የያዝነውን ስም-አልባ የአጠቃቀም መዝገብ ያስወግዳል እና የአጠቃቀም ማጋራትን ያጠፋል።</string>
+    <string name="lifecycle_delete_id">የጭነት መለያ፦ %1$s</string>
+    <string name="lifecycle_delete_confirm_title">የአጠቃቀም ውሂብ ይሰረዝ?</string>
+    <string name="lifecycle_delete_confirm_body">ይህ ለጭነት መለያ %1$s በአገልጋያችን ላይ የያዝነውን የአጠቃቀም መዝገብ እና ማንኛውንም መልስ ይሰርዛል፣ በዚህ ስልክ ላይ የአጠቃቀም ማጋራትንም ያጠፋል። ይህ ሊመለስ አይችልም።</string>
+    <string name="lifecycle_delete_confirm_ok">ሰርዝ</string>
+    <string name="lifecycle_delete_cancel">ሰርዝ ተው</string>
+    <string name="lifecycle_delete_done">የአጠቃቀም ውሂብዎ ተሰርዟል። የአጠቃቀም ማጋራት ጠፍቷል።</string>
+    <string name="lifecycle_delete_failed">አሁን መሰረዝ አልተቻለም። ምንም አልተቀየረም። እባክዎ ቆይተው እንደገና ይሞክሩ።</string>
+</resources>

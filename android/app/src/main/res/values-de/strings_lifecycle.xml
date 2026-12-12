@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Erlauben</string>
+    <string name="lifecycle_setting_title">Anonyme Nutzungsinformationen teilen</string>
+    <string name="lifecycle_setting_desc">Sendet einmal täglich eine zufällige ID, App-Version, Telefonmodell, Android-Version, Land, Sprache, wie oft Sie die App öffnen und den letzten Bildschirm oder Fehlercode an unseren Server. Niemals Ihre Aufnahmen oder Transkripte. Erlaubt außerdem eine kurze Frage nach einem Problem.</string>
+    <string name="lifecycle_prompt_title">Funktioniert etwas nicht?</string>
+    <string name="lifecycle_prompt_q_failure">Entschuldigung, etwas ist schiefgegangen. Was ist für Sie das größte Problem?</string>
+    <string name="lifecycle_prompt_q_return">Willkommen zurück. Was hat Sie ferngehalten?</string>
+    <string name="lifecycle_prompt_note_hint">Erzählen Sie uns mehr (optional). Bitte geben Sie keine persönlichen Daten an.</string>
+    <string name="lifecycle_prompt_send">Senden</string>
+    <string name="lifecycle_prompt_not_now">Jetzt nicht</string>
+    <string name="lifecycle_prompt_never">Nicht mehr fragen</string>
+    <string name="lifecycle_chip_lost">Ich habe eine Aufnahme oder ein Transkript verloren</string>
+    <string name="lifecycle_chip_slow">Es ist zu langsam</string>
+    <string name="lifecycle_chip_language">Meine Sprache funktioniert nicht gut</string>
+    <string name="lifecycle_chip_other">Etwas anderes</string>
+    <string name="lifecycle_chip_not_working">Es hat nicht gut funktioniert</string>
+    <string name="lifecycle_chip_other_app">Ich nutze eine andere App</string>
+    <string name="lifecycle_chip_not_needed">Ich habe es nicht gebraucht</string>
+    <string name="lifecycle_notice_title">Anonyme Nutzungsinformationen</string>
+    <string name="lifecycle_notice_body_info">Einmal täglich sendet ClearVoice anonyme Nutzungsinformationen an unseren eigenen Server: eine zufällige ID, die auf Ihrem Telefon erzeugt wird, die App-Version, den Tag der Installation, Ihr Telefonmodell und die Android-Version, Ihre Länder- und Spracheinstellungen, wie oft Sie die App geöffnet haben, und den letzten Bildschirm oder Fehlercode. Wir nutzen sie, um Probleme zu finden und zu beheben. Ihre Aufnahmen, Transkripte, Titel oder Ihren Standort senden wir niemals. Wenn etwas schiefgeht, stellen wir Ihnen eventuell auch eine kurze Frage, die Sie überspringen können. Sie können dies jederzeit in den Einstellungen ausschalten.</string>
+    <string name="lifecycle_notice_body_ask">Erlauben Sie ClearVoice, einmal täglich anonyme Nutzungsinformationen an unseren eigenen Server zu senden: eine zufällige ID, die auf Ihrem Telefon erzeugt wird, die App-Version, den Tag der Installation, Ihr Telefonmodell und die Android-Version, Ihre Länder- und Spracheinstellungen, wie oft Sie die App geöffnet haben, und den letzten Bildschirm oder Fehlercode. Wir nutzen sie, um Probleme zu finden und zu beheben. Ihre Aufnahmen, Transkripte, Titel oder Ihren Standort senden wir niemals. Es wird nichts gesendet, solange Sie nicht auf Erlauben tippen. Wenn etwas schiefgeht, stellen wir Ihnen eventuell auch eine kurze Frage, die Sie überspringen können. Sie können dies jederzeit in den Einstellungen ändern.</string>
+    <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Meine Nutzungsdaten löschen</string>
+    <string name="lifecycle_delete_subtitle">Entfernt den anonymen Nutzungsdatensatz, den wir für diese Installation speichern, und schaltet die Weitergabe von Nutzungsdaten aus.</string>
+    <string name="lifecycle_delete_id">Installations-ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Nutzungsdaten löschen?</string>
+    <string name="lifecycle_delete_confirm_body">Dadurch werden der Nutzungsdatensatz und alle Antworten, die wir für die Installations-ID %1$s auf unserem Server speichern, gelöscht und die Weitergabe von Nutzungsdaten auf diesem Telefon ausgeschaltet. Das lässt sich nicht rückgängig machen.</string>
+    <string name="lifecycle_delete_confirm_ok">Löschen</string>
+    <string name="lifecycle_delete_cancel">Abbrechen</string>
+    <string name="lifecycle_delete_done">Deine Nutzungsdaten wurden gelöscht. Die Weitergabe ist ausgeschaltet.</string>
+    <string name="lifecycle_delete_failed">Löschen ist gerade nicht möglich. Es wurde nichts geändert. Bitte versuche es später erneut.</string>
+</resources>

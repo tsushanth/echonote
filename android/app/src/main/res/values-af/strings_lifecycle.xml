@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Laat toe</string>
+    <string name="lifecycle_setting_title">Deel anonieme gebruiksinligting</string>
+    <string name="lifecycle_setting_desc">Een keer per dag word \'n ewekansige ID, toepweergawe, foonmodel, Android-weergawe, land, taal, hoe gereeld jy die toep oopmaak en die laaste skerm of foutkode na ons bediener gestuur. Nooit jou opnames of transkripsies nie. Laat ook een kort vraag toe ná \'n probleem.</string>
+    <string name="lifecycle_prompt_title">Werk iets nie?</string>
+    <string name="lifecycle_prompt_q_failure">Jammer, iets het skeefgeloop. Wat is die grootste probleem vir jou?</string>
+    <string name="lifecycle_prompt_q_return">Welkom terug. Wat het jou weggehou?</string>
+    <string name="lifecycle_prompt_note_hint">Vertel ons meer (opsioneel). Moet asseblief nie persoonlike besonderhede insluit nie.</string>
+    <string name="lifecycle_prompt_send">Stuur</string>
+    <string name="lifecycle_prompt_not_now">Nie nou nie</string>
+    <string name="lifecycle_prompt_never">Moenie weer vra nie</string>
+    <string name="lifecycle_chip_lost">Ek het \'n opname of transkripsie verloor</string>
+    <string name="lifecycle_chip_slow">Dit is te stadig</string>
+    <string name="lifecycle_chip_language">My taal werk nie goed nie</string>
+    <string name="lifecycle_chip_other">Iets anders</string>
+    <string name="lifecycle_chip_not_working">Dit het nie goed gewerk nie</string>
+    <string name="lifecycle_chip_other_app">Ek gebruik \'n ander toep</string>
+    <string name="lifecycle_chip_not_needed">Ek het dit nie nodig gehad nie</string>
+    <string name="lifecycle_notice_title">Anonieme gebruiksinligting</string>
+    <string name="lifecycle_notice_body_info">Een keer per dag stuur ClearVoice anonieme gebruiksinligting na ons eie bediener: \'n ewekansige ID wat op jou foon geskep is, die toepweergawe, die dag waarop jy dit geïnstalleer het, jou foonmodel en Android-weergawe, jou land- en taalinstellings, hoeveel keer jy die toep oopgemaak het, en die laaste skerm of foutkode. Ons gebruik dit om probleme te vind en reg te stel. Ons stuur nooit jou opnames, transkripsies, titels of ligging nie. As iets skeefloop, kan ons jou ook een kort vraag vra wat jy kan oorslaan. Jy kan dit enige tyd in Instellings afskakel.</string>
+    <string name="lifecycle_notice_body_ask">Laat ClearVoice toe om een keer per dag anonieme gebruiksinligting na ons eie bediener te stuur: \'n ewekansige ID wat op jou foon geskep is, die toepweergawe, die dag waarop jy dit geïnstalleer het, jou foonmodel en Android-weergawe, jou land- en taalinstellings, hoeveel keer jy die toep oopgemaak het, en die laaste skerm of foutkode. Ons gebruik dit om probleme te vind en reg te stel. Ons stuur nooit jou opnames, transkripsies, titels of ligging nie. Niks word gestuur tensy jy op Laat toe tik nie. As iets skeefloop, kan ons jou ook een kort vraag vra wat jy kan oorslaan. Jy kan dit enige tyd in Instellings verander.</string>
+    <string name="lifecycle_notice_ok">Goed</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Vee my gebruiksdata uit</string>
+    <string name="lifecycle_delete_subtitle">Verwyder die anonieme gebruiksrekord wat ons vir hierdie installasie hou en skakel die deel van gebruik af.</string>
+    <string name="lifecycle_delete_id">Installasie-ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Gebruiksdata uitvee?</string>
+    <string name="lifecycle_delete_confirm_body">Dit vee die gebruiksrekord en enige antwoorde wat ons vir installasie-ID %1$s op ons bediener hou uit en skakel die deel van gebruik op hierdie foon af. Dit kan nie ongedaan gemaak word nie.</string>
+    <string name="lifecycle_delete_confirm_ok">Vee uit</string>
+    <string name="lifecycle_delete_cancel">Kanselleer</string>
+    <string name="lifecycle_delete_done">Jou gebruiksdata is uitgevee. Die deel van gebruik is af.</string>
+    <string name="lifecycle_delete_failed">Kon nie nou uitvee nie. Niks is verander nie. Probeer asseblief later weer.</string>
+</resources>
