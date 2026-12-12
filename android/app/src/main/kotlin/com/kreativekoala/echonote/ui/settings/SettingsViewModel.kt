@@ -43,7 +43,7 @@ class SettingsViewModel @Inject constructor(
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
 
     val autoLocation: StateFlow<Boolean> = settingsRepository.autoLocation
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), true)
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
 
     val transcriptionLanguage: StateFlow<TranscriptionLanguage> = settingsRepository.transcriptionLanguage
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), LanguageDefaults.forDevice(context))

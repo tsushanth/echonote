@@ -1,6 +1,9 @@
 package com.kreativekoala.echonote.data.repository
 
+import android.Manifest
 import android.content.Context
+import android.content.pm.PackageManager
+import androidx.core.content.ContextCompat
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
@@ -73,7 +76,22 @@ class SettingsRepository @Inject constructor(
     }
 
     val autoLocation: Flow<Boolean> = context.dataStore.data.map { prefs ->
-        prefs[Keys.AUTO_LOCATION] ?: true
+        resolveAutoLocation(prefs[Keys.AUTO_LOCATION], hasLocationPermission())
+    }
+
+    private fun hasLocationPermission(): Boolean =
+        ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_COARSE_LOCATION) ==
+            PackageManager.PERMISSION_GRANTED ||
+            ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_FINE_LOCATION) ==
+            PackageManager.PERMISSION_GRANTED
+
+    companion object {
+        /**
+         * A stored choice always wins. With no stored choice, follow whether location was already granted:
+         * existing users who allowed it keep their place names, new installs are not geotagged until they opt in.
+         */
+        fun resolveAutoLocation(stored: Boolean?, hasLocationPermission: Boolean): Boolean =
+            stored ?: hasLocationPermission
     }
 
     val transcriptionLanguage: Flow<TranscriptionLanguage> = context.dataStore.data.map { prefs ->
