@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Dovoli</string>
+    <string name="lifecycle_setting_title">Deli anonimne podatke o uporabi</string>
+    <string name="lifecycle_setting_desc">Enkrat na dan na naš strežnik pošlje naključni ID, različico aplikacije, model telefona, različico sistema Android, državo, jezik, kako pogosto odprete aplikacijo ter zadnji zaslon ali kodo napake. Nikoli ne pošlje vaših posnetkov ali prepisov. Omogoča tudi eno kratko vprašanje po težavi.</string>
+    <string name="lifecycle_prompt_title">Nekaj ne deluje?</string>
+    <string name="lifecycle_prompt_q_failure">Oprostite, nekaj je šlo narobe. Katera je za vas največja težava?</string>
+    <string name="lifecycle_prompt_q_return">Dobrodošli nazaj. Zakaj vas dlje časa ni bilo?</string>
+    <string name="lifecycle_prompt_note_hint">Povejte nam več (neobvezno). Ne vključite osebnih podatkov.</string>
+    <string name="lifecycle_prompt_send">Pošlji</string>
+    <string name="lifecycle_prompt_not_now">Ne zdaj</string>
+    <string name="lifecycle_prompt_never">Ne sprašuj več</string>
+    <string name="lifecycle_chip_lost">Posnetek ali prepis je izginil</string>
+    <string name="lifecycle_chip_slow">Deluje prepočasi</string>
+    <string name="lifecycle_chip_language">Moj jezik ne deluje dobro</string>
+    <string name="lifecycle_chip_other">Nekaj drugega</string>
+    <string name="lifecycle_chip_not_working">Ni delovalo dobro</string>
+    <string name="lifecycle_chip_other_app">Uporabljam drugo aplikacijo</string>
+    <string name="lifecycle_chip_not_needed">Ni mi bila potrebna</string>
+    <string name="lifecycle_notice_title">Anonimni podatki o uporabi</string>
+    <string name="lifecycle_notice_body_info">Enkrat na dan ClearVoice pošlje anonimne podatke o uporabi na naš lasten strežnik: naključni ID, ustvarjen v vašem telefonu, različico aplikacije, dan namestitve, model telefona in različico sistema Android, nastavitve države in jezika, število odprtij aplikacije ter zadnji zaslon ali kodo napake. Podatke uporabljamo za iskanje in odpravljanje težav. Nikoli ne pošiljamo vaših posnetkov, prepisov, naslovov ali lokacije. Če gre kaj narobe, vam lahko zastavimo tudi eno kratko vprašanje, na katerega vam ni treba odgovoriti. To lahko kadar koli izklopite v nastavitvah.</string>
+    <string name="lifecycle_notice_body_ask">Ali dovolite, da ClearVoice enkrat na dan pošlje anonimne podatke o uporabi na naš lasten strežnik: naključni ID, ustvarjen v vašem telefonu, različico aplikacije, dan namestitve, model telefona in različico sistema Android, nastavitve države in jezika, število odprtij aplikacije ter zadnji zaslon ali kodo napake. Podatke uporabljamo za iskanje in odpravljanje težav. Nikoli ne pošiljamo vaših posnetkov, prepisov, naslovov ali lokacije. Nič se ne pošlje, razen če tapnete Dovoli. Če gre kaj narobe, vam lahko zastavimo tudi eno kratko vprašanje, na katerega vam ni treba odgovoriti. To lahko kadar koli spremenite v nastavitvah.</string>
+    <string name="lifecycle_notice_ok">V redu</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Izbriši moje podatke o uporabi</string>
+    <string name="lifecycle_delete_subtitle">Odstrani anonimni zapis o uporabi, ki ga hranimo za to namestitev, in izklopi deljenje podatkov o uporabi.</string>
+    <string name="lifecycle_delete_id">ID namestitve: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Želite izbrisati podatke o uporabi?</string>
+    <string name="lifecycle_delete_confirm_body">S tem se z našega strežnika izbrišeta zapis o uporabi in vsi odgovori, shranjeni za ID namestitve %1$s, na tem telefonu pa se izklopi deljenje podatkov o uporabi. Tega ni mogoče razveljaviti.</string>
+    <string name="lifecycle_delete_confirm_ok">Izbriši</string>
+    <string name="lifecycle_delete_cancel">Prekliči</string>
+    <string name="lifecycle_delete_done">Vaši podatki o uporabi so izbrisani. Deljenje je izklopljeno.</string>
+    <string name="lifecycle_delete_failed">Trenutno brisanje ni uspelo. Nič ni spremenjeno. Poskusite znova pozneje.</string>
+</resources>

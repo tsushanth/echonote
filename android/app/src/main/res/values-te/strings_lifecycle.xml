@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">అనుమతించు</string>
+    <string name="lifecycle_setting_title">అజ్ఞాత వినియోగ సమాచారాన్ని షేర్ చేయండి</string>
+    <string name="lifecycle_setting_desc">రోజుకు ఒకసారి యాదృచ్ఛిక ఐడి, యాప్ వెర్షన్, ఫోన్ మోడల్, Android వెర్షన్, దేశం, భాష, మీరు యాప్‌ను ఎంత తరచుగా తెరుస్తారు, చివరి స్క్రీన్ లేదా ఎర్రర్ కోడ్‌ను మా సర్వర్‌కు పంపుతుంది. మీ రికార్డింగ్‌లు లేదా ట్రాన్స్‌క్రిప్ట్‌లను ఎప్పటికీ పంపదు. సమస్య తర్వాత ఒక చిన్న ప్రశ్నను కూడా అనుమతిస్తుంది.</string>
+    <string name="lifecycle_prompt_title">ఏదైనా పని చేయడం లేదా?</string>
+    <string name="lifecycle_prompt_q_failure">క్షమించండి, ఏదో తప్పు జరిగింది. మీకు అతిపెద్ద సమస్య ఏమిటి?</string>
+    <string name="lifecycle_prompt_q_return">తిరిగి స్వాగతం. మిమ్మల్ని దూరంగా ఉంచినది ఏమిటి?</string>
+    <string name="lifecycle_prompt_note_hint">మరింత చెప్పండి (ఐచ్ఛికం). దయచేసి వ్యక్తిగత వివరాలను చేర్చవద్దు.</string>
+    <string name="lifecycle_prompt_send">పంపు</string>
+    <string name="lifecycle_prompt_not_now">ఇప్పుడు కాదు</string>
+    <string name="lifecycle_prompt_never">మళ్లీ అడగవద్దు</string>
+    <string name="lifecycle_chip_lost">నేను ఒక రికార్డింగ్ లేదా ట్రాన్స్‌క్రిప్ట్‌ను కోల్పోయాను</string>
+    <string name="lifecycle_chip_slow">ఇది చాలా నెమ్మదిగా ఉంది</string>
+    <string name="lifecycle_chip_language">నా భాష సరిగా పని చేయడం లేదు</string>
+    <string name="lifecycle_chip_other">మరేదైనా</string>
+    <string name="lifecycle_chip_not_working">ఇది సరిగా పని చేయలేదు</string>
+    <string name="lifecycle_chip_other_app">నేను మరో యాప్ వాడుతున్నాను</string>
+    <string name="lifecycle_chip_not_needed">నాకు ఇది అవసరం లేదు</string>
+    <string name="lifecycle_notice_title">అజ్ఞాత వినియోగ సమాచారం</string>
+    <string name="lifecycle_notice_body_info">రోజుకు ఒకసారి, ClearVoice అజ్ఞాత వినియోగ సమాచారాన్ని మా సొంత సర్వర్‌కు పంపుతుంది: మీ ఫోన్‌లో రూపొందించిన యాదృచ్ఛిక ID, యాప్ వెర్షన్, మీరు ఇన్‌స్టాల్ చేసిన రోజు, మీ ఫోన్ మోడల్ మరియు Android వెర్షన్, మీ దేశం మరియు భాష సెట్టింగ్‌లు, మీరు యాప్‌ను ఎన్నిసార్లు తెరిచారు, చివరి స్క్రీన్ లేదా ఎర్రర్ కోడ్. సమస్యలను కనుగొని పరిష్కరించడానికి మేము దీన్ని ఉపయోగిస్తాము. మీ రికార్డింగ్‌లు, ట్రాన్స్‌క్రిప్ట్‌లు, శీర్షికలు లేదా లొకేషన్‌ను మేము ఎప్పుడూ పంపము. ఏదైనా తప్పు జరిగితే, మీరు దాటవేయగల ఒక చిన్న ప్రశ్నను కూడా మేము అడగవచ్చు. మీరు దీన్ని ఎప్పుడైనా సెట్టింగ్‌లలో ఆఫ్ చేయవచ్చు.</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice రోజుకు ఒకసారి అజ్ఞాత వినియోగ సమాచారాన్ని మా సొంత సర్వర్‌కు పంపడానికి అనుమతించండి: మీ ఫోన్‌లో రూపొందించిన యాదృచ్ఛిక ID, యాప్ వెర్షన్, మీరు ఇన్‌స్టాల్ చేసిన రోజు, మీ ఫోన్ మోడల్ మరియు Android వెర్షన్, మీ దేశం మరియు భాష సెట్టింగ్‌లు, మీరు యాప్‌ను ఎన్నిసార్లు తెరిచారు, చివరి స్క్రీన్ లేదా ఎర్రర్ కోడ్. సమస్యలను కనుగొని పరిష్కరించడానికి మేము దీన్ని ఉపయోగిస్తాము. మీ రికార్డింగ్‌లు, ట్రాన్స్‌క్రిప్ట్‌లు, శీర్షికలు లేదా లొకేషన్‌ను మేము ఎప్పుడూ పంపము. మీరు అనుమతించు నొక్కితే తప్ప ఏదీ పంపబడదు. ఏదైనా తప్పు జరిగితే, మీరు దాటవేయగల ఒక చిన్న ప్రశ్నను కూడా మేము అడగవచ్చు. మీరు దీన్ని ఎప్పుడైనా సెట్టింగ్‌లలో మార్చవచ్చు.</string>
+    <string name="lifecycle_notice_ok">సరే</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">నా వినియోగ డేటాను తొలగించు</string>
+    <string name="lifecycle_delete_subtitle">ఈ ఇన్‌స్టాల్ కోసం మా వద్ద ఉన్న అనామక వినియోగ రికార్డును తొలగించి, వినియోగ షేరింగ్‌ను ఆఫ్ చేస్తుంది.</string>
+    <string name="lifecycle_delete_id">ఇన్‌స్టాల్ ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">వినియోగ డేటాను తొలగించాలా?</string>
+    <string name="lifecycle_delete_confirm_body">ఇది ఇన్‌స్టాల్ ID %1$s కోసం మా సర్వర్‌లో ఉన్న వినియోగ రికార్డును మరియు ఏవైనా సమాధానాలను తొలగించి, ఈ ఫోన్‌లో వినియోగ షేరింగ్‌ను ఆఫ్ చేస్తుంది. దీన్ని రద్దు చేయలేరు.</string>
+    <string name="lifecycle_delete_confirm_ok">తొలగించు</string>
+    <string name="lifecycle_delete_cancel">రద్దు చేయి</string>
+    <string name="lifecycle_delete_done">మీ వినియోగ డేటా తొలగించబడింది. వినియోగ షేరింగ్ ఆఫ్‌లో ఉంది.</string>
+    <string name="lifecycle_delete_failed">ఇప్పుడు తొలగించడం సాధ్యపడలేదు. ఏదీ మారలేదు. దయచేసి తర్వాత మళ్లీ ప్రయత్నించండి.</string>
+</resources>

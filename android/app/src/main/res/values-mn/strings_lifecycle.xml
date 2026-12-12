@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Зөвшөөрөх</string>
+    <string name="lifecycle_setting_title">Нэргүй хэрэглээний мэдээлэл хуваалцах</string>
+    <string name="lifecycle_setting_desc">Өдөрт нэг удаа манай сервер рүү санамсаргүй ID, аппын хувилбар, утасны загвар, Android хувилбар, улс, хэл, аппыг хэр олон нээсэн тоо, сүүлийн дэлгэц эсвэл алдааны кодыг илгээнэ. Таны бичлэг, текст хөрвүүлгийг хэзээ ч илгээхгүй. Мөн асуудлын дараа нэг богино асуулт асуухыг зөвшөөрнө.</string>
+    <string name="lifecycle_prompt_title">Ямар нэг зүйл ажиллахгүй байна уу?</string>
+    <string name="lifecycle_prompt_q_failure">Уучлаарай, ямар нэг зүйл буруу боллоо. Танд хамгийн том асуудал юу вэ?</string>
+    <string name="lifecycle_prompt_q_return">Тавтай морилно уу. Таныг юу холдуулсан бэ?</string>
+    <string name="lifecycle_prompt_note_hint">Илүү ихийг хэлнэ үү (заавал биш). Хувийн мэдээлэл оруулахгүй байхыг хүсье.</string>
+    <string name="lifecycle_prompt_send">Илгээх</string>
+    <string name="lifecycle_prompt_not_now">Одоохондоо биш</string>
+    <string name="lifecycle_prompt_never">Дахин битгий асуу</string>
+    <string name="lifecycle_chip_lost">Би бичлэг эсвэл текст хөрвүүлгээ алдсан</string>
+    <string name="lifecycle_chip_slow">Хэтэрхий удаан байна</string>
+    <string name="lifecycle_chip_language">Миний хэл сайн ажилладаггүй</string>
+    <string name="lifecycle_chip_other">Өөр зүйл</string>
+    <string name="lifecycle_chip_not_working">Сайн ажиллаагүй</string>
+    <string name="lifecycle_chip_other_app">Би өөр апп ашигладаг</string>
+    <string name="lifecycle_chip_not_needed">Надад хэрэггүй байсан</string>
+    <string name="lifecycle_notice_title">Нэргүй хэрэглээний мэдээлэл</string>
+    <string name="lifecycle_notice_body_info">ClearVoice өдөрт нэг удаа нэргүй хэрэглээний мэдээллийг манай өөрийн сервер рүү илгээнэ: таны утсанд үүсгэсэн санамсаргүй ID, аппын хувилбар, суулгасан өдөр, утасны загвар болон Android хувилбар, улс болон хэлний тохиргоо, аппыг хэдэн удаа нээсэн тоо, сүүлийн дэлгэц эсвэл алдааны код. Бид үүнийг асуудлыг олж засахад ашигладаг. Бид таны бичлэг, транскрипт, гарчиг, байршлыг хэзээ ч илгээдэггүй. Хэрэв ямар нэг зүйл буруу болбол, бид таны алгасаж болох нэг богино асуулт асууж магадгүй. Та үүнийг Тохиргоонд хэдийд ч унтрааж болно.</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice-д өдөрт нэг удаа нэргүй хэрэглээний мэдээллийг манай өөрийн сервер рүү илгээхийг зөвшөөрнө үү: таны утсанд үүсгэсэн санамсаргүй ID, аппын хувилбар, суулгасан өдөр, утасны загвар болон Android хувилбар, улс болон хэлний тохиргоо, аппыг хэдэн удаа нээсэн тоо, сүүлийн дэлгэц эсвэл алдааны код. Бид үүнийг асуудлыг олж засахад ашигладаг. Бид таны бичлэг, транскрипт, гарчиг, байршлыг хэзээ ч илгээдэггүй. Та Зөвшөөрөх дээр товшихгүй бол юу ч илгээгдэхгүй. Хэрэв ямар нэг зүйл буруу болбол, бид таны алгасаж болох нэг богино асуулт асууж магадгүй. Та үүнийг Тохиргоонд хэдийд ч өөрчилж болно.</string>
+    <string name="lifecycle_notice_ok">За</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Миний ашиглалтын өгөгдлийг устгах</string>
+    <string name="lifecycle_delete_subtitle">Энэ суулгацад зориулж хадгалсан нэргүй ашиглалтын бүртгэлийг устгаж, ашиглалтын өгөгдөл хуваалцахыг унтраана.</string>
+    <string name="lifecycle_delete_id">Суулгацын ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Ашиглалтын өгөгдлийг устгах уу?</string>
+    <string name="lifecycle_delete_confirm_body">Энэ нь манай серверээс суулгацын ID %1$s-д хадгалсан ашиглалтын бүртгэл болон бүх хариултыг устгаж, энэ утсан дээр ашиглалтын өгөгдөл хуваалцахыг унтраана. Үүнийг буцаах боломжгүй.</string>
+    <string name="lifecycle_delete_confirm_ok">Устгах</string>
+    <string name="lifecycle_delete_cancel">Цуцлах</string>
+    <string name="lifecycle_delete_done">Таны ашиглалтын өгөгдөл устгагдлаа. Хуваалцах унтарсан.</string>
+    <string name="lifecycle_delete_failed">Одоо устгаж чадсангүй. Юу ч өөрчлөгдөөгүй. Дараа дахин оролдоно уу.</string>
+</resources>

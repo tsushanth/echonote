@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Povolit</string>
+    <string name="lifecycle_setting_title">Sdílet anonymní informace o používání</string>
+    <string name="lifecycle_setting_desc">Jednou denně odešle na náš server náhodné ID, verzi aplikace, model telefonu, verzi systému Android, zemi, jazyk, jak často aplikaci otevíráte a poslední obrazovku nebo kód chyby. Nikdy vaše nahrávky ani přepisy. Umožňuje také jednu krátkou otázku po problému.</string>
+    <string name="lifecycle_prompt_title">Něco nefunguje?</string>
+    <string name="lifecycle_prompt_q_failure">Omlouváme se, něco se pokazilo. Jaký je pro vás největší problém?</string>
+    <string name="lifecycle_prompt_q_return">Vítejte zpět. Co vás odradilo?</string>
+    <string name="lifecycle_prompt_note_hint">Řekněte nám víc (volitelné). Neuvádějte prosím osobní údaje.</string>
+    <string name="lifecycle_prompt_send">Odeslat</string>
+    <string name="lifecycle_prompt_not_now">Teď ne</string>
+    <string name="lifecycle_prompt_never">Už se neptat</string>
+    <string name="lifecycle_chip_lost">Ztratil(a) jsem nahrávku nebo přepis</string>
+    <string name="lifecycle_chip_slow">Je to příliš pomalé</string>
+    <string name="lifecycle_chip_language">Můj jazyk nefunguje dobře</string>
+    <string name="lifecycle_chip_other">Něco jiného</string>
+    <string name="lifecycle_chip_not_working">Nefungovalo to dobře</string>
+    <string name="lifecycle_chip_other_app">Používám jinou aplikaci</string>
+    <string name="lifecycle_chip_not_needed">Nepotřeboval(a) jsem to</string>
+    <string name="lifecycle_notice_title">Anonymní informace o používání</string>
+    <string name="lifecycle_notice_body_info">Jednou denně ClearVoice odesílá anonymní informace o používání na náš vlastní server: náhodné ID vytvořené ve vašem telefonu, verzi aplikace, den instalace, model telefonu a verzi systému Android, nastavení země a jazyka, kolikrát jste aplikaci otevřeli a poslední obrazovku nebo kód chyby. Používáme je k hledání a opravě problémů. Nikdy neodesíláme vaše nahrávky, přepisy, názvy ani polohu. Pokud se něco pokazí, můžeme vám také položit jednu krátkou otázku, kterou můžete přeskočit. Můžete to kdykoli vypnout v Nastavení.</string>
+    <string name="lifecycle_notice_body_ask">Povolte aplikaci ClearVoice jednou denně odesílat anonymní informace o používání na náš vlastní server: náhodné ID vytvořené ve vašem telefonu, verzi aplikace, den instalace, model telefonu a verzi systému Android, nastavení země a jazyka, kolikrát jste aplikaci otevřeli a poslední obrazovku nebo kód chyby. Používáme je k hledání a opravě problémů. Nikdy neodesíláme vaše nahrávky, přepisy, názvy ani polohu. Dokud nepoklepete na Povolit, nic se neodesílá. Pokud se něco pokazí, můžeme vám také položit jednu krátkou otázku, kterou můžete přeskočit. Můžete to kdykoli změnit v Nastavení.</string>
+    <string name="lifecycle_notice_ok">Rozumím</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Smazat moje data o používání</string>
+    <string name="lifecycle_delete_subtitle">Odstraní anonymní záznam o používání, který o této instalaci uchováváme, a vypne sdílení dat o používání.</string>
+    <string name="lifecycle_delete_id">ID instalace: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Smazat data o používání?</string>
+    <string name="lifecycle_delete_confirm_body">Tím se z našeho serveru smaže záznam o používání a všechny odpovědi uchované pro ID instalace %1$s a vypne se sdílení dat o používání v tomto telefonu. Nelze to vrátit zpět.</string>
+    <string name="lifecycle_delete_confirm_ok">Smazat</string>
+    <string name="lifecycle_delete_cancel">Zrušit</string>
+    <string name="lifecycle_delete_done">Vaše data o používání byla smazána. Sdílení je vypnuto.</string>
+    <string name="lifecycle_delete_failed">Nyní nelze smazat. Nic se nezměnilo. Zkuste to prosím později.</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Ruhusu</string>
+    <string name="lifecycle_setting_title">Shiriki taarifa zisizotambulisha za matumizi</string>
+    <string name="lifecycle_setting_desc">Mara moja kwa siku, hutuma kitambulisho cha nasibu, toleo la programu, modeli ya simu, toleo la Android, nchi, lugha, mara ngapi unafungua programu na skrini ya mwisho au msimbo wa hitilafu kwenye seva yetu. Kamwe rekodi au nakala zako za maandishi. Pia inaruhusu swali moja fupi baada ya tatizo.</string>
+    <string name="lifecycle_prompt_title">Kuna kitu hakifanyi kazi?</string>
+    <string name="lifecycle_prompt_q_failure">Samahani, kuna kitu kimeharibika. Tatizo kubwa zaidi kwako ni lipi?</string>
+    <string name="lifecycle_prompt_q_return">Karibu tena. Ni nini kilikuweka mbali?</string>
+    <string name="lifecycle_prompt_note_hint">Tuambie zaidi (si lazima). Tafadhali usiweke taarifa binafsi.</string>
+    <string name="lifecycle_prompt_send">Tuma</string>
+    <string name="lifecycle_prompt_not_now">Si sasa</string>
+    <string name="lifecycle_prompt_never">Usiniulize tena</string>
+    <string name="lifecycle_chip_lost">Nilipoteza rekodi au nakala ya maandishi</string>
+    <string name="lifecycle_chip_slow">Ni polepole mno</string>
+    <string name="lifecycle_chip_language">Lugha yangu haifanyi kazi vizuri</string>
+    <string name="lifecycle_chip_other">Kitu kingine</string>
+    <string name="lifecycle_chip_not_working">Haikuwa ikifanya kazi vizuri</string>
+    <string name="lifecycle_chip_other_app">Natumia programu nyingine</string>
+    <string name="lifecycle_chip_not_needed">Sikuihitaji</string>
+    <string name="lifecycle_notice_title">Taarifa zisizo na jina za matumizi</string>
+    <string name="lifecycle_notice_body_info">Mara moja kwa siku, ClearVoice hutuma taarifa zisizo na jina za matumizi kwenye seva yetu wenyewe: kitambulisho cha nasibu kilichotengenezwa kwenye simu yako, toleo la programu, siku uliyoisakinisha, modeli ya simu yako na toleo la Android, mipangilio ya nchi na lugha, idadi ya mara ulizofungua programu, na skrini ya mwisho au msimbo wa hitilafu. Tunazitumia kutafuta na kurekebisha matatizo. Hatutumi kamwe rekodi zako, nakala za maandishi, vichwa vya rekodi au eneo lako. Jambo likienda vibaya, huenda pia tukakuuliza swali moja fupi ambalo unaweza kulirukia. Unaweza kuzima hili wakati wowote katika Mipangilio.</string>
+    <string name="lifecycle_notice_body_ask">Ruhusu ClearVoice itume taarifa zisizo na jina za matumizi kwenye seva yetu wenyewe mara moja kwa siku: kitambulisho cha nasibu kilichotengenezwa kwenye simu yako, toleo la programu, siku uliyoisakinisha, modeli ya simu yako na toleo la Android, mipangilio ya nchi na lugha, idadi ya mara ulizofungua programu, na skrini ya mwisho au msimbo wa hitilafu. Tunazitumia kutafuta na kurekebisha matatizo. Hatutumi kamwe rekodi zako, nakala za maandishi, vichwa vya rekodi au eneo lako. Hakuna kitakachotumwa isipokuwa ukigusa Ruhusu. Jambo likienda vibaya, huenda pia tukakuuliza swali moja fupi ambalo unaweza kulirukia. Unaweza kubadilisha hili wakati wowote katika Mipangilio.</string>
+    <string name="lifecycle_notice_ok">Sawa</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Futa data yangu ya matumizi</string>
+    <string name="lifecycle_delete_subtitle">Huondoa rekodi ya matumizi isiyo na jina tunayoshikilia kwa usakinishaji huu na kuzima kushiriki matumizi.</string>
+    <string name="lifecycle_delete_id">Kitambulisho cha usakinishaji: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Ufute data ya matumizi?</string>
+    <string name="lifecycle_delete_confirm_body">Hii inafuta rekodi ya matumizi na majibu yoyote tunayoshikilia kwa kitambulisho cha usakinishaji %1$s kutoka kwenye seva yetu na kuzima kushiriki matumizi kwenye simu hii. Haiwezi kutenduliwa.</string>
+    <string name="lifecycle_delete_confirm_ok">Futa</string>
+    <string name="lifecycle_delete_cancel">Ghairi</string>
+    <string name="lifecycle_delete_done">Data yako ya matumizi imefutwa. Kushiriki matumizi kumezimwa.</string>
+    <string name="lifecycle_delete_failed">Haikuweza kufuta sasa. Hakuna kilichobadilishwa. Tafadhali jaribu tena baadaye.</string>
+</resources>

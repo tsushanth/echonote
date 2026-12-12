@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Dopusti</string>
+    <string name="lifecycle_setting_title">Dijeli anonimne podatke o korištenju</string>
+    <string name="lifecycle_setting_desc">Jednom dnevno šalje na naš poslužitelj nasumični ID, verziju aplikacije, model telefona, verziju sustava Android, državu, jezik, koliko često otvarate aplikaciju te posljednji zaslon ili kôd pogreške. Nikada vaše snimke ni transkripte. Omogućuje i jedno kratko pitanje nakon problema.</string>
+    <string name="lifecycle_prompt_title">Nešto ne radi?</string>
+    <string name="lifecycle_prompt_q_failure">Žao nam je, nešto je pošlo po zlu. Koji vam je najveći problem?</string>
+    <string name="lifecycle_prompt_q_return">Dobro došli natrag. Što vas je držalo podalje?</string>
+    <string name="lifecycle_prompt_note_hint">Recite nam više (neobavezno). Molimo ne unosite osobne podatke.</string>
+    <string name="lifecycle_prompt_send">Pošalji</string>
+    <string name="lifecycle_prompt_not_now">Ne sada</string>
+    <string name="lifecycle_prompt_never">Ne pitaj ponovno</string>
+    <string name="lifecycle_chip_lost">Izgubio/la sam snimku ili transkript</string>
+    <string name="lifecycle_chip_slow">Prespor je</string>
+    <string name="lifecycle_chip_language">Moj jezik ne radi dobro</string>
+    <string name="lifecycle_chip_other">Nešto drugo</string>
+    <string name="lifecycle_chip_not_working">Nije radilo dobro</string>
+    <string name="lifecycle_chip_other_app">Koristim drugu aplikaciju</string>
+    <string name="lifecycle_chip_not_needed">Nije mi trebalo</string>
+    <string name="lifecycle_notice_title">Anonimni podaci o korištenju</string>
+    <string name="lifecycle_notice_body_info">Jednom dnevno ClearVoice šalje anonimne podatke o korištenju na naš vlastiti poslužitelj: nasumični ID stvoren na vašem telefonu, verziju aplikacije, dan instalacije, model vašeg telefona i verziju sustava Android, postavke zemlje i jezika, koliko ste puta otvorili aplikaciju te zadnji zaslon ili šifru pogreške. Koristimo ih za pronalaženje i ispravljanje problema. Nikada ne šaljemo vaše snimke, transkripte, naslove ni lokaciju. Ako nešto pođe po zlu, mogli bismo vam postaviti i jedno kratko pitanje koje možete preskočiti. To možete isključiti u bilo kojem trenutku u Postavkama.</string>
+    <string name="lifecycle_notice_body_ask">Dopuštate li da ClearVoice jednom dnevno šalje anonimne podatke o korištenju na naš vlastiti poslužitelj: nasumični ID stvoren na vašem telefonu, verziju aplikacije, dan instalacije, model vašeg telefona i verziju sustava Android, postavke zemlje i jezika, koliko ste puta otvorili aplikaciju te zadnji zaslon ili šifru pogreške. Koristimo ih za pronalaženje i ispravljanje problema. Nikada ne šaljemo vaše snimke, transkripte, naslove ni lokaciju. Ništa se ne šalje dok ne dodirnete Dopusti. Ako nešto pođe po zlu, mogli bismo vam postaviti i jedno kratko pitanje koje možete preskočiti. To možete promijeniti u bilo kojem trenutku u Postavkama.</string>
+    <string name="lifecycle_notice_ok">U redu</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Izbriši moje podatke o korištenju</string>
+    <string name="lifecycle_delete_subtitle">Uklanja anonimni zapis o korištenju koji čuvamo za ovu instalaciju i isključuje dijeljenje podataka o korištenju.</string>
+    <string name="lifecycle_delete_id">ID instalacije: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Izbrisati podatke o korištenju?</string>
+    <string name="lifecycle_delete_confirm_body">Ovo briše zapis o korištenju i sve odgovore koje čuvamo za ID instalacije %1$s na našem poslužitelju i isključuje dijeljenje podataka o korištenju na ovom telefonu. Ovo se ne može poništiti.</string>
+    <string name="lifecycle_delete_confirm_ok">Izbriši</string>
+    <string name="lifecycle_delete_cancel">Odustani</string>
+    <string name="lifecycle_delete_done">Vaši podaci o korištenju su izbrisani. Dijeljenje je isključeno.</string>
+    <string name="lifecycle_delete_failed">Trenutačno nije moguće izbrisati. Ništa nije promijenjeno. Pokušajte ponovno kasnije.</string>
+</resources>

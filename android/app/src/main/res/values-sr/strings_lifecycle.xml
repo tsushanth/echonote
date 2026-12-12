@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Дозволи</string>
+    <string name="lifecycle_setting_title">Дели анонимне податке о коришћењу</string>
+    <string name="lifecycle_setting_desc">Једном дневно шаље на наш сервер насумични ИД, верзију апликације, модел телефона, верзију система Android, државу, језик, колико често отварате апликацију и последњи екран или код грешке. Никада ваше снимке или транскрипте. Омогућава и једно кратко питање након проблема.</string>
+    <string name="lifecycle_prompt_title">Нешто не ради?</string>
+    <string name="lifecycle_prompt_q_failure">Жао нам је, нешто је пошло наопако. Који је највећи проблем за вас?</string>
+    <string name="lifecycle_prompt_q_return">Добро дошли назад. Шта вас је држало подаље?</string>
+    <string name="lifecycle_prompt_note_hint">Реците нам више (необавезно). Молимо вас да не уносите личне податке.</string>
+    <string name="lifecycle_prompt_send">Пошаљи</string>
+    <string name="lifecycle_prompt_not_now">Не сада</string>
+    <string name="lifecycle_prompt_never">Не питај поново</string>
+    <string name="lifecycle_chip_lost">Нестао ми је снимак или транскрипт</string>
+    <string name="lifecycle_chip_slow">Прелагано је</string>
+    <string name="lifecycle_chip_language">Мој језик не ради добро</string>
+    <string name="lifecycle_chip_other">Нешто друго</string>
+    <string name="lifecycle_chip_not_working">Није радило добро</string>
+    <string name="lifecycle_chip_other_app">Користим другу апликацију</string>
+    <string name="lifecycle_chip_not_needed">Није ми било потребно</string>
+    <string name="lifecycle_notice_title">Анонимни подаци о коришћењу</string>
+    <string name="lifecycle_notice_body_info">Једном дневно ClearVoice шаље анонимне податке о коришћењу на наш сопствени сервер: насумични ИД направљен на вашем телефону, верзију апликације, дан инсталације, модел телефона и верзију система Android, подешавања земље и језика, колико пута сте отворили апликацију и последњи екран или шифру грешке. Користимо их да бисмо пронашли и отклонили проблеме. Никада не шаљемо ваше снимке, транскрипте, наслове или локацију. Ако нешто пође по злу, можемо вам поставити и једно кратко питање које можете да прескочите. Ово можете да искључите у било ком тренутку у Подешавањима.</string>
+    <string name="lifecycle_notice_body_ask">Дозволите ли да ClearVoice једном дневно шаље анонимне податке о коришћењу на наш сопствени сервер: насумични ИД направљен на вашем телефону, верзију апликације, дан инсталације, модел телефона и верзију система Android, подешавања земље и језика, колико пута сте отворили апликацију и последњи екран или шифру грешке. Користимо их да бисмо пронашли и отклонили проблеме. Никада не шаљемо ваше снимке, транскрипте, наслове или локацију. Ништа се не шаље осим ако не додирнете Дозволи. Ако нешто пође по злу, можемо вам поставити и једно кратко питање које можете да прескочите. Ово можете да промените у било ком тренутку у Подешавањима.</string>
+    <string name="lifecycle_notice_ok">У реду</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Избриши моје податке о коришћењу</string>
+    <string name="lifecycle_delete_subtitle">Уклања анонимни запис о коришћењу који чувамо за ову инсталацију и искључује дељење података о коришћењу.</string>
+    <string name="lifecycle_delete_id">ИД инсталације: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Избрисати податке о коришћењу?</string>
+    <string name="lifecycle_delete_confirm_body">Ово брише са нашег сервера запис о коришћењу и све одговоре које чувамо за ИД инсталације %1$s и искључује дељење података о коришћењу на овом телефону. Ово се не може поништити.</string>
+    <string name="lifecycle_delete_confirm_ok">Избриши</string>
+    <string name="lifecycle_delete_cancel">Откажи</string>
+    <string name="lifecycle_delete_done">Ваши подаци о коришћењу су избрисани. Дељење је искључено.</string>
+    <string name="lifecycle_delete_failed">Тренутно није могуће избрисати. Ништа није промењено. Покушајте поново касније.</string>
+</resources>

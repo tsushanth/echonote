@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">לאפשר</string>
+    <string name="lifecycle_setting_title">שיתוף מידע שימוש אנונימי</string>
+    <string name="lifecycle_setting_desc">פעם ביום שולח לשרת שלנו מזהה אקראי, גרסת אפליקציה, דגם טלפון, גרסת Android, מדינה, שפה, באיזו תדירות אתם פותחים את האפליקציה, והמסך האחרון או קוד השגיאה. לעולם לא את ההקלטות או התמלולים שלכם. מאפשר גם שאלה קצרה אחת לאחר בעיה.</string>
+    <string name="lifecycle_prompt_title">משהו לא עובד?</string>
+    <string name="lifecycle_prompt_q_failure">מצטערים, משהו השתבש. מהי הבעיה הגדולה ביותר עבורכם?</string>
+    <string name="lifecycle_prompt_q_return">ברוכים השבים. מה הרחיק אתכם?</string>
+    <string name="lifecycle_prompt_note_hint">ספרו לנו עוד (לא חובה). נא לא לכלול פרטים אישיים.</string>
+    <string name="lifecycle_prompt_send">שליחה</string>
+    <string name="lifecycle_prompt_not_now">לא עכשיו</string>
+    <string name="lifecycle_prompt_never">לא לשאול שוב</string>
+    <string name="lifecycle_chip_lost">איבדתי הקלטה או תמלול</string>
+    <string name="lifecycle_chip_slow">זה איטי מדי</string>
+    <string name="lifecycle_chip_language">השפה שלי לא עובדת טוב</string>
+    <string name="lifecycle_chip_other">משהו אחר</string>
+    <string name="lifecycle_chip_not_working">זה לא עבד טוב</string>
+    <string name="lifecycle_chip_other_app">אני משתמש באפליקציה אחרת</string>
+    <string name="lifecycle_chip_not_needed">לא הייתי צריך את זה</string>
+    <string name="lifecycle_notice_title">מידע שימוש אנונימי</string>
+    <string name="lifecycle_notice_body_info">פעם ביום, ClearVoice שולחת מידע שימוש אנונימי לשרת שלנו: מזהה אקראי שנוצר בטלפון שלך, גרסת האפליקציה, היום שבו התקנת אותה, דגם הטלפון וגרסת Android, הגדרות המדינה והשפה, מספר הפעמים שפתחת את האפליקציה, והמסך האחרון או קוד השגיאה. אנחנו משתמשים בו כדי לאתר ולתקן בעיות. אנחנו לעולם לא שולחים את ההקלטות, התמלולים, הכותרות או המיקום שלך. אם משהו משתבש, ייתכן שנשאל אותך גם שאלה קצרה אחת שאפשר לדלג עליה. אפשר לכבות זאת בכל עת בהגדרות.</string>
+    <string name="lifecycle_notice_body_ask">לאפשר ל-ClearVoice לשלוח מידע שימוש אנונימי לשרת שלנו פעם ביום: מזהה אקראי שנוצר בטלפון שלך, גרסת האפליקציה, היום שבו התקנת אותה, דגם הטלפון וגרסת Android, הגדרות המדינה והשפה, מספר הפעמים שפתחת את האפליקציה, והמסך האחרון או קוד השגיאה. אנחנו משתמשים בו כדי לאתר ולתקן בעיות. אנחנו לעולם לא שולחים את ההקלטות, התמלולים, הכותרות או המיקום שלך. שום דבר לא יישלח אלא אם תקיש על אפשר. אם משהו משתבש, ייתכן שנשאל אותך גם שאלה קצרה אחת שאפשר לדלג עליה. אפשר לשנות זאת בכל עת בהגדרות.</string>
+    <string name="lifecycle_notice_ok">אישור</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">מחק את נתוני השימוש שלי</string>
+    <string name="lifecycle_delete_subtitle">מסיר את רשומת השימוש האנונימית שאנו שומרים עבור ההתקנה הזו ומכבה את שיתוף נתוני השימוש.</string>
+    <string name="lifecycle_delete_id">מזהה התקנה: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">למחוק את נתוני השימוש?</string>
+    <string name="lifecycle_delete_confirm_body">פעולה זו מוחקת מהשרת שלנו את רשומת השימוש וכל תשובה ששמרנו עבור מזהה ההתקנה %1$s, ומכבה את שיתוף נתוני השימוש בטלפון הזה. אי אפשר לבטל פעולה זו.</string>
+    <string name="lifecycle_delete_confirm_ok">מחק</string>
+    <string name="lifecycle_delete_cancel">ביטול</string>
+    <string name="lifecycle_delete_done">נתוני השימוש שלך נמחקו. שיתוף נתוני השימוש כבוי.</string>
+    <string name="lifecycle_delete_failed">לא ניתן למחוק כרגע. דבר לא השתנה. נסה שוב מאוחר יותר.</string>
+</resources>

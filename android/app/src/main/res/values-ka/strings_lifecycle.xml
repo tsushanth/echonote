@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">დაშვება</string>
+    <string name="lifecycle_setting_title">ანონიმური გამოყენების ინფორმაციის გაზიარება</string>
+    <string name="lifecycle_setting_desc">დღეში ერთხელ ჩვენს სერვერზე აგზავნის შემთხვევით ID-ს, აპის ვერსიას, ტელეფონის მოდელს, Android-ის ვერსიას, ქვეყანას, ენას, რამდენად ხშირად ხსნით აპს და ბოლო ეკრანს ან შეცდომის კოდს. არასოდეს თქვენს ჩანაწერებს ან ტრანსკრიპტებს. ასევე უშვებს ერთ მოკლე კითხვას პრობლემის შემდეგ.</string>
+    <string name="lifecycle_prompt_title">რამე არ მუშაობს?</string>
+    <string name="lifecycle_prompt_q_failure">ბოდიში, რაღაც არასწორად წავიდა. რა არის თქვენთვის ყველაზე დიდი პრობლემა?</string>
+    <string name="lifecycle_prompt_q_return">კეთილი იყოს თქვენი დაბრუნება. რამ გაგაშორათ?</string>
+    <string name="lifecycle_prompt_note_hint">მოგვიყევით მეტი (არასავალდებულო). გთხოვთ, პირადი მონაცემები არ მიუთითოთ.</string>
+    <string name="lifecycle_prompt_send">გაგზავნა</string>
+    <string name="lifecycle_prompt_not_now">ახლა არა</string>
+    <string name="lifecycle_prompt_never">აღარ მკითხოთ</string>
+    <string name="lifecycle_chip_lost">დამეკარგა ჩანაწერი ან ტრანსკრიპტი</string>
+    <string name="lifecycle_chip_slow">ძალიან ნელია</string>
+    <string name="lifecycle_chip_language">ჩემს ენაზე კარგად არ მუშაობს</string>
+    <string name="lifecycle_chip_other">სხვა რამ</string>
+    <string name="lifecycle_chip_not_working">კარგად არ მუშაობდა</string>
+    <string name="lifecycle_chip_other_app">სხვა აპს ვიყენებ</string>
+    <string name="lifecycle_chip_not_needed">არ მჭირდებოდა</string>
+    <string name="lifecycle_notice_title">ანონიმური გამოყენების ინფორმაცია</string>
+    <string name="lifecycle_notice_body_info">დღეში ერთხელ ClearVoice ჩვენს საკუთარ სერვერზე აგზავნის ანონიმური გამოყენების ინფორმაციას: თქვენს ტელეფონზე შექმნილ შემთხვევით ID-ს, აპის ვერსიას, ინსტალაციის დღეს, ტელეფონის მოდელს და Android-ის ვერსიას, ქვეყნისა და ენის პარამეტრებს, აპის გახსნის რაოდენობას და ბოლო ეკრანს ან შეცდომის კოდს. ამას ვიყენებთ პრობლემების აღმოსაჩენად და გამოსასწორებლად. ჩვენ არასოდეს ვგზავნით თქვენს ჩანაწერებს, ტრანსკრიპტებს, სათაურებს ან მდებარეობას. თუ რამე არასწორად წარიმართა, შეიძლება ერთი მოკლე კითხვაც დაგისვათ, რომელსაც შეგიძლიათ გამოტოვოთ. ამის გამორთვა ნებისმიერ დროს შეგიძლიათ პარამეტრებში.</string>
+    <string name="lifecycle_notice_body_ask">ნება დართეთ ClearVoice-ს, დღეში ერთხელ გააგზავნოს ანონიმური გამოყენების ინფორმაცია ჩვენს საკუთარ სერვერზე: თქვენს ტელეფონზე შექმნილი შემთხვევითი ID, აპის ვერსია, ინსტალაციის დღე, ტელეფონის მოდელი და Android-ის ვერსია, ქვეყნისა და ენის პარამეტრები, აპის გახსნის რაოდენობა და ბოლო ეკრანი ან შეცდომის კოდი. ამას ვიყენებთ პრობლემების აღმოსაჩენად და გამოსასწორებლად. ჩვენ არასოდეს ვგზავნით თქვენს ჩანაწერებს, ტრანსკრიპტებს, სათაურებს ან მდებარეობას. არაფერი იგზავნება, სანამ არ შეეხებით ღილაკს „დაშვება“. თუ რამე არასწორად წარიმართა, შეიძლება ერთი მოკლე კითხვაც დაგისვათ, რომელსაც შეგიძლიათ გამოტოვოთ. ამის შეცვლა ნებისმიერ დროს შეგიძლიათ პარამეტრებში.</string>
+    <string name="lifecycle_notice_ok">კარგი</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">ჩემი გამოყენების მონაცემების წაშლა</string>
+    <string name="lifecycle_delete_subtitle">შლის ამ ინსტალაციისთვის ჩვენს მიერ შენახულ ანონიმურ გამოყენების ჩანაწერს და გამორთავს გამოყენების გაზიარებას.</string>
+    <string name="lifecycle_delete_id">ინსტალაციის ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">წაიშალოს გამოყენების მონაცემები?</string>
+    <string name="lifecycle_delete_confirm_body">ეს წაშლის ჩვენს სერვერზე ინსტალაციის ID %1$s-ისთვის შენახულ გამოყენების ჩანაწერს და ყველა პასუხს და ამ ტელეფონზე გამორთავს გამოყენების გაზიარებას. ამის გაუქმება შეუძლებელია.</string>
+    <string name="lifecycle_delete_confirm_ok">წაშლა</string>
+    <string name="lifecycle_delete_cancel">გაუქმება</string>
+    <string name="lifecycle_delete_done">თქვენი გამოყენების მონაცემები წაიშალა. გაზიარება გამორთულია.</string>
+    <string name="lifecycle_delete_failed">ახლა წაშლა ვერ მოხერხდა. არაფერი შეცვლილა. სცადეთ მოგვიანებით.</string>
+</resources>

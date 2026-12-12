@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Salli</string>
+    <string name="lifecycle_setting_title">Jaa anonyymit käyttötiedot</string>
+    <string name="lifecycle_setting_desc">Kerran päivässä lähettää palvelimellemme satunnaisen tunnuksen, sovelluksen version, puhelimen mallin, Android-version, maan, kielen, kuinka usein avaat sovelluksen sekä viimeisimmän näkymän tai virhekoodin. Ei koskaan tallenteitasi tai litteraattejasi. Sallii myös yhden lyhyen kysymyksen ongelman jälkeen.</string>
+    <string name="lifecycle_prompt_title">Eikö jokin toimi?</string>
+    <string name="lifecycle_prompt_q_failure">Pahoittelemme, jokin meni pieleen. Mikä on suurin ongelma sinulle?</string>
+    <string name="lifecycle_prompt_q_return">Tervetuloa takaisin. Mikä piti sinut poissa?</string>
+    <string name="lifecycle_prompt_note_hint">Kerro meille lisää (valinnainen). Älä sisällytä henkilötietoja.</string>
+    <string name="lifecycle_prompt_send">Lähetä</string>
+    <string name="lifecycle_prompt_not_now">Ei nyt</string>
+    <string name="lifecycle_prompt_never">Älä kysy uudelleen</string>
+    <string name="lifecycle_chip_lost">Kadotin tallenteen tai litteraatin</string>
+    <string name="lifecycle_chip_slow">Se on liian hidas</string>
+    <string name="lifecycle_chip_language">Kieleni ei toimi hyvin</string>
+    <string name="lifecycle_chip_other">Jotain muuta</string>
+    <string name="lifecycle_chip_not_working">Se ei toiminut hyvin</string>
+    <string name="lifecycle_chip_other_app">Käytän toista sovellusta</string>
+    <string name="lifecycle_chip_not_needed">En tarvinnut sitä</string>
+    <string name="lifecycle_notice_title">Anonyymit käyttötiedot</string>
+    <string name="lifecycle_notice_body_info">Kerran päivässä ClearVoice lähettää anonyymejä käyttötietoja omalle palvelimellemme: puhelimessasi luotu satunnainen tunnus, sovelluksen versio, asennuspäivä, puhelimesi malli ja Android-versio, maa- ja kieliasetuksesi, kuinka monta kertaa olet avannut sovelluksen sekä viimeisin näkymä tai virhekoodi. Käytämme tietoja ongelmien löytämiseen ja korjaamiseen. Emme koskaan lähetä äänitteitäsi, litterointejasi, otsikoitasi tai sijaintiasi. Jos jokin menee pieleen, voimme myös esittää sinulle yhden lyhyen kysymyksen, jonka voit ohittaa. Voit poistaa tämän käytöstä milloin tahansa Asetuksissa.</string>
+    <string name="lifecycle_notice_body_ask">Salli ClearVoicen lähettää anonyymejä käyttötietoja omalle palvelimellemme kerran päivässä: puhelimessasi luotu satunnainen tunnus, sovelluksen versio, asennuspäivä, puhelimesi malli ja Android-versio, maa- ja kieliasetuksesi, kuinka monta kertaa olet avannut sovelluksen sekä viimeisin näkymä tai virhekoodi. Käytämme tietoja ongelmien löytämiseen ja korjaamiseen. Emme koskaan lähetä äänitteitäsi, litterointejasi, otsikoitasi tai sijaintiasi. Mitään ei lähetetä, ellet napauta Salli. Jos jokin menee pieleen, voimme myös esittää sinulle yhden lyhyen kysymyksen, jonka voit ohittaa. Voit muuttaa tätä milloin tahansa Asetuksissa.</string>
+    <string name="lifecycle_notice_ok">Selvä</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Poista käyttötietoni</string>
+    <string name="lifecycle_delete_subtitle">Poistaa tästä asennuksesta säilyttämämme anonyymin käyttötietueen ja poistaa käyttötietojen jakamisen käytöstä.</string>
+    <string name="lifecycle_delete_id">Asennuksen tunnus: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Poistetaanko käyttötiedot?</string>
+    <string name="lifecycle_delete_confirm_body">Tämä poistaa palvelimeltamme asennuksen tunnuksen %1$s käyttötietueen ja mahdolliset vastaukset sekä poistaa käyttötietojen jakamisen käytöstä tässä puhelimessa. Tätä ei voi peruuttaa.</string>
+    <string name="lifecycle_delete_confirm_ok">Poista</string>
+    <string name="lifecycle_delete_cancel">Peruuta</string>
+    <string name="lifecycle_delete_done">Käyttötietosi poistettiin. Käyttötietojen jakaminen on pois päältä.</string>
+    <string name="lifecycle_delete_failed">Poistaminen ei onnistunut juuri nyt. Mitään ei muutettu. Yritä myöhemmin uudelleen.</string>
+</resources>

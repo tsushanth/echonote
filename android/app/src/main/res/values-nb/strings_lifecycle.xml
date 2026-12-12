@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Tillat</string>
+    <string name="lifecycle_setting_title">Del anonym bruksinformasjon</string>
+    <string name="lifecycle_setting_desc">Sender én gang om dagen en tilfeldig ID, appversjon, telefonmodell, Android-versjon, land, språk, hvor ofte du åpner appen og siste skjermbilde eller feilkode til serveren vår. Aldri opptakene eller transkripsjonene dine. Tillater også ett kort spørsmål etter et problem.</string>
+    <string name="lifecycle_prompt_title">Er det noe som ikke fungerer?</string>
+    <string name="lifecycle_prompt_q_failure">Beklager, noe gikk galt. Hva er det største problemet for deg?</string>
+    <string name="lifecycle_prompt_q_return">Velkommen tilbake. Hva holdt deg borte?</string>
+    <string name="lifecycle_prompt_note_hint">Fortell oss mer (valgfritt). Ikke ta med personlige opplysninger.</string>
+    <string name="lifecycle_prompt_send">Send</string>
+    <string name="lifecycle_prompt_not_now">Ikke nå</string>
+    <string name="lifecycle_prompt_never">Ikke spør igjen</string>
+    <string name="lifecycle_chip_lost">Jeg mistet et opptak eller en transkripsjon</string>
+    <string name="lifecycle_chip_slow">Det går for tregt</string>
+    <string name="lifecycle_chip_language">Språket mitt fungerer dårlig</string>
+    <string name="lifecycle_chip_other">Noe annet</string>
+    <string name="lifecycle_chip_not_working">Det fungerte ikke bra</string>
+    <string name="lifecycle_chip_other_app">Jeg bruker en annen app</string>
+    <string name="lifecycle_chip_not_needed">Jeg trengte det ikke</string>
+    <string name="lifecycle_notice_title">Anonym bruksinformasjon</string>
+    <string name="lifecycle_notice_body_info">Én gang om dagen sender ClearVoice anonym bruksinformasjon til vår egen server: en tilfeldig ID laget på telefonen din, appversjonen, dagen du installerte den, telefonmodellen og Android-versjonen din, land- og språkinnstillingene dine, hvor mange ganger du har åpnet appen, og den siste skjermen eller feilkoden. Vi bruker dette til å finne og fikse problemer. Vi sender aldri opptakene, transkripsjonene, titlene eller posisjonen din. Hvis noe går galt, kan vi også stille deg ett kort spørsmål som du kan hoppe over. Du kan slå dette av når som helst i Innstillinger.</string>
+    <string name="lifecycle_notice_body_ask">Tillat at ClearVoice sender anonym bruksinformasjon til vår egen server én gang om dagen: en tilfeldig ID laget på telefonen din, appversjonen, dagen du installerte den, telefonmodellen og Android-versjonen din, land- og språkinnstillingene dine, hvor mange ganger du har åpnet appen, og den siste skjermen eller feilkoden. Vi bruker dette til å finne og fikse problemer. Vi sender aldri opptakene, transkripsjonene, titlene eller posisjonen din. Ingenting sendes med mindre du trykker på Tillat. Hvis noe går galt, kan vi også stille deg ett kort spørsmål som du kan hoppe over. Du kan endre dette når som helst i Innstillinger.</string>
+    <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Slett bruksdataene mine</string>
+    <string name="lifecycle_delete_subtitle">Fjerner den anonyme bruksposten vi har for denne installasjonen, og slår av deling av bruk.</string>
+    <string name="lifecycle_delete_id">Installasjons-ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Slette bruksdata?</string>
+    <string name="lifecycle_delete_confirm_body">Dette sletter bruksposten og eventuelle svar vi har for installasjons-ID %1$s på serveren vår, og slår av deling av bruk på denne telefonen. Det kan ikke angres.</string>
+    <string name="lifecycle_delete_confirm_ok">Slett</string>
+    <string name="lifecycle_delete_cancel">Avbryt</string>
+    <string name="lifecycle_delete_done">Bruksdataene dine er slettet. Deling av bruk er slått av.</string>
+    <string name="lifecycle_delete_failed">Kunne ikke slette akkurat nå. Ingenting er endret. Prøv igjen senere.</string>
+</resources>

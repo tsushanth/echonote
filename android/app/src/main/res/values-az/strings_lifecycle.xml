@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">İcazə ver</string>
+    <string name="lifecycle_setting_title">Anonim istifadə məlumatlarını paylaşın</string>
+    <string name="lifecycle_setting_desc">Gündə bir dəfə serverimizə təsadüfi identifikator, tətbiq versiyası, telefon modeli, Android versiyası, ölkə, dil, tətbiqi nə qədər tez-tez açdığınız və sonuncu ekran və ya xəta kodu göndərilir. Heç vaxt səs yazılarınız və ya transkriptləriniz göndərilmir. Problemdən sonra bir qısa suala da icazə verir.</string>
+    <string name="lifecycle_prompt_title">Nəsə işləmir?</string>
+    <string name="lifecycle_prompt_q_failure">Üzr istəyirik, nəsə səhv getdi. Sizin üçün ən böyük problem nədir?</string>
+    <string name="lifecycle_prompt_q_return">Yenidən xoş gəldiniz. Sizi nə uzaq saxladı?</string>
+    <string name="lifecycle_prompt_note_hint">Bizə daha çox danışın (könüllü). Zəhmət olmasa şəxsi məlumat daxil etməyin.</string>
+    <string name="lifecycle_prompt_send">Göndər</string>
+    <string name="lifecycle_prompt_not_now">İndi yox</string>
+    <string name="lifecycle_prompt_never">Bir daha soruşma</string>
+    <string name="lifecycle_chip_lost">Səs yazısını və ya transkripti itirdim</string>
+    <string name="lifecycle_chip_slow">Çox yavaşdır</string>
+    <string name="lifecycle_chip_language">Dilim yaxşı işləmir</string>
+    <string name="lifecycle_chip_other">Başqa bir şey</string>
+    <string name="lifecycle_chip_not_working">Yaxşı işləmirdi</string>
+    <string name="lifecycle_chip_other_app">Başqa tətbiqdən istifadə edirəm</string>
+    <string name="lifecycle_chip_not_needed">Mənə lazım olmadı</string>
+    <string name="lifecycle_notice_title">Anonim istifadə məlumatları</string>
+    <string name="lifecycle_notice_body_info">Gündə bir dəfə ClearVoice öz serverimizə anonim istifadə məlumatları göndərir: telefonunuzda yaradılmış təsadüfi ID, tətbiqin versiyası, quraşdırdığınız gün, telefonunuzun modeli və Android versiyası, ölkə və dil ayarlarınız, tətbiqi neçə dəfə açdığınız, son ekran və ya xəta kodu. Bundan problemləri tapıb həll etmək üçün istifadə edirik. Səs yazılarınızı, transkriptlərinizi, başlıqlarınızı və ya məkanınızı heç vaxt göndərmirik. Nəsə səhv getsə, sizə keçə biləcəyiniz bir qısa sual da verə bilərik. Bunu istənilən vaxt Ayarlarda söndürə bilərsiniz.</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice tətbiqinin gündə bir dəfə öz serverimizə anonim istifadə məlumatları göndərməsinə icazə verin: telefonunuzda yaradılmış təsadüfi ID, tətbiqin versiyası, quraşdırdığınız gün, telefonunuzun modeli və Android versiyası, ölkə və dil ayarlarınız, tətbiqi neçə dəfə açdığınız, son ekran və ya xəta kodu. Bundan problemləri tapıb həll etmək üçün istifadə edirik. Səs yazılarınızı, transkriptlərinizi, başlıqlarınızı və ya məkanınızı heç vaxt göndərmirik. İcazə ver düyməsinə toxunmayana qədər heç nə göndərilmir. Nəsə səhv getsə, sizə keçə biləcəyiniz bir qısa sual da verə bilərik. Bunu istənilən vaxt Ayarlarda dəyişə bilərsiniz.</string>
+    <string name="lifecycle_notice_ok">Aydındır</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">İstifadə məlumatlarımı sil</string>
+    <string name="lifecycle_delete_subtitle">Bu quraşdırma üçün saxladığımız anonim istifadə qeydini silir və istifadə paylaşımını söndürür.</string>
+    <string name="lifecycle_delete_id">Quraşdırma ID-si: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">İstifadə məlumatları silinsin?</string>
+    <string name="lifecycle_delete_confirm_body">Bu, %1$s quraşdırma ID-si üçün serverimizdə saxladığımız istifadə qeydini və cavabları silir və bu telefonda istifadə paylaşımını söndürür. Bunu geri qaytarmaq olmaz.</string>
+    <string name="lifecycle_delete_confirm_ok">Sil</string>
+    <string name="lifecycle_delete_cancel">Ləğv et</string>
+    <string name="lifecycle_delete_done">İstifadə məlumatlarınız silindi. İstifadə paylaşımı söndürülüb.</string>
+    <string name="lifecycle_delete_failed">İndi silmək mümkün olmadı. Heç nə dəyişmədi. Zəhmət olmasa sonra yenidən cəhd edin.</string>
+</resources>

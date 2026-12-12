@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Toestaan</string>
+    <string name="lifecycle_setting_title">Anonieme gebruiksgegevens delen</string>
+    <string name="lifecycle_setting_desc">Stuurt één keer per dag een willekeurige ID, appversie, telefoonmodel, Android-versie, land, taal, hoe vaak je de app opent en het laatste scherm of de laatste foutcode naar onze server. Nooit je opnamen of transcripties. Staat ook één korte vraag na een probleem toe.</string>
+    <string name="lifecycle_prompt_title">Werkt er iets niet?</string>
+    <string name="lifecycle_prompt_q_failure">Sorry, er is iets misgegaan. Wat is het grootste probleem voor jou?</string>
+    <string name="lifecycle_prompt_q_return">Welkom terug. Waarom ben je weggebleven?</string>
+    <string name="lifecycle_prompt_note_hint">Vertel ons meer (optioneel). Vermeld geen persoonlijke gegevens.</string>
+    <string name="lifecycle_prompt_send">Verzenden</string>
+    <string name="lifecycle_prompt_not_now">Niet nu</string>
+    <string name="lifecycle_prompt_never">Niet meer vragen</string>
+    <string name="lifecycle_chip_lost">Ik ben een opname of transcriptie kwijtgeraakt</string>
+    <string name="lifecycle_chip_slow">Het is te langzaam</string>
+    <string name="lifecycle_chip_language">Mijn taal werkt niet goed</string>
+    <string name="lifecycle_chip_other">Iets anders</string>
+    <string name="lifecycle_chip_not_working">Het werkte niet goed</string>
+    <string name="lifecycle_chip_other_app">Ik gebruik een andere app</string>
+    <string name="lifecycle_chip_not_needed">Ik had het niet nodig</string>
+    <string name="lifecycle_notice_title">Anonieme gebruiksgegevens</string>
+    <string name="lifecycle_notice_body_info">Eén keer per dag stuurt ClearVoice anonieme gebruiksgegevens naar onze eigen server: een willekeurige ID die op je telefoon is gemaakt, de appversie, de dag waarop je de app hebt geïnstalleerd, je telefoonmodel en Android-versie, je land- en taalinstellingen, hoe vaak je de app hebt geopend en het laatste scherm of de laatste foutcode. We gebruiken dit om problemen te vinden en op te lossen. We sturen nooit je opnamen, transcripties, titels of locatie. Als er iets misgaat, kunnen we je ook één korte vraag stellen die je mag overslaan. Je kunt dit op elk moment uitzetten in Instellingen.</string>
+    <string name="lifecycle_notice_body_ask">Sta toe dat ClearVoice één keer per dag anonieme gebruiksgegevens naar onze eigen server stuurt: een willekeurige ID die op je telefoon is gemaakt, de appversie, de dag waarop je de app hebt geïnstalleerd, je telefoonmodel en Android-versie, je land- en taalinstellingen, hoe vaak je de app hebt geopend en het laatste scherm of de laatste foutcode. We gebruiken dit om problemen te vinden en op te lossen. We sturen nooit je opnamen, transcripties, titels of locatie. Er wordt niets verstuurd tenzij je op Toestaan tikt. Als er iets misgaat, kunnen we je ook één korte vraag stellen die je mag overslaan. Je kunt dit op elk moment wijzigen in Instellingen.</string>
+    <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Mijn gebruiksgegevens verwijderen</string>
+    <string name="lifecycle_delete_subtitle">Verwijdert het anonieme gebruiksrecord dat we voor deze installatie bewaren en schakelt het delen van gebruik uit.</string>
+    <string name="lifecycle_delete_id">Installatie-ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Gebruiksgegevens verwijderen?</string>
+    <string name="lifecycle_delete_confirm_body">Hiermee worden het gebruiksrecord en eventuele antwoorden die we voor installatie-ID %1$s op onze server bewaren verwijderd en wordt het delen van gebruik op deze telefoon uitgeschakeld. Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="lifecycle_delete_confirm_ok">Verwijderen</string>
+    <string name="lifecycle_delete_cancel">Annuleren</string>
+    <string name="lifecycle_delete_done">Je gebruiksgegevens zijn verwijderd. Het delen van gebruik staat uit.</string>
+    <string name="lifecycle_delete_failed">Verwijderen lukt nu niet. Er is niets gewijzigd. Probeer het later opnieuw.</string>
+</resources>

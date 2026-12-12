@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Tillad</string>
+    <string name="lifecycle_setting_title">Del anonyme brugsoplysninger</string>
+    <string name="lifecycle_setting_desc">Én gang om dagen sendes et tilfældigt ID, appversion, telefonmodel, Android-version, land, sprog, hvor ofte du åbner appen og den seneste skærm eller fejlkode til vores server. Aldrig dine optagelser eller transskriptioner. Giver også mulighed for ét kort spørgsmål efter et problem.</string>
+    <string name="lifecycle_prompt_title">Er der noget, der ikke virker?</string>
+    <string name="lifecycle_prompt_q_failure">Beklager, noget gik galt. Hvad er det største problem for dig?</string>
+    <string name="lifecycle_prompt_q_return">Velkommen tilbage. Hvad holdt dig væk?</string>
+    <string name="lifecycle_prompt_note_hint">Fortæl os mere (valgfrit). Medtag venligst ikke personlige oplysninger.</string>
+    <string name="lifecycle_prompt_send">Send</string>
+    <string name="lifecycle_prompt_not_now">Ikke nu</string>
+    <string name="lifecycle_prompt_never">Spørg ikke igen</string>
+    <string name="lifecycle_chip_lost">Jeg har mistet en optagelse eller transskription</string>
+    <string name="lifecycle_chip_slow">Den er for langsom</string>
+    <string name="lifecycle_chip_language">Mit sprog fungerer ikke godt</string>
+    <string name="lifecycle_chip_other">Noget andet</string>
+    <string name="lifecycle_chip_not_working">Den fungerede ikke godt</string>
+    <string name="lifecycle_chip_other_app">Jeg bruger en anden app</string>
+    <string name="lifecycle_chip_not_needed">Jeg havde ikke brug for den</string>
+    <string name="lifecycle_notice_title">Anonyme brugsoplysninger</string>
+    <string name="lifecycle_notice_body_info">Én gang om dagen sender ClearVoice anonyme brugsoplysninger til vores egen server: et tilfældigt ID oprettet på din telefon, appversionen, den dag du installerede den, din telefonmodel og Android-version, dine land- og sprogindstillinger, hvor mange gange du har åbnet appen, og den seneste skærm eller fejlkode. Vi bruger dem til at finde og rette problemer. Vi sender aldrig dine optagelser, transskriptioner, titler eller placering. Hvis noget går galt, kan vi også stille dig ét kort spørgsmål, som du kan springe over. Du kan til enhver tid slå dette fra i Indstillinger.</string>
+    <string name="lifecycle_notice_body_ask">Tillad, at ClearVoice sender anonyme brugsoplysninger til vores egen server én gang om dagen: et tilfældigt ID oprettet på din telefon, appversionen, den dag du installerede den, din telefonmodel og Android-version, dine land- og sprogindstillinger, hvor mange gange du har åbnet appen, og den seneste skærm eller fejlkode. Vi bruger dem til at finde og rette problemer. Vi sender aldrig dine optagelser, transskriptioner, titler eller placering. Der sendes intet, medmindre du trykker på Tillad. Hvis noget går galt, kan vi også stille dig ét kort spørgsmål, som du kan springe over. Du kan til enhver tid ændre dette i Indstillinger.</string>
+    <string name="lifecycle_notice_ok">Forstået</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Slet mine brugsdata</string>
+    <string name="lifecycle_delete_subtitle">Fjerner den anonyme brugspost, vi har for denne installation, og slår deling af brug fra.</string>
+    <string name="lifecycle_delete_id">Installations-ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Slet brugsdata?</string>
+    <string name="lifecycle_delete_confirm_body">Dette sletter brugsposten og eventuelle svar, vi har for installations-ID %1$s på vores server, og slår deling af brug fra på denne telefon. Det kan ikke fortrydes.</string>
+    <string name="lifecycle_delete_confirm_ok">Slet</string>
+    <string name="lifecycle_delete_cancel">Annuller</string>
+    <string name="lifecycle_delete_done">Dine brugsdata er slettet. Deling af brug er slået fra.</string>
+    <string name="lifecycle_delete_failed">Kunne ikke slette lige nu. Intet er ændret. Prøv igen senere.</string>
+</resources>

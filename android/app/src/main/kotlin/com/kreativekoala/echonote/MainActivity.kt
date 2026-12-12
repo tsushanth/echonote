@@ -8,6 +8,7 @@ import android.os.Bundle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.kreativekoala.echonote.lifecycle.LifecycleReporter
 import com.kreativekoala.echonote.service.Funnel
 import com.kreativekoala.echonote.ui.navigation.OpenRequest
 import androidx.appcompat.app.AppCompatActivity
@@ -42,6 +43,7 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         RatingKit.trackAppOpen(this)
         Funnel.mainOpened()
+        if (savedInstanceState == null) LifecycleReporter.onSessionStart() // no-op unless the optional usage information is on
         requestPermissionsIfNeeded()
         // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
         if (savedInstanceState == null) openRequest = intent?.toOpenRequest()

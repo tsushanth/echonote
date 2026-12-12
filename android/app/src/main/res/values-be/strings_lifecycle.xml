@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Дазволіць</string>
+    <string name="lifecycle_setting_title">Абагуляць ананімныя звесткі пра выкарыстанне</string>
+    <string name="lifecycle_setting_desc">Адзін раз на дзень на наш сервер адпраўляюцца выпадковы ідэнтыфікатар, версія праграмы, мадэль тэлефона, версія Android, краіна, мова, як часта вы адкрываеце праграму, а таксама апошні экран або код памылкі. Ніколі вашы запісы або транскрыпцыі. Таксама дазваляе адно кароткае пытанне пасля праблемы.</string>
+    <string name="lifecycle_prompt_title">Нешта не працуе?</string>
+    <string name="lifecycle_prompt_q_failure">Прабачце, нешта пайшло не так. Якая для вас самая вялікая праблема?</string>
+    <string name="lifecycle_prompt_q_return">З вяртаннем. Што трымала вас воддаль?</string>
+    <string name="lifecycle_prompt_note_hint">Раскажыце больш (неабавязкова). Калі ласка, не ўказвайце асабістыя даныя.</string>
+    <string name="lifecycle_prompt_send">Адправіць</string>
+    <string name="lifecycle_prompt_not_now">Не зараз</string>
+    <string name="lifecycle_prompt_never">Больш не пытацца</string>
+    <string name="lifecycle_chip_lost">Я згубіў(-ла) запіс або транскрыпцыю</string>
+    <string name="lifecycle_chip_slow">Занадта марудна</string>
+    <string name="lifecycle_chip_language">Мая мова працуе дрэнна</string>
+    <string name="lifecycle_chip_other">Нешта іншае</string>
+    <string name="lifecycle_chip_not_working">Працавала дрэнна</string>
+    <string name="lifecycle_chip_other_app">Я карыстаюся іншай праграмай</string>
+    <string name="lifecycle_chip_not_needed">Мне гэта не спатрэбілася</string>
+    <string name="lifecycle_notice_title">Ананімная інфармацыя пра выкарыстанне</string>
+    <string name="lifecycle_notice_body_info">Раз на дзень ClearVoice адпраўляе на наш уласны сервер ананімную інфармацыю пра выкарыстанне: выпадковы ID, створаны на вашым тэлефоне, версію праграмы, дзень усталёўкі, мадэль вашага тэлефона і версію Android, налады вашай краіны і мовы, колькасць разоў, калі вы адкрывалі праграму, і апошні экран або код памылкі. Мы выкарыстоўваем яе, каб знаходзіць і выпраўляць праблемы. Мы ніколі не адпраўляем вашы запісы, транскрыпцыі, назвы або месцазнаходжанне. Калі нешта пойдзе не так, мы таксама можам задаць вам адно кароткае пытанне, якое можна прапусціць. Вы можаце адключыць гэта ў любы час у Наладах.</string>
+    <string name="lifecycle_notice_body_ask">Дазвольце ClearVoice раз на дзень адпраўляць на наш уласны сервер ананімную інфармацыю пра выкарыстанне: выпадковы ID, створаны на вашым тэлефоне, версію праграмы, дзень усталёўкі, мадэль вашага тэлефона і версію Android, налады вашай краіны і мовы, колькасць разоў, калі вы адкрывалі праграму, і апошні экран або код памылкі. Мы выкарыстоўваем яе, каб знаходзіць і выпраўляць праблемы. Мы ніколі не адпраўляем вашы запісы, транскрыпцыі, назвы або месцазнаходжанне. Нічога не адпраўляецца, пакуль вы не націснеце Дазволіць. Калі нешта пойдзе не так, мы таксама можам задаць вам адно кароткае пытанне, якое можна прапусціць. Вы можаце змяніць гэта ў любы час у Наладах.</string>
+    <string name="lifecycle_notice_ok">Добра</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Выдаліць мае даныя пра выкарыстанне</string>
+    <string name="lifecycle_delete_subtitle">Выдаляе ананімны запіс выкарыстання, які мы захоўваем для гэтай устаноўкі, і выключае абмен данымі пра выкарыстанне.</string>
+    <string name="lifecycle_delete_id">ID устаноўкі: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Выдаліць даныя пра выкарыстанне?</string>
+    <string name="lifecycle_delete_confirm_body">Гэта выдаліць з нашага сервера запіс выкарыстання і ўсе адказы, якія мы захоўваем для ID устаноўкі %1$s, і выключыць абмен данымі пра выкарыстанне на гэтым тэлефоне. Гэта нельга адмяніць.</string>
+    <string name="lifecycle_delete_confirm_ok">Выдаліць</string>
+    <string name="lifecycle_delete_cancel">Скасаваць</string>
+    <string name="lifecycle_delete_done">Вашы даныя пра выкарыстанне выдалены. Абмен данымі выключаны.</string>
+    <string name="lifecycle_delete_failed">Зараз выдаліць не атрымалася. Нічога не змянілася. Паспрабуйце пазней.</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Рұқсат беру</string>
+    <string name="lifecycle_setting_title">Анонимді пайдалану ақпаратымен бөлісу</string>
+    <string name="lifecycle_setting_desc">Күніне бір рет серверімізге кездейсоқ ID, қолданба нұсқасы, телефон үлгісі, Android нұсқасы, ел, тіл, қолданбаны қаншалықты жиі ашатыныңыз және соңғы экран немесе қате коды жіберіледі. Жазбаларыңыз бен транскрипттеріңіз ешқашан жіберілмейді. Мәселе туындағаннан кейін бір қысқа сұраққа да рұқсат береді.</string>
+    <string name="lifecycle_prompt_title">Бірдеңе жұмыс істемей тұр ма?</string>
+    <string name="lifecycle_prompt_q_failure">Кешіріңіз, бірдеңе дұрыс болмады. Сіз үшін ең үлкен мәселе қандай?</string>
+    <string name="lifecycle_prompt_q_return">Қош келдіңіз. Сізді не алшақ ұстады?</string>
+    <string name="lifecycle_prompt_note_hint">Толығырақ айтып беріңіз (міндетті емес). Жеке деректерді енгізбеуіңізді сұраймыз.</string>
+    <string name="lifecycle_prompt_send">Жіберу</string>
+    <string name="lifecycle_prompt_not_now">Қазір емес</string>
+    <string name="lifecycle_prompt_never">Қайта сұрамау</string>
+    <string name="lifecycle_chip_lost">Жазбамды немесе транскриптімді жоғалттым</string>
+    <string name="lifecycle_chip_slow">Тым баяу</string>
+    <string name="lifecycle_chip_language">Менің тілімде жақсы жұмыс істемейді</string>
+    <string name="lifecycle_chip_other">Басқа нәрсе</string>
+    <string name="lifecycle_chip_not_working">Жақсы жұмыс істемеді</string>
+    <string name="lifecycle_chip_other_app">Басқа қолданбаны пайдаланамын</string>
+    <string name="lifecycle_chip_not_needed">Маған керек болмады</string>
+    <string name="lifecycle_notice_title">Анонимді пайдалану ақпараты</string>
+    <string name="lifecycle_notice_body_info">ClearVoice күніне бір рет біздің өз серверімізге анонимді пайдалану ақпаратын жібереді: телефоныңызда жасалған кездейсоқ ID, қолданба нұсқасы, орнатқан күніңіз, телефон үлгісі мен Android нұсқасы, ел мен тіл параметрлері, қолданбаны неше рет ашқаныңыз, соңғы экран немесе қате коды. Біз оны мәселелерді табу және түзету үшін қолданамыз. Біз сіздің жазбаларыңызды, транскрипттеріңізді, атауларыңызды және орналасқан жеріңізді ешқашан жібермейміз. Бірдеңе дұрыс болмаса, біз сізге өткізіп жіберуге болатын бір қысқа сұрақ қоюымыз мүмкін. Мұны кез келген уақытта Параметрлерде өшіруге болады.</string>
+    <string name="lifecycle_notice_body_ask">ClearVoice қолданбасына күніне бір рет біздің өз серверімізге анонимді пайдалану ақпаратын жіберуге рұқсат бересіз бе: телефоныңызда жасалған кездейсоқ ID, қолданба нұсқасы, орнатқан күніңіз, телефон үлгісі мен Android нұсқасы, ел мен тіл параметрлері, қолданбаны неше рет ашқаныңыз, соңғы экран немесе қате коды. Біз оны мәселелерді табу және түзету үшін қолданамыз. Біз сіздің жазбаларыңызды, транскрипттеріңізді, атауларыңызды және орналасқан жеріңізді ешқашан жібермейміз. Сіз «Рұқсат ету» түймесін басқанша, ештеңе жіберілмейді. Бірдеңе дұрыс болмаса, біз сізге өткізіп жіберуге болатын бір қысқа сұрақ қоюымыз мүмкін. Мұны кез келген уақытта Параметрлерде өзгертуге болады.</string>
+    <string name="lifecycle_notice_ok">Жарайды</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Пайдалану деректерімді жою</string>
+    <string name="lifecycle_delete_subtitle">Осы орнатуға арналған біз сақтайтын анонимді пайдалану жазбасын жояды және пайдалану деректерін бөлісуді өшіреді.</string>
+    <string name="lifecycle_delete_id">Орнату ID: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Пайдалану деректері жойылсын ба?</string>
+    <string name="lifecycle_delete_confirm_body">Бұл серверімізден %1$s орнату ID үшін сақталған пайдалану жазбасын және барлық жауаптарды жояды және осы телефонда пайдалану деректерін бөлісуді өшіреді. Мұны қайтару мүмкін емес.</string>
+    <string name="lifecycle_delete_confirm_ok">Жою</string>
+    <string name="lifecycle_delete_cancel">Бас тарту</string>
+    <string name="lifecycle_delete_done">Пайдалану деректеріңіз жойылды. Бөлісу өшірулі.</string>
+    <string name="lifecycle_delete_failed">Қазір жою мүмкін болмады. Ештеңе өзгермеді. Кейінірек қайталап көріңіз.</string>
+</resources>

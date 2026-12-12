@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Дозволити</string>
+    <string name="lifecycle_setting_title">Надсилати анонімну інформацію про використання</string>
+    <string name="lifecycle_setting_desc">Раз на день надсилає на наш сервер випадковий ідентифікатор, версію застосунку, модель телефона, версію Android, країну, мову, як часто ви відкриваєте застосунок, а також останній екран або код помилки. Ніколи не надсилає ваші записи чи транскрипти. Також дозволяє одне коротке запитання після проблеми.</string>
+    <string name="lifecycle_prompt_title">Щось не працює?</string>
+    <string name="lifecycle_prompt_q_failure">Вибачте, щось пішло не так. Яка для вас найбільша проблема?</string>
+    <string name="lifecycle_prompt_q_return">З поверненням. Що вас стримувало?</string>
+    <string name="lifecycle_prompt_note_hint">Розкажіть більше (за бажанням). Будь ласка, не вказуйте особисті дані.</string>
+    <string name="lifecycle_prompt_send">Надіслати</string>
+    <string name="lifecycle_prompt_not_now">Не зараз</string>
+    <string name="lifecycle_prompt_never">Більше не питати</string>
+    <string name="lifecycle_chip_lost">Зник запис або транскрипт</string>
+    <string name="lifecycle_chip_slow">Занадто повільно</string>
+    <string name="lifecycle_chip_language">Моя мова працює погано</string>
+    <string name="lifecycle_chip_other">Щось інше</string>
+    <string name="lifecycle_chip_not_working">Працювало погано</string>
+    <string name="lifecycle_chip_other_app">Я користуюся іншим застосунком</string>
+    <string name="lifecycle_chip_not_needed">Мені це не було потрібно</string>
+    <string name="lifecycle_notice_title">Анонімна інформація про використання</string>
+    <string name="lifecycle_notice_body_info">Раз на день ClearVoice надсилає анонімну інформацію про використання на наш власний сервер: випадковий ідентифікатор, створений на вашому телефоні, версію застосунку, день встановлення, модель телефона та версію Android, налаштування країни та мови, кількість відкриттів застосунку, а також останній екран або код помилки. Ми використовуємо її, щоб знаходити й усувати проблеми. Ми ніколи не надсилаємо ваші записи, транскрипції, назви чи місцезнаходження. Якщо щось піде не так, ми також можемо поставити одне коротке запитання, яке можна пропустити. Це можна вимкнути в будь-який час у Налаштуваннях.</string>
+    <string name="lifecycle_notice_body_ask">Дозвольте ClearVoice раз на день надсилати анонімну інформацію про використання на наш власний сервер: випадковий ідентифікатор, створений на вашому телефоні, версію застосунку, день встановлення, модель телефона та версію Android, налаштування країни та мови, кількість відкриттів застосунку, а також останній екран або код помилки. Ми використовуємо її, щоб знаходити й усувати проблеми. Ми ніколи не надсилаємо ваші записи, транскрипції, назви чи місцезнаходження. Нічого не надсилається, доки ви не торкнетеся «Дозволити». Якщо щось піде не так, ми також можемо поставити одне коротке запитання, яке можна пропустити. Це можна змінити в будь-який час у Налаштуваннях.</string>
+    <string name="lifecycle_notice_ok">Гаразд</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Видалити мої дані про використання</string>
+    <string name="lifecycle_delete_subtitle">Видаляє анонімний запис про використання, який ми зберігаємо для цього встановлення, і вимикає передавання даних про використання.</string>
+    <string name="lifecycle_delete_id">ID встановлення: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Видалити дані про використання?</string>
+    <string name="lifecycle_delete_confirm_body">Це видалить з нашого сервера запис про використання та всі відповіді, які ми зберігаємо для ID встановлення %1$s, і вимкне передавання даних про використання на цьому телефоні. Цю дію не можна скасувати.</string>
+    <string name="lifecycle_delete_confirm_ok">Видалити</string>
+    <string name="lifecycle_delete_cancel">Скасувати</string>
+    <string name="lifecycle_delete_done">Ваші дані про використання видалено. Передавання вимкнено.</string>
+    <string name="lifecycle_delete_failed">Зараз видалити не вдалося. Нічого не змінено. Спробуйте пізніше.</string>
+</resources>

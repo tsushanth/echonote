@@ -16,6 +16,7 @@ import dagger.hilt.android.HiltAndroidApp
 import com.kreativekoala.echonote.billing.EntitlementRepository
 import com.kreativekoala.echonote.data.repository.SettingsRepository
 import com.kreativekoala.echonote.diagnostics.FailureReporter
+import com.kreativekoala.echonote.lifecycle.LifecycleReporter
 import com.kreativekoala.echonote.measurement.LanguageFunnel
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -50,6 +51,8 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         Funnel.init(this, LanguageFunnel)
         // Per-language funnel (docs/language-funnel.md): returns at once, doing nothing, unless the build has a flag address.
         LanguageFunnel.init(this, BuildConfig.FUNNEL_FLAG_URL, settings.transcriptionLanguage, appScope)
+        // Optional anonymous usage information (docs/lifecycle-capture.md): returns at once unless the build has an address and a key.
+        LifecycleReporter.init(this)
         TikTokHelper.initialize(this)
         FacebookSDKHelper.initialize(this)
         RatingKit.init(this, appId = "clearvoice", config = CLEARVOICE_RATING_CONFIG)
@@ -62,7 +65,8 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         // recording an earlier process lost track of. Put it back in the list. Never deletes audio; never blocks launch.
         appScope.launch {
             try {
-                recordingRecovery.run(File(filesDir, Constants.RECORDINGS_DIRECTORY), isLive = recordingJournal::isLive)
+                val recovered = recordingRecovery.run(File(filesDir, Constants.RECORDINGS_DIRECTORY), isLive = recordingJournal::isLive)
+                LifecycleReporter.onRecordingsRecovered(recovered.recovered + recovered.interrupted + recovered.adopted)
             } catch (e: kotlinx.coroutines.CancellationException) {
                 throw e
             } catch (_: Throwable) {

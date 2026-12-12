@@ -69,6 +69,8 @@ object FailureReporter {
 
     /** A handled failure. [context] keeps only the keys and values [FailureSanitizer.context] accepts. */
     fun failure(flow: ReportFlow, t: Throwable? = null, reason: ReportReason? = null, context: Map<String, String> = emptyMap()) {
+        // Optional usage information (lifecycle/): a no-op unless that feature is on. Only the flow is passed on, never the exception.
+        try { com.kreativekoala.echonote.lifecycle.LifecycleReporter.onFailure(flow) } catch (_: Throwable) { }
         engine?.failure(flow, t, reason, context)
     }
 
@@ -76,7 +78,7 @@ object FailureReporter {
     internal fun replaceEngineForTest(replacement: ReporterEngine?) { engine = replacement }
 
     /** Instrumentation tests, JUnit, monkey runs and test labs (including Google Play's pre-launch report). */
-    private fun isTestEnvironment(context: Context): Boolean {
+    internal fun isTestEnvironment(context: Context): Boolean {
         fun check(block: () -> Boolean) = try { block() } catch (_: Throwable) { false }
         return check { hasClass("androidx.test.runner.AndroidJUnitRunner") } ||
             check { hasClass("org.junit.runner.JUnitCore") } ||

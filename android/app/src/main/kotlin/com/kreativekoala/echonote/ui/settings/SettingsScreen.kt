@@ -383,6 +383,7 @@ fun SettingsScreen(
             }
 
             LiveTranscriptSettingRow()
+            com.kreativekoala.echonote.ui.lifecycle.LifecycleSettingRow() // hidden unless the optional usage information is on
 
             Spacer(modifier = Modifier.height(16.dp))
 

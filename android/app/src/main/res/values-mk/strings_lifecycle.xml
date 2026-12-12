@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Дозволи</string>
+    <string name="lifecycle_setting_title">Споделувај анонимни информации за користењето</string>
+    <string name="lifecycle_setting_desc">Еднаш дневно до нашиот сервер испраќа случаен ID, верзија на апликацијата, модел на телефон, верзија на Android, земја, јазик, колку често ја отворате апликацијата и последен екран или код на грешка. Никогаш не ги испраќа вашите снимки или транскрипти. Дозволува и едно кратко прашање по проблем.</string>
+    <string name="lifecycle_prompt_title">Нешто не работи?</string>
+    <string name="lifecycle_prompt_q_failure">Извинете, нешто тргна наопаку. Кој е најголемиот проблем за вас?</string>
+    <string name="lifecycle_prompt_q_return">Добредојдовте назад. Што ве држеше настрана?</string>
+    <string name="lifecycle_prompt_note_hint">Кажете ни повеќе (по избор). Ве молиме, не вклучувајте лични податоци.</string>
+    <string name="lifecycle_prompt_send">Испрати</string>
+    <string name="lifecycle_prompt_not_now">Не сега</string>
+    <string name="lifecycle_prompt_never">Не прашувај повторно</string>
+    <string name="lifecycle_chip_lost">Изгубив снимка или транскрипт</string>
+    <string name="lifecycle_chip_slow">Премногу е бавно</string>
+    <string name="lifecycle_chip_language">Мојот јазик не работи добро</string>
+    <string name="lifecycle_chip_other">Нешто друго</string>
+    <string name="lifecycle_chip_not_working">Не работеше добро</string>
+    <string name="lifecycle_chip_other_app">Користам друга апликација</string>
+    <string name="lifecycle_chip_not_needed">Не ми беше потребно</string>
+    <string name="lifecycle_notice_title">Анонимни информации за користењето</string>
+    <string name="lifecycle_notice_body_info">Еднаш дневно ClearVoice испраќа анонимни информации за користењето до наш сопствен сервер: случаен ID направен на вашиот телефон, верзијата на апликацијата, денот кога сте ја инсталирале, моделот на телефонот и верзијата на Android, поставките за земја и јазик, колку пати сте ја отвориле апликацијата и последниот екран или код на грешка. Ги користиме за да откриеме и поправиме проблеми. Никогаш не ги испраќаме вашите снимки, транскрипти, наслови или локација. Ако нешто тргне наопаку, може да ви поставиме и едно кратко прашање што можете да го прескокнете. Можете да го исклучите ова во секое време во Поставки.</string>
+    <string name="lifecycle_notice_body_ask">Дозволете му на ClearVoice еднаш дневно да испраќа анонимни информации за користењето до наш сопствен сервер: случаен ID направен на вашиот телефон, верзијата на апликацијата, денот кога сте ја инсталирале, моделот на телефонот и верзијата на Android, поставките за земја и јазик, колку пати сте ја отвориле апликацијата и последниот екран или код на грешка. Ги користиме за да откриеме и поправиме проблеми. Никогаш не ги испраќаме вашите снимки, транскрипти, наслови или локација. Ништо не се испраќа освен ако не допрете Дозволи. Ако нешто тргне наопаку, може да ви поставиме и едно кратко прашање што можете да го прескокнете. Можете да го промените ова во секое време во Поставки.</string>
+    <string name="lifecycle_notice_ok">Во ред</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Избриши ги моите податоци за користење</string>
+    <string name="lifecycle_delete_subtitle">Го отстранува анонимниот запис за користење што го чуваме за оваа инсталација и го исклучува споделувањето на податоци за користење.</string>
+    <string name="lifecycle_delete_id">ИД на инсталација: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Да се избришат ли податоците за користење?</string>
+    <string name="lifecycle_delete_confirm_body">Ова ги брише од нашиот сервер записот за користење и сите одговори што ги чуваме за ИД на инсталација %1$s и го исклучува споделувањето на податоци за користење на овој телефон. Не може да се врати.</string>
+    <string name="lifecycle_delete_confirm_ok">Избриши</string>
+    <string name="lifecycle_delete_cancel">Откажи</string>
+    <string name="lifecycle_delete_done">Вашите податоци за користење се избришани. Споделувањето е исклучено.</string>
+    <string name="lifecycle_delete_failed">Моментално не може да се избрише. Ништо не е променето. Обидете се повторно подоцна.</string>
+</resources>

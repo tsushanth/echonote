@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Разрешить</string>
+    <string name="lifecycle_setting_title">Передавать анонимные данные об использовании</string>
+    <string name="lifecycle_setting_desc">Раз в день отправляет на наш сервер случайный ID, версию приложения, модель телефона, версию Android, страну, язык, частоту открытия приложения и последний экран или код ошибки. Никогда не отправляет ваши записи или расшифровки. Также разрешает один короткий вопрос после проблемы.</string>
+    <string name="lifecycle_prompt_title">Что-то не работает?</string>
+    <string name="lifecycle_prompt_q_failure">Извините, что-то пошло не так. В чём ваша главная проблема?</string>
+    <string name="lifecycle_prompt_q_return">С возвращением. Почему вы давно не заходили?</string>
+    <string name="lifecycle_prompt_note_hint">Расскажите подробнее (необязательно). Пожалуйста, не указывайте личные данные.</string>
+    <string name="lifecycle_prompt_send">Отправить</string>
+    <string name="lifecycle_prompt_not_now">Не сейчас</string>
+    <string name="lifecycle_prompt_never">Больше не спрашивать</string>
+    <string name="lifecycle_chip_lost">Пропала запись или расшифровка</string>
+    <string name="lifecycle_chip_slow">Слишком медленно</string>
+    <string name="lifecycle_chip_language">Мой язык работает плохо</string>
+    <string name="lifecycle_chip_other">Другое</string>
+    <string name="lifecycle_chip_not_working">Работало плохо</string>
+    <string name="lifecycle_chip_other_app">Я пользуюсь другим приложением</string>
+    <string name="lifecycle_chip_not_needed">Это мне не было нужно</string>
+    <string name="lifecycle_notice_title">Анонимные данные об использовании</string>
+    <string name="lifecycle_notice_body_info">Раз в день ClearVoice отправляет анонимные данные об использовании на наш собственный сервер: случайный ID, созданный на вашем телефоне, версию приложения, день установки, модель телефона и версию Android, настройки страны и языка, количество открытий приложения, а также последний экран или код ошибки. Мы используем их, чтобы находить и исправлять проблемы. Мы никогда не отправляем ваши записи, транскрипции, названия или местоположение. Если что-то пойдёт не так, мы также можем задать вам один короткий вопрос, который можно пропустить. Вы можете отключить это в любое время в настройках.</string>
+    <string name="lifecycle_notice_body_ask">Разрешите ClearVoice раз в день отправлять анонимные данные об использовании на наш собственный сервер: случайный ID, созданный на вашем телефоне, версию приложения, день установки, модель телефона и версию Android, настройки страны и языка, количество открытий приложения, а также последний экран или код ошибки. Мы используем их, чтобы находить и исправлять проблемы. Мы никогда не отправляем ваши записи, транскрипции, названия или местоположение. Ничего не отправляется, пока вы не нажмёте «Разрешить». Если что-то пойдёт не так, мы также можем задать вам один короткий вопрос, который можно пропустить. Вы можете изменить это в любое время в настройках.</string>
+    <string name="lifecycle_notice_ok">ОК</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Удалить мои данные об использовании</string>
+    <string name="lifecycle_delete_subtitle">Удаляет анонимную запись об использовании, которую мы храним для этой установки, и отключает передачу данных об использовании.</string>
+    <string name="lifecycle_delete_id">ID установки: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Удалить данные об использовании?</string>
+    <string name="lifecycle_delete_confirm_body">Это удалит с нашего сервера запись об использовании и все ответы, которые мы храним для ID установки %1$s, и отключит передачу данных об использовании на этом телефоне. Это действие нельзя отменить.</string>
+    <string name="lifecycle_delete_confirm_ok">Удалить</string>
+    <string name="lifecycle_delete_cancel">Отмена</string>
+    <string name="lifecycle_delete_done">Ваши данные об использовании удалены. Передача отключена.</string>
+    <string name="lifecycle_delete_failed">Сейчас удалить не удалось. Ничего не изменилось. Повторите попытку позже.</string>
+</resources>

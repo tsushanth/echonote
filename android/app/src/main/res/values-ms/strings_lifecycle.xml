@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lifecycle_consent_allow">Benarkan</string>
+    <string name="lifecycle_setting_title">Kongsi maklumat penggunaan tanpa nama</string>
+    <string name="lifecycle_setting_desc">Sekali sehari, menghantar ID rawak, versi apl, model telefon, versi Android, negara, bahasa, kekerapan anda membuka apl dan skrin terakhir atau kod ralat ke pelayan kami. Tidak sekali-kali menghantar rakaman atau transkrip anda. Turut membenarkan satu soalan ringkas selepas masalah berlaku.</string>
+    <string name="lifecycle_prompt_title">Ada sesuatu yang tidak berfungsi?</string>
+    <string name="lifecycle_prompt_q_failure">Maaf, sesuatu tidak berjalan lancar. Apakah masalah terbesar anda?</string>
+    <string name="lifecycle_prompt_q_return">Selamat kembali. Apa yang membuat anda menjauh?</string>
+    <string name="lifecycle_prompt_note_hint">Ceritakan lebih lanjut (pilihan). Sila jangan sertakan butiran peribadi.</string>
+    <string name="lifecycle_prompt_send">Hantar</string>
+    <string name="lifecycle_prompt_not_now">Bukan sekarang</string>
+    <string name="lifecycle_prompt_never">Jangan tanya lagi</string>
+    <string name="lifecycle_chip_lost">Saya kehilangan rakaman atau transkrip</string>
+    <string name="lifecycle_chip_slow">Terlalu perlahan</string>
+    <string name="lifecycle_chip_language">Bahasa saya tidak berfungsi dengan baik</string>
+    <string name="lifecycle_chip_other">Lain-lain</string>
+    <string name="lifecycle_chip_not_working">Ia tidak berfungsi dengan baik</string>
+    <string name="lifecycle_chip_other_app">Saya menggunakan apl lain</string>
+    <string name="lifecycle_chip_not_needed">Saya tidak memerlukannya</string>
+    <string name="lifecycle_notice_title">Maklumat penggunaan tanpa nama</string>
+    <string name="lifecycle_notice_body_info">Sekali sehari, ClearVoice menghantar maklumat penggunaan tanpa nama ke pelayan kami sendiri: ID rawak yang dibuat pada telefon anda, versi apl, hari anda memasangnya, model telefon dan versi Android anda, tetapan negara dan bahasa anda, berapa kali anda membuka apl, dan skrin atau kod ralat terakhir. Kami menggunakannya untuk mencari dan membaiki masalah. Kami tidak pernah menghantar rakaman, transkrip, tajuk atau lokasi anda. Jika sesuatu tidak kena, kami mungkin juga bertanya satu soalan ringkas yang boleh anda langkau. Anda boleh mematikannya pada bila-bila masa dalam Tetapan.</string>
+    <string name="lifecycle_notice_body_ask">Benarkan ClearVoice menghantar maklumat penggunaan tanpa nama ke pelayan kami sendiri sekali sehari: ID rawak yang dibuat pada telefon anda, versi apl, hari anda memasangnya, model telefon dan versi Android anda, tetapan negara dan bahasa anda, berapa kali anda membuka apl, dan skrin atau kod ralat terakhir. Kami menggunakannya untuk mencari dan membaiki masalah. Kami tidak pernah menghantar rakaman, transkrip, tajuk atau lokasi anda. Tiada apa-apa yang dihantar melainkan anda mengetik Benarkan. Jika sesuatu tidak kena, kami mungkin juga bertanya satu soalan ringkas yang boleh anda langkau. Anda boleh menukarnya pada bila-bila masa dalam Tetapan.</string>
+    <string name="lifecycle_notice_ok">OK</string>
+    <!-- Delete my usage data (machine-translated, no native read) -->
+    <string name="lifecycle_delete_title">Padam data penggunaan saya</string>
+    <string name="lifecycle_delete_subtitle">Mengalih keluar rekod penggunaan tanpa nama yang kami simpan untuk pemasangan ini dan mematikan perkongsian penggunaan.</string>
+    <string name="lifecycle_delete_id">ID pemasangan: %1$s</string>
+    <string name="lifecycle_delete_confirm_title">Padam data penggunaan?</string>
+    <string name="lifecycle_delete_confirm_body">Ini memadam rekod penggunaan dan sebarang jawapan yang kami simpan untuk ID pemasangan %1$s daripada pelayan kami dan mematikan perkongsian penggunaan pada telefon ini. Ia tidak boleh dibuat asal.</string>
+    <string name="lifecycle_delete_confirm_ok">Padam</string>
+    <string name="lifecycle_delete_cancel">Batal</string>
+    <string name="lifecycle_delete_done">Data penggunaan anda telah dipadam. Perkongsian penggunaan dimatikan.</string>
+    <string name="lifecycle_delete_failed">Tidak dapat memadam sekarang. Tiada apa yang diubah. Sila cuba lagi nanti.</string>
+</resources>
