@@ -49,6 +49,9 @@ class RecordingJournal(
     /** True for the file being recorded now; the launch-time scan must leave it alone. */
     fun isLive(file: File): Boolean = activePath?.let { it == file.absolutePath } ?: false
 
+    /** Id of the row for the recording in progress, or null when nothing is being recorded. */
+    val currentId: String? get() = activeId
+
     fun begin(
         filePath: String,
         title: String,

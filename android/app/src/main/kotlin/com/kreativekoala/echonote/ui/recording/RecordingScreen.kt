@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.BookmarkAdd
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
@@ -68,6 +69,7 @@ fun RecordingScreen(
     val gain by viewModel.gain.collectAsState()
     val soundEffectsEnabled by viewModel.soundEffectsEnabled.collectAsState()
     val hapticFeedbackEnabled by viewModel.hapticFeedbackEnabled.collectAsState()
+    val bookmarkCount by viewModel.bookmarkCount.collectAsState()
     val liveEnabled by viewModel.liveEnabled.collectAsState()
     val liveState by viewModel.liveState.collectAsState()
     val context = LocalContext.current
@@ -285,6 +287,23 @@ fun RecordingScreen(
                                     contentDescription = if (isPaused) stringResource(R.string.recording_resume) else stringResource(R.string.recording_pause),
                                     tint = Color.White,
                                     modifier = Modifier.size(36.dp)
+                                )
+                            }
+                        }
+
+                        // Bookmark button: marks the current moment of the recording
+                        IconButton(
+                            onClick = {
+                                if (hapticFeedbackEnabled) buzz()
+                                viewModel.addBookmark()
+                            },
+                            modifier = Modifier.size(56.dp)
+                        ) {
+                            BadgedBox(badge = { if (bookmarkCount > 0) Badge { Text("$bookmarkCount") } }) {
+                                Icon(
+                                    Icons.Default.BookmarkAdd,
+                                    contentDescription = stringResource(R.string.recording_add_bookmark),
+                                    modifier = Modifier.size(28.dp)
                                 )
                             }
                         }
