@@ -66,7 +66,14 @@ fun RecordingsListScreen(
     val importLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.OpenDocument()
     ) { uri ->
-        uri?.let { viewModel.importFile(context, it) }
+        uri?.let { viewModel.importFile(it) }
+    }
+
+    val snackbarHostState = remember { SnackbarHostState() }
+    LaunchedEffect(viewModel) {
+        viewModel.importFailures.collect { failure ->
+            snackbarHostState.showSnackbar(context.getString(failure.message))
+        }
     }
 
 
@@ -129,6 +136,7 @@ fun RecordingsListScreen(
     }
 
     Scaffold(
+        snackbarHost = { SnackbarHost(snackbarHostState) },
         topBar = {
             if (isSelectionMode) {
                 TopAppBar(

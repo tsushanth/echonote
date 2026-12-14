@@ -1,24 +1,23 @@
 package com.kreativekoala.echonote.ui.organization
 
-import android.content.Context
-import android.media.MediaMetadataRetriever
 import android.net.Uri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.kreativekoala.echonote.data.model.Recording
 import com.kreativekoala.echonote.data.repository.RecordingRepository
 import com.kreativekoala.echonote.service.PremiumManager
+import com.kreativekoala.echonote.share.ShareFailure
+import com.kreativekoala.echonote.share.SharedAudioImporter
 import dagger.hilt.android.lifecycle.HiltViewModel
-import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
-import java.io.File
-import java.io.FileOutputStream
 import javax.inject.Inject
 
 enum class SortOption { DATE, NAME, DURATION, SIZE }
@@ -26,8 +25,12 @@ enum class SortOption { DATE, NAME, DURATION, SIZE }
 @HiltViewModel
 class RecordingsListViewModel @Inject constructor(
     private val recordingRepository: RecordingRepository,
-    private val premiumManager: PremiumManager
+    private val premiumManager: PremiumManager,
+    private val importer: SharedAudioImporter
 ) : ViewModel() {
+
+    private val _importFailures = Channel<ShareFailure>(Channel.BUFFERED)
+    val importFailures: Flow<ShareFailure> = _importFailures.receiveAsFlow()
 
     private val _searchQuery = MutableStateFlow("")
     val searchQuery: StateFlow<String> = _searchQuery
@@ -99,44 +102,14 @@ class RecordingsListViewModel @Inject constructor(
         return premiumManager.canCreateRecording(recordings.value.size)
     }
 
-    fun importFile(context: Context, uri: Uri) {
-        viewModelScope.launch(Dispatchers.IO) {
-            try {
-                val recDir = File(context.filesDir, "Recordings").also { it.mkdirs() }
-                val mimeType = context.contentResolver.getType(uri) ?: "audio/mpeg"
-                val ext = when {
-                    mimeType.contains("mp4") || mimeType.contains("video") -> "mp4"
-                    mimeType.contains("mp3") -> "mp3"
-                    mimeType.contains("wav") -> "wav"
-                    mimeType.contains("ogg") -> "ogg"
-                    else -> "m4a"
-                }
-                val destFile = File(recDir, "Import_${System.currentTimeMillis()}.$ext")
-                context.contentResolver.openInputStream(uri)?.use { input ->
-                    FileOutputStream(destFile).use { output -> input.copyTo(output) }
-                }
-
-                val retriever = MediaMetadataRetriever()
-                var duration = 0L
-                var fileSize = destFile.length()
-                try {
-                    retriever.setDataSource(destFile.absolutePath)
-                    duration = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLongOrNull() ?: 0L
-                } finally {
-                    retriever.release()
-                }
-
-                val name = destFile.nameWithoutExtension
-                val recording = Recording(
-                    title = name,
-                    fileUri = destFile.absolutePath,
-                    duration = duration,
-                    fileSize = fileSize,
-                    dateCreated = System.currentTimeMillis(),
-                    dateModified = System.currentTimeMillis()
-                )
-                recordingRepository.insertRecording(recording)
-            } catch (_: Exception) {}
+    /**
+     * Same path as Share-to-app: size cap, decode check, cleanup on failure. A failure is sent once on [importFailures]
+     * so the screen can say why; nothing is added to the list.
+     */
+    fun importFile(uri: Uri) {
+        viewModelScope.launch {
+            val outcome = importer.import(uri, 0)
+            if (outcome is SharedAudioImporter.Outcome.Fail) _importFailures.send(outcome.failure)
         }
     }
 }
