@@ -45,6 +45,25 @@ class SharedAudioTest {
         assertEquals("m4a", SharedAudio.extensionFor(null, null))
     }
 
+    @Test fun titleIsTheDisplayNameWithoutExtension() {
+        assertEquals("interview", SharedAudio.titleFor("interview.mp3", "fallback"))
+        assertEquals("my.talk", SharedAudio.titleFor("  my.talk.m4a ", "fallback"))
+        assertEquals("notes", SharedAudio.titleFor("notes", "fallback"))
+        assertEquals(".hidden", SharedAudio.titleFor(".hidden", "fallback"))
+    }
+
+    @Test fun missingOrBlankNameFallsBackToTheDateTitle() {
+        assertEquals("fallback", SharedAudio.titleFor(null, "fallback"))
+        assertEquals("fallback", SharedAudio.titleFor("", "fallback"))
+        assertEquals("fallback", SharedAudio.titleFor("   ", "fallback"))
+    }
+
+    @Test fun veryLongNamesAreCapped() {
+        val title = SharedAudio.titleFor("a".repeat(500) + ".mp3", "fallback")
+        assertEquals(SharedAudio.MAX_TITLE_LENGTH, title.length)
+        assertEquals("a".repeat(SharedAudio.MAX_TITLE_LENGTH), title)
+    }
+
     @Test fun sharedInMarkerSurvivesTheEditorSuffixes() {
         val name = SharedAudio.fileName(1_700_000_000_000, 0, "ogg")
         assertEquals("Shared_1700000000000_0.ogg", name)

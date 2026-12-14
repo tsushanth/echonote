@@ -77,7 +77,7 @@ class SharedAudioImporter @Inject constructor(
             }
 
             val recording = Recording(
-                title = DateFormatting.formatDateTime(stamp),
+                title = SharedAudio.titleFor(displayName, DateFormatting.formatDateTime(stamp)),
                 // Later files in one share sort above earlier ones the way a normal list does, newest first.
                 dateCreated = stamp + index,
                 dateModified = stamp + index,
