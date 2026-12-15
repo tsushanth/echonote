@@ -1,4 +1,4 @@
-# ClearVoice Android: anonymous usage information with a notice (switch `lifecycle_capture`, default OFF)
+# ClearVoice Android: anonymous usage information with a notice (switch `lifecycle_capture`, ON since 2026-12-14)
 
 Why: Android never tells an app it is being uninstalled and gives it no chance to show a screen or send a request at that
 moment, so an uninstall cannot be captured directly. What works: (1) a daily heartbeat whose absence suggests "probably gone",
@@ -9,14 +9,28 @@ Code: `lifecycle/` (pure logic and Android glue), `ui/lifecycle/LifecycleDialogs
 row, screen tracker). Strings: `res/values*/strings_lifecycle.xml` (21 strings; the 74 translations are machine-written and
 need a native read before the switch is turned on).
 
+## Status: switched on 2026-12-14 (owner's decision)
+
+| Step | State on 2026-12-14 | Evidence |
+|---|---|---|
+| Server | live | Edge Function `lifecycle` v4; `clearvoice` registered and enabled 2026-12-12. The key compiled into the 1.15.13 (62) bundle has the registered hash. A synthetic check-in with that key stored a row (200), a wrong key got 403, delete removed it (200) and the same id was then refused (410). Test rows removed |
+| Privacy page | live since 2026-12-12 | kreative-koala-legal PRs #34 and #41; https://kreativekoala.llc/privacy section 15, byte-identical to that repo's main; https://kreativekoala.llc/delete-account covers the install-id path |
+| Play Data safety | published | The only answer that had to be added was App activity > Other actions (collected, not shared, optional; App functionality, Analytics). It shows on the public Play data safety page, read 2026-12-14. The other types were already declared |
+| Who it reaches | only 1.15.13 (62) and later | Production was 1.15.11 (60) on 2026-12-14, which has no check-in code. Rows start when 62 is staged to production by the release queue |
+
+Not done: a run of the check-in on a phone, a native read of the translated notice, and a schedule for `app_lifecycle_purge()` (nothing
+calls it; the 400-day and 540-day deletions promised on the privacy page first matter in January 2028).
+
+Rollback: set `lifecycle_capture` to `false` in `android/app-flags.json` on main. Phones pick it up within about 12 hours of use.
+
 ## Switch (all must hold, `LifecycleGate`)
 
 1. The build has an address and a key: `clearvoice.lifecycleUrl` and `clearvoice.lifecycleKey` in `android/local.properties`
    (https only; blank by default; never committed). With either blank, `LifecycleReporter.init` returns at once: no thread, no
    WorkManager call, no stored value, no request. The URL is
    `https://shufmkocfnjnlwshqrue.supabase.co/functions/v1/lifecycle`; the key is the per-app key registered server-side
-   (not done yet, see "Before the switch is turned on").
-2. The switch is on: the file `android/app-flags.json` has `"lifecycle_capture": true` (committed value `false`), else the build
+   (done 2026-12-12).
+2. The switch is on: the file `android/app-flags.json` has `"lifecycle_capture": true` (committed value `true` since 2026-12-14), else the build
    was made with `-PlifecycleDefault=true` (test builds only). The flag is fetched by the existing language-funnel fetch
    (`LanguageFunnel`, `clearvoice.funnelFlagUrl`, at most every 12 hours, nothing identifying sent), which now also keeps the
    `lifecycle_capture` value: no second request exists. A remote `false` also turns a `-PlifecycleDefault=true` build off.
@@ -34,7 +48,7 @@ need a native read before the switch is turned on).
      is outside the list but which is physically in the EEA is treated as outside. The voice-data contribution consent is NOT reused.
    - `LifecycleConsent.VERSION` makes older answers count as unanswered if the wording changes.
 
-While any condition fails nothing is sent, scheduled or stored. Unit tests pin the parts that can run on the JVM: the gate (blank address or key, http, debug, test lab, remote false, consent policy for both regions), the sender (an unconfigured sender never calls the network) and the committed flag value. The Android glue (`LifecycleReporter`) is not unit tested.
+While any condition fails nothing is sent, scheduled or stored. Unit tests pin the parts that can run on the JVM: the gate (blank address or key, http, debug, test lab, remote false, consent policy for both regions), the sender (an unconfigured sender never calls the network) and that the committed flag is a real boolean. The Android glue (`LifecycleReporter`) is not unit tested.
 
 ## What is sent
 
@@ -73,12 +87,12 @@ they do not ask.
 ## Server (not touched by this change)
 
 `lifecycle` Edge Function and `app_lifecycle` schema in the ScribeAI Supabase project (design:
-`~/Documents/reports/uninstall-capture-1211/design.md`). The server rejects any `app` that is not registered; `clearvoice` is
-NOT registered, so a build that sends today gets 403 and backs off. Registering it (and its key) happens when the owner says go.
+`~/Documents/reports/uninstall-capture-1211/design.md`). The server rejects any `app` that is not registered; `clearvoice`
+was registered with its key on 2026-12-12.
 
-## Play Data safety (draft; applies once the switch is on)
+## Play Data safety (the mapping behind the published form, see Status)
 
-Placement of fields in the Play form could not be checked from here; verify in Play Console before submitting. Play's "optional"
+Play's "optional"
 means the person can choose whether the data is collected; here that is the Settings switch (on by default outside the EEA, UK and
 Switzerland, and Allow-first inside them). Confirm in Play Console that this default-on arrangement can be declared as optional.
 
@@ -93,9 +107,8 @@ Switzerland, and Allow-first inside them). Confirm in Play Console that this def
 
 Country is the phone's region setting, not Location. The SIM and network country codes are read only on the phone for the region test and are not sent. Encrypted in transit: Yes (https only). Deletion request: Yes, in the app
 (Settings > Delete my usage data) and by email with the install id; records also expire 400 days after the last record, answers after 540 days. Not used for advertising, not sold. Existing declarations for Firebase, Meta, TikTok and crash reports are unchanged.
-Draft privacy text: kreative-koala-legal PR (section 15, two new list items); do not merge before the switch is on.
 
-## Before the switch is turned on (owner decisions)
+## The list used before switching on (kept for the record; see Status for what is done)
 
 1. Approve the notice wording (English text in `values/strings_lifecycle.xml`: `lifecycle_notice_*`) and get a native read of the 74 translations.
 2. Confirm the region list and the fail-closed rule, and the known gap for phones without a SIM.
