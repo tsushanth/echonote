@@ -67,10 +67,10 @@ class LifecycleGateTest {
         assertEquals(true, LifecycleGate.remoteValue(store.getString(LifecycleGate.FLAG_PREF_KEY)))
     }
 
-    @Test fun theCommittedFlagFileAndTheBuildDefaultAreOff() {
+    @Test fun theCommittedSwitchIsARealBooleanAndTheBuildDefaultIsOff() {
         val flags = File("../app-flags.json").readText()
-        assertTrue("app-flags.json must list the switch", flags.contains("\"lifecycle_capture\""))
-        assertFalse("the committed switch must be false", AppFlags.parse(flags, LifecycleGate.FLAG))
+        // On since 2026-12-14 (docs/lifecycle-capture.md). Not pinned to true: setting it to false is the rollback and must stay a one-line change.
+        assertTrue("app-flags.json must hold a real true or false", org.json.JSONObject(flags).get(LifecycleGate.FLAG) is Boolean)
         val gradle = File("build.gradle.kts").readText()
         assertTrue(gradle.contains("""providers.gradleProperty("lifecycleDefault").orNull == "true""""))
         assertTrue(gradle.contains("clearvoice.lifecycleUrl") && gradle.contains("clearvoice.lifecycleKey"))
