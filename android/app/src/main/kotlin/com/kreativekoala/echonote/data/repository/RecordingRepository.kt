@@ -1,6 +1,7 @@
 package com.kreativekoala.echonote.data.repository
 
 import android.content.Context
+import android.database.sqlite.SQLiteConstraintException
 import com.kreativekoala.echonote.data.local.BookmarkDao
 import com.kreativekoala.echonote.data.local.RecordingDao
 import com.kreativekoala.echonote.data.model.Bookmark
@@ -41,10 +42,22 @@ class RecordingRepository @Inject constructor(
         refreshWidget()
     }
 
-    suspend fun updateRecording(recording: Recording) = recordingDao.update(recording)
+    /**
+     * Screens hold a copy of the recording and write it back later (after a transcription, a rename, a star). If its folder
+     * was deleted in between, the copy still names that folder and the database refuses the row, which crashed the app and
+     * lost the change. The change is then saved without the folder, as deleting a folder does for its recordings.
+     */
+    suspend fun updateRecording(recording: Recording) {
+        try {
+            recordingDao.update(recording)
+        } catch (e: SQLiteConstraintException) {
+            if (recording.folderId == null) throw e
+            recordingDao.update(recording.copy(folderId = null))
+        }
+    }
 
     suspend fun deleteRecording(recording: Recording) {
-        recordingDao.update(recording.copy(deletedAt = System.currentTimeMillis()))
+        updateRecording(recording.copy(deletedAt = System.currentTimeMillis()))
         refreshWidget()
     }
 
@@ -52,7 +65,7 @@ class RecordingRepository @Inject constructor(
         val now = System.currentTimeMillis()
         val recordings = ids.mapNotNull { recordingDao.getRecordingById(it) }
         recordings.forEach { rec ->
-            recordingDao.update(rec.copy(deletedAt = now))
+            updateRecording(rec.copy(deletedAt = now))
         }
         refreshWidget()
     }
@@ -60,7 +73,7 @@ class RecordingRepository @Inject constructor(
     fun getDeletedRecordings(): Flow<List<Recording>> = recordingDao.getDeletedRecordings()
 
     suspend fun restoreRecording(recording: Recording) {
-        recordingDao.update(recording.copy(deletedAt = null))
+        updateRecording(recording.copy(deletedAt = null))
         refreshWidget()
     }
 
