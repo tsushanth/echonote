@@ -194,6 +194,24 @@ class FailureCallSitesTest {
     }
 
     @Test
+    fun aRecorderThatDiesWhileWritingTellsItsOwnerOnce() {
+        val service = recorder()
+        val listener = slot<MediaRecorder.OnErrorListener>()
+        every { anyConstructed<MediaRecorder>().setOnErrorListener(capture(listener)) } returns Unit
+        var died = 0
+        service.onRecorderDied = { died++; service.stopRecording() }
+        service.startRecording("x")
+        listener.captured.onError(null, 101, 0) // a warning about one track: still recording
+        assertEquals(0, died)
+        assertTrue(service.isRecording.value)
+        listener.captured.onError(null, 1, -1004) // the phone is full (1.15.5, 2026-12-09)
+        assertEquals(1, died)
+        assertTrue(!service.isRecording.value)
+        listener.captured.onError(null, 1, -1004) // late repeat after the stop
+        assertEquals(1, died)
+    }
+
+    @Test
     fun anEmptyRecordingIsReportedAndStillReturnedAsBefore() {
         val service = recorder()
         service.startRecording("x")

@@ -45,6 +45,15 @@ class AudioRecorderService @Inject constructor(
     private val _meterLevels = MutableStateFlow<List<Float>>(emptyList())
     val meterLevels: StateFlow<List<Float>> = _meterLevels
 
+    /**
+     * Called on the main thread when the recorder stopped writing by itself. Nothing is recorded from then on, so the owner
+     * must end the recording; otherwise the timer runs on and the person talks to a recorder that no longer listens.
+     */
+    var onRecorderDied: (() -> Unit)? = null
+
+    private fun isFatal(what: Int) =
+        what == MediaRecorder.MEDIA_RECORDER_ERROR_UNKNOWN || what == MediaRecorder.MEDIA_ERROR_SERVER_DIED
+
     private fun getRecordingsDir(): File {
         val dir = File(context.filesDir, "Recordings")
         if (!dir.exists()) dir.mkdirs()
@@ -72,12 +81,13 @@ class AudioRecorderService @Inject constructor(
                 @Suppress("DEPRECATION")
                 MediaRecorder()
             }
-            // Errors the recorder raises while it is writing. Reporting only; recording behaves as before.
+            // Errors the recorder raises while it is writing, for example when the phone is full.
             recorder.setOnErrorListener { _, what, extra ->
                 FailureReporter.failure(
                     ReportFlow.RECORDING_WRITE, reason = ReportReason.MEDIA_RECORDER_ERROR,
                     context = mapOf("code" to what.toString(), "status" to extra.toString())
                 )
+                if (isFatal(what) && mediaRecorder === recorder) onRecorderDied?.invoke()
             }
 
             val audioSources = listOf(
