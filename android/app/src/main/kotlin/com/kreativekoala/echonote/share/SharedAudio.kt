@@ -91,6 +91,19 @@ object SharedAudio {
         }
     }
 
+    const val MAX_TITLE_LENGTH = 100
+
+    /**
+     * Recording title for an imported file: the display name without its extension, trimmed and capped at
+     * [MAX_TITLE_LENGTH] characters. [fallback] (the date title) when the name is missing or blank.
+     */
+    fun titleFor(displayName: String?, fallback: String): String {
+        val name = displayName?.trim().orEmpty()
+        val dot = name.lastIndexOf('.')
+        val base = (if (dot > 0) name.substring(0, dot) else name).trim().take(MAX_TITLE_LENGTH).trim()
+        return base.ifEmpty { fallback }
+    }
+
     /** Thrown by [copyCapped] when the source is bigger than the cap. */
     class TooLarge : IOException("source larger than limit")
 

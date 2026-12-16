@@ -80,6 +80,8 @@ class RecordingViewModel @Inject constructor(
     val showBatteryOptPrompt: StateFlow<Boolean> = _showBatteryOptPrompt
 
     init {
+        // Same as tapping Stop: what was written so far is kept, and the screen stops claiming to record.
+        recorderService.onRecorderDied = { stopRecording() }
         viewModelScope.launch {
             _selectedFormat.value = settingsRepository.defaultFormat.first()
             _selectedQuality.value = settingsRepository.defaultQuality.first()

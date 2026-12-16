@@ -76,6 +76,9 @@ class TranscriptionService @Inject constructor(
     private val _partialTranscript = MutableStateFlow("")
     val partialTranscript: StateFlow<String> = _partialTranscript
 
+    /** Replaced in unit tests: the real constructor needs Vosk's native library. */
+    internal var newRecognizer: (Model) -> Recognizer = { Recognizer(it, 16000.0f) }
+
     // Cache models per language
     private val modelCache = mutableMapOf<TranscriptionLanguage, Model>()
 
@@ -145,14 +148,15 @@ class TranscriptionService @Inject constructor(
 
             // Decode and transcribe in one streaming pass — no full PCM buffer in memory
             var decodeError: Throwable? = null
-            val output = decodeAndRecognize(fileUri, model, onError = { decodeError = it }) { partial ->
+            var decodedSamples = 0L // for the failure report
+            val output = decodeAndRecognize(fileUri, model, onError = { decodeError = it }, onDecoded = { decodedSamples += it }) { partial ->
                 _partialTranscript.value = partial
             }
 
             _progress.value = 1f
 
             if (output == null || output.text.isBlank()) {
-                reportNoText(AsrEngine.VOSK, decodeError, hadAudio = output != null)
+                reportNoText(AsrEngine.VOSK, decodeError, decodedSamples)
                 TranscriptionResult.Error(context.getString(R.string.err_no_speech))
             } else {
                 TranscriptionResult.Success(output.text, output.segments)
@@ -314,22 +318,24 @@ class TranscriptionService @Inject constructor(
         try {
             SherpaTranscriber(engine, modelDir, languageCode, keepAudio = wantSpeakers) { _partialTranscript.value = it }.use { transcriber ->
                 var decodeError: Throwable? = null
+                var decodedSamples = 0L // for the failure report
                 val hasAudio = decodeAudio(
                     fileUri,
                     onProgress = { _progress.value = 0.25f + it * 0.6f },
                     onError = { decodeError = it }
                 ) { samples, count ->
+                    decodedSamples += count
                     transcriber.accept(samples, count)
                 }
                 if (!hasAudio) {
-                    reportNoText(engine, decodeError, hadAudio = false)
+                    reportNoText(engine, decodeError, decodedSamples)
                     return TranscriptionResult.Error(context.getString(R.string.err_no_audio))
                 }
                 transcriber.finish()
 
                 var words = transcriber.words.toList()
                 if (words.isEmpty()) {
-                    reportNoText(engine, decodeError = null, hadAudio = true)
+                    reportNoText(engine, decodeError = null, decodedSamples)
                     return TranscriptionResult.Error(context.getString(R.string.err_no_speech))
                 }
 
@@ -454,10 +460,16 @@ class TranscriptionService @Inject constructor(
         }
     }
 
-    private fun reportNoText(engine: AsrEngine, decodeError: Throwable?, hadAudio: Boolean) {
+    /**
+     * [decodedSamples] is how much 16 kHz audio the decoder produced. It, not the missing text, decides between "no audio"
+     * and "audio without words"; only its rough length range is sent.
+     */
+    private fun reportNoText(engine: AsrEngine, decodeError: Throwable?, decodedSamples: Long) {
+        val hadAudio = decodedSamples > 0
         FailureReporter.failure(
             ReportFlow.TRANSCRIPTION_RUN, decodeError, TranscriptionFailure.noTextReason(decodeError, hadAudio),
-            mapOf("engine" to engine.name)
+            mapOf("engine" to engine.name) +
+                if (hadAudio) mapOf("duration" to FunnelTracker.durationBucket(decodedSamples / 16)) else emptyMap()
         )
     }
 
@@ -571,9 +583,10 @@ class TranscriptionService @Inject constructor(
         fileUri: String,
         model: Model,
         onError: (Throwable) -> Unit,
+        onDecoded: (Int) -> Unit = {},
         onPartial: (String) -> Unit = {}
     ): TranscriptionOutput? {
-        val recognizer = Recognizer(model, 16000.0f)
+        val recognizer = newRecognizer(model)
         recognizer.setWords(true)
         try {
             val voskChunk = ByteArray(8192)
@@ -597,6 +610,7 @@ class TranscriptionService @Inject constructor(
                 onProgress = { _progress.value = 0.3f + it * 0.65f },
                 onError = onError
             ) { samples, count ->
+                onDecoded(count)
                 for (i in 0 until count) {
                     val s = samples[i].toInt()
                     voskChunk[voskChunkPos++] = (s and 0xFF).toByte()
