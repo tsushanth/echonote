@@ -3,11 +3,14 @@ package com.kreativekoala.echonote.ui.organization
 import android.content.Context
 import android.media.MediaMetadataRetriever
 import android.net.Uri
+import android.provider.OpenableColumns
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.kreativekoala.echonote.data.model.Recording
 import com.kreativekoala.echonote.data.repository.RecordingRepository
 import com.kreativekoala.echonote.service.PremiumManager
+import com.kreativekoala.echonote.share.SharedAudio
+import com.kreativekoala.echonote.util.DateFormatting
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -126,9 +129,13 @@ class RecordingsListViewModel @Inject constructor(
                     retriever.release()
                 }
 
-                val name = destFile.nameWithoutExtension
+                val displayName = try {
+                    context.contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
+                        if (c.moveToFirst()) c.getString(0) else null
+                    }
+                } catch (_: Exception) { null }
                 val recording = Recording(
-                    title = name,
+                    title = SharedAudio.titleFor(displayName, DateFormatting.formatDateTime(System.currentTimeMillis())),
                     fileUri = destFile.absolutePath,
                     duration = duration,
                     fileSize = fileSize,
