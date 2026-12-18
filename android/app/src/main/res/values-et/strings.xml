@@ -18,6 +18,7 @@
     <string name="recording_stop">Peata</string>
     <string name="recording_resume">Jätka</string>
     <string name="recording_pause">Paus</string>
+    <string name="recording_add_bookmark">Lisa järjehoidja</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Uus salvestus</string>

@@ -18,6 +18,7 @@
     <string name="recording_stop">To\'xtatish</string>
     <string name="recording_resume">Davom ettirish</string>
     <string name="recording_pause">Pauza</string>
+    <string name="recording_add_bookmark">Xatchoʻp qoʻshish</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Yangi yozuv</string>

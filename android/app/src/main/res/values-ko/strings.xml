@@ -24,6 +24,7 @@
     <string name="recording_stop">중지</string>
     <string name="recording_resume">재개</string>
     <string name="recording_pause">일시정지</string>
+    <string name="recording_add_bookmark">북마크 추가</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">스테레오</string>
     <string name="recording_new_default_title">새 녹음</string>

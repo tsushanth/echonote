@@ -18,6 +18,7 @@
     <string name="recording_stop">Stop</string>
     <string name="recording_resume">Hervat</string>
     <string name="recording_pause">Laat wag</string>
+    <string name="recording_add_bookmark">Voeg boekmerk by</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Nuwe opname</string>

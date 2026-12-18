@@ -18,6 +18,7 @@
     <string name="recording_stop">Stabdyti</string>
     <string name="recording_resume">Tęsti</string>
     <string name="recording_pause">Pristabdyti</string>
+    <string name="recording_add_bookmark">Pridėti žymę</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Naujas įrašas</string>

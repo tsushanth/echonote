@@ -24,6 +24,7 @@
     <string name="recording_stop">Durdur</string>
     <string name="recording_resume">Devam Et</string>
     <string name="recording_pause">Duraklat</string>
+    <string name="recording_add_bookmark">Yer İşareti Ekle</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Yeni Kayıt</string>

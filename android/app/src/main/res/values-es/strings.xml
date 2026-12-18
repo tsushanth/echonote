@@ -24,6 +24,7 @@
     <string name="recording_stop">Detener</string>
     <string name="recording_resume">Reanudar</string>
     <string name="recording_pause">Pausar</string>
+    <string name="recording_add_bookmark">Añadir marcador</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Estéreo</string>
     <string name="recording_new_default_title">Nueva grabación</string>

@@ -18,6 +18,7 @@
     <string name="recording_stop">Запри</string>
     <string name="recording_resume">Продолжи</string>
     <string name="recording_pause">Пауза</string>
+    <string name="recording_add_bookmark">Додај обележувач</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Стерео</string>
     <string name="recording_new_default_title">Нова снимка</string>

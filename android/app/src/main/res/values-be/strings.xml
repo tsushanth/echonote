@@ -18,6 +18,7 @@
     <string name="recording_stop">Спыніць</string>
     <string name="recording_resume">Працягнуць</string>
     <string name="recording_pause">Паўза</string>
+    <string name="recording_add_bookmark">Дадаць закладку</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Стэрэа</string>
     <string name="recording_new_default_title">Новы запіс</string>

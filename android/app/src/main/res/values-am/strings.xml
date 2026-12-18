@@ -18,6 +18,7 @@
     <string name="recording_stop">አቁም</string>
     <string name="recording_resume">ቀጥል</string>
     <string name="recording_pause">ለአፍታ አቁም</string>
+    <string name="recording_add_bookmark">ዕልባት አክል</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">ስቲሪዮ</string>
     <string name="recording_new_default_title">አዲስ ቅጂ</string>

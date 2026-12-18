@@ -18,6 +18,7 @@
     <string name="recording_stop">Atura</string>
     <string name="recording_resume">Reprèn</string>
     <string name="recording_pause">Pausa</string>
+    <string name="recording_add_bookmark">Afegeix un marcador</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Estèreo</string>
     <string name="recording_new_default_title">Enregistrament nou</string>

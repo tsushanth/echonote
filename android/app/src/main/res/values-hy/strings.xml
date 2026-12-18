@@ -18,6 +18,7 @@
     <string name="recording_stop">Դադարեցնել</string>
     <string name="recording_resume">Շարունակել</string>
     <string name="recording_pause">Դադար</string>
+    <string name="recording_add_bookmark">Ավելացնել էջանիշ</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Ստերեո</string>
     <string name="recording_new_default_title">Նոր ձայնագրություն</string>

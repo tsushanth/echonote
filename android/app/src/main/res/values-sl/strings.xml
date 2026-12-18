@@ -18,6 +18,7 @@
     <string name="recording_stop">Ustavi</string>
     <string name="recording_resume">Nadaljuj</string>
     <string name="recording_pause">Premor</string>
+    <string name="recording_add_bookmark">Dodaj zaznamek</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Nov posnetek</string>
