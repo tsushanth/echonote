@@ -18,6 +18,7 @@
     <string name="recording_stop">Zastavit</string>
     <string name="recording_resume">Pokračovat</string>
     <string name="recording_pause">Pozastavit</string>
+    <string name="recording_add_bookmark">Přidat záložku</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Nová nahrávka</string>

@@ -18,6 +18,7 @@
     <string name="recording_stop">توقف</string>
     <string name="recording_resume">ادامه</string>
     <string name="recording_pause">مکث</string>
+    <string name="recording_add_bookmark">افزودن نشانک</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">استریو</string>
     <string name="recording_new_default_title">ضبط جدید</string>

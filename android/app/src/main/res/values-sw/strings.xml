@@ -18,6 +18,7 @@
     <string name="recording_stop">Simamisha</string>
     <string name="recording_resume">Endelea</string>
     <string name="recording_pause">Sitisha</string>
+    <string name="recording_add_bookmark">Ongeza Alamisho</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Rekodi Mpya</string>

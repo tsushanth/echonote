@@ -18,6 +18,7 @@
     <string name="recording_stop">Ndalo</string>
     <string name="recording_resume">Vazhdo</string>
     <string name="recording_pause">Pauzë</string>
+    <string name="recording_add_bookmark">Shto faqerojtës</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Stereo</string>
     <string name="recording_new_default_title">Regjistrim i ri</string>

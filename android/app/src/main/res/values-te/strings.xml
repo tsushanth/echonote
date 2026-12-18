@@ -18,6 +18,7 @@
     <string name="recording_stop">ఆపండి</string>
     <string name="recording_resume">కొనసాగించండి</string>
     <string name="recording_pause">పాజ్ చేయండి</string>
+    <string name="recording_add_bookmark">బుక్‌మార్క్‌ను జోడించండి</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">స్టీరియో</string>
     <string name="recording_new_default_title">కొత్త రికార్డింగ్</string>

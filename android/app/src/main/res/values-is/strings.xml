@@ -18,6 +18,7 @@
     <string name="recording_stop">Stöðva</string>
     <string name="recording_resume">Halda áfram</string>
     <string name="recording_pause">Gera hlé</string>
+    <string name="recording_add_bookmark">Bæta við bókamerki</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Steríó</string>
     <string name="recording_new_default_title">Ný upptaka</string>

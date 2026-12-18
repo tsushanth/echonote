@@ -18,6 +18,7 @@
     <string name="recording_stop">ຢຸດ</string>
     <string name="recording_resume">ສືບຕໍ່</string>
     <string name="recording_pause">ຢຸດຊົ່ວຄາວ</string>
+    <string name="recording_add_bookmark">ເພີ່ມບຸກມາກ</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">ສະເຕຣິໂອ</string>
     <string name="recording_new_default_title">ການບັນທຶກສຽງໃໝ່</string>

@@ -18,6 +18,7 @@
     <string name="recording_stop">থামান</string>
     <string name="recording_resume">আবার শুরু করুন</string>
     <string name="recording_pause">বিরতি</string>
+    <string name="recording_add_bookmark">বুকমার্ক যোগ করুন</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">স্টেরিও</string>
     <string name="recording_new_default_title">নতুন রেকর্ডিং</string>

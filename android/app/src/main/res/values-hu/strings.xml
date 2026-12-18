@@ -18,6 +18,7 @@
     <string name="recording_stop">Leállítás</string>
     <string name="recording_resume">Folytatás</string>
     <string name="recording_pause">Szünet</string>
+    <string name="recording_add_bookmark">Könyvjelző hozzáadása</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Sztereó</string>
     <string name="recording_new_default_title">Új felvétel</string>

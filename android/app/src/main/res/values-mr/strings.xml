@@ -18,6 +18,7 @@
     <string name="recording_stop">थांबवा</string>
     <string name="recording_resume">पुन्हा सुरू करा</string>
     <string name="recording_pause">विराम द्या</string>
+    <string name="recording_add_bookmark">बुकमार्क जोडा</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">स्टिरिओ</string>
     <string name="recording_new_default_title">नवीन रेकॉर्डिंग</string>

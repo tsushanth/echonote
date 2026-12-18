@@ -18,6 +18,7 @@
     <string name="recording_stop">Тоқтату</string>
     <string name="recording_resume">Жалғастыру</string>
     <string name="recording_pause">Кідірту</string>
+    <string name="recording_add_bookmark">Бетбелгі қосу</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">Стерео</string>
     <string name="recording_new_default_title">Жаңа жазба</string>

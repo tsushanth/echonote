@@ -18,6 +18,7 @@
     <string name="recording_stop">روکیں</string>
     <string name="recording_resume">جاری رکھیں</string>
     <string name="recording_pause">وقفہ</string>
+    <string name="recording_add_bookmark">بک مارک شامل کریں</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_stereo">اسٹیریو</string>
     <string name="recording_new_default_title">نئی ریکارڈنگ</string>
