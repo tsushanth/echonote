@@ -146,6 +146,15 @@ class RecordingJournalTest {
         assertEquals(1_500L, row.duration)
     }
 
+    @Test fun currentIdIsTheLiveRowOnlyWhileRecording() = runTest {
+        val j = journal(); val f = file()
+        assertNull(j.currentId)
+        j.start(f); runCurrent()
+        assertEquals(dao.rows.keys.single(), j.currentId)
+        j.complete(5_000, 9_000); runCurrent()
+        assertNull("no bookmarks after stop", j.currentId)
+    }
+
     @Test fun nothingHappensWithoutASession() = runTest {
         val j = journal()
         j.complete(1, 1); j.interrupted(); j.discard(); runCurrent()

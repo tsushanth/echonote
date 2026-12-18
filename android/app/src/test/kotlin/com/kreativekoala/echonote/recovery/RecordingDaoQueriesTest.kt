@@ -83,6 +83,18 @@ class RecordingDaoQueriesTest {
         }
     }
 
+    @Test fun discardingARecordingRemovesItsBookmarksThroughTheCascade() {
+        seeded().use { c ->
+            c.createStatement().use { s ->
+                s.execute("PRAGMA foreign_keys=ON") // Room turns this on for every connection
+                s.executeUpdate("INSERT INTO bookmarks (id, timestamp, note, dateCreated, recordingId) VALUES ('b1', 1000, '', 1, 'live'), ('b2', 2000, '', 1, 'done')")
+            }
+            c.prepareStatement(queryOf("deleteByIds").replace(":ids", "?")).use { ps -> ps.setString(1, "live"); ps.executeUpdate() }
+            val left = c.createStatement().use { s -> s.executeQuery("SELECT id FROM bookmarks").use { rs -> buildList { while (rs.next()) add(rs.getString(1)) } } }
+            assertEquals(listOf("b2"), left)
+        }
+    }
+
     @Test fun heartbeatUpdatesOnlyAnInProgressRow() {
         seeded().use { c ->
             val sql = queryOf("touchInProgress").replace(Regex(":\\w+"), "?")

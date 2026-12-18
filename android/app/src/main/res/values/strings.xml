@@ -28,6 +28,7 @@
     <string name="recording_stop">Stop</string>
     <string name="recording_resume">Resume</string>
     <string name="recording_pause">Pause</string>
+    <string name="recording_add_bookmark">Add bookmark</string>
     <string name="recording_format_m4a">M4A</string>
     <string name="recording_format_m4a_320" translatable="false">M4A 320k</string>
     <string name="recording_stereo">Stereo</string>

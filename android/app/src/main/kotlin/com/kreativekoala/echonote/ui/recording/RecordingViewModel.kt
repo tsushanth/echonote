@@ -12,6 +12,8 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.kreativekoala.echonote.R
 import com.kreativekoala.echonote.data.model.AudioFormat
+import com.kreativekoala.echonote.data.model.Bookmark
+import com.kreativekoala.echonote.data.repository.RecordingRepository
 import com.kreativekoala.echonote.data.model.Recording
 import com.kreativekoala.echonote.data.model.RecordingQuality
 import com.kreativekoala.echonote.data.repository.LiveTranscriptSettings
@@ -46,7 +48,8 @@ class RecordingViewModel @Inject constructor(
     private val settingsRepository: SettingsRepository,
     private val liveTranscriber: LiveTranscriber,
     private val liveSettings: LiveTranscriptSettings,
-    private val journal: RecordingJournal
+    private val journal: RecordingJournal,
+    private val recordingRepository: RecordingRepository
 ) : ViewModel() {
 
     val isRecording = recorderService.isRecording
@@ -131,6 +134,7 @@ class RecordingViewModel @Inject constructor(
             elapsedMs = { recorderService.elapsedTimeMs.value }
         )
 
+        _bookmarkCount.value = 0
         Funnel.recordingStarted()
 
         // Start foreground service so recording survives screen lock
@@ -184,6 +188,24 @@ class RecordingViewModel @Inject constructor(
     fun resumeRecording() {
         recorderService.resumeRecording()
         liveTranscriber.setPaused(false)
+    }
+
+    /** Bookmarks added to the recording in progress. */
+    private val _bookmarkCount = MutableStateFlow(0)
+    val bookmarkCount: StateFlow<Int> = _bookmarkCount
+
+    /** Marks the current position of the recording in progress. Does nothing when no recording row is active. */
+    fun addBookmark() {
+        val id = journal.currentId ?: return
+        val bookmark = Bookmark(recordingId = id, timestamp = recorderService.elapsedTimeMs.value)
+        viewModelScope.launch {
+            try {
+                recordingRepository.addBookmark(bookmark)
+                if (journal.currentId == id) _bookmarkCount.value += 1
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (_: Throwable) {} // e.g. the row was discarded meanwhile; a bookmark must never affect recording
+        }
     }
 
     override fun onCleared() {
