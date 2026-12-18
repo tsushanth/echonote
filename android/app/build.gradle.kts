@@ -20,6 +20,17 @@ val localProperties = Properties().apply {
 }
 fun ingestProp(name: String) = (localProperties.getProperty(name) ?: "").replace("\"", "")
 
+// Install lifecycle endpoint and per-app ingest key (see defaultConfig). The key never goes in the repo.
+val lifecycleBaseUrl = ingestProp("clearvoice.lifecycleUrl").ifBlank { "https://shufmkocfnjnlwshqrue.supabase.co/functions/v1/lifecycle" }
+val lifecycleAppKey = ((providers.gradleProperty("lifecycleAppKey").orNull ?: providers.gradleProperty("clearvoiceLifecycleKey").orNull)
+    ?: ingestProp("clearvoice.lifecycleKey")).replace("\"", "")
+if (lifecycleAppKey.isBlank() && gradle.startParameter.taskNames.any { it.endsWith("Release") }) {
+    throw GradleException(
+        "Release builds ship the install lifecycle ON and need its ingest key: add clearvoiceLifecycleKey to " +
+            "~/.gradle/gradle.properties (Keychain item LIFECYCLE_KEY_CLEARVOICE) or pass -PlifecycleAppKey."
+    )
+}
+
 // sherpa-onnx (Whisper + speaker diarization). The AAR is ~50 MB, so it is fetched
 // into app/libs on first build instead of being committed, and checked against a
 // pinned SHA-256 because it ships native code.
@@ -67,12 +78,13 @@ android {
         // Per-language funnel (measurement/LanguageFunnel). Address of the remote flag file, https only. Blank = the funnel code
         // returns at once and does nothing, not even a network request. Never committed (local.properties).
         buildConfigField("String", "FUNNEL_FLAG_URL", "\"${ingestProp("clearvoice.funnelFlagUrl")}\"")
-        // Optional anonymous usage information: daily heartbeat + one short question after a real problem (lifecycle/, docs/lifecycle-capture.md).
-        // Address and key come from local.properties and are blank by default: with either blank the whole feature is inert (no thread,
-        // no work, no request). The default switch is OFF; `-PlifecycleDefault=true` is for test builds only.
-        buildConfigField("String", "LIFECYCLE_BASE_URL", "\"${ingestProp("clearvoice.lifecycleUrl")}\"")
-        buildConfigField("String", "LIFECYCLE_APP_KEY", "\"${ingestProp("clearvoice.lifecycleKey")}\"")
-        buildConfigField("boolean", "LIFECYCLE_DEFAULT", (providers.gradleProperty("lifecycleDefault").orNull == "true").toString())
+        // Optional anonymous usage information: daily heartbeat + short questions (lifecycle/, docs/lifecycle-capture.md).
+        // Owner 2026-12-18: ON in release builds (LIFECYCLE_DEFAULT per build type below; the remote `lifecycle_capture` flag in
+        // app-flags.json still overrides it). Debug builds stay OFF unless built with -PlifecycleDefault=true. The endpoint is public;
+        // the write-only ingest key is kept out of the repo: `clearvoiceLifecycleKey` in ~/.gradle/gradle.properties (Keychain item
+        // LIFECYCLE_KEY_CLEARVOICE), -PlifecycleAppKey, or `clearvoice.lifecycleKey` in local.properties. A release build without it fails.
+        buildConfigField("String", "LIFECYCLE_BASE_URL", "\"$lifecycleBaseUrl\"")
+        buildConfigField("String", "LIFECYCLE_APP_KEY", "\"$lifecycleAppKey\"")
     }
 
     signingConfigs {
@@ -97,8 +109,10 @@ android {
             // carries the matching client and app/src/debug/AndroidManifest.xml turns analytics off.
             applicationIdSuffix = ".debug"
             versionNameSuffix = "-debug"
+            buildConfigField("boolean", "LIFECYCLE_DEFAULT", (providers.gradleProperty("lifecycleDefault").orNull == "true").toString())
         }
         release {
+            buildConfigField("boolean", "LIFECYCLE_DEFAULT", (providers.gradleProperty("lifecycleDefault").orNull ?: "true").toString())
             isMinifyEnabled = false
             isShrinkResources = false
             proguardFiles(
