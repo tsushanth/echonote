@@ -168,6 +168,7 @@ dependencies {
 
     // RatingKit
     implementation(project(":ratingkit"))
+    implementation(project(":whatsnew"))
     // Play requires Billing Library >= 8.0.0 for any build that declares com.android.vending.BILLING; no code calls it.
     implementation("com.android.billingclient:billing-ktx:8.0.0")
 
