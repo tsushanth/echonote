@@ -15,6 +15,7 @@ import com.kreativekoala.echonote.diagnostics.testEngine
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkStatic
+import io.mockk.verify
 import io.mockk.unmockkAll
 import kotlinx.coroutines.test.runTest
 import org.junit.After
@@ -34,6 +35,7 @@ class BillingFailureReportingTest {
         mockkStatic(BillingClient::class)
         mockkStatic(Log::class)
         every { Log.w(any<String>(), any<String>(), any()) } returns 0
+        every { Log.i(any<String>(), any<String>()) } returns 0
         val builder = mockk<BillingClient.Builder>()
         every { BillingClient.newBuilder(any()) } returns builder
         every { builder.setListener(any()) } returns builder
@@ -96,6 +98,37 @@ class BillingFailureReportingTest {
         every { client.startConnection(any()) } throws SecurityException("nope")
         assertEquals(BillingQueryResult.Unavailable("exception"), ask())
         assertEquals("exception | SecurityException", transport.reports.single().getString("message"))
+    }
+
+    /** #112: up to 1.15.13 one slow Play connect (10 s) ended the check and was reported straight away. */
+    @Test
+    fun aSlowPlayConnectIsRetriedAndTheSecondTryAnswers() = runTest {
+        var tries = 0
+        every { client.startConnection(any()) } answers {
+            // The first try never hears back from Play; the second one connects.
+            if (++tries > 1) firstArg<BillingClientStateListener>().onBillingSetupFinished(result(BillingResponseCode.OK))
+        }
+        every { client.queryPurchasesAsync(any<QueryPurchasesParams>(), any<PurchasesResponseListener>()) } answers {
+            secondArg<PurchasesResponseListener>().onQueryPurchasesResponse(result(BillingResponseCode.OK), mutableListOf())
+        }
+        assertEquals(BillingQueryResult.Ok(emptySet()), ask())
+        assertEquals(2, tries)
+        assertEquals(emptyList<String>(), transport.bodies)
+    }
+
+    @Test
+    fun aConnectThatNeverAnswersIsTriedThreeTimesAndReportedOnce() = runTest {
+        every { client.startConnection(any()) } answers { }
+        assertEquals(BillingQueryResult.Unavailable("connect_timeout"), ask())
+        verify(exactly = PlayBillingGateway.MAX_ATTEMPTS) { client.startConnection(any()) }
+        assertEquals("connect_timeout", transport.reports.single().getString("message"))
+    }
+
+    @Test
+    fun aPhoneWithoutPlayBillingIsNotRetried() = runTest {
+        play(setup = BillingResponseCode.BILLING_UNAVAILABLE)
+        ask()
+        verify(exactly = 1) { client.startConnection(any()) }
     }
 
     @Test
