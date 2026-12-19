@@ -282,6 +282,15 @@ fun EchoNoteNavigation(
                     val finishedTranscripts by playerViewModel.finishedTranscripts.collectAsState()
                     val playing by playerViewModel.isPlaying.collectAsState()
                     AskForRatingWhenSettled(successes = finishedTranscripts, ready = !showConsentScreen && !playing)
+                    // "Update available / What's new" card: list screen only, never while recording, playing or on consent.
+                    val whatsNewActivity = LocalContext.current as? android.app.Activity
+                    val whatsNewReady = !showConsentScreen && !playing && !showRecordingSheet && !showPlaybackScreen
+                    LaunchedEffect(whatsNewReady) {
+                        if (whatsNewReady && whatsNewActivity != null) {
+                            kotlinx.coroutines.delay(1_500)
+                            com.kreativekoala.whatsnew.WhatsNew.maybeShow(whatsNewActivity)
+                        }
+                    }
                     RecordingsListScreen(
                         onRecordClick = { showRecordingSheet = true },
                         onRecordingClick = { recording ->
