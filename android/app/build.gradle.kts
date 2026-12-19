@@ -63,8 +63,8 @@ android {
         applicationId = "com.kreativekoala.echonote"
         minSdk = 26
         targetSdk = 36
-        versionCode = 62
-        versionName = "1.15.13"
+        versionCode = 63
+        versionName = "1.15.14"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
