@@ -63,8 +63,8 @@ android {
         applicationId = "com.kreativekoala.echonote"
         minSdk = 26
         targetSdk = 36
-        versionCode = 63
-        versionName = "1.15.14"
+        versionCode = 64
+        versionName = "1.15.15"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -169,6 +169,7 @@ dependencies {
     // RatingKit
     implementation(project(":ratingkit"))
     implementation(project(":whatsnew"))
+    implementation(project(":enjoy"))
     // Play requires Billing Library >= 8.0.0 for any build that declares com.android.vending.BILLING; no code calls it.
     implementation("com.android.billingclient:billing-ktx:8.0.0")
 

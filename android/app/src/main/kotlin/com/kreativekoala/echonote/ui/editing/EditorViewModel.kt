@@ -211,7 +211,10 @@ class EditorViewModel @Inject constructor(
                     recordingRepository.updateRecording(updated)
                     _recording.value = updated
                     // Remembered; asked about on the next screen that shows transcripts.
-                    if (result.text.isNotBlank()) RatingKit.recordSuccess(context)
+                    if (result.text.isNotBlank()) {
+                        RatingKit.recordSuccess(context)
+                        com.kreativekoala.enjoy.Enjoy.recordSuccess(context)
+                    }
                 }
                 is TranscriptionResult.Error -> {
                     _transcriptionError.value = result.message

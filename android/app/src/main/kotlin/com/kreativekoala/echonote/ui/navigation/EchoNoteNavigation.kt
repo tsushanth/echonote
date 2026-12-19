@@ -281,7 +281,13 @@ fun EchoNoteNavigation(
                     // A transcript that finished while the user was not on it (they left the player) is asked about here.
                     val finishedTranscripts by playerViewModel.finishedTranscripts.collectAsState()
                     val playing by playerViewModel.isPlaying.collectAsState()
-                    AskForRatingWhenSettled(successes = finishedTranscripts, ready = !showConsentScreen && !playing)
+                    AskForRatingWhenSettled(
+                        successes = finishedTranscripts,
+                        ready = !showConsentScreen && !playing,
+                        enjoyPlacement = com.kreativekoala.echonote.ui.components.ENJOY_PLACEMENT_LIST,
+                        // Same calm list as the WhatsNew card: never over the recording sheet or the player.
+                        enjoyReady = !showRecordingSheet && !showPlaybackScreen,
+                    )
                     // "Update available / What's new" card: list screen only, never while recording, playing or on consent.
                     val whatsNewActivity = LocalContext.current as? android.app.Activity
                     val whatsNewReady = !showConsentScreen && !playing && !showRecordingSheet && !showPlaybackScreen
