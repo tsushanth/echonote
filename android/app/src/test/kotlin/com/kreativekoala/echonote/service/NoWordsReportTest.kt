@@ -70,8 +70,12 @@ class NoWordsReportTest {
         Dispatchers.resetMain()
     }
 
-    /** A file whose decoder hands out [seconds] of 16 kHz mono silence; [track] false = no audio track in it. */
-    private fun decoder(seconds: Int, track: Boolean = true) {
+    /**
+     * A file whose decoder hands out [seconds] of 16 kHz mono silence; [track] false = no audio track in it.
+     * [lateBy] > 0: the decoder first answers "try again later" that many times, as a slow decoder does after the input
+     * ended, and then hands out its audio with the end-of-stream flag on the last buffer.
+     */
+    private fun decoder(seconds: Int, track: Boolean = true, lateBy: Int = 0) {
         val format = mockk<MediaFormat>()
         every { format.getString(MediaFormat.KEY_MIME) } returns "audio/mp4a-latm"
         every { format.getInteger(MediaFormat.KEY_SAMPLE_RATE) } returns 16_000
@@ -86,8 +90,18 @@ class NoWordsReportTest {
         every { anyConstructed<MediaExtractor>().release() } returns Unit
         val codec = mockk<MediaCodec>(relaxed = true)
         every { codec.dequeueInputBuffer(any()) } returns 0
+        var late = lateBy
         var left = seconds
-        every { codec.dequeueOutputBuffer(any(), any()) } answers { if (left-- > 0) 0 else MediaCodec.INFO_TRY_AGAIN_LATER }
+        every { codec.dequeueOutputBuffer(any(), any()) } answers {
+            when {
+                late-- > 0 -> MediaCodec.INFO_TRY_AGAIN_LATER
+                left-- > 0 -> {
+                    if (lateBy > 0 && left == 0) firstArg<MediaCodec.BufferInfo>().flags = MediaCodec.BUFFER_FLAG_END_OF_STREAM
+                    0
+                }
+                else -> MediaCodec.INFO_TRY_AGAIN_LATER
+            }
+        }
         every { codec.getOutputBuffer(any()) } answers { ByteBuffer.allocate(32_000) }
         mockkStatic(MediaCodec::class)
         every { MediaCodec.createDecoderByType(any()) } returns codec
@@ -114,6 +128,15 @@ class NoWordsReportTest {
         assertEquals("transcription.run", report.getString("flow"))
         assertEquals("empty_result", report.getString("message"))
         assertEquals("VOSK", report.ctx("engine"))
+        assertEquals("10s_1m", report.ctx("duration"))
+    }
+
+    /** Up to 1.15.13 decoding stopped at the first empty poll after the input ended, losing a slow decoder's audio. */
+    @Test
+    fun aSlowDecoderIsDrainedInsteadOfReportedAsNoAudio() {
+        decoder(seconds = 12, lateBy = 5)
+        val report = transcribe()
+        assertEquals("empty_result", report.getString("message"))
         assertEquals("10s_1m", report.ctx("duration"))
     }
 

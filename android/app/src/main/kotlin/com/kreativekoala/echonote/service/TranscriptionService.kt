@@ -48,6 +48,12 @@ class TranscriptionService @Inject constructor(
     private val settingsRepository: SettingsRepository
 ) {
     internal companion object {
+        /**
+         * Empty 10 ms polls tolerated after the input end before giving up on a decoder that never signals its own end
+         * (about 2 s), so a broken codec cannot hang transcription.
+         */
+        const val DECODER_DRAIN_TRIES = 200
+
         /** `MediaCodecInfo.isSoftwareOnly` exists from Android 10. */
         @ChecksSdkIntAtLeast(api = Build.VERSION_CODES.Q)
         fun canFindSoftwareDecoder(sdkInt: Int = Build.VERSION.SDK_INT): Boolean = sdkInt >= Build.VERSION_CODES.Q
@@ -501,8 +507,8 @@ class TranscriptionService @Inject constructor(
 
             extractor.selectTrack(audioTrackIndex)
             val format = extractor.getTrackFormat(audioTrackIndex)
-            val sampleRate = format.getInteger(MediaFormat.KEY_SAMPLE_RATE)
-            val channelCount = format.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
+            var sampleRate = format.getInteger(MediaFormat.KEY_SAMPLE_RATE)
+            var channelCount = format.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
             val mime = format.getString(MediaFormat.KEY_MIME) ?: return false
             android.util.Log.d("TranscriptionService", "Audio: mime=$mime sampleRate=$sampleRate channels=$channelCount")
             val totalDurationUs = if (format.containsKey(MediaFormat.KEY_DURATION))
@@ -516,7 +522,9 @@ class TranscriptionService @Inject constructor(
             val bufferInfo = MediaCodec.BufferInfo()
             var isEos = false
             var srcOffset = 0.0
-            val ratio = sampleRate.toDouble() / 16000.0
+            var ratio = sampleRate.toDouble() / 16000.0
+            // Polls with nothing to hand out since the end of the input was queued; see DECODER_DRAIN_TRIES.
+            var idleAfterEos = 0
 
             try {
                 while (true) {
@@ -539,6 +547,7 @@ class TranscriptionService @Inject constructor(
 
                     val outputIndex = codec.dequeueOutputBuffer(bufferInfo, 10_000)
                     if (outputIndex >= 0) {
+                        idleAfterEos = 0
                         val outputBuffer = codec.getOutputBuffer(outputIndex)!!
                         val shortBuf = outputBuffer.order(ByteOrder.LITTLE_ENDIAN).asShortBuffer()
                         val decoded = ShortArray(shortBuf.remaining())
@@ -560,8 +569,19 @@ class TranscriptionService @Inject constructor(
 
                         codec.releaseOutputBuffer(outputIndex, false)
                         if (bufferInfo.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0) break
+                    } else if (outputIndex == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
+                        // Some decoders only report the real PCM layout here (e.g. HE-AAC doubles the rate)
+                        val outFormat = codec.outputFormat
+                        if (outFormat.containsKey(MediaFormat.KEY_CHANNEL_COUNT))
+                            channelCount = outFormat.getInteger(MediaFormat.KEY_CHANNEL_COUNT).coerceAtLeast(1)
+                        if (outFormat.containsKey(MediaFormat.KEY_SAMPLE_RATE)) {
+                            sampleRate = outFormat.getInteger(MediaFormat.KEY_SAMPLE_RATE)
+                            ratio = sampleRate.toDouble() / 16000.0
+                        }
                     } else if (outputIndex == MediaCodec.INFO_TRY_AGAIN_LATER && isEos) {
-                        break
+                        // The decoder still holds the tail (for a short recording: all of it) until it hands out
+                        // the end-of-stream buffer. Stopping at the first empty poll lost that audio ("no_audio").
+                        if (++idleAfterEos >= DECODER_DRAIN_TRIES) break
                     }
                 }
             } finally {
