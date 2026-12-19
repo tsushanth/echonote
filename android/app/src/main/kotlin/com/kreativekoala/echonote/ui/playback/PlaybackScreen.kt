@@ -109,6 +109,7 @@ fun PlaybackScreen(
     AskForRatingWhenSettled(
         successes = finishedTranscripts,
         ready = hasText && !isTranscribing && !isPlaying && listenTarget == LISTEN_NONE && editTarget == null && !confirmRetranscribe,
+        enjoyPlacement = com.kreativekoala.echonote.ui.components.ENJOY_PLACEMENT_TRANSCRIPT,
     )
 
     // Items that sit above the transcript in the list; needed to scroll to the right row.
