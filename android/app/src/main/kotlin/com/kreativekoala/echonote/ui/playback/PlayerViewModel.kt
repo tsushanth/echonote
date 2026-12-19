@@ -316,6 +316,7 @@ class PlayerViewModel @Inject constructor(
                     // success is remembered and the ask happens on the next screen that shows it (AskForRatingWhenSettled).
                     if (result.text.isNotBlank()) {
                         RatingKit.recordSuccess(context)
+                        com.kreativekoala.enjoy.Enjoy.recordSuccess(context)
                         _finishedTranscripts.value++
                     }
                     val contributeVoiceData = settingsRepository.contributeVoiceData.first()
