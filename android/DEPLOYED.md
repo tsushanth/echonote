@@ -1,5 +1,12 @@
 # Deployed to Google Play
 
+## 2026-12-19 Android 1.15.15 (64) submitted to Play production
+
+- Full rollout requested with ERROR_IF_IN_REVIEW. The production track returned completed for build 64. Google review and storefront availability are separate.
+- In-app feedback question from #123, commit `591c1e8b08`, tag `play/1.15.15-64`.
+- Bundle SHA-256 `6b65a1ee1095d1123ab4696408cbd85b37bafb65953f6fdc67ae5efa1a0f9c8c`.
+- S22 signed launch passed. Isolated recordings_list feedback verified, deleted by ID, zero remaining.
+
 | Date | Version | versionCode | Track state | main SHA | AAB sha256 |
 |---|---|---|---|---|---|
 | 2026-12-19 | 1.15.14 | 63 | production completed 100% (committed directly, owner rule: straight to 100%, fix forward; replaces 1.15.13 / 62). Play checked first: production held only 62 completed; commit used changesInReviewBehavior=ERROR_IF_IN_REVIEW and went through, so nothing was in review. Read back: production 1.15.14 (63) completed, nothing else on the track. Contents: no_audio fix, decoder drained until end of stream (#113, fixes #111); Play Billing connect retried 3 times with 2 s / 4 s backoff, only the last failure reported (#120, fixes #112); version bump #121. Built on the Mac mini from a tree whose android/ equals main 1f6895a (tree 6bd5b89); `local.properties` held only `sdk.dir` and `clearvoice.reporterKey`; lifecycle key passed as a Gradle property. `:app:testDebugUnitTest` 573 tests, 0 failures; with the two fixes reverted exactly the 3 new tests fail. Upload-key signature (ED:D1:37:83:...). Samsung S22 (SM-S901U): the AAB installed in place over 1.15.8 with bundletool, cold start, no crash, What's new card shows the 63 notes. NOT verified on a device: a slow decoder or a slow Play connect (unit tests only). Release note (en-US) from the changelog feed (kreative-koala-legal #99, live #104). AAB copy: `~/Documents/ClearVoice-releases/1.15.14-63/app-release.aab`. Rollback: upload 62 again as a new completed release | 1f6895a (tag play/1.15.14-63) | 8f92e5acc0f3aa032911a2f726d95a00e1030c27b42953851ff3c7becfb7f14b |
