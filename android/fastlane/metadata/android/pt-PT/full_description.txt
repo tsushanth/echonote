@@ -1,0 +1,55 @@
+Gravador ClearVoice - Notas de voz para dislexia, PHDA e para quem fala mais depressa do que escreve
+
+Escrever é difícil para alguns cérebros. O ClearVoice Recorder guarda os seus pensamentos em áudio e em texto: grave uma nota de voz, obtenha uma transcrição e fique com ambos guardados juntos. Sem teclado.
+
+Pensado para:
+• Escritores com dislexia que pensam mais depressa do que escrevem
+• Utilizadores com PHDA que perdem ideias enquanto as soletram
+• Pessoas com lesões nas mãos ou nos pulsos que não conseguem escrever com conforto
+• Jornalistas que registam entrevistas e citações
+• Estudantes que gravam aulas e apontamentos de estudo
+• Qualquer pessoa que prefira a voz ao teclado
+
+Funcionalidades centradas na voz
+• Captação de áudio de alta qualidade em M4A (AAC)
+• Transcrição no dispositivo, que funciona sem Internet
+• As gravações recebem um título automático (pela data ou, se ativar a opção, pelo local)
+• Pesquisa nas gravações pelo conteúdo da transcrição
+• Partilha de gravações e transcrições
+
+Utilização sem escrever
+• Não é preciso escrever para criar ou organizar notas
+• Pesquisa por voz em toda a sua biblioteca de gravações
+• Funciona com leitores de ecrã para utilizadores cegos e com baixa visão
+
+Qualidade de gravação
+• Gravação mono e estéreo
+• Predefinições de qualidade baixa, média, alta e máxima
+• Forma de onda em direto durante a gravação
+
+Organização
+• Pastas para projetos, aulas ou assuntos
+• Favoritos para acesso rápido
+
+Idiomas, Listen, Find e Ask
+• Transcreva em 41 idiomas. Cada idioma é transferido uma só vez e funciona no seu telemóvel; alguns, como o árabe, estão marcados como experimentais. O idioma de transcrição começa por ser o idioma do seu telemóvel.
+• Listen: ouça os pontos principais, um parágrafo ou uma transcrição inteira lidos em voz alta por uma voz instalada no seu telemóvel, com controlo de velocidade
+• Find: pesquise todas as transcrições escrevendo ou por voz e salte para o momento exato do áudio (a pesquisa por voz requer Android 13 ou superior)
+• Ask: veja as passagens com mais probabilidade de responder à sua pergunta, citadas das suas transcrições (encontra passagens, não escreve uma resposta)
+
+Casos de utilização
+• Entradas de diário de voz que pode pesquisar mais tarde
+• Registo rápido de ideias enquanto caminha ou conduz
+• Gravações de entrevistas com transcrições pesquisáveis
+• Notas de aulas e reuniões
+• Notas de áudio para música, sermões, podcasts
+
+Como funciona:
+1. Toque para gravar e diga o que pensa
+2. Toque em Transcrever e o ClearVoice transforma-o em texto no seu telemóvel
+3. Pesquise, organize e encontre tudo pelas palavras ditas
+
+A sua voz é mais rápida do que os seus dedos. O ClearVoice faz disso uma vantagem.
+
+IDIOMAS
+A interface da aplicação está disponível em inglês e noutros 26 idiomas.

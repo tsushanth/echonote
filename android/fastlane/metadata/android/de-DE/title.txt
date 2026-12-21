@@ -1,1 +1,1 @@
-ClearVoice Recorder
+ClearVoice: Diktiergerät

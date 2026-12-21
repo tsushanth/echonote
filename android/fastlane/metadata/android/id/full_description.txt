@@ -1,0 +1,55 @@
+ClearVoice Recorder - Catatan Berbasis Suara untuk Disleksia, ADHD, dan Siapa Pun yang Bicara Lebih Cepat daripada Mengetik
+
+Mengetik itu sulit bagi sebagian orang. ClearVoice Recorder menangkap pikiran Anda sebagai audio dan teks sekaligus: rekam catatan suara, dapatkan transkrip, dan keduanya tersimpan bersama. Tanpa keyboard.
+
+Dirancang untuk:
+• Penulis penyandang disleksia yang berpikir lebih cepat daripada mengetik
+• Pengguna ADHD yang kehilangan ide saat mengeja
+• Orang dengan cedera tangan atau pergelangan tangan yang tidak nyaman mengetik
+• Jurnalis yang merekam wawancara dan kutipan
+• Mahasiswa yang merekam kuliah dan catatan belajar
+• Siapa saja yang lebih suka suara daripada mengetik
+
+Fitur Berbasis Suara
+• Perekaman audio berkualitas tinggi dalam M4A (AAC)
+• Transkripsi di perangkat: bekerja tanpa internet
+• Rekaman diberi judul otomatis (berdasarkan tanggal, atau lokasi jika Anda mengaktifkan penamaan lokasi)
+• Cari di antara rekaman berdasarkan isi transkrip
+• Bagikan rekaman dan transkrip
+
+Alur Kerja yang Ramah Aksesibilitas
+• Tidak perlu mengetik untuk membuat atau mengatur catatan
+• Pencarian suara di seluruh pustaka rekaman Anda
+• Bekerja dengan pembaca layar untuk pengguna tunanetra dan penglihatan lemah
+
+Kualitas Rekaman
+• Rekaman mono dan stereo
+• Preset kualitas rendah, sedang, tinggi, dan maksimum
+• Gelombang suara langsung saat merekam
+
+Pengorganisasian
+• Folder untuk proyek, kelas, atau topik
+• Favorit untuk akses cepat
+
+Bahasa, Dengar, Cari, dan Tanya
+• Transkripsi dalam 41 bahasa. Setiap bahasa diunduh sekali dan berjalan di ponsel Anda; beberapa, seperti Arab, ditandai Eksperimental. Bahasa transkripsi Anda awalnya mengikuti bahasa ponsel.
+• Dengar: dengarkan poin penting, satu paragraf, atau seluruh transkrip dibacakan oleh suara yang terpasang di ponsel Anda, dengan kontrol kecepatan
+• Cari: telusuri semua transkrip dengan mengetik atau suara dan lompat ke momen tepat di audio (pencarian suara perlu Android 13 atau lebih baru)
+• Tanya: lihat bagian yang paling mungkin menjawab pertanyaan Anda, dikutip dari transkrip Anda (aplikasi menemukan bagian, bukan menulis jawaban)
+
+Kasus Penggunaan
+• Jurnal suara yang bisa dicari nanti
+• Menangkap ide dengan cepat saat berjalan atau mengemudi
+• Rekaman wawancara dengan transkrip yang bisa dicari
+• Catatan kuliah dan rapat
+• Catatan audio untuk musik, khotbah, podcast
+
+Cara Kerjanya:
+1. Ketuk untuk merekam dan ucapkan pikiran Anda
+2. Ketuk Transkripsikan dan ClearVoice mengubahnya menjadi teks di ponsel Anda
+3. Cari, atur, dan temukan apa pun lewat kata yang diucapkan
+
+Suara Anda lebih cepat daripada jari Anda. ClearVoice menjadikannya keunggulan.
+
+BAHASA
+Antarmuka aplikasi tersedia dalam bahasa Inggris dan 26 bahasa lainnya.

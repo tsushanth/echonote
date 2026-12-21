@@ -1,0 +1,55 @@
+ClearVoice Recorder - Disleksi, DEHB ve Yazmaktan Hızlı Konuşan Herkes İçin Ses Odaklı Notlar
+
+Yazmak bazı beyinler için zordur. ClearVoice Recorder düşüncelerinizi hem ses hem metin olarak yakalar: sesli not kaydedin, yazıya dökülmüş halini alın, ikisi birlikte saklanır. Klavye gerekmez.
+
+Kimler için tasarlandı:
+• Yazmaktan hızlı düşünen disleksili yazarlar
+• Fikirleri harf harf yazarken kaybeden DEHB'li kullanıcılar
+• El veya bilek yaralanması nedeniyle rahat yazamayan kişiler
+• Röportaj ve alıntıları kaydeden gazeteciler
+• Ders ve çalışma notlarını kaydeden öğrenciler
+• Yazmak yerine sesi tercih eden herkes
+
+Ses Odaklı Özellikler
+• M4A (AAC) formatında yüksek kaliteli ses kaydı
+• Cihazda yazıya dökme: internetsiz çalışır
+• Kayıtlara otomatik başlık verilir (tarihe göre veya konum adlandırmasını açarsanız yere göre)
+• Kayıtlarda transkript içeriğine göre arama
+• Kayıtları ve transkriptleri paylaşın
+
+Erişilebilir İş Akışı
+• Not oluşturmak veya düzenlemek için yazmanız gerekmez
+• Tüm kayıt kitaplığınızda sesle arama
+• Görme engelli ve az gören kullanıcılar için ekran okuyucularla çalışır
+
+Kayıt Kalitesi
+• Mono ve stereo kayıt
+• Düşük, orta, yüksek ve maksimum kalite ön ayarları
+• Kayıt sırasında canlı dalga biçimi
+
+Düzenleme
+• Projeler, dersler veya konular için klasörler
+• Hızlı erişim için favoriler
+
+Diller, Dinleme, Bulma ve Sorma
+• 41 dilde yazıya dökün. Her dil bir kez indirilir ve telefonunuzda çalışır; Arapça gibi birkaçı Deneysel olarak işaretlidir. Yazıya dökme diliniz başlangıçta telefonunuzun dilidir.
+• Dinle: önemli noktaları, bir paragrafı veya tüm transkripti telefonunuza yüklü bir sesle, hız kontrolüyle sesli dinleyin
+• Bul: tüm transkriptlerde yazarak veya sesle arama yapın ve sesteki tam ana atlayın (sesli arama Android 13 veya üzerini gerektirir)
+• Sor: sorunuzu yanıtlama olasılığı en yüksek bölümleri transkriptlerinizden alıntılanmış olarak görün (bölümleri bulur, cevap yazmaz)
+
+Kullanım Alanları
+• Daha sonra aranabilen sesli günlük
+• Yürürken veya araba kullanırken fikirleri hızla yakalama
+• Aranabilir transkriptli röportaj kayıtları
+• Ders ve toplantı notları
+• Müzik, vaaz ve podcast için ses notları
+
+Nasıl Çalışır:
+1. Kayıt için dokunun ve düşüncenizi söyleyin
+2. Yazıya dök'e dokunun, ClearVoice telefonunuzda metne çevirsin
+3. Söylenen kelimeyle her şeyi arayın, düzenleyin ve bulun
+
+Sesiniz parmaklarınızdan hızlıdır. ClearVoice bunu avantaja çevirir.
+
+DİLLER
+Uygulama arayüzü İngilizce ve 26 başka dilde kullanılabilir.

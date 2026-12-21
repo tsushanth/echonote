@@ -1,0 +1,55 @@
+ClearVoice Recorder - Ghi chú ưu tiên giọng nói cho chứng khó đọc, ADHD và những ai nói nhanh hơn gõ
+
+Gõ phím là việc khó với một số người. ClearVoice Recorder ghi lại suy nghĩ của bạn cả dưới dạng âm thanh VÀ văn bản: ghi một ghi chú giọng nói, nhận bản phiên âm, và cả hai được lưu cùng nhau. Không cần bàn phím.
+
+Dành cho:
+• Người viết bị chứng khó đọc, nghĩ nhanh hơn gõ
+• Người dùng ADHD hay quên ý tưởng khi đang đánh vần
+• Người bị chấn thương tay hoặc cổ tay, không gõ thoải mái được
+• Nhà báo ghi lại phỏng vấn và trích dẫn
+• Sinh viên ghi âm bài giảng và ghi chú học tập
+• Bất kỳ ai thích dùng giọng nói hơn gõ phím
+
+Tính năng ưu tiên giọng nói
+• Ghi âm chất lượng cao định dạng M4A (AAC)
+• Phiên âm ngay trên máy: hoạt động không cần internet
+• Bản ghi tự động có tiêu đề (theo ngày, hoặc theo địa điểm nếu bạn bật đặt tên theo vị trí)
+• Tìm trong các bản ghi theo nội dung phiên âm
+• Chia sẻ bản ghi và bản phiên âm
+
+Quy trình dễ tiếp cận
+• Không cần gõ để tạo hoặc sắp xếp ghi chú
+• Tìm kiếm bằng giọng nói trong toàn bộ thư viện bản ghi
+• Hoạt động với trình đọc màn hình cho người khiếm thị và nhược thị
+
+Chất lượng ghi âm
+• Ghi âm mono và stereo
+• Các mức chất lượng cài sẵn: thấp, trung bình, cao và tối đa
+• Dạng sóng trực tiếp khi ghi âm
+
+Tổ chức
+• Thư mục cho dự án, lớp học hoặc chủ đề
+• Mục yêu thích để truy cập nhanh
+
+Ngôn ngữ, nghe, tìm và hỏi
+• Phiên âm 41 ngôn ngữ. Mỗi ngôn ngữ chỉ tải một lần và chạy trên điện thoại của bạn; một vài ngôn ngữ, như tiếng Ả Rập, được gắn nhãn Thử nghiệm. Ngôn ngữ phiên âm ban đầu là ngôn ngữ của điện thoại bạn.
+• Nghe: nghe các ý chính, một đoạn hoặc cả bản phiên âm được đọc bằng giọng đã cài trên điện thoại, có điều chỉnh tốc độ
+• Tìm: tìm trong mọi bản phiên âm bằng cách gõ hoặc nói và nhảy tới đúng thời điểm trong âm thanh (tìm bằng giọng nói cần Android 13 trở lên)
+• Hỏi: xem các đoạn có khả năng trả lời câu hỏi của bạn nhất, trích từ bản phiên âm của bạn (ứng dụng tìm đoạn văn, không viết câu trả lời)
+
+Trường hợp sử dụng
+• Nhật ký giọng nói có thể tìm lại sau này
+• Ghi nhanh ý tưởng khi đi bộ hoặc lái xe
+• Bản ghi phỏng vấn với phiên âm có thể tìm kiếm
+• Ghi chú bài giảng và cuộc họp
+• Ghi chú âm thanh về âm nhạc, bài giảng đạo, podcast
+
+Cách hoạt động:
+1. Chạm để ghi âm và nói ra điều bạn nghĩ
+2. Chạm Phiên âm và ClearVoice biến nó thành văn bản ngay trên điện thoại
+3. Tìm kiếm, sắp xếp và tìm mọi thứ theo từ đã nói
+
+Giọng nói của bạn nhanh hơn ngón tay. ClearVoice biến điều đó thành lợi thế.
+
+NGÔN NGỮ
+Giao diện ứng dụng có sẵn bằng tiếng Anh và 26 ngôn ngữ khác.
