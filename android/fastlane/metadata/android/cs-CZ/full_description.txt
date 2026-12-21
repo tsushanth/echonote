@@ -1,0 +1,55 @@
+ClearVoice Recorder - hlasové poznámky pro dyslexii, ADHD a každého, kdo mluví rychleji, než píše
+
+Psaní je pro některé mozky těžké. ClearVoice Recorder zachytí vaše myšlenky jako zvuk i text: nahrajte hlasovou poznámku, získejte přepis a obojí se uloží společně. Klávesnice není potřeba.
+
+Pro koho je určen:
+• Pisatelé s dyslexií, kteří myslí rychleji, než píšou
+• Uživatelé s ADHD, kteří při hláskování ztrácejí nápady
+• Lidé se zraněním ruky nebo zápěstí, kterým se nepíše pohodlně
+• Novináři zaznamenávající rozhovory a citace
+• Studenti nahrávající přednášky a poznámky ke studiu
+• Každý, kdo dává přednost hlasu před psaním
+
+Funkce pro hlas na prvním místě
+• Kvalitní záznam zvuku ve formátu M4A (AAC)
+• Přepis přímo v zařízení: funguje bez internetu
+• Nahrávky se pojmenují automaticky (podle data, nebo podle místa, pokud zapnete pojmenování podle polohy)
+• Vyhledávání v nahrávkách podle obsahu přepisu
+• Sdílení nahrávek a přepisů
+
+Přístupnost na prvním místě
+• K vytváření a třídění poznámek není potřeba psát
+• Hlasové vyhledávání v celé knihovně nahrávek
+• Funguje se čtečkami obrazovky pro nevidomé a slabozraké
+
+Kvalita záznamu
+• Mono a stereo nahrávání
+• Přednastavení kvality: nízká, střední, vysoká a maximální
+• Živá vlna zvuku během nahrávání
+
+Organizace
+• Složky pro projekty, výuku nebo témata
+• Oblíbené pro rychlý přístup
+
+Jazyky, poslech, hledání a dotazy
+• Přepis ve 41 jazycích. Každý jazyk se stáhne jednou a běží v telefonu; některé, například arabština, jsou označeny jako experimentální. Jazyk přepisu je na začátku stejný jako jazyk telefonu.
+• Poslech: nechte si přečíst hlavní body, odstavec nebo celý přepis hlasem nainstalovaným v telefonu, s regulací rychlosti
+• Hledání: prohledejte všechny přepisy psaním nebo hlasem a skočte na přesné místo v nahrávce (hlasové hledání vyžaduje Android 13 nebo novější)
+• Dotaz: zobrazí pasáže, které nejspíš odpovídají na vaši otázku, citované z vašich přepisů (pasáže najde, odpověď nepíše)
+
+Příklady použití
+• Hlasový deník, ve kterém lze později hledat
+• Rychlé zachycení nápadů při chůzi nebo řízení
+• Nahrávky rozhovorů s přepisem, ve kterém lze hledat
+• Poznámky z přednášek a schůzek
+• Zvukové poznámky k hudbě, kázáním a podcastům
+
+Jak to funguje:
+1. Klepnutím spusťte nahrávání a řekněte svou myšlenku
+2. Klepněte na Přepsat a ClearVoice ji převede na text přímo v telefonu
+3. Hledejte, třiďte a najděte cokoli podle vyslovených slov
+
+Váš hlas je rychlejší než vaše prsty. ClearVoice z toho dělá výhodu.
+
+JAZYKY
+Rozhraní aplikace je dostupné v angličtině a 26 dalších jazycích.

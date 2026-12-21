@@ -1,1 +1,1 @@
-Voice notes with on-device transcription. For dyslexia, ADHD & hands-free use
+Voice recorder with on-device speech to text. For dyslexia, ADHD, hands-free.

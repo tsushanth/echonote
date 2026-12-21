@@ -1,0 +1,55 @@
+ClearVoice Recorder - äänimuistiinpanot lukihäiriöön, ADHD:hen ja kaikille, jotka puhuvat nopeammin kuin kirjoittavat
+
+Kirjoittaminen on joillekin vaikeaa. ClearVoice Recorder tallentaa ajatuksesi sekä äänenä että tekstinä: nauhoita äänimuistio, saat tekstityksen, ja molemmat tallentuvat yhdessä. Näppäimistöä ei tarvita.
+
+Kenelle:
+• Lukihäiriöiset kirjoittajat, jotka ajattelevat nopeammin kuin kirjoittavat
+• ADHD-käyttäjät, jotka menettävät ideoita kirjoittaessaan niitä
+• Ihmiset, joilla on käsi- tai ranneloukkaus eikä kirjoittaminen onnistu mukavasti
+• Toimittajat, jotka tallentavat haastatteluja ja sitaatteja
+• Opiskelijat, jotka nauhoittavat luentoja ja opiskelumuistiinpanoja
+• Kaikki, jotka pitävät äänestä enemmän kuin kirjoittamisesta
+
+Äänilähtöiset ominaisuudet
+• Laadukas äänitys M4A-muodossa (AAC)
+• Tekstitys laitteella: toimii ilman internetiä
+• Tallenteille annetaan nimi automaattisesti (päivämäärän tai paikan mukaan, jos otat paikkanimeämisen käyttöön)
+• Haku tallenteista tekstityksen sisällön mukaan
+• Tallenteiden ja tekstitysten jakaminen
+
+Saavutettava työnkulku
+• Muistiinpanojen luominen ja järjestäminen onnistuu ilman kirjoittamista
+• Äänihaku koko tallennekirjastostasi
+• Toimii näytönlukuohjelmien kanssa sokeille ja heikkonäköisille
+
+Tallennuslaatu
+• Mono- ja stereoäänitys
+• Laatuasetukset: matala, keskitaso, korkea ja maksimi
+• Reaaliaikainen aaltomuoto äänityksen aikana
+
+Järjestäminen
+• Kansiot projekteille, kursseille tai aiheille
+• Suosikit nopeaa käyttöä varten
+
+Kielet, kuuntelu, haku ja kysyminen
+• Tekstitys 41 kielellä. Jokainen kieli ladataan kerran ja toimii puhelimessasi; muutamat, kuten arabia, on merkitty kokeellisiksi. Tekstityskieli on aluksi puhelimesi kieli.
+• Kuuntele: kuule keskeiset kohdat, kappale tai koko tekstitys puhelimeen asennetulla äänellä, nopeutta säätäen
+• Etsi: hae kaikista tekstityksistä kirjoittamalla tai puhumalla ja hyppää täsmälleen oikeaan kohtaan äänitteessä (äänihaku vaatii Android 13:n tai uudemman)
+• Kysy: näet kohdat, jotka todennäköisimmin vastaavat kysymykseesi, lainattuina tekstityksistäsi (se löytää kohtia, mutta ei kirjoita vastausta)
+
+Käyttötapoja
+• Äänipäiväkirja, josta voi hakea myöhemmin
+• Ideoiden nopea tallennus kävellessä tai ajaessa
+• Haastattelutallenteet, joiden tekstityksestä voi hakea
+• Luento- ja kokousmuistiinpanot
+• Äänimuistiinpanot musiikista, saarnoista ja podcasteista
+
+Näin se toimii:
+1. Napauta äänitystä ja sano ajatuksesi
+2. Napauta Tekstitä, ja ClearVoice muuttaa sen tekstiksi puhelimessasi
+3. Hae, järjestä ja löydä mitä tahansa puhutun sanan perusteella
+
+Äänesi on nopeampi kuin sormesi. ClearVoice tekee siitä edun.
+
+KIELET
+Sovelluksen käyttöliittymä on saatavilla englanniksi ja 26 muulla kielellä.

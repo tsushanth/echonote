@@ -1,1 +1,1 @@
-ClearVoice Recorder
+ClearVoice: Gravador de Voz

@@ -1,4 +1,4 @@
-Gravador ClearVoice - Notas de voz para dislexia, TDAH e qualquer pessoa que fale mais rápido do que digita
+ClearVoice - Gravador de voz com transcrição de áudio para dislexia, TDAH e quem fala mais rápido do que digita
 
 Digitar é difícil para alguns cérebros. O ClearVoice Recorder captura seus pensamentos como áudio E texto - grave uma nota de voz, obtenha uma transcrição, ambos salvos juntos. Não é necessário teclado.
 

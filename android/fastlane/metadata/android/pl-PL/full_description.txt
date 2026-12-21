@@ -1,0 +1,55 @@
+ClearVoice Recorder - notatki głosowe dla osób z dysleksją, ADHD i wszystkich, którzy mówią szybciej, niż piszą
+
+Pisanie jest trudne dla niektórych mózgów. ClearVoice Recorder zapisuje Twoje myśli jako dźwięk I tekst: nagraj notatkę głosową, otrzymaj transkrypcję, a obie zapiszą się razem. Klawiatura nie jest potrzebna.
+
+Dla kogo:
+• Piszący z dysleksją, którzy myślą szybciej, niż piszą
+• Użytkownicy z ADHD, którzy tracą pomysły, gdy je literują
+• Osoby z urazami dłoni lub nadgarstka, którym trudno pisać
+• Dziennikarze nagrywający wywiady i cytaty
+• Studenci nagrywający wykłady i notatki do nauki
+• Każdy, kto woli głos od pisania
+
+Funkcje oparte na głosie
+• Wysokiej jakości nagrywanie dźwięku w M4A (AAC)
+• Transkrypcja na urządzeniu: działa bez internetu
+• Nagrania dostają tytuły automatycznie (według daty lub miejsca, jeśli włączysz nazywanie według lokalizacji)
+• Wyszukiwanie w nagraniach według treści transkrypcji
+• Udostępnianie nagrań i transkrypcji
+
+Dostępny przepływ pracy
+• Do tworzenia i porządkowania notatek nie trzeba pisać
+• Wyszukiwanie głosowe w całej bibliotece nagrań
+• Działa z czytnikami ekranu dla osób niewidomych i słabowidzących
+
+Jakość nagrania
+• Nagrywanie mono i stereo
+• Ustawienia jakości: niska, średnia, wysoka i maksymalna
+• Falowanie dźwięku na żywo podczas nagrywania
+
+Organizacja
+• Foldery na projekty, zajęcia lub tematy
+• Ulubione do szybkiego dostępu
+
+Języki, słuchanie, wyszukiwanie i pytania
+• Transkrypcja w 41 językach. Każdy język pobiera się raz i działa na telefonie; kilka, np. arabski, jest oznaczonych jako eksperymentalne. Język transkrypcji na początku jest taki jak język telefonu.
+• Słuchaj: usłyszysz najważniejsze punkty, akapit lub całą transkrypcję czytaną głosem zainstalowanym w telefonie, z regulacją prędkości
+• Szukaj: przeszukuj wszystkie transkrypcje, pisząc lub głosem, i przeskakuj do dokładnego momentu nagrania (wyszukiwanie głosowe wymaga Androida 13 lub nowszego)
+• Pytaj: zobacz fragmenty, które najpewniej odpowiadają na pytanie, zacytowane z Twoich transkrypcji (aplikacja znajduje fragmenty, nie pisze odpowiedzi)
+
+Zastosowania
+• Dziennik głosowy, w którym później można szukać
+• Szybkie zapisywanie pomysłów podczas spaceru lub jazdy
+• Nagrania wywiadów z przeszukiwalnymi transkrypcjami
+• Notatki z wykładów i spotkań
+• Notatki dźwiękowe o muzyce, kazaniach, podcastach
+
+Jak to działa:
+1. Dotknij, aby nagrywać, i powiedz swoją myśl
+2. Dotknij Transkrybuj, a ClearVoice zamieni nagranie na tekst na telefonie
+3. Szukaj, porządkuj i znajduj wszystko po wypowiedzianym słowie
+
+Twój głos jest szybszy niż palce. ClearVoice zamienia to w zaletę.
+
+JĘZYKI
+Interfejs aplikacji jest dostępny po angielsku i w 26 innych językach.

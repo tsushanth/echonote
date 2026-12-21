@@ -1,4 +1,4 @@
-ClearVoice Recorder - Voice-First Notes for Dyslexia, ADHD, and Anyone Who Talks Faster Than They Type
+ClearVoice - Voice Recorder with Speech to Text for Dyslexia, ADHD, and Anyone Who Talks Faster Than They Type
 
 Typing is hard for some brains. ClearVoice Recorder captures your thoughts as audio AND text — record a voice note, get a transcript, both saved together. No keyboard required.
 
@@ -16,6 +16,8 @@ Voice-First Features
 • Recordings are titled automatically (by date, or by place if you turn on location naming)
 • Search across recordings by transcript content
 • Export audio or text in multiple formats
+• Share a WhatsApp voice note or any audio file to ClearVoice and transcribe it on your phone
+• Recordings are saved as you go; if the app is interrupted, your recording is recovered next time you open it
 
 Accessibility-First Workflow
 • No typing required to create or organize notes
@@ -26,6 +28,7 @@ Recording Quality
 • Mono and stereo recording
 • Low, medium, high, and maximum quality presets
 • Live waveform while you record
+• Playback picks up where you left off and remembers your speed
 
 Organization
 • Folders for projects, classes, or topics
@@ -52,4 +55,4 @@ How It Works:
 Your voice is faster than your fingers. ClearVoice makes that an advantage.
 
 LANGUAGES
-The app's interface is available in English and 26 other languages: Arabic, Chinese (Simplified), Czech, Dutch, Filipino, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese.
+The app's interface is available in English and more than 70 other languages (most are machine translated).

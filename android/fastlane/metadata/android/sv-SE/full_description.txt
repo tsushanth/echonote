@@ -1,0 +1,55 @@
+ClearVoice Recorder - röststyrda anteckningar för dyslexi, ADHD och alla som pratar snabbare än de skriver
+
+Att skriva är svårt för vissa hjärnor. ClearVoice Recorder fångar dina tankar som ljud OCH text: spela in en röstanteckning, få en transkription, och båda sparas ihop. Inget tangentbord behövs.
+
+Gjord för:
+• Skribenter med dyslexi som tänker snabbare än de skriver
+• Användare med ADHD som tappar idéer medan de stavar dem
+• Personer med hand- eller handledsskador som inte kan skriva bekvämt
+• Journalister som fångar intervjuer och citat
+• Studenter som spelar in föreläsningar och studieanteckningar
+• Alla som föredrar röst framför att skriva
+
+Funktioner med rösten i fokus
+• Ljudinspelning av hög kvalitet i M4A (AAC)
+• Transkribering på enheten: fungerar utan internet
+• Inspelningar får automatiskt en titel (efter datum, eller efter plats om du slår på platsnamn)
+• Sök i inspelningar utifrån transkriptionens innehåll
+• Dela inspelningar och transkriptioner
+
+Tillgängligt arbetssätt
+• Du behöver inte skriva för att skapa eller ordna anteckningar
+• Röstsökning i hela ditt inspelningsbibliotek
+• Fungerar med skärmläsare för blinda och synsvaga
+
+Inspelningskvalitet
+• Mono- och stereoinspelning
+• Kvalitetsförval: låg, medel, hög och maximal
+• Levande vågform medan du spelar in
+
+Organisation
+• Mappar för projekt, kurser eller ämnen
+• Favoriter för snabb åtkomst
+
+Språk, lyssna, sök och fråga
+• Transkribera på 41 språk. Varje språk laddas ner en gång och körs på telefonen; några, som arabiska, är markerade som Experimentella. Ditt transkriberingsspråk är från början telefonens språk.
+• Lyssna: hör nyckelpunkter, ett stycke eller en hel transkription uppläst av en röst som är installerad på telefonen, med hastighetskontroll
+• Sök: sök i alla transkriptioner genom att skriva eller tala och hoppa till exakt rätt ställe i ljudet (röstsökning kräver Android 13 eller senare)
+• Fråga: se de stycken som troligast svarar på din fråga, citerade ur dina transkriptioner (appen hittar stycken, den skriver inget svar)
+
+Användningsområden
+• Röstdagbok som du kan söka i senare
+• Snabbt fånga idéer när du går eller kör
+• Intervjuinspelningar med sökbara transkriptioner
+• Föreläsnings- och mötesanteckningar
+• Ljudanteckningar om musik, predikningar, poddar
+
+Så fungerar det:
+1. Tryck för att spela in och säg din tanke
+2. Tryck på Transkribera så gör ClearVoice om det till text på telefonen
+3. Sök, ordna och hitta vad som helst via det talade ordet
+
+Din röst är snabbare än dina fingrar. ClearVoice gör det till en fördel.
+
+SPRÅK
+Appens gränssnitt finns på engelska och 26 andra språk.

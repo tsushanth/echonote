@@ -1,0 +1,55 @@
+ClearVoice Recorder - Voice-First Notes para sa Dyslexia, ADHD, at Sinumang Mas Mabilis Magsalita Kaysa Mag-type
+
+Mahirap mag-type para sa ilang tao. Kinukuha ng ClearVoice Recorder ang iyong mga iniisip bilang audio AT teksto: mag-record ng voice note, kumuha ng transcript, at magkasamang nase-save ang dalawa. Hindi kailangan ng keyboard.
+
+Dinisenyo Para Sa:
+• Mga manunulat na may dyslexia na mas mabilis mag-isip kaysa mag-type
+• Mga user na may ADHD na nawawalan ng ideya habang binabaybay ito
+• Mga taong may pinsala sa kamay o pulso na hindi komportableng mag-type
+• Mga journalist na nagre-record ng interview at quotes
+• Mga estudyanteng nagre-record ng lecture at study notes
+• Sinumang mas gusto ang boses kaysa pag-type
+
+Mga Voice-First na Feature
+• High-quality na audio recording sa M4A (AAC)
+• On-device na transcription: gumagana kahit walang internet
+• Awtomatikong may pamagat ang mga recording (ayon sa petsa, o ayon sa lugar kung i-on mo ang location naming)
+• Maghanap sa mga recording gamit ang laman ng transcript
+• I-share ang mga recording at transcript
+
+Workflow na Madaling Gamitin
+• Hindi kailangang mag-type para gumawa o mag-ayos ng notes
+• Voice search sa buong library ng iyong mga recording
+• Gumagana sa mga screen reader para sa mga user na bulag at mahina ang paningin
+
+Kalidad ng Recording
+• Mono at stereo na recording
+• Mababa, katamtaman, mataas, at maximum na quality preset
+• Live na waveform habang nagre-record ka
+
+Organisasyon
+• Mga folder para sa mga proyekto, klase, o paksa
+• Mga paborito para sa mabilis na pag-access
+
+Mga Wika, Pakinggan, Hanapin at Itanong
+• Mag-transcribe sa 41 wika. Isang beses lang dina-download ang bawat wika at tumatakbo ito sa iyong telepono; ang ilan, tulad ng Arabic, ay may markang Experimental. Ang wika ng iyong transcription ay nagsisimula sa wika ng iyong telepono.
+• Pakinggan: pakinggan ang mahahalagang punto, isang talata, o ang buong transcript na binabasa ng boses na naka-install sa iyong telepono, na may kontrol sa bilis
+• Hanapin: hanapin ang lahat ng transcript sa pamamagitan ng pag-type o boses at tumalon sa eksaktong sandali sa audio (kailangan ng Android 13 o mas bago para sa voice search)
+• Itanong: tingnan ang mga talatang pinakamalamang na sumagot sa iyong tanong, sinipi mula sa iyong mga transcript (naghahanap ito ng mga talata, hindi ito sumusulat ng sagot)
+
+Mga Gamit
+• Mga voice journal entry na mahahanap mo mamaya
+• Mabilis na pagkuha ng ideya habang naglalakad o nagmamaneho
+• Mga interview recording na may transcript na mahahanap
+• Mga tala sa lecture at meeting
+• Mga audio note para sa musika, sermon, podcast
+
+Paano Ito Gumagana:
+1. I-tap para mag-record at sabihin ang iyong iniisip
+2. I-tap ang Transcribe at gagawin itong teksto ng ClearVoice sa iyong telepono
+3. Maghanap, mag-ayos, at humanap ng kahit ano gamit ang mga binigkas na salita
+
+Mas mabilis ang iyong boses kaysa sa iyong mga daliri. Ginagawa itong bentahe ng ClearVoice.
+
+MGA WIKA
+Ang interface ng app ay available sa English at 26 pang wika.
