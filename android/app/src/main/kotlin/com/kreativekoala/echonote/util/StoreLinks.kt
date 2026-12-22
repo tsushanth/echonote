@@ -11,7 +11,7 @@ import android.net.Uri
 object StoreLinks {
     /** The release listing; the debug build has a different applicationId and no listing. */
     const val PLAY_PACKAGE = "com.kreativekoala.echonote"
-    const val SUPPORT_EMAIL = "support@kreativekoala.com"
+    const val SUPPORT_EMAIL = "support@kreativekoala.llc"
 
     fun marketUrl(pkg: String = PLAY_PACKAGE) = "market://details?id=$pkg"
     fun webUrl(pkg: String = PLAY_PACKAGE) = "https://play.google.com/store/apps/details?id=$pkg"

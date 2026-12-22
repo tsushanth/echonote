@@ -59,6 +59,6 @@ class SingleRatingSystemTest {
 
     @Test
     fun feedbackIsAMailtoToSupport() {
-        assertEquals("mailto:support@kreativekoala.com?subject=ClearVoice%20Feedback", StoreLinks.feedbackUrl())
+        assertEquals("mailto:support@kreativekoala.llc?subject=ClearVoice%20Feedback", StoreLinks.feedbackUrl())
     }
 }
