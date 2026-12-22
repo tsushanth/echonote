@@ -63,7 +63,7 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         com.kreativekoala.whatsnew.WhatsNew.setEventListener { name, params -> Funnel.rating(name, params) }
         // "Enjoying ClearVoice?" (RatingKit-Android :enjoy): answers to kreativekoala.llc/api/feedback; never decides whether
         // Play's review card shows. Events (enjoy_*, never the typed text) go to analytics like the rating events.
-        com.kreativekoala.enjoy.Enjoy.init(this, com.kreativekoala.enjoy.Enjoy.Config(appName = getString(R.string.app_name), replyEmail = "support@kreativekoala.com"))
+        com.kreativekoala.enjoy.Enjoy.init(this, com.kreativekoala.enjoy.Enjoy.Config(appName = getString(R.string.app_name), replyEmail = com.kreativekoala.echonote.util.StoreLinks.SUPPORT_EMAIL))
         com.kreativekoala.enjoy.Enjoy.setEventListener { name, params -> Funnel.rating(name, params) }
         appOpenTracker.incrementOpenCount()
         // Restore on launch: ask Google Play which legacy subscriptions are active. Read-only; gates nothing.
