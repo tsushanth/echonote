@@ -153,6 +153,15 @@ class SherpaTranscriber(
     var audioTooLong = false
         private set
 
+    // For the empty_result failure report only (no audio leaves the phone): how many windows were skipped as silence,
+    // how many were decoded and gave no words, and the loudest window mean level (of 32768).
+    var silentWindows = 0
+        private set
+    var emptyWindows = 0
+        private set
+    var loudestMeanAbs = 0L
+        private set
+
     /** Audio kept for diarization, or null when not requested or too long. */
     fun keptAudio(): Pair<ShortArray, Int>? =
         if (keepAudio && !audioTooLong) kept to keptLen else null
@@ -196,7 +205,9 @@ class SherpaTranscriber(
         if (count < MIN_WINDOW) return
         var sum = 0L
         for (i in 0 until count) sum += kotlin.math.abs(window[i].toInt())
-        if (sum / count < SILENCE_MEAN_ABS) return // Whisper invents text on silence
+        val meanAbs = sum / count
+        if (meanAbs > loudestMeanAbs) loudestMeanAbs = meanAbs
+        if (meanAbs < SILENCE_MEAN_ABS) { silentWindows++; return } // Whisper invents text on silence
 
         val floats = FloatArray(count) { window[it] / 32768f }
         val result = decoder.decode(floats)
@@ -210,6 +221,7 @@ class SherpaTranscriber(
         }
         // Some engines write in capitals (the Vietnamese Zipformer); show lower case like the other engines.
         if (engine.upperCaseOutput) found = found.map { it.copy(word = it.word.lowercase(Locale.ROOT)) }
+        if (found.isEmpty()) emptyWindows++
         words += found
         if (found.isNotEmpty()) onPartial(joinWords(words.map { it.word }))
     }

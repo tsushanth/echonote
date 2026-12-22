@@ -341,7 +341,7 @@ class TranscriptionService @Inject constructor(
 
                 var words = transcriber.words.toList()
                 if (words.isEmpty()) {
-                    reportNoText(engine, decodeError = null, decodedSamples)
+                    reportNoText(engine, decodeError = null, decodedSamples, noWordsDetail(transcriber, language))
                     return TranscriptionResult.Error(context.getString(R.string.err_no_speech))
                 }
 
@@ -470,14 +470,29 @@ class TranscriptionService @Inject constructor(
      * [decodedSamples] is how much 16 kHz audio the decoder produced. It, not the missing text, decides between "no audio"
      * and "audio without words"; only its rough length range is sent.
      */
-    private fun reportNoText(engine: AsrEngine, decodeError: Throwable?, decodedSamples: Long) {
+    private fun reportNoText(engine: AsrEngine, decodeError: Throwable?, decodedSamples: Long, extra: Map<String, String> = emptyMap()) {
         val hadAudio = decodedSamples > 0
         FailureReporter.failure(
             ReportFlow.TRANSCRIPTION_RUN, decodeError, TranscriptionFailure.noTextReason(decodeError, hadAudio),
             mapOf("engine" to engine.name) +
-                if (hadAudio) mapOf("duration" to FunnelTracker.durationBucket(decodedSamples / 16)) else emptyMap()
+                (if (hadAudio) mapOf("duration" to FunnelTracker.durationBucket(decodedSamples / 16)) else emptyMap()) +
+                extra
         )
     }
+
+    /** Closed labels telling quiet audio apart from a language or model problem when Whisper/Sherpa returns no words. */
+    private fun noWordsDetail(t: SherpaTranscriber, language: TranscriptionLanguage): Map<String, String> = mapOf(
+        "language" to FunnelLabels.transcriptionLanguage(language),
+        "silent_windows" to t.silentWindows.coerceAtMost(99).toString(),
+        "empty_windows" to t.emptyWindows.coerceAtMost(99).toString(),
+        "loudest_level" to when { // i18n-ok: report wire value
+            t.loudestMeanAbs < 40 -> "lt40"
+            t.loudestMeanAbs < 100 -> "40-100"
+            t.loudestMeanAbs < 300 -> "100-300"
+            t.loudestMeanAbs < 1000 -> "300-1000"
+            else -> "ge1000"
+        }
+    )
 
     /**
      * Decodes [fileUri] to 16 kHz mono PCM and hands it to [onChunk] as it is produced, so the
