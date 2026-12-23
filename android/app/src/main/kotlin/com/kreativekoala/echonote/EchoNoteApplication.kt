@@ -64,7 +64,13 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         // "Enjoying ClearVoice?" (RatingKit-Android :enjoy): answers to kreativekoala.llc/api/feedback; never decides whether
         // Play's review card shows. Events (enjoy_*, never the typed text) go to analytics like the rating events.
         com.kreativekoala.enjoy.Enjoy.init(this, com.kreativekoala.enjoy.Enjoy.Config(appName = getString(R.string.app_name), replyEmail = com.kreativekoala.echonote.util.StoreLinks.SUPPORT_EMAIL))
-        com.kreativekoala.enjoy.Enjoy.setEventListener { name, params -> Funnel.rating(name, params) }
+        // The ONE Enjoy listener (a second setEventListener call would replace it): analytics plus the id-free daily counters
+        // (feedback/RatingCounters.kt, app_lifecycle.prompt_counters).
+        com.kreativekoala.echonote.feedback.RatingCounters.init(this)
+        com.kreativekoala.enjoy.Enjoy.setEventListener { name, params ->
+            Funnel.rating(name, params)
+            com.kreativekoala.echonote.feedback.RatingCounters.onEnjoy(name, params)
+        }
         appOpenTracker.incrementOpenCount()
         // Restore on launch: ask Google Play which legacy subscriptions are active. Read-only; gates nothing.
         appScope.launch { entitlements.refresh() }
