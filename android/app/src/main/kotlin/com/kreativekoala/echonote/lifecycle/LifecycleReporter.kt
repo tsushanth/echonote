@@ -70,6 +70,9 @@ object LifecycleReporter {
     @Volatile private var appCtx: Context? = null
     @Volatile private var exec: ExecutorService? = null
     @Volatile private var on = false
+    @Volatile private var declinedState = false
+    /** The person tapped Not now or switched the record off. The id-free Enjoy counters (feedback/RatingCounters) respect it too. */
+    val declined: Boolean get() = declinedState
     private var recorder: LifecycleRecorder? = null      // exec thread only
     private var controller: RiskPromptController? = null // exec thread only
 
@@ -209,6 +212,7 @@ object LifecycleReporter {
         )
         val consent = LifecycleConsent(kv(c, CONSENT_PREFS))
         val choice = consent.choice()
+        declinedState = choice == ConsentChoice.DECLINED
         val seen = consent.noticeSeen()
         val restricted = RegionGate.restricted(countrySignals(c))
         on = LifecycleGate.active(featureOn, ConsentPolicy.effective(choice, seen, restricted))
