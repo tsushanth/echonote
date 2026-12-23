@@ -22,9 +22,10 @@ const val ENJOY_PLACEMENT_TRANSCRIPT = "transcript"
  * transcript finishes while the screen is already up. Does nothing when no success is waiting, so it is never a launch
  * prompt. Never put it on the recording screen.
  *
- * Then, at the same calm moment, "Enjoying ClearVoice?" (RatingKit-Android :enjoy) at [enjoyPlacement] when [enjoyReady]:
- * once per install after 3 finished transcripts on 3 days or 5 in total, and never in a session where the review flow was
- * requested or the WhatsNew card showed. Feedback only: the answer never decides whether Play's review card shows.
+ * Then, at the same calm moment, "Enjoying ClearVoice?" (RatingKit-Android :enjoy) at [enjoyPlacement] when [enjoyReady].
+ * The library decides: after any finished action this session (a saved recording or a finished transcript), from the first
+ * one, at most once per session, and never in a session where the review flow was requested or the WhatsNew card showed.
+ * Feedback only: the answer never decides whether Play's review card shows.
  */
 @Composable
 fun AskForRatingWhenSettled(successes: Int, ready: Boolean = true, enjoyPlacement: String, enjoyReady: Boolean = true) {

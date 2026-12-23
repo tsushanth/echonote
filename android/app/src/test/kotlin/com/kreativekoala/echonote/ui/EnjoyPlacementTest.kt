@@ -27,6 +27,18 @@ class EnjoyPlacementTest {
         }
     }
 
+    /** A saved recording is an Enjoy success too (not a review moment), recorded in saveRecording, not while recording. */
+    @Test
+    fun savedRecordingCountsForEnjoyOnly() {
+        val vm = File(kotlin, "ui/recording/RecordingViewModel.kt").readText()
+        val save = vm.substring(vm.indexOf("fun saveRecording()"), vm.indexOf("fun discardRecording()"))
+        assertTrue(save.contains("com.kreativekoala.enjoy.Enjoy.recordSuccess(context)"))
+        assertTrue(!vm.contains("RatingKit.recordSuccess"))
+        assertTrue(vm.indexOf("Enjoy.recordSuccess") > vm.indexOf("fun saveRecording()"))
+        val app = File(kotlin, "EchoNoteApplication.kt").readText()
+        for (k in listOf("minSuccesses", "minDistinctDays", "totalSuccesses")) assertTrue(k, !app.contains(k))
+    }
+
     @Test
     fun placementsAreValidIds() {
         for (p in listOf(ENJOY_PLACEMENT_LIST, ENJOY_PLACEMENT_TRANSCRIPT)) assertTrue(p, Regex("[a-z0-9_]{1,40}").matches(p))
