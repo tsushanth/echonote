@@ -18,7 +18,7 @@ import java.util.concurrent.Executors
 /**
  * "Enjoying ClearVoice?" card events as id-free daily counters, so we can see how often the card is shown and answered.
  * Same server and key as the lifecycle record (Supabase app_lifecycle.prompt_counters, app "clearvoice"): each event adds 1 to a
- * (day, family, trigger, event) row. No install id, no version, no text. Debug builds and Test Lab robots send nothing.
+ * (day, family, trigger, event) row. No install id, no version, no text. Debug builds send nothing; store robots, emulators and non-Play installs send with the trigger tagged ".robot" (RobotDevice).
  *
  * Nothing is sent once the person has said Not now / switched off the usage record (LifecycleReporter.declined).
  * Fire and forget: a counter that cannot be sent (offline) is lost. These are rare events and the counts are a floor.
@@ -40,11 +40,14 @@ object RatingCounters {
 
     private val io = Executors.newSingleThreadExecutor { r -> Thread(r, "rating-counters").apply { isDaemon = true } }
     @Volatile private var enabled = false
+    /** Why this install looks like a store robot or a non-Play install (RatingKit RobotDevice), or null. Robots are tagged, not dropped. */
+    @Volatile private var robot: String? = null
 
     /** Call once from Application.onCreate. Sets no listener: the app's single Enjoy listener calls [onEnjoy]. */
     fun init(context: Context) {
+        robot = try { com.kreativekoala.ratingkit.RobotDevice.reason(context) } catch (_: Throwable) { null }
         enabled = try {
-            !BuildConfig.DEBUG && Build.VERSION.SDK_INT >= 26 && BuildConfig.LIFECYCLE_APP_KEY.isNotBlank() && !isTestLab(context)
+            !BuildConfig.DEBUG && Build.VERSION.SDK_INT >= 26 && BuildConfig.LIFECYCLE_APP_KEY.isNotBlank()
         } catch (_: Throwable) {
             false
         }
@@ -65,7 +68,7 @@ object RatingCounters {
         if (!enabled || com.kreativekoala.echonote.lifecycle.LifecycleReporter.declined) return
         try {
             val day = SimpleDateFormat("yyyy-MM-dd", Locale.US).apply { timeZone = TimeZone.getTimeZone("UTC") }.format(Date())
-            val payload = Payload.CounterPayload(CounterEvent("clearvoice", day, FormFamily.PULSE, counter.first, counter.second))
+            val payload = Payload.CounterPayload(CounterEvent("clearvoice", day, FormFamily.PULSE, com.kreativekoala.ratingkit.RobotDevice.tagTrigger(counter.first, robot), counter.second))
             io.execute {
                 try { Transports.create(BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY).send(payload) } catch (_: Throwable) {}
             }
