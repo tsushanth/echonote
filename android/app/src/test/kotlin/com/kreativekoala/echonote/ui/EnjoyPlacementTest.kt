@@ -23,7 +23,7 @@ class EnjoyPlacementTest {
     @Test
     fun successesCountedWhereRatingKitCountsThem() {
         for (f in listOf("ui/editing/EditorViewModel.kt", "ui/playback/PlayerViewModel.kt")) {
-            assertTrue(f, File(kotlin, f).readText().contains("Enjoy.recordSuccess(context)"))
+            assertTrue(f, File(kotlin, f).readText().contains("Enjoy.recordSuccess(context, \"transcript_ready\")"))
         }
     }
 
@@ -32,7 +32,7 @@ class EnjoyPlacementTest {
     fun savedRecordingCountsForEnjoyOnly() {
         val vm = File(kotlin, "ui/recording/RecordingViewModel.kt").readText()
         val save = vm.substring(vm.indexOf("fun saveRecording()"), vm.indexOf("fun discardRecording()"))
-        assertTrue(save.contains("com.kreativekoala.enjoy.Enjoy.recordSuccess(context)"))
+        assertTrue(save.contains("com.kreativekoala.enjoy.Enjoy.recordSuccess(context, \"recording_saved\")"))
         assertTrue(!vm.contains("RatingKit.recordSuccess"))
         assertTrue(vm.indexOf("Enjoy.recordSuccess") > vm.indexOf("fun saveRecording()"))
         val app = File(kotlin, "EchoNoteApplication.kt").readText()

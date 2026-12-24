@@ -248,7 +248,7 @@ class RecordingViewModel @Inject constructor(
             Funnel.recordingCompleted(result.durationMs)
             // A saved recording is a finished action for "Enjoying ClearVoice Recorder?" (never for the review ask, which waits
             // for a transcript). Offered on the calm recordings list once the recording sheet has closed.
-            com.kreativekoala.enjoy.Enjoy.recordSuccess(context)
+            com.kreativekoala.enjoy.Enjoy.recordSuccess(context, "recording_saved")
             _showSaveDialog.value = false
             pendingResult = null
             pendingLocationName = null

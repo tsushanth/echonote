@@ -213,7 +213,7 @@ class EditorViewModel @Inject constructor(
                     // Remembered; asked about on the next screen that shows transcripts.
                     if (result.text.isNotBlank()) {
                         RatingKit.recordSuccess(context)
-                        com.kreativekoala.enjoy.Enjoy.recordSuccess(context)
+                        com.kreativekoala.enjoy.Enjoy.recordSuccess(context, "transcript_ready")
                     }
                 }
                 is TranscriptionResult.Error -> {

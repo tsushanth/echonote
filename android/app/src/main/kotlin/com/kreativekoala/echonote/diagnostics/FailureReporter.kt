@@ -72,6 +72,8 @@ object FailureReporter {
         // A cancellation or a dropped connection is not a failure: the engine would drop it, so the "it failed" question must not
         // come up for it either. Checked before anything else.
         if (shouldIgnore(t)) return
+        // Short code only (the flow id), attached to an "Enjoying ClearVoice?" No if the person sends one within 10 minutes.
+        try { com.kreativekoala.enjoy.Enjoy.noteError(flow.code) } catch (_: Throwable) {}
         // Optional usage information (lifecycle/): a no-op unless that feature is on. Only the flow is passed on, never the exception.
         try { com.kreativekoala.echonote.lifecycle.LifecycleReporter.onFailure(flow) } catch (_: Throwable) { }
         engine?.failure(flow, t, reason, context)
