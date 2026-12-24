@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">好抱歉出現咗空白嘅轉錄</string>
+    <string name="quiet_apology_body">部分音量較細嘅錄音冇產生任何文字。呢個係我哋嘅錯誤，今次更新已經修正。打開錄音再㩒「轉錄」再試一次。</string>
+    <string name="quiet_apology_try_again">再試一次</string>
+    <string name="quiet_apology_close">關閉</string>
+</resources>

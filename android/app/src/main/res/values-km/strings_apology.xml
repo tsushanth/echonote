@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">សូមអភ័យទោសចំពោះអត្ថបទប្រតិចារិកទទេ</string>
+    <string name="quiet_apology_body">ការថតស្ងាត់មួយចំនួនបានត្រឡប់មកវិញដោយគ្មានអត្ថបទ។ នោះជាកំហុសរបស់យើង ហើយការអាប់ដេតនេះជួសជុលវា។ បើកការថតមួយ ហើយចុច \"បម្លែងជាអក្សរ\" ដើម្បីព្យាយាមម្តងទៀត។</string>
+    <string name="quiet_apology_try_again">ព្យាយាមម្តងទៀត</string>
+    <string name="quiet_apology_close">បិទ</string>
+</resources>

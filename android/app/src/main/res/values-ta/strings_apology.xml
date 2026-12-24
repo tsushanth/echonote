@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">வெற்று டிரான்ஸ்கிரிப்டுகளுக்கு மன்னிக்கவும்</string>
+    <string name="quiet_apology_body">சில மெதுவான பதிவுகள் எந்த உரையும் இல்லாமல் திரும்பின. அது எங்கள் பிழை, இந்தப் புதுப்பிப்பு அதைச் சரிசெய்கிறது. ஒரு பதிவைத் திறந்து மீண்டும் முயல \"எழுத்தாக்கு\" என்பதைத் தட்டவும்.</string>
+    <string name="quiet_apology_try_again">மீண்டும் முயல்க</string>
+    <string name="quiet_apology_close">மூடு</string>
+</resources>

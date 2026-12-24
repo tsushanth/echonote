@@ -37,7 +37,9 @@ class RecordingForegroundService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        if (intent?.action == ACTION_STOP) {
+        // A null intent is the system restarting a sticky service after it killed the process: the recorder died with the process,
+        // so there is nothing to keep in the foreground. Stop instead of showing a notification for a recording that is not running.
+        if (intent == null || intent.action == ACTION_STOP) {
             stopForeground(STOP_FOREGROUND_REMOVE)
             stopSelf()
             return START_NOT_STICKY
@@ -51,7 +53,8 @@ class RecordingForegroundService : Service() {
             stopSelf()
             return START_NOT_STICKY
         }
-        return START_STICKY
+        // Not sticky: the recorder lives in the app process, so a restart after the process was killed has nothing to resume.
+        return START_NOT_STICKY
     }
 
     private fun reportRefused(e: Exception) {

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "This recording is very quiet" card after a transcription found no words in very quiet audio (TranscriptionResult.Error.quiet). -->
+<resources>
+    <string name="transcription_quiet_title">Hierdie opname is baie sag</string>
+    <string name="transcription_quiet_body">Ons kon nie genoeg spraak hoor nie. Om die volume te versterk kan help.</string>
+    <string name="transcription_quiet_boost">Probeer weer met versterking</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Хоосон бичвэрийн төлөө уучлаарай</string>
+    <string name="quiet_apology_body">Зарим намуухан бичлэг ямар ч бичвэргүй буцаж ирсэн. Энэ манай алдаа байсан бөгөөд энэ шинэчлэл үүнийг засна. Бичлэг нээгээд дахин оролдохын тулд \"Бичвэр болгох\"-г дарна уу.</string>
+    <string name="quiet_apology_try_again">Дахин оролдох</string>
+    <string name="quiet_apology_close">Хаах</string>
+</resources>

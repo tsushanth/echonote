@@ -53,7 +53,7 @@ object FailureReporter {
             )
             engine = ReporterEngine(
                 version = versionName,
-                device = DeviceInfo("${Build.MANUFACTURER} ${Build.MODEL}", Build.VERSION.RELEASE.orEmpty(), Build.VERSION.SDK_INT),
+                device = DeviceInfo("${Build.MANUFACTURER} ${Build.MODEL}", Build.VERSION.RELEASE.orEmpty(), Build.VERSION.SDK_INT, installerOf(appContext)),
                 store = object : ReportStore {
                     override fun read(key: String): String? = prefs.getString(key, null)
                     override fun write(key: String, value: String?) { prefs.edit().putString(key, value).commit() }
@@ -69,10 +69,29 @@ object FailureReporter {
 
     /** A handled failure. [context] keeps only the keys and values [FailureSanitizer.context] accepts. */
     fun failure(flow: ReportFlow, t: Throwable? = null, reason: ReportReason? = null, context: Map<String, String> = emptyMap()) {
+        // A cancellation or a dropped connection is not a failure: the engine would drop it, so the "it failed" question must not
+        // come up for it either. Checked before anything else.
+        if (shouldIgnore(t)) return
         // Optional usage information (lifecycle/): a no-op unless that feature is on. Only the flow is passed on, never the exception.
         try { com.kreativekoala.echonote.lifecycle.LifecycleReporter.onFailure(flow) } catch (_: Throwable) { }
         engine?.failure(flow, t, reason, context)
     }
+
+    /** The installing package, e.g. "com.android.vending"; "none" when there is none or it cannot be read. */
+    internal fun installerOf(context: Context): String = try {
+        val pm = context.packageManager
+        val name = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            pm.getInstallSourceInfo(context.packageName).installingPackageName
+        } else {
+            @Suppress("DEPRECATION") pm.getInstallerPackageName(context.packageName)
+        }
+        name?.takeIf { it.isNotBlank() } ?: "none"
+    } catch (_: Throwable) {
+        "none"
+    }
+
+    /** Cancellations and offline errors: never reported and never a reason to ask "what went wrong?". */
+    internal fun shouldIgnore(t: Throwable?): Boolean = FailureClassifier.isCancellation(t) || FailureClassifier.isOffline(t)
 
     /** Lets unit tests observe what call sites report. */
     internal fun replaceEngineForTest(replacement: ReporterEngine?) { engine = replacement }

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Atsiprašome dėl tuščių transkripcijų</string>
+    <string name="quiet_apology_body">Kai kurie tylūs įrašai grįžo be teksto. Tai buvo mūsų klaida, o šis naujinys ją ištaiso. Atidarykite įrašą ir palieskite „Transkribuoti“, kad bandytumėte dar kartą.</string>
+    <string name="quiet_apology_try_again">Bandyti dar kartą</string>
+    <string name="quiet_apology_close">Uždaryti</string>
+</resources>

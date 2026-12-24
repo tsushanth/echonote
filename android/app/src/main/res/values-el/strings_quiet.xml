@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "This recording is very quiet" card after a transcription found no words in very quiet audio (TranscriptionResult.Error.quiet). -->
+<resources>
+    <string name="transcription_quiet_title">Αυτή η ηχογράφηση είναι πολύ σιγανή</string>
+    <string name="transcription_quiet_body">Δεν ακούσαμε αρκετή ομιλία. Η ενίσχυση της έντασης μπορεί να βοηθήσει.</string>
+    <string name="transcription_quiet_boost">Δοκίμασε ξανά με ενίσχυση</string>
+</resources>

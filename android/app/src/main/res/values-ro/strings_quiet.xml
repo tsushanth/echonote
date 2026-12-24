@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "This recording is very quiet" card after a transcription found no words in very quiet audio (TranscriptionResult.Error.quiet). -->
+<resources>
+    <string name="transcription_quiet_title">Această înregistrare este foarte încetă</string>
+    <string name="transcription_quiet_body">Nu am putut auzi suficientă vorbire. Amplificarea volumului poate ajuta.</string>
+    <string name="transcription_quiet_boost">Încearcă din nou cu amplificare</string>
+</resources>

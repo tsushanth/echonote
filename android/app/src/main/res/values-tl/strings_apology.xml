@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Paumanhin sa mga walang lamang transcript</string>
+    <string name="quiet_apology_body">Bumalik nang walang text ang ilang mahinang recording. Bug namin iyon, at inaayos ito ng update na ito. Magbukas ng recording at i-tap ang \"I-transcribe\" para subukang muli.</string>
+    <string name="quiet_apology_try_again">Subukang muli</string>
+    <string name="quiet_apology_close">Isara</string>
+</resources>

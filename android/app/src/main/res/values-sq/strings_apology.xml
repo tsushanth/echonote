@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Na vjen keq për transkriptimet bosh</string>
+    <string name="quiet_apology_body">Disa regjistrime të ulëta u kthyen pa tekst. Ishte gabimi ynë dhe ky përditësim e rregullon. Hap një regjistrim dhe trokit \"Transkripto\" për të provuar përsëri.</string>
+    <string name="quiet_apology_try_again">Provo përsëri</string>
+    <string name="quiet_apology_close">Mbyll</string>
+</resources>

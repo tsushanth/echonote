@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Xin lỗi vì các bản chép lời trống</string>
+    <string name="quiet_apology_body">Một số bản ghi nhỏ tiếng đã trả về mà không có văn bản. Đó là lỗi của chúng tôi và bản cập nhật này đã sửa lỗi đó. Mở một bản ghi và nhấn \"Phiên âm\" để thử lại.</string>
+    <string name="quiet_apology_try_again">Thử lại</string>
+    <string name="quiet_apology_close">Đóng</string>
+</resources>

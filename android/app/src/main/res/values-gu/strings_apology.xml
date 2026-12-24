@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">ખાલી ટ્રાન્સક્રિપ્ટ માટે માફ કરશો</string>
+    <string name="quiet_apology_body">કેટલાક ધીમા રેકોર્ડિંગ્સ કોઈ લખાણ વિના પાછા આવ્યા. તે અમારી ભૂલ હતી, અને આ અપડેટ તેને સુધારે છે. રેકોર્ડિંગ ખોલો અને ફરી પ્રયાસ કરવા \"ટ્રાન્સક્રાઇબ કરો\" પર ટૅપ કરો.</string>
+    <string name="quiet_apology_try_again">ફરી પ્રયાસ કરો</string>
+    <string name="quiet_apology_close">બંધ કરો</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Uxolo ngemibhalo engenalutho</string>
+    <string name="quiet_apology_body">Okunye ukuqopha okuthule kubuye kungenawo umbhalo. Lokho bekuyiphutha lethu, futhi lesi sibuyekezo siyalilungisa. Vula ukuqopha bese uthepha u-\"Bhala phansi\" ukuze uzame futhi.</string>
+    <string name="quiet_apology_try_again">Zama futhi</string>
+    <string name="quiet_apology_close">Vala</string>
+</resources>

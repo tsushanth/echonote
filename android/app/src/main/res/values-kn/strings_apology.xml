@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">ಖಾಲಿ ಪ್ರತಿಲಿಪಿಗಳಿಗಾಗಿ ಕ್ಷಮಿಸಿ</string>
+    <string name="quiet_apology_body">ಕೆಲವು ಮೆಲ್ಲಗಿನ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು ಯಾವುದೇ ಪಠ್ಯವಿಲ್ಲದೆ ಹಿಂತಿರುಗಿದವು. ಅದು ನಮ್ಮ ದೋಷವಾಗಿತ್ತು, ಮತ್ತು ಈ ಅಪ್‌ಡೇಟ್ ಅದನ್ನು ಸರಿಪಡಿಸುತ್ತದೆ. ರೆಕಾರ್ಡಿಂಗ್ ತೆರೆಯಿರಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು \"ಲಿಪ್ಯಂತರ ಮಾಡಿ\" ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="quiet_apology_try_again">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="quiet_apology_close">ಮುಚ್ಚಿ</string>
+</resources>

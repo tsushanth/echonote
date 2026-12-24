@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">ဗလာစာသားမှတ်တမ်းများအတွက် တောင်းပန်ပါသည်</string>
+    <string name="quiet_apology_body">အသံတိုးသော အသံသွင်းမှုအချို့သည် စာသားမပါဘဲ ပြန်လာခဲ့သည်။ ၎င်းသည် ကျွန်ုပ်တို့၏ အမှားဖြစ်ပြီး ဤအပ်ဒိတ်က ပြင်ဆင်ပေးပါသည်။ အသံသွင်းမှုတစ်ခုကို ဖွင့်ပြီး ထပ်စမ်းရန် \"စာသားပြောင်းရန်\" ကို နှိပ်ပါ။</string>
+    <string name="quiet_apology_try_again">ထပ်စမ်းရန်</string>
+    <string name="quiet_apology_close">ပိတ်ရန်</string>
+</resources>

@@ -21,7 +21,6 @@ private const val SAMPLE_RATE = 16_000
 private const val WINDOW_LIMIT = 28 * SAMPLE_RATE      // Whisper reads at most 30 s at a time
 private const val CUT_SEARCH_FROM = 22 * SAMPLE_RATE   // cut in the quietest moment after this point
 private const val MIN_WINDOW = SAMPLE_RATE / 3
-private const val SILENCE_MEAN_ABS = 40                // of 32768; below this a window is treated as silence
 private const val MAX_KEPT_SAMPLES = 30 * 60 * SAMPLE_RATE
 private const val THREADS = 4
 
@@ -138,6 +137,10 @@ class SherpaTranscriber(
     private val modelDir: File,
     private val languageCode: String,
     private val keepAudio: Boolean,
+    /** Skip windows whose loud parts are below [QuietAudio.SILENCE_DBFS]. Off for the second pass over a recording that gave nothing. */
+    private val gate: Boolean = true,
+    /** Gain cap when bringing a window up to [QuietAudio.TARGET_DBFS]; higher for "Try again with boost". */
+    private val maxGain: Float = QuietAudio.MAX_GAIN,
     private val onPartial: (String) -> Unit
 ) : AutoCloseable {
 
@@ -160,6 +163,9 @@ class SherpaTranscriber(
     var emptyWindows = 0
         private set
     var loudestMeanAbs = 0L
+        private set
+    /** Loudest window's 95th-percentile frame level, dBFS (for the "very quiet" decision and the report). */
+    var loudestP95Dbfs = -120.0
         private set
 
     /** Audio kept for diarization, or null when not requested or too long. */
@@ -207,9 +213,13 @@ class SherpaTranscriber(
         for (i in 0 until count) sum += kotlin.math.abs(window[i].toInt())
         val meanAbs = sum / count
         if (meanAbs > loudestMeanAbs) loudestMeanAbs = meanAbs
-        if (meanAbs < SILENCE_MEAN_ABS) { silentWindows++; return } // Whisper invents text on silence
+        val p95 = QuietAudio.p95FrameRms(window, count)
+        val db = QuietAudio.dbfs(p95)
+        if (db > loudestP95Dbfs) loudestP95Dbfs = db
+        if (QuietAudio.isSilent(p95, gate)) { silentWindows++; return } // Whisper invents text on silence
 
-        val floats = FloatArray(count) { window[it] / 32768f }
+        // Quiet phones (or a speaker far away): bring the speech up to a normal level first, capped so noise is not blown up.
+        val floats = QuietAudio.toFloats(window, count, QuietAudio.gain(p95, maxGain))
         val result = decoder.decode(floats)
         var found = tokensToWords(result.tokens, result.timestamps, result.durations, windowStartMs)
             .let { clampStartsToSpeech(it, speechSpans(window, count), windowStartMs) }

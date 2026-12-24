@@ -55,6 +55,9 @@ object RatingCounters {
         forEnjoy(name, params)?.let { send(it) }
     }
 
+    /** Counts one event of another one-time card (e.g. [QuietApology]) the same way: id-free, (day, pulse, trigger, event). */
+    fun count(trigger: String, event: LifecycleEvent) = send(trigger to event)
+
     private fun isTestLab(context: Context): Boolean =
         try { Settings.System.getString(context.contentResolver, "firebase.test.lab") == "true" } catch (_: Throwable) { false }
 

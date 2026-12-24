@@ -39,7 +39,8 @@ import org.json.JSONObject
 sealed class TranscriptionResult {
     /** [engine] is the engine that produced the text; it only feeds the closed `engine` label of the language funnel. */
     data class Success(val text: String, val segments: List<TranscriptSegment> = emptyList(), val engine: AsrEngine = AsrEngine.VOSK) : TranscriptionResult()
-    data class Error(val message: String) : TranscriptionResult()
+    /** [quiet]: no words came back from a very quiet recording; the screen offers "Try again with boost". */
+    data class Error(val message: String, val quiet: Boolean = false) : TranscriptionResult()
 }
 
 class TranscriptionService @Inject constructor(
@@ -101,7 +102,8 @@ class TranscriptionService @Inject constructor(
 
     fun isAvailable(): Boolean = true
 
-    suspend fun transcribe(fileUri: String): TranscriptionResult = withContext(Dispatchers.IO) {
+    /** [boost]: "Try again with boost" after a very quiet result: no silence gate and a higher gain cap. */
+    suspend fun transcribe(fileUri: String, boost: Boolean = false): TranscriptionResult = withContext(Dispatchers.IO) {
         val file = File(fileUri)
         if (!file.exists()) {
             FailureReporter.failure(ReportFlow.TRANSCRIPTION_RUN, reason = ReportReason.FILE_MISSING)
@@ -133,7 +135,7 @@ class TranscriptionService @Inject constructor(
                 when (val plan = EnginePlan.resolve(language, DeviceMemory.totalBytes(context))) {
                     is Resolution.Run -> if (plan.engine != AsrEngine.VOSK) {
                         engineInUse = plan.engine
-                        return@withContext transcribeWithSherpa(fileUri, language, plan.engine)
+                        return@withContext transcribeWithSherpa(fileUri, language, plan.engine, boost)
                     }
                     is Resolution.NeedsBiggerPhone -> if (!EnginePlan.fastIsUsable(language)) {
                         return@withContext TranscriptionResult.Error(
@@ -167,6 +169,8 @@ class TranscriptionService @Inject constructor(
             } else {
                 TranscriptionResult.Success(output.text, output.segments)
             }
+        } catch (e: CancellationException) {
+            throw e // the user (or the screen going away) cancelled: control flow, not a failure; nothing is reported or asked
         } catch (e: Exception) {
             FailureReporter.failure(ReportFlow.TRANSCRIPTION_RUN, e, ReportReason.EXCEPTION, mapOf("engine" to engineInUse.name))
             TranscriptionResult.Error(context.getString(R.string.err_transcription_failed, e.message ?: context.getString(R.string.err_unknown)))
@@ -276,7 +280,7 @@ class TranscriptionService @Inject constructor(
      * and optionally label speakers afterwards. Memory is held to one 28 s window plus, when speakers are
      * requested, the audio itself (recordings up to 30 minutes).
      */
-    private suspend fun transcribeWithSherpa(fileUri: String, language: TranscriptionLanguage, engine: AsrEngine): TranscriptionResult {
+    private suspend fun transcribeWithSherpa(fileUri: String, language: TranscriptionLanguage, engine: AsrEngine, boost: Boolean = false): TranscriptionResult {
         val layout = SherpaModels.forEngine(engine) ?: return TranscriptionResult.Error("Fast engine selected")
         val dirName = layout.dirName
         val files = layout.files
@@ -321,8 +325,19 @@ class TranscriptionService @Inject constructor(
 
         var finalWords: List<TranscriptSegment>? = null
         var keptAudio: Pair<ShortArray, Int>? = null
+        // Pass 1 skips silent windows; when it gives no words at all (a very quiet phone, every window skipped or empty), pass 2
+        // runs once more with the gate off on normalised audio. "Try again with boost" goes straight to that pass, with a higher cap.
+        val gatePasses = if (boost) listOf(false) else listOf(true, false)
+        val maxGain = if (boost) QuietAudio.BOOST_MAX_GAIN else QuietAudio.MAX_GAIN
+        var loudestDbfs = -120.0
+        var noWordsReport: Map<String, String> = emptyMap()
+        var lastDecodedSamples = 0L
         try {
-            SherpaTranscriber(engine, modelDir, languageCode, keepAudio = wantSpeakers) { _partialTranscript.value = it }.use { transcriber ->
+            passes@ for ((passIndex, gateOn) in gatePasses.withIndex()) {
+                val transcriber = SherpaTranscriber(engine, modelDir, languageCode, keepAudio = wantSpeakers, gate = gateOn, maxGain = maxGain) {
+                    _partialTranscript.value = it
+                }
+                try {
                 var decodeError: Throwable? = null
                 var decodedSamples = 0L // for the failure report
                 val hasAudio = decodeAudio(
@@ -339,10 +354,13 @@ class TranscriptionService @Inject constructor(
                 }
                 transcriber.finish()
 
+                loudestDbfs = maxOf(loudestDbfs, transcriber.loudestP95Dbfs)
                 var words = transcriber.words.toList()
                 if (words.isEmpty()) {
-                    reportNoText(engine, decodeError = null, decodedSamples, noWordsDetail(transcriber, language))
-                    return TranscriptionResult.Error(context.getString(R.string.err_no_speech))
+                    noWordsReport = noWordsDetail(transcriber, language) + ("pass" to (passIndex + 1).toString())
+                    lastDecodedSamples = decodedSamples
+                    android.util.Log.i("TranscriptionService", "no words (pass ${passIndex + 1}, gate=$gateOn, loudest ${loudestDbfs.toInt()} dBFS)")
+                    continue@passes
                 }
 
                 if (wantSpeakers) {
@@ -364,6 +382,10 @@ class TranscriptionService @Inject constructor(
                 }
                 finalWords = words
                 keptAudio = transcriber.keptAudio()
+                break@passes
+                } finally {
+                    transcriber.close()
+                }
             }
         } catch (e: OutOfMemoryError) {
             FailureReporter.failure(ReportFlow.TRANSCRIPTION_RUN, e, ReportReason.OUT_OF_MEMORY, mapOf("engine" to engine.name))
@@ -371,7 +393,7 @@ class TranscriptionService @Inject constructor(
         }
 
         // The main model is closed now, so its memory is free for the Vosk pass.
-        var words = finalWords ?: return TranscriptionResult.Error(context.getString(R.string.err_no_speech))
+        var words = finalWords ?: return noWordsResult(fileUri, language, engine, loudestDbfs, lastDecodedSamples, noWordsReport)
         if (settingsRepository.markUncertainWords.first() && UncertainWords.supports(language, engine)) {
             words = markUncertainWords(fileUri, language, words, keptAudio)
         }
@@ -478,6 +500,42 @@ class TranscriptionService @Inject constructor(
                 (if (hadAudio) mapOf("duration" to FunnelTracker.durationBucket(decodedSamples / 16)) else emptyMap()) +
                 extra
         )
+    }
+
+    /**
+     * Every accurate pass gave no words. Where the language's Fast (Vosk) model is usable, try it once (it has no level gate);
+     * otherwise, or when it hears nothing either, report it, and tell a very quiet recording apart from one with no speech.
+     */
+    private suspend fun noWordsResult(
+        fileUri: String,
+        language: TranscriptionLanguage,
+        engine: AsrEngine,
+        loudestDbfs: Double,
+        decodedSamples: Long,
+        report: Map<String, String>
+    ): TranscriptionResult {
+        if (EnginePlan.fastIsUsable(language)) {
+            try {
+                getOrDownloadModel(language)?.let { model ->
+                    _statusMessage.value = context.getString(R.string.status_transcribing)
+                    val output = decodeAndRecognize(fileUri, model, onError = {}, onDecoded = {}) { _partialTranscript.value = it }
+                    if (output != null && output.text.isNotBlank()) {
+                        _progress.value = 1f
+                        return TranscriptionResult.Success(output.text, output.segments, AsrEngine.VOSK)
+                    }
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                android.util.Log.w("TranscriptionService", "Vosk fallback after no words failed", e)
+            }
+        }
+        reportNoText(engine, decodeError = null, decodedSamples, report + ("quiet" to (loudestDbfs < QuietAudio.QUIET_RECORDING_DBFS).toString()))
+        return if (loudestDbfs < QuietAudio.QUIET_RECORDING_DBFS) {
+            TranscriptionResult.Error(context.getString(R.string.transcription_quiet_body), quiet = true)
+        } else {
+            TranscriptionResult.Error(context.getString(R.string.err_no_speech))
+        }
     }
 
     /** Closed labels telling quiet audio apart from a language or model problem when Whisper/Sherpa returns no words. */

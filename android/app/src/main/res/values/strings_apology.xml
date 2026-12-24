@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Sorry about the empty transcripts</string>
+    <string name="quiet_apology_body">Some quiet recordings came back with no text. That was our bug, and this update fixes it. Open a recording and tap \"Transcribe\" to try again.</string>
+    <string name="quiet_apology_try_again">Try again</string>
+    <string name="quiet_apology_close">Close</string>
+</resources>

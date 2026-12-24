@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Izvinjavamo se zbog praznih transkripata</string>
+    <string name="quiet_apology_body">Neki tihi snimci vratili su se bez teksta. To je bila naša greška, a ovo ažuriranje je ispravlja. Otvorite snimak i dodirnite \"Transkribuj\" da pokušate ponovo.</string>
+    <string name="quiet_apology_try_again">Pokušaj ponovo</string>
+    <string name="quiet_apology_close">Zatvori</string>
+</resources>

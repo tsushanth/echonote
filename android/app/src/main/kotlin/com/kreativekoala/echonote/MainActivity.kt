@@ -10,6 +10,12 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.kreativekoala.echonote.feedback.ExitFeedback
 import com.kreativekoala.echonote.feedback.ExitFeedbackHost
+import com.kreativekoala.echonote.feedback.QuietApology
+import com.kreativekoala.echonote.feedback.QuietApologyHost
+import com.kreativekoala.echonote.data.repository.RecordingRepository
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
+import javax.inject.Inject
 import com.kreativekoala.echonote.lifecycle.LifecycleReporter
 import com.kreativekoala.echonote.service.Funnel
 import com.kreativekoala.echonote.ui.navigation.OpenRequest
@@ -25,6 +31,8 @@ import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
 class MainActivity : AppCompatActivity() {
+
+    @Inject lateinit var recordingRepository: RecordingRepository
 
     private val permissionLauncher = registerForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
@@ -47,6 +55,7 @@ class MainActivity : AppCompatActivity() {
         Funnel.mainOpened()
         if (savedInstanceState == null) LifecycleReporter.onSessionStart() // no-op unless the optional usage information is on
         if (savedInstanceState == null) ExitFeedback.onColdStart(this) // Settings "Send feedback" question: sends anything left queued
+        if (savedInstanceState == null) QuietApology.onColdStart(this) // decides once whether the empty-transcripts apology is owed
         requestPermissionsIfNeeded()
         // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
         if (savedInstanceState == null) openRequest = intent?.toOpenRequest()
@@ -57,7 +66,16 @@ class MainActivity : AppCompatActivity() {
                     onOpenRequestHandled = { openRequest = null }
                 )
                 ExitFeedbackHost()
+                QuietApologyHost(onTryAgain = { openMostRecentRecording() })
             }
+        }
+    }
+
+    /** "Try again" on the apology: the newest recording, or the recordings list when there is none. */
+    private fun openMostRecentRecording() {
+        lifecycleScope.launch {
+            val latest = try { recordingRepository.getAllRecordingsOnce().firstOrNull()?.id } catch (_: Exception) { null }
+            openRequest = OpenRequest(latest)
         }
     }
 

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Beklager de tomme transskriptioner</string>
+    <string name="quiet_apology_body">Nogle lave optagelser kom tilbage uden tekst. Det var vores fejl, og denne opdatering retter den. Åbn en optagelse, og tryk på \"Transskriber\" for at prøve igen.</string>
+    <string name="quiet_apology_try_again">Prøv igen</string>
+    <string name="quiet_apology_close">Luk</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Desculpe pelas transcrições vazias</string>
+    <string name="quiet_apology_body">Algumas gravações baixas voltaram sem texto. Foi um erro nosso, e esta atualização corrige isso. Abra uma gravação e toque em \"Transcrever\" para tentar de novo.</string>
+    <string name="quiet_apology_try_again">Tentar de novo</string>
+    <string name="quiet_apology_close">Fechar</string>
+</resources>

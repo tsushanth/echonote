@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Ne pare rău pentru transcrierile goale</string>
+    <string name="quiet_apology_body">Unele înregistrări încete au revenit fără text. A fost o eroare a noastră, iar această actualizare o remediază. Deschide o înregistrare și atinge „Transcrie” pentru a încerca din nou.</string>
+    <string name="quiet_apology_try_again">Încearcă din nou</string>
+    <string name="quiet_apology_close">Închide</string>
+</resources>
