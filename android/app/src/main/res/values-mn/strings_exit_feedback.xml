@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">Танд юу сайн ажиллахгүй байна вэ?</string>
+    <string name="exit_chip_transcription">Бичвэрт хөрвүүлэлт буруу байна</string>
+    <string name="exit_chip_missing">Ямар нэг зүйл дутаж байна</string>
+    <string name="settings_email_us">Бидэнд имэйл бичих</string>
+</resources>

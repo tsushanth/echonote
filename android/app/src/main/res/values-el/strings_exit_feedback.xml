@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">Τι δεν λειτουργεί σωστά για σένα;</string>
+    <string name="exit_chip_transcription">Οι απομαγνητοφωνήσεις δεν είναι ακριβείς</string>
+    <string name="exit_chip_missing">Λείπει κάτι</string>
+    <string name="settings_email_us">Στείλτε μας email</string>
+</resources>

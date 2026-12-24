@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">Kas jums neveikia?</string>
+    <string name="exit_chip_transcription">Transkripcijos netikslios</string>
+    <string name="exit_chip_missing">Kažko trūksta</string>
+    <string name="settings_email_us">Parašykite mums el. laišką</string>
+</resources>

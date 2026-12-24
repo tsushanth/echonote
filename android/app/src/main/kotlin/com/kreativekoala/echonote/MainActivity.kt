@@ -8,6 +8,8 @@ import android.os.Bundle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.kreativekoala.echonote.feedback.ExitFeedback
+import com.kreativekoala.echonote.feedback.ExitFeedbackHost
 import com.kreativekoala.echonote.lifecycle.LifecycleReporter
 import com.kreativekoala.echonote.service.Funnel
 import com.kreativekoala.echonote.ui.navigation.OpenRequest
@@ -44,6 +46,7 @@ class MainActivity : AppCompatActivity() {
         RatingKit.trackAppOpen(this)
         Funnel.mainOpened()
         if (savedInstanceState == null) LifecycleReporter.onSessionStart() // no-op unless the optional usage information is on
+        if (savedInstanceState == null) ExitFeedback.onColdStart(this) // Settings "Send feedback" question: sends anything left queued
         requestPermissionsIfNeeded()
         // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
         if (savedInstanceState == null) openRequest = intent?.toOpenRequest()
@@ -53,6 +56,7 @@ class MainActivity : AppCompatActivity() {
                     openRequest = openRequest,
                     onOpenRequestHandled = { openRequest = null }
                 )
+                ExitFeedbackHost()
             }
         }
     }

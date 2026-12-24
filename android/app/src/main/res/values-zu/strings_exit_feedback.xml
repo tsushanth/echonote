@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">Yini engasebenzi kahle kuwe?</string>
+    <string name="exit_chip_transcription">Okubhaliwe akunembile</string>
+    <string name="exit_chip_missing">Kukhona okushodayo</string>
+    <string name="settings_email_us">Sithumelele i-imeyili</string>
+</resources>

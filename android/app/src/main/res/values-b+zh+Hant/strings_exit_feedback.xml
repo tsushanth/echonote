@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">哪裡用起來不順呢?</string>
+    <string name="exit_chip_transcription">轉錄不準確</string>
+    <string name="exit_chip_missing">缺少某些功能</string>
+    <string name="settings_email_us">寄電子郵件給我們</string>
+</resources>

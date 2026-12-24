@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">מה לא עובד לך?</string>
+    <string name="exit_chip_transcription">התמלולים לא מדויקים</string>
+    <string name="exit_chip_missing">משהו חסר</string>
+    <string name="settings_email_us">שלחו לנו אימייל</string>
+</resources>

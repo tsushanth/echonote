@@ -41,6 +41,7 @@ import com.kreativekoala.echonote.service.UncertainWords
 import com.kreativekoala.echonote.data.model.TranscriptionLanguage
 import com.kreativekoala.echonote.util.Constants
 import com.kreativekoala.echonote.util.StoreLinks
+import com.kreativekoala.echonote.feedback.ExitFeedback
 import androidx.compose.ui.graphics.Color
 import com.kreativekoala.crosspromokit.models.AppId
 import com.kreativekoala.crosspromokit.view.CrossPromoSection
@@ -646,6 +647,31 @@ fun SettingsScreen(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
+                    // The structured question first (ExitFeedback); email if it cannot open. "Email us" below stays one tap away.
+                    .clickable { if (!ExitFeedback.onSettingsFeedback(context)) StoreLinks.openFeedback(context) }
+                    .padding(horizontal = 16.dp, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(
+                    Icons.Default.Feedback,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.size(24.dp)
+                )
+                Spacer(modifier = Modifier.width(16.dp))
+                Text(stringResource(R.string.settings_send_feedback), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                Icon(
+                    Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+
+            HorizontalDivider(modifier = Modifier.padding(start = 56.dp))
+
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
                     .clickable { StoreLinks.openFeedback(context) }
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
@@ -657,7 +683,7 @@ fun SettingsScreen(
                     modifier = Modifier.size(24.dp)
                 )
                 Spacer(modifier = Modifier.width(16.dp))
-                Text(stringResource(R.string.settings_send_feedback), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                Text(stringResource(R.string.settings_email_us), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
                 Icon(
                     Icons.AutoMirrored.Filled.OpenInNew,
                     contentDescription = null,

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">Ni nini hakikufanyii kazi vizuri?</string>
+    <string name="exit_chip_transcription">Manukuu si sahihi</string>
+    <string name="exit_chip_missing">Kuna kitu kinakosekana</string>
+    <string name="settings_email_us">Tutumie barua pepe</string>
+</resources>
