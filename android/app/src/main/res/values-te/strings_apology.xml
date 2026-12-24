@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">ఖాళీ ట్రాన్స్‌క్రిప్ట్‌లకు క్షమించండి</string>
+    <string name="quiet_apology_body">కొన్ని నెమ్మదైన రికార్డింగ్‌లు ఎలాంటి టెక్స్ట్ లేకుండా తిరిగి వచ్చాయి. అది మా తప్పు, ఈ అప్‌డేట్ దాన్ని సరిచేస్తుంది. ఒక రికార్డింగ్‌ను తెరిచి, మళ్లీ ప్రయత్నించడానికి \"ట్రాన్స్‌క్రైబ్ చేయండి\" నొక్కండి.</string>
+    <string name="quiet_apology_try_again">మళ్లీ ప్రయత్నించండి</string>
+    <string name="quiet_apology_close">మూసివేయి</string>
+</resources>

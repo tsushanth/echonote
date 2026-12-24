@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Vabandame tühjade transkriptsioonide pärast</string>
+    <string name="quiet_apology_body">Mõned vaiksed salvestised tulid tagasi ilma tekstita. See oli meie viga ja see värskendus parandab selle. Ava salvestis ja puuduta uuesti proovimiseks \"Transkribeeri\".</string>
+    <string name="quiet_apology_try_again">Proovi uuesti</string>
+    <string name="quiet_apology_close">Sulge</string>
+</resources>

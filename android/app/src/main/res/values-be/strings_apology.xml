@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Прабачце за пустыя расшыфроўкі</string>
+    <string name="quiet_apology_body">Некаторыя ціхія запісы вярнуліся без тэксту. Гэта была наша памылка, і гэта абнаўленне яе выпраўляе. Адкрыйце запіс і націсніце «Расшыфраваць», каб паспрабаваць зноў.</string>
+    <string name="quiet_apology_try_again">Паспрабаваць зноў</string>
+    <string name="quiet_apology_close">Закрыць</string>
+</resources>

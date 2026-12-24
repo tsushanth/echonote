@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">ስለ ባዶ ጽሑፎቹ ይቅርታ</string>
+    <string name="quiet_apology_body">አንዳንድ ዝቅተኛ ድምፅ ያላቸው ቀረጻዎች ያለ ጽሑፍ ተመልሰዋል። ይህ የእኛ ስህተት ነበር፣ እና ይህ ዝማኔ ያስተካክለዋል። ቀረጻ ይክፈቱ እና እንደገና ለመሞከር \"ወደ ጽሑፍ ገልብጥ\" ን ይንኩ።</string>
+    <string name="quiet_apology_try_again">እንደገና ሞክር</string>
+    <string name="quiet_apology_close">ዝጋ</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "This recording is very quiet" card after a transcription found no words in very quiet audio (TranscriptionResult.Error.quiet). -->
+<resources>
+    <string name="transcription_quiet_title">Lokhu kuqopha kuthule kakhulu</string>
+    <string name="transcription_quiet_body">Asikwazanga ukuzwa inkulumo eyanele. Ukukhulisa ivolumu kungasiza.</string>
+    <string name="transcription_quiet_boost">Zama futhi ngokukhulisa umsindo</string>
+</resources>

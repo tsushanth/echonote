@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">మీకు ఏది సరిగ్గా పని చేయడం లేదు?</string>
+    <string name="exit_chip_transcription">ట్రాన్స్‌క్రిప్ట్‌లు ఖచ్చితంగా లేవు</string>
+    <string name="exit_chip_missing">ఏదో లోపించింది</string>
+    <string name="settings_email_us">మాకు ఇమెయిల్ చేయండి</string>
+</resources>

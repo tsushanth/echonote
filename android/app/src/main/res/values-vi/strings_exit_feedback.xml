@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">Điều gì không hoạt động với bạn?</string>
+    <string name="exit_chip_transcription">Bản chép lời không chính xác</string>
+    <string name="exit_chip_missing">Còn thiếu thứ gì đó</string>
+    <string name="settings_email_us">Gửi email cho chúng tôi</string>
+</resources>

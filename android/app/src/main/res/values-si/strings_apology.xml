@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">හිස් පිටපත් සඳහා සමාවන්න</string>
+    <string name="quiet_apology_body">අඩු හඬැති පටිගත කිරීම් කිහිපයක් පෙළක් නොමැතිව ආපසු පැමිණියේය. එය අපගේ දෝෂයක් වූ අතර මෙම යාවත්කාලීනය එය නිවැරදි කරයි. පටිගත කිරීමක් විවෘත කර නැවත උත්සාහ කිරීමට \"පිටපත් කරන්න\" තට්ටු කරන්න.</string>
+    <string name="quiet_apology_try_again">නැවත උත්සාහ කරන්න</string>
+    <string name="quiet_apology_close">වසන්න</string>
+</resources>

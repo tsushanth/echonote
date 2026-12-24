@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Pahoittelemme tyhjiä litterointeja</string>
+    <string name="quiet_apology_body">Jotkin hiljaiset tallenteet palautuivat ilman tekstiä. Se oli meidän virheemme, ja tämä päivitys korjaa sen. Avaa tallenne ja yritä uudelleen napauttamalla \"Litteroi\".</string>
+    <string name="quiet_apology_try_again">Yritä uudelleen</string>
+    <string name="quiet_apology_close">Sulje</string>
+</resources>

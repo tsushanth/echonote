@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Ospravedlňujeme sa za prázdne prepisy</string>
+    <string name="quiet_apology_body">Niektoré tiché nahrávky sa vrátili bez textu. Bola to naša chyba a táto aktualizácia ju opravuje. Otvorte nahrávku a klepnutím na „Prepísať“ to skúste znova.</string>
+    <string name="quiet_apology_try_again">Skúsiť znova</string>
+    <string name="quiet_apology_close">Zavrieť</string>
+</resources>

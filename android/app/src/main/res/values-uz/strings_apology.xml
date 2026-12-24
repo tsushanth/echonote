@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Bo‘sh transkriptlar uchun uzr</string>
+    <string name="quiet_apology_body">Ba’zi past ovozli yozuvlar matnsiz qaytdi. Bu bizning xatoimiz edi va ushbu yangilanish uni tuzatadi. Yozuvni oching va qayta urinish uchun \"Matnga aylantirish\" tugmasini bosing.</string>
+    <string name="quiet_apology_try_again">Qayta urinish</string>
+    <string name="quiet_apology_close">Yopish</string>
+</resources>

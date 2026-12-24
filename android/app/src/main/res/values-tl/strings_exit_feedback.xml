@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">Ano ang hindi gumagana para sa iyo?</string>
+    <string name="exit_chip_transcription">Hindi tumpak ang mga transcript</string>
+    <string name="exit_chip_missing">May kulang</string>
+    <string name="settings_email_us">Mag-email sa amin</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "This recording is very quiet" card after a transcription found no words in very quiet audio (TranscriptionResult.Error.quiet). -->
+<resources>
+    <string name="transcription_quiet_title">Ez a felvétel nagyon halk</string>
+    <string name="transcription_quiet_body">Nem hallottunk elég beszédet. A hangerő erősítése segíthet.</string>
+    <string name="transcription_quiet_boost">Próbáld újra erősítéssel</string>
+</resources>

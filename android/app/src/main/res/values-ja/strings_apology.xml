@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">空の文字起こしについてお詫びします</string>
+    <string name="quiet_apology_body">一部の音量の小さい録音で、文字が出力されませんでした。これは当社の不具合で、このアップデートで修正されています。録音を開いて「文字起こし」をタップし、もう一度お試しください。</string>
+    <string name="quiet_apology_try_again">もう一度試す</string>
+    <string name="quiet_apology_close">閉じる</string>
+</resources>

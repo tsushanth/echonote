@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">ბოდიში ცარიელი ტრანსკრიპტებისთვის</string>
+    <string name="quiet_apology_body">ზოგიერთი ჩუმი ჩანაწერი ტექსტის გარეშე დაბრუნდა. ეს ჩვენი შეცდომა იყო და ეს განახლება მას ასწორებს. გახსენით ჩანაწერი და ხელახლა საცდელად შეეხეთ „ტექსტად გადაწერა“-ს.</string>
+    <string name="quiet_apology_try_again">ხელახლა ცდა</string>
+    <string name="quiet_apology_close">დახურვა</string>
+</resources>

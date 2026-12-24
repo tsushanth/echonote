@@ -77,6 +77,7 @@ fun PlaybackScreen(
     val isTranscribing by viewModel.isTranscribing.collectAsState()
     val transcriptionResult by viewModel.transcriptionResult.collectAsState()
     val transcriptionError by viewModel.transcriptionError.collectAsState()
+    val transcriptionQuiet by viewModel.transcriptionQuiet.collectAsState()
     val transcriptionStatus by viewModel.transcriptionStatus.collectAsState()
     val transcriptionProgress by viewModel.transcriptionProgress.collectAsState()
     val partialTranscript by viewModel.partialTranscript.collectAsState()
@@ -358,6 +359,8 @@ fun PlaybackScreen(
                 item(key = "error") {
                     ErrorCard(
                         message = transcriptionError!!,
+                        quiet = transcriptionQuiet,
+                        onBoost = { viewModel.transcribe(boost = true) },
                         onDismiss = viewModel::clearTranscriptionError
                     )
                 }
@@ -511,7 +514,7 @@ private fun TranscribingCard(
 }
 
 @Composable
-private fun ErrorCard(message: String, onDismiss: () -> Unit) {
+private fun ErrorCard(message: String, quiet: Boolean = false, onBoost: () -> Unit = {}, onDismiss: () -> Unit) {
     Surface(
         modifier = Modifier
             .fillMaxWidth()
@@ -522,7 +525,7 @@ private fun ErrorCard(message: String, onDismiss: () -> Unit) {
         Row(Modifier.padding(start = 16.dp, top = 12.dp, bottom = 12.dp, end = 4.dp), verticalAlignment = Alignment.Top) {
             Column(Modifier.weight(1f)) {
                 Text(
-                    text = stringResource(R.string.playback_transcription_failed),
+                    text = stringResource(if (quiet) R.string.transcription_quiet_title else R.string.playback_transcription_failed),
                     style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.onErrorContainer
                 )
@@ -532,6 +535,11 @@ private fun ErrorCard(message: String, onDismiss: () -> Unit) {
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onErrorContainer
                 )
+                if (quiet) {
+                    TextButton(onClick = onBoost, contentPadding = PaddingValues(horizontal = 0.dp, vertical = 4.dp)) {
+                        Text(stringResource(R.string.transcription_quiet_boost), color = MaterialTheme.colorScheme.onErrorContainer)
+                    }
+                }
             }
             IconButton(onClick = onDismiss, modifier = Modifier.size(36.dp)) {
                 Icon(

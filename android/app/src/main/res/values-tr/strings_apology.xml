@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Boş dökümler için özür dileriz</string>
+    <string name="quiet_apology_body">Bazı sessiz kayıtlar metin olmadan geri döndü. Bu bizim hatamızdı ve bu güncelleme bunu düzeltiyor. Bir kaydı açın ve yeniden denemek için \"Yazıya Dök\" öğesine dokunun.</string>
+    <string name="quiet_apology_try_again">Yeniden dene</string>
+    <string name="quiet_apology_close">Kapat</string>
+</resources>

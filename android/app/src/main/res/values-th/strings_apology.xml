@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">ขออภัยสำหรับข้อความถอดเสียงที่ว่างเปล่า</string>
+    <string name="quiet_apology_body">การบันทึกที่เสียงเบาบางรายการไม่มีข้อความออกมา นั่นเป็นข้อผิดพลาดของเรา และการอัปเดตนี้แก้ไขแล้ว เปิดการบันทึกแล้วแตะ \"ถอดความ\" เพื่อลองอีกครั้ง</string>
+    <string name="quiet_apology_try_again">ลองอีกครั้ง</string>
+    <string name="quiet_apology_close">ปิด</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">आपके लिए क्या काम नहीं कर रहा है?</string>
+    <string name="exit_chip_transcription">ट्रांसक्रिप्ट सटीक नहीं हैं</string>
+    <string name="exit_chip_missing">कुछ कमी है</string>
+    <string name="settings_email_us">हमें ईमेल करें</string>
+</resources>

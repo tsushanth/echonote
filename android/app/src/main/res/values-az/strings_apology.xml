@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Boş transkriptlərə görə üzr istəyirik</string>
+    <string name="quiet_apology_body">Bəzi səssiz yazılar mətnsiz qayıtdı. Bu bizim xətamız idi və bu yeniləmə onu düzəldir. Yazını açın və yenidən cəhd etmək üçün \"Mətnə çevir\" düyməsinə toxunun.</string>
+    <string name="quiet_apology_try_again">Yenidən cəhd et</string>
+    <string name="quiet_apology_close">Bağla</string>
+</resources>

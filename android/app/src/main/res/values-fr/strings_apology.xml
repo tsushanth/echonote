@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Désolés pour les transcriptions vides</string>
+    <string name="quiet_apology_body">Certains enregistrements faibles sont revenus sans texte. C\'était notre erreur, et cette mise à jour la corrige. Ouvrez un enregistrement et appuyez sur « Transcrire » pour réessayer.</string>
+    <string name="quiet_apology_try_again">Réessayer</string>
+    <string name="quiet_apology_close">Fermer</string>
+</resources>

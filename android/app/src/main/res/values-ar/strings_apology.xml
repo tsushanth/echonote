@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">نعتذر عن النصوص الفارغة</string>
+    <string name="quiet_apology_body">عادت بعض التسجيلات المنخفضة الصوت بدون نص. كان ذلك خطأً منا، وهذا التحديث يصلحه. افتح تسجيلًا واضغط على \"نسخ\" للمحاولة مرة أخرى.</string>
+    <string name="quiet_apology_try_again">أعد المحاولة</string>
+    <string name="quiet_apology_close">إغلاق</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">Zerk ez dizu funtzionatzen?</string>
+    <string name="exit_chip_transcription">Transkripzioak ez dira zehatzak</string>
+    <string name="exit_chip_missing">Zerbait falta da</string>
+    <string name="settings_email_us">Bidali mezu elektroniko bat</string>
+</resources>

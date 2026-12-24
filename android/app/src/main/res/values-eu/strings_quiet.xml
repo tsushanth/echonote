@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "This recording is very quiet" card after a transcription found no words in very quiet audio (TranscriptionResult.Error.quiet). -->
+<resources>
+    <string name="transcription_quiet_title">Grabazio hau oso isila da</string>
+    <string name="transcription_quiet_body">Ezin izan dugu nahikoa hizketa entzun. Bolumena handitzeak lagun dezake.</string>
+    <string name="transcription_quiet_boost">Saiatu berriro anplifikazioarekin</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">Samahani kwa manukuu matupu</string>
+    <string name="quiet_apology_body">Baadhi ya rekodi zenye sauti ya chini zilirudi bila maandishi. Hilo lilikuwa kosa letu, na sasisho hili linalirekebisha. Fungua rekodi na ugonge \"Nakili\" ili ujaribu tena.</string>
+    <string name="quiet_apology_try_again">Jaribu tena</string>
+    <string name="quiet_apology_close">Funga</string>
+</resources>

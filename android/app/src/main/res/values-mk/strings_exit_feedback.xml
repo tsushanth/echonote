@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">Што не ви работи?</string>
+    <string name="exit_chip_transcription">Транскриптите не се точни</string>
+    <string name="exit_chip_missing">Нешто недостига</string>
+    <string name="settings_email_us">Пишете ни по е-пошта</string>
+</resources>

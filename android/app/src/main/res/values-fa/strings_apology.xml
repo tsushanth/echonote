@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">بابت متن‌های خالی متأسفیم</string>
+    <string name="quiet_apology_body">برخی از ضبط‌های کم‌صدا بدون متن برگشتند. این اشتباه ما بود و این به‌روزرسانی آن را برطرف می‌کند. یک ضبط را باز کنید و برای تلاش دوباره روی «تبدیل به متن» ضربه بزنید.</string>
+    <string name="quiet_apology_try_again">تلاش دوباره</string>
+    <string name="quiet_apology_close">بستن</string>
+</resources>

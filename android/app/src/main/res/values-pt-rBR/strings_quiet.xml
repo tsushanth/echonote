@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "This recording is very quiet" card after a transcription found no words in very quiet audio (TranscriptionResult.Error.quiet). -->
+<resources>
+    <string name="transcription_quiet_title">Esta gravação está muito baixa</string>
+    <string name="transcription_quiet_body">Não conseguimos ouvir fala suficiente. Amplificar o volume pode ajudar.</string>
+    <string name="transcription_quiet_boost">Tentar de novo com amplificação</string>
+</resources>

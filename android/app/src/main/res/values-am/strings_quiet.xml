@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "This recording is very quiet" card after a transcription found no words in very quiet audio (TranscriptionResult.Error.quiet). -->
+<resources>
+    <string name="transcription_quiet_title">ይህ ቀረጻ በጣም ዝቅተኛ ድምፅ አለው</string>
+    <string name="transcription_quiet_body">በቂ ንግግር መስማት አልቻልንም። ድምፁን ማጉላት ሊረዳ ይችላል።</string>
+    <string name="transcription_quiet_boost">በማጉላት እንደገና ሞክር</string>
+</resources>

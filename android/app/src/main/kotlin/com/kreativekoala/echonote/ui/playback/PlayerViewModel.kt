@@ -110,6 +110,9 @@ class PlayerViewModel @Inject constructor(
 
     private val _transcriptionError = MutableStateFlow<String?>(null)
     val transcriptionError: StateFlow<String?> = _transcriptionError
+    /** The error is "this recording is very quiet": the card offers "Try again with boost". */
+    private val _transcriptionQuiet = MutableStateFlow(false)
+    val transcriptionQuiet: StateFlow<Boolean> = _transcriptionQuiet
 
     private val _transcriptSegments = MutableStateFlow<List<TranscriptSegment>>(emptyList())
     val transcriptSegments: StateFlow<List<TranscriptSegment>> = _transcriptSegments
@@ -283,16 +286,17 @@ class PlayerViewModel @Inject constructor(
     }
 
     // Transcription
-    fun transcribe() {
+    fun transcribe(boost: Boolean = false) {
         val rec = _currentRecording.value ?: return
         if (transcriptionService.isTranscribing.value) return
 
         _transcriptionError.value = null
+        _transcriptionQuiet.value = false
         savePosition() // transcription releases the player
         Funnel.transcriptionStarted()
 
         viewModelScope.launch(Dispatchers.Main) {
-            when (val result = transcriptionService.transcribe(rec.fileUri)) {
+            when (val result = transcriptionService.transcribe(rec.fileUri, boost)) {
                 is TranscriptionResult.Success -> {
                     Funnel.transcriptionCompleted(result.engine, rec.duration)
                     if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscribed()
@@ -354,6 +358,7 @@ class PlayerViewModel @Inject constructor(
                     if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscriptionFailed(result.message)
                     RatingKit.reportError() // stay quiet for a while after a visible failure
                     _transcriptionError.value = result.message
+                    _transcriptionQuiet.value = result.quiet
                 }
             }
             // Transcription releases the player to free the decoder; bring it back, paused,

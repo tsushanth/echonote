@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "This recording is very quiet" card after a transcription found no words in very quiet audio (TranscriptionResult.Error.quiet). -->
+<resources>
+    <string name="transcription_quiet_title">یہ ریکارڈنگ بہت دھیمی ہے</string>
+    <string name="transcription_quiet_body">ہم کافی گفتگو نہیں سن سکے۔ آواز بڑھانے سے مدد مل سکتی ہے۔</string>
+    <string name="transcription_quiet_boost">بوسٹ کے ساتھ دوبارہ کوشش کریں</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">ਖਾਲੀ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟਾਂ ਲਈ ਮਾਫ਼ੀ</string>
+    <string name="quiet_apology_body">ਕੁਝ ਧੀਮੀਆਂ ਰਿਕਾਰਡਿੰਗਾਂ ਬਿਨਾਂ ਕਿਸੇ ਲਿਖਤ ਦੇ ਵਾਪਸ ਆਈਆਂ। ਇਹ ਸਾਡੀ ਗਲਤੀ ਸੀ, ਅਤੇ ਇਹ ਅੱਪਡੇਟ ਇਸਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ। ਕੋਈ ਰਿਕਾਰਡਿੰਗ ਖੋਲ੍ਹੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਲਈ \"ਲਿਖਤ ਵਿੱਚ ਬਦਲੋ\" \'ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="quiet_apology_try_again">ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+    <string name="quiet_apology_close">ਬੰਦ ਕਰੋ</string>
+</resources>

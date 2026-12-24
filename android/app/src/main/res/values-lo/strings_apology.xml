@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-time "Sorry about the empty transcripts" notice (feedback/QuietApology.kt). English text approved by the owner, 2026-12-23. -->
+<resources>
+    <string name="quiet_apology_title">ຂໍອະໄພສຳລັບບົດຖອດຄວາມທີ່ຫວ່າງເປົ່າ</string>
+    <string name="quiet_apology_body">ການບັນທຶກທີ່ງຽບບາງອັນກັບມາໂດຍບໍ່ມີຂໍ້ຄວາມ. ນັ້ນແມ່ນຂໍ້ຜິດພາດຂອງພວກເຮົາ ແລະ ການອັບເດດນີ້ແກ້ໄຂມັນແລ້ວ. ເປີດການບັນທຶກ ແລະ ແຕະ \"ຖອດຄວາມ\" ເພື່ອລອງໃໝ່.</string>
+    <string name="quiet_apology_try_again">ລອງໃໝ່</string>
+    <string name="quiet_apology_close">ປິດ</string>
+</resources>

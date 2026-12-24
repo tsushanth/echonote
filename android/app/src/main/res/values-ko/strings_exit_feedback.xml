@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings "Send feedback" question (feedback/ExitFeedback.kt). -->
+    <string name="exit_feedback_question">어떤 점이 잘 안 되나요?</string>
+    <string name="exit_chip_transcription">텍스트 변환이 정확하지 않아요</string>
+    <string name="exit_chip_missing">없는 기능이 있어요</string>
+    <string name="settings_email_us">이메일 보내기</string>
+</resources>
