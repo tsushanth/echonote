@@ -1,5 +1,13 @@
 # Deployed to Google Play
 
+## 2026-12-23 22:15 PT Android 1.15.19 (68) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 04657330817496047965; read back: production holds only 1.15.19 (68) completed (replaces 1.15.18 / 67). Google review and storefront availability are separate.
+- Contents (#135, main `ef7fb0b`, tag `play/1.15.19-68`): Settings "Send feedback" exit question; cancellations and offline errors no longer reported or turned into a failure question; CancellationException rethrown in transcribe; installer label in failure reports; RecordingForegroundService START_NOT_STICKY and stopSelf on a null intent; quiet-recording fix (p95 frame-RMS gate at -60 dBFS, gain to -20 dBFS capped 30x, ungated second pass, Vosk fallback, "very quiet" card with Try again with boost); one-time "Sorry about the empty transcripts" notice for updated installs whose last transcription error was empty.
+- Bundle SHA-256 `ae886eebb14b481f79192c71cff98b57b5c6eb37d04e7fcf9208d836e28e9adb`, built from a clean detached checkout of origin/main ef7fb0b; copy `~/Documents/ClearVoice-releases/1.15.19-68/app-release.aab`. `:app:testDebugUnitTest` 603 tests, 0 failures.
+- S22 (SM-S901U), release APK of the same tree installed over 1.15.15 (same key, data kept): a 9.7 s speech WAV scaled to mean level 25 imported and transcribed to the full sentence text; a 73 s normal-level WAV transcribed; a 23 s recording made and saved (foreground service up); Settings > Send feedback shows the question. Leaving the screen during a 6-min transcription raised no failure question and no report. Note: the engine finished (logcat "transcribe finished") but the transcript was not saved after leaving the screen; looks pre-existing, not investigated here. App force-stopped.
+- Release notes from the changelog feed (kreative-koala-legal #274). Rollback: upload 67 again as a new completed release.
+
 ## 2026-12-19 Android 1.15.15 (64) submitted to Play production
 
 - Full rollout requested with ERROR_IF_IN_REVIEW. The production track returned completed for build 64. Google review and storefront availability are separate.
