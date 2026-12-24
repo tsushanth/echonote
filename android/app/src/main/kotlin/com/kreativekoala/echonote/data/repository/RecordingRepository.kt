@@ -37,8 +37,14 @@ class RecordingRepository @Inject constructor(
 
     suspend fun getRecordingById(id: String): Recording? = recordingDao.getRecordingById(id)
 
+    /** A new recording copied from another (the editor's vocals layer) carries its folder, which may be gone by now. */
     suspend fun insertRecording(recording: Recording) {
-        recordingDao.insert(recording)
+        try {
+            recordingDao.insert(recording)
+        } catch (e: SQLiteConstraintException) {
+            if (recording.folderId == null) throw e
+            recordingDao.insert(recording.copy(folderId = null))
+        }
         refreshWidget()
     }
 
