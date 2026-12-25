@@ -53,7 +53,7 @@ object FailureReporter {
             )
             engine = ReporterEngine(
                 version = versionName,
-                device = DeviceInfo("${Build.MANUFACTURER} ${Build.MODEL}", Build.VERSION.RELEASE.orEmpty(), Build.VERSION.SDK_INT, installerOf(appContext)),
+                device = DeviceInfo("${Build.MANUFACTURER} ${Build.MODEL}", Build.VERSION.RELEASE.orEmpty(), Build.VERSION.SDK_INT, installerOf(appContext), try { com.kreativekoala.ratingkit.DeviceTags.stringFields(appContext) } catch (_: Throwable) { emptyMap() }),
                 store = object : ReportStore {
                     override fun read(key: String): String? = prefs.getString(key, null)
                     override fun write(key: String, value: String?) { prefs.edit().putString(key, value).commit() }
