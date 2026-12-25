@@ -81,6 +81,15 @@ class FunnelTracker(
     fun transcriptionFailed(message: String) =
         sink.log("transcription_failed", mapOf("error_code" to errorCode(message)) + languageParams())
 
+    /** A transcription started on its own right after a recording was saved (before its transcription_started). */
+    fun transcriptionAutoStarted() = sink.log("transcription_auto_started")
+
+    /** At launch: the previous process was killed while a transcription ran (it ended with no completed/failed event). */
+    fun transcriptionInterrupted() = sink.log("transcription_interrupted")
+
+    /** That interrupted transcription was started again (at most once per recording). */
+    fun transcriptionResumed() = sink.log("transcription_resumed")
+
     // --- Language funnel (flag `language_funnel`, default off). Nothing below sends anything while the gate is off. ---
 
     /** Runs [block] (a model download) and reports start, success or failure with closed labels; [info] is only built while the gate is on. Always rethrows. */
@@ -282,6 +291,9 @@ object Funnel {
     fun transcriptionStarted() { tracker?.transcriptionStarted() }
     fun transcriptionCompleted(engine: AsrEngine? = null, recordingMs: Long = -1) { tracker?.transcriptionCompleted(engine, recordingMs) }
     fun transcriptionFailed(message: String) { tracker?.transcriptionFailed(message) }
+    fun transcriptionAutoStarted() { tracker?.transcriptionAutoStarted() }
+    fun transcriptionInterrupted() { tracker?.transcriptionInterrupted() }
+    fun transcriptionResumed() { tracker?.transcriptionResumed() }
     fun shared(what: String) { tracker?.shared(what) }
     fun listenStarted(source: String) { tracker?.listenStarted(source) }
     fun listenCompleted(source: String) { tracker?.listenCompleted(source) }

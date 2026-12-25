@@ -5,7 +5,9 @@ import com.kreativekoala.echonote.data.model.AudioFormat
 import com.kreativekoala.echonote.data.model.Recording
 import com.kreativekoala.echonote.data.model.RecordingQuality
 import com.kreativekoala.echonote.data.model.RecordingState
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.delay
@@ -100,15 +102,26 @@ class RecordingJournal(
     }
 
     /** The user named the recording in the dialog. Falls back to inserting the row if it never reached the database. */
-    fun name(fallback: Recording, title: String, locationName: String?) {
+    /**
+     * Names the stopped recording. The returned value completes with the id of the row that holds it once the write is done
+     * (still with that id if the write failed), so the caller can open it.
+     */
+    fun name(fallback: Recording, title: String, locationName: String?): Deferred<String> {
         val id = namingId
         namingId = null
-        work.trySend {
-            val row = id?.let { dao.getRecordingById(it) }
-            if (row != null) dao.update(row.copy(title = title, locationName = locationName ?: row.locationName, dateModified = now()))
-            else dao.insert(fallback.copy(title = title, locationName = locationName))
-            onListChanged()
+        val done = CompletableDeferred<String>()
+        val queued = work.trySend {
+            try {
+                val row = id?.let { dao.getRecordingById(it) }
+                if (row != null) dao.update(row.copy(title = title, locationName = locationName ?: row.locationName, dateModified = now()))
+                else dao.insert(fallback.copy(title = title, locationName = locationName))
+                onListChanged()
+            } finally {
+                done.complete(id ?: fallback.id)
+            }
         }
+        if (!queued.isSuccess) done.complete(id ?: fallback.id)
+        return done
     }
 
     /** The user chose Discard (or cancelled the recording): remove the row; the caller removes the file. */

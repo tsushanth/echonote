@@ -228,7 +228,8 @@ class RecordingViewModel @Inject constructor(
         }
     }
 
-    fun saveRecording() {
+    /** [onSaved] gets the saved recording's id once it is in the database (main thread), so it can be opened and transcribed. */
+    fun saveRecording(onSaved: (String) -> Unit = {}) {
         val result = pendingResult ?: return
         val title = _recordingTitle.value.ifBlank { context.getString(R.string.recording_new_default_title) }
 
@@ -244,7 +245,7 @@ class RecordingViewModel @Inject constructor(
                 locationName = pendingLocationName
             )
             // Renames the row written at start; inserts it only if that write never landed.
-            journal.name(recording, title, pendingLocationName)
+            val saved = journal.name(recording, title, pendingLocationName)
             Funnel.recordingCompleted(result.durationMs)
             // A saved recording is a finished action for "Enjoying ClearVoice Recorder?" (never for the review ask, which waits
             // for a transcript). Offered on the calm recordings list once the recording sheet has closed.
@@ -252,6 +253,7 @@ class RecordingViewModel @Inject constructor(
             _showSaveDialog.value = false
             pendingResult = null
             pendingLocationName = null
+            onSaved(saved.await())
         }
     }
 

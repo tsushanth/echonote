@@ -53,6 +53,8 @@ import com.kreativekoala.echonote.service.LiveTranscriptState
 @Composable
 fun RecordingScreen(
     onDismiss: () -> Unit,
+    /** After Save: the saved recording's id (it is in the database by then). */
+    onSaved: (String) -> Unit = {},
     viewModel: RecordingViewModel = hiltViewModel()
 ) {
     val isRecording by viewModel.isRecording.collectAsState()
@@ -157,7 +159,7 @@ fun RecordingScreen(
             },
             confirmButton = {
                 Button(onClick = {
-                    viewModel.saveRecording()
+                    viewModel.saveRecording(onSaved)
                     onDismiss()
                 }) {
                     Text(stringResource(R.string.recording_save))

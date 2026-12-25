@@ -55,6 +55,9 @@ class TranscriptionService @Inject constructor(
          */
         const val DECODER_DRAIN_TRIES = 200
 
+        /** The speaker-label model ("Identify speakers"); same figure as status_downloading_speaker_model. */
+        const val SPEAKER_MODEL_MB = 46
+
         /** `MediaCodecInfo.isSoftwareOnly` exists from Android 10. */
         @ChecksSdkIntAtLeast(api = Build.VERSION_CODES.Q)
         fun canFindSoftwareDecoder(sdkInt: Int = Build.VERSION.SDK_INT): Boolean = sdkInt >= Build.VERSION_CODES.Q
@@ -101,6 +104,37 @@ class TranscriptionService @Inject constructor(
     )
 
     fun isAvailable(): Boolean = true
+
+    /**
+     * About how many MB the next [transcribe] would download first (0 when its model is already on the phone). Follows the
+     * same engine choice as [transcribe]; Int.MAX_VALUE when it cannot tell, so a caller deciding about mobile data waits.
+     */
+    suspend fun pendingDownloadMb(): Int = withContext(Dispatchers.IO) {
+        try {
+            val language = settingsRepository.transcriptionLanguage.first()
+            val accurateSetting = settingsRepository.transcriptionEngine.first() == TranscriptionEngine.ACCURATE
+            if (accurateSetting || !EnginePlan.fastIsUsable(language)) {
+                when (val plan = EnginePlan.resolve(language, DeviceMemory.totalBytes(context))) {
+                    is Resolution.Run -> if (plan.engine != AsrEngine.VOSK) {
+                        val layout = SherpaModels.forEngine(plan.engine) ?: return@withContext 0
+                        var mb = if (ModelDownloader.isReady(File(context.filesDir, layout.dirName), layout.files)) 0 else plan.engine.downloadMb
+                        if (settingsRepository.identifySpeakers.first() &&
+                            !ModelDownloader.isReady(File(context.filesDir, SherpaModels.DIARIZATION_DIR), SherpaModels.DIARIZATION)
+                        ) mb += SPEAKER_MODEL_MB
+                        return@withContext mb
+                    }
+                    is Resolution.NeedsBiggerPhone -> if (!EnginePlan.fastIsUsable(language)) return@withContext 0 // nothing is downloaded
+                }
+            }
+            val pack = language.vosk ?: return@withContext 0
+            val dir = modelDir(language)
+            if (dir.exists() && dir.listFiles()?.isNotEmpty() == true) 0 else pack.sizeMb
+        } catch (e: CancellationException) {
+            throw e
+        } catch (_: Exception) {
+            Int.MAX_VALUE
+        }
+    }
 
     /** [boost]: "Try again with boost" after a very quiet result: no silence gate and a higher gain cap. */
     suspend fun transcribe(fileUri: String, boost: Boolean = false): TranscriptionResult = withContext(Dispatchers.IO) {
@@ -308,7 +342,7 @@ class TranscriptionService @Inject constructor(
                 ModelIntegrityAudit.scheduleOnce(File(context.filesDir, "model-integrity.properties"), modelDir, dirName, files)
             }
             if (wantSpeakers && !ModelDownloader.isReady(diarizationDir, SherpaModels.DIARIZATION)) {
-                _statusMessage.value = context.getString(R.string.status_downloading_speaker_model, 46)
+                _statusMessage.value = context.getString(R.string.status_downloading_speaker_model, SPEAKER_MODEL_MB)
                 fetching = SherpaModels.DIARIZATION_DIR
                 ModelDownloader.ensure(diarizationDir, SherpaModels.DIARIZATION, env) { _progress.value = 0.22f + it * 0.03f }
             }

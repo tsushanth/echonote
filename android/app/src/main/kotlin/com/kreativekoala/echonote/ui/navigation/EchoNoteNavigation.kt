@@ -189,7 +189,16 @@ fun EchoNoteNavigation(
     // Recording screen as a full-screen overlay
     if (showRecordingSheet) {
         RecordingScreen(
-            onDismiss = { showRecordingSheet = false }
+            onDismiss = { showRecordingSheet = false },
+            // A saved recording opens in the player (paused) and its transcription starts on its own; before 1.15.22 the
+            // person had to find it in the list, open it and tap Transcribe, and two in three never did.
+            onSaved = { id ->
+                playerViewModel.openRecordingAt(id, null, autoPlay = false) {
+                    showRecycleBin = false; showFind = false; showFolderDetail = false
+                    showPlaybackScreen = true
+                    playerViewModel.autoTranscribe()
+                }
+            }
         )
         return
     }
