@@ -1,5 +1,14 @@
 # Deployed to Google Play
 
+## 2026-12-25 14:52 PT Android 1.15.23 (72) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 10827635770590340373; read back: production holds only 1.15.23 (72) completed (replaces 71). Google review and storefront availability are separate.
+- Contents (#143, main `a0708bc`): notification permission no longer asked at launch, asked once when the first recording stops; ongoing "Transcribing…" notice (existing string) from a shortService foreground service while a transcription runs; "Transcript ready" / "\"{title}\" is transcribed. Tap to read it." (owner-approved 25 Dec, 75 locales) when a transcript is saved while the app is off screen, tap opens the recording; Settings switch "Transcript ready". GA4 events notif_shown / notif_opened {kind}, notif_permission {result, source}, notif_setting.
+- Bundle SHA-256 `ebaa10b18c863fce7535646b9fb83efa501df5eecf099a967073dad5149ffb5f`, built from a detached checkout of main `a0708bc` under /tmp/android-build.lock; copy `~/Documents/ClearVoice-releases/1.15.23-72/app-release.aab`. `:app:testDebugUnitTest` 619 tests, 0 failures.
+- Pixel 9 (Android 16), `.prtest` release build of the same tree, fresh install: launch asked only for the microphone; first Stop showed the notification permission dialog (Allow); Save + Home: "Transcribing…" (no body) while running, then "Transcript ready" / "\"Dec 25, 2026 2:47 PM\" is transcribed. Tap to read it."; tapping it opened that recording's transcript; a silent recording failed with "No speech detected" and posted no ready notice; Settings shows the switch, on by default. prtest uninstalled afterwards.
+- Release note (en-US): "Improvements and fixes."
+- Rollback: build 1.15.24 from `d4b40d2` with versionCode 73 and commit it as completed.
+
 ## 2026-12-25 13:18 PT Android 1.15.22 (71) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 06196964477798149404; read back: production holds only 1.15.22 (71) completed (replaces 1.15.21 / 70, uploaded by the robot-tagging agent the same day). Google review and storefront availability are separate.
