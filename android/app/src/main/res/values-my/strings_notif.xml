@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Transcript-ready notification (owner-approved wording 2026-12-25). Also the label of its Settings switch. -->
+    <string name="notif_transcript_ready_title">စာသားမှတ်တမ်း အဆင်သင့်ဖြစ်ပြီ</string>
+    <string name="notif_transcript_ready_body">“%1$s” ကို စာသားအဖြစ် ပြောင်းပြီးပါပြီ။ ဖတ်ရန် တို့ပါ။</string>
+</resources>

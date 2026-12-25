@@ -37,6 +37,7 @@ class SettingsRepository @Inject constructor(
         val IDENTIFY_SPEAKERS = booleanPreferencesKey("identify_speakers")
         val MARK_UNCERTAIN_WORDS = booleanPreferencesKey("mark_uncertain_words")
         val AUTO_COPY_TRANSCRIPT = booleanPreferencesKey("auto_copy_transcript")
+        val TRANSCRIPT_READY_NOTIF = booleanPreferencesKey("transcript_ready_notif")
         val AUTO_DELETE_AUDIO = booleanPreferencesKey("auto_delete_audio")
         val SOUND_EFFECTS = booleanPreferencesKey("sound_effects")
         val HAPTIC_FEEDBACK = booleanPreferencesKey("haptic_feedback")
@@ -120,6 +121,15 @@ class SettingsRepository @Inject constructor(
 
     val markUncertainWords: Flow<Boolean> = context.dataStore.data.map { prefs ->
         prefs[Keys.MARK_UNCERTAIN_WORDS] ?: false
+    }
+
+    /** "Transcript ready" notification after a background transcription; on by default (owner 2026-12-25). */
+    val transcriptReadyNotif: Flow<Boolean> = context.dataStore.data.map { prefs ->
+        prefs[Keys.TRANSCRIPT_READY_NOTIF] ?: true
+    }
+
+    suspend fun setTranscriptReadyNotif(enabled: Boolean) {
+        context.dataStore.edit { it[Keys.TRANSCRIPT_READY_NOTIF] = enabled }
     }
 
     val autoCopyTranscript: Flow<Boolean> = context.dataStore.data.map { prefs ->

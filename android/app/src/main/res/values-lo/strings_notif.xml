@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Transcript-ready notification (owner-approved wording 2026-12-25). Also the label of its Settings switch. -->
+    <string name="notif_transcript_ready_title">ບົດຖອດຂໍ້ຄວາມພ້ອມແລ້ວ</string>
+    <string name="notif_transcript_ready_body">“%1$s” ຖືກຖອດເປັນຂໍ້ຄວາມແລ້ວ. ແຕະເພື່ອອ່ານ.</string>
+</resources>

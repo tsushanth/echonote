@@ -75,6 +75,10 @@ fun RecordingScreen(
     val liveEnabled by viewModel.liveEnabled.collectAsState()
     val liveState by viewModel.liveState.collectAsState()
     val context = LocalContext.current
+    // Notification permission is asked when the first recording stops: the transcript notice is what it is for.
+    val notifPermissionLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
+    ) { granted -> com.kreativekoala.echonote.service.Funnel.notifPermission(granted, "first_recording_stop") }
     val vibrator = remember {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
             (context.getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as VibratorManager).defaultVibrator
@@ -260,6 +264,10 @@ fun RecordingScreen(
                                     if (hapticFeedbackEnabled) buzz()
                                     if (soundEffectsEnabled) beep(false)
                                     viewModel.stopRecording()
+                                    if (com.kreativekoala.echonote.service.NotifPermissionAsk.shouldAsk(context)) {
+                                        com.kreativekoala.echonote.service.NotifPermissionAsk.markAsked(context)
+                                        notifPermissionLauncher.launch(android.Manifest.permission.POST_NOTIFICATIONS)
+                                    }
                                 },
                             contentAlignment = Alignment.Center
                         ) {

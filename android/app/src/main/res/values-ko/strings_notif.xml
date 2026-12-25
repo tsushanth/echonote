@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Transcript-ready notification (owner-approved wording 2026-12-25). Also the label of its Settings switch. -->
+    <string name="notif_transcript_ready_title">텍스트 변환 완료</string>
+    <string name="notif_transcript_ready_body">‘%1$s’ 텍스트 변환이 끝났습니다. 탭하여 읽어 보세요.</string>
+</resources>

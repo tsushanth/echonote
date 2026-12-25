@@ -91,6 +91,7 @@ class TranscriptionRunnerTest {
     private fun runner() = TranscriptionRunner(context, service, repo, settings).also {
         it.recordSuccess = { successes++ }
         it.reportError = { errors++ }
+        it.notify = false
     }
 
     @Test fun savesTheTranscriptItselfAndKeepsARenameMadeDuringTheRun() = runTest {

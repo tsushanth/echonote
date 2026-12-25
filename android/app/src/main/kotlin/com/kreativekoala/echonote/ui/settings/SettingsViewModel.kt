@@ -57,6 +57,14 @@ class SettingsViewModel @Inject constructor(
     val markUncertainWords: StateFlow<Boolean> = settingsRepository.markUncertainWords
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
 
+    val transcriptReadyNotif: StateFlow<Boolean> = settingsRepository.transcriptReadyNotif
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), true)
+
+    fun setTranscriptReadyNotif(enabled: Boolean) {
+        viewModelScope.launch { settingsRepository.setTranscriptReadyNotif(enabled) }
+        com.kreativekoala.echonote.service.Funnel.notifSetting(enabled)
+    }
+
     val autoCopyTranscript: StateFlow<Boolean> = settingsRepository.autoCopyTranscript
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
 

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Transcript-ready notification (owner-approved wording 2026-12-25). Also the label of its Settings switch. -->
+    <string name="notif_transcript_ready_title">ટ્રાન્સક્રિપ્ટ તૈયાર</string>
+    <string name="notif_transcript_ready_body">“%1$s” ટ્રાન્સક્રાઇબ થઈ ગયું. વાંચવા માટે ટૅપ કરો.</string>
+</resources>

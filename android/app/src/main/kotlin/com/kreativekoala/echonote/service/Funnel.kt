@@ -90,6 +90,13 @@ class FunnelTracker(
     /** That interrupted transcription was started again (at most once per recording). */
     fun transcriptionResumed() = sink.log("transcription_resumed")
 
+    // Notifications (owner 2026-12-25): fixed names and closed labels only, never titles or transcript text.
+    fun notifShown(kind: String) = sink.log("notif_shown", mapOf("kind" to oneOf(kind, NOTIF_KINDS)))
+    fun notifOpened(kind: String) = sink.log("notif_opened", mapOf("kind" to oneOf(kind, NOTIF_KINDS)))
+    fun notifPermission(granted: Boolean, source: String) =
+        sink.log("notif_permission", mapOf("result" to if (granted) "granted" else "denied", "source" to oneOf(source, NOTIF_SOURCES)))
+    fun notifSetting(enabled: Boolean) = sink.log("notif_setting", mapOf("kind" to "transcript_ready", "enabled" to flag(enabled)))
+
     // --- Language funnel (flag `language_funnel`, default off). Nothing below sends anything while the gate is off. ---
 
     /** Runs [block] (a model download) and reports start, success or failure with closed labels; [info] is only built while the gate is on. Always rethrows. */
@@ -215,6 +222,8 @@ class FunnelTracker(
         private const val VIA_SHARE = "via_share_first_session"
 
         private fun flag(b: Boolean) = if (b) "1" else "0"
+        val NOTIF_KINDS = setOf("transcript_ready", "transcribing")
+        val NOTIF_SOURCES = setOf("first_recording_stop")
 
         private fun oneOf(value: String, allowed: Set<String>) = if (value in allowed) value else "other"
 
@@ -294,6 +303,10 @@ object Funnel {
     fun transcriptionAutoStarted() { tracker?.transcriptionAutoStarted() }
     fun transcriptionInterrupted() { tracker?.transcriptionInterrupted() }
     fun transcriptionResumed() { tracker?.transcriptionResumed() }
+    fun notifShown(kind: String) { tracker?.notifShown(kind) }
+    fun notifOpened(kind: String) { tracker?.notifOpened(kind) }
+    fun notifPermission(granted: Boolean, source: String) { tracker?.notifPermission(granted, source) }
+    fun notifSetting(enabled: Boolean) { tracker?.notifSetting(enabled) }
     fun shared(what: String) { tracker?.shared(what) }
     fun listenStarted(source: String) { tracker?.listenStarted(source) }
     fun listenCompleted(source: String) { tracker?.listenCompleted(source) }
