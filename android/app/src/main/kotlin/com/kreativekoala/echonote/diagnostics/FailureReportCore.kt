@@ -208,7 +208,7 @@ object TranscriptionFailure {
  * [installer]: the package that installed the app ("com.android.vending" for Play, "none" when unknown or sideloaded), so robot
  * and test-lab reports can be told apart from real Play installs when reading the reports. Nothing is excluded because of it.
  */
-data class DeviceInfo(val device: String, val androidRelease: String, val sdk: Int, val installer: String = "")
+data class DeviceInfo(val device: String, val androidRelease: String, val sdk: Int, val installer: String = "", val tags: Map<String, String> = emptyMap())
 
 /** Builds the JSON body of one report. Every field passes through [FailureSanitizer]. */
 object ReportPayload {
@@ -233,6 +233,8 @@ object ReportPayload {
         ctx.put("android", FailureSanitizer.device(device.androidRelease))
         ctx.put("sdk", device.sdk.toString())
         if (device.installer.isNotEmpty()) ctx.put("installer", FailureSanitizer.device(device.installer))
+        // RatingKit DeviceTags (robot filtering, owner 2026-12-25); never overrides the keys above.
+        for ((k, v) in device.tags) if (!ctx.has(k)) ctx.put(k, FailureSanitizer.device(v))
         return JSONObject()
             .put("kind", kind)
             .put("platform", "android")

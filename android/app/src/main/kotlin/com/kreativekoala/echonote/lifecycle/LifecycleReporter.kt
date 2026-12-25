@@ -338,6 +338,7 @@ object LifecycleReporter {
             appVersion = BuildConfig.VERSION_NAME, versionCode = BuildConfig.VERSION_CODE, osSdk = Build.VERSION.SDK_INT,
             model = Build.MODEL ?: "", country = locale.country.takeIf { it.length == 2 }, lang = locale.language.takeIf { it.length in 2..3 },
             installedDay = info?.firstInstallTime?.takeIf { it > 0 }?.let { epochDay(it) },
+            tags = try { com.kreativekoala.ratingkit.DeviceTags.fields(c) } catch (_: Throwable) { emptyMap() },
         )
     }
 

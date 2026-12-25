@@ -64,4 +64,15 @@ class HeartbeatTest {
         val boom = HttpPoster { _, _, _, _ -> throw IllegalStateException("x") }
         assertEquals(SendOutcome.RETRY_LATER, LifecycleSender(url, "k", boom).heartbeat("{}"))
     }
+
+    @Test fun deviceTagsAreTopLevelKeysAndNeverOverrideAgreedFields() {
+        val t = mapOf("device_model" to "OnePlus OnePlus8Pro", "sdk_int" to 30, "installer" to null, "robot_suspect" to true, "prtest" to false, "model" to "evil")
+        val o = org.json.JSONObject(HeartbeatPayload.build(state, facts.copy(tags = t)))
+        org.junit.Assert.assertEquals("OnePlus OnePlus8Pro", o.getString("device_model"))
+        org.junit.Assert.assertEquals(30, o.getInt("sdk_int"))
+        org.junit.Assert.assertTrue(o.isNull("installer"))
+        org.junit.Assert.assertTrue(o.getBoolean("robot_suspect"))
+        org.junit.Assert.assertFalse(o.getString("model") == "evil")
+        org.junit.Assert.assertTrue(HeartbeatPayload.build(state, facts.copy(tags = t)).toByteArray().size < 4096)
+    }
 }

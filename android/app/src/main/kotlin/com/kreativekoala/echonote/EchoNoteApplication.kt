@@ -45,6 +45,8 @@ class EchoNoteApplication : Application(), Configuration.Provider {
 
     override fun onCreate() {
         super.onCreate()
+        // Device facts on every UserSignalKit answer and counter (robot filtering, owner 2026-12-25). Evaluated on the sender's thread.
+        com.kreativekoala.usersignal.WireExtras.supplier = { com.kreativekoala.ratingkit.DeviceTags.fields(this) }
         // First, so a crash while the SDKs below start is reported too. Inactive without a key and in debug or test runs.
         FailureReporter.init(this, BuildConfig.REPORTER_KEY, BuildConfig.VERSION_NAME, BuildConfig.DEBUG)
         FirebaseAnalyticsHelper.initialize(this)
