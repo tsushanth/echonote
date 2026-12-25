@@ -20,6 +20,9 @@ Custom, sent from `service/Funnel.kt`:
 | `transcription_completed` | transcript produced | none |
 | `first_transcription_completed` | first transcript, once per install (the value moment) | none |
 | `transcription_failed` | transcription error | `error_code`: `file_missing`, `no_speech`, `no_audio`, `low_memory`, `model_download`, `engine_unavailable`, `other` |
+| `transcription_auto_started` | a transcription started on its own right after a recording was saved (1.15.22+) | none |
+| `transcription_interrupted` | at launch: the previous process was killed while a transcription ran | none |
+| `transcription_resumed` | that interrupted transcription was started again (once per recording) | none |
 | `first_share` / `share` | audio or transcript sent through the share sheet or export | `what`: `recording` or `transcript` |
 
 ### Listen, Find, Ask (1.12.0)

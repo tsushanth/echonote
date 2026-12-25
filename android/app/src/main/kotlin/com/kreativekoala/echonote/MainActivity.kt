@@ -33,6 +33,7 @@ import dagger.hilt.android.AndroidEntryPoint
 class MainActivity : AppCompatActivity() {
 
     @Inject lateinit var recordingRepository: RecordingRepository
+    @Inject lateinit var transcriptionRunner: com.kreativekoala.echonote.service.TranscriptionRunner
 
     private val permissionLauncher = registerForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
@@ -56,6 +57,8 @@ class MainActivity : AppCompatActivity() {
         if (savedInstanceState == null) LifecycleReporter.onSessionStart() // no-op unless the optional usage information is on
         if (savedInstanceState == null) ExitFeedback.onColdStart(this) // Settings "Send feedback" question: sends anything left queued
         if (savedInstanceState == null) QuietApology.onColdStart(this) // decides once whether the empty-transcripts apology is owed
+        // A transcription the system cut short (process killed) is started again, once per recording.
+        if (savedInstanceState == null) transcriptionRunner.resumeInterrupted()
         requestPermissionsIfNeeded()
         // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
         if (savedInstanceState == null) openRequest = intent?.toOpenRequest()

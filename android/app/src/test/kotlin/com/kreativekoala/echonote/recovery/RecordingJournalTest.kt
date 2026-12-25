@@ -85,6 +85,24 @@ class RecordingJournalTest {
         assertEquals(5_000L, row.duration)
     }
 
+    @Test fun namingHandsBackTheSavedRowsIdOnlyAfterTheWrite() = runTest {
+        val j = journal(); val f = file()
+        j.start(f); runCurrent(); j.complete(5_000, 9_000); runCurrent()
+        val saved = j.name(Recording(title = "fallback", fileUri = f.absolutePath), "Team call", null)
+        runCurrent()
+        assertTrue(saved.isCompleted)
+        val id = saved.await()
+        assertEquals("Team call", dao.rows[id]!!.title) // the player can open it by this id right away
+    }
+
+    @Test fun namingWithNoStoppedRecordingHandsBackTheInsertedFallback() = runTest {
+        val j = journal(); val f = file()
+        val fallback = Recording(title = "x", fileUri = f.absolutePath)
+        val id = j.name(fallback, "Saved anyway", null).also { runCurrent() }.await()
+        assertEquals(fallback.id, id)
+        assertEquals("Saved anyway", dao.rows[id]!!.title)
+    }
+
     @Test fun discardRemovesTheRow() = runTest {
         val j = journal(); val f = file()
         j.start(f); runCurrent(); j.complete(5_000, 9_000); runCurrent()

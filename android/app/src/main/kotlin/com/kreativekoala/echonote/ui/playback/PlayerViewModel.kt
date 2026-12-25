@@ -1,8 +1,6 @@
 package com.kreativekoala.echonote.ui.playback
 
 import com.kreativekoala.echonote.service.Funnel
-import android.content.ClipData
-import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import androidx.core.content.FileProvider
@@ -18,11 +16,9 @@ import com.kreativekoala.echonote.service.AudioEditorService
 import com.kreativekoala.echonote.service.AudioPlayerService
 import com.kreativekoala.echonote.service.PlaybackPositionStore
 import com.kreativekoala.echonote.service.WaveformCache
-import com.kreativekoala.ratingkit.RatingKit
 import com.kreativekoala.echonote.service.applyParagraphEdit
 import com.kreativekoala.echonote.service.transcriptText
-import com.kreativekoala.echonote.share.SharedAudio
-import com.kreativekoala.echonote.service.TranscriptionResult
+import com.kreativekoala.echonote.service.TranscriptionRunner
 import com.kreativekoala.echonote.service.TranscriptionService
 import com.kreativekoala.echonote.service.summary.SummaryManager
 import com.kreativekoala.echonote.service.summary.SummaryUiState
@@ -32,17 +28,12 @@ import com.kreativekoala.echonote.util.exportFileName
 import com.kreativekoala.echonote.util.buildSubtitleCues
 import com.kreativekoala.echonote.util.toSrt
 import com.kreativekoala.echonote.util.toVtt
-import com.kreativekoala.echonote.worker.ContributionUploadWorker
-import androidx.work.Constraints
-import androidx.work.Data
-import androidx.work.NetworkType
-import androidx.work.OneTimeWorkRequestBuilder
-import androidx.work.WorkManager
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
@@ -58,6 +49,7 @@ class PlayerViewModel @Inject constructor(
     private val playerService: AudioPlayerService,
     private val recordingRepository: RecordingRepository,
     private val transcriptionService: TranscriptionService,
+    private val transcriptionRunner: TranscriptionRunner,
     private val audioEditorService: AudioEditorService,
     private val settingsRepository: SettingsRepository,
     private val summaryManager: SummaryManager,
@@ -68,6 +60,9 @@ class PlayerViewModel @Inject constructor(
     private val clearOnEnd: () -> Unit = { _currentRecording.value?.let { positionStore.clear(it.id) } }
 
     init { playerService.onPlaybackEnded = clearOnEnd }
+
+    /** Set in [onCleared]: an outcome arriving after that must not bring the player back. */
+    private var cleared = false
 
     /** Remembers where the current recording is, so reopening it resumes there. */
     private fun savePosition() {
@@ -100,7 +95,10 @@ class PlayerViewModel @Inject constructor(
     val showPlayback: StateFlow<Boolean> = _showPlayback
 
     // Transcription state
-    val isTranscribing = transcriptionService.isTranscribing
+    /** True while the recording on screen is being transcribed (a run for another recording does not count). */
+    val isTranscribing: StateFlow<Boolean> = combine(transcriptionService.isTranscribing, transcriptionRunner.runningId, _currentRecording) { busy, runningId, rec ->
+        busy && rec != null && runningId == rec.id
+    }.stateIn(viewModelScope, SharingStarted.Eagerly, false)
     val transcriptionProgress = transcriptionService.progress
     val transcriptionStatus = transcriptionService.statusMessage
     val partialTranscript = transcriptionService.partialTranscript
@@ -118,9 +116,13 @@ class PlayerViewModel @Inject constructor(
     val transcriptSegments: StateFlow<List<TranscriptSegment>> = _transcriptSegments
 
     // Recordings whose transcript the user has corrected by hand; re-transcribing would overwrite it.
-    private val editedPrefs = context.getSharedPreferences("transcript_edits", Context.MODE_PRIVATE)
+    private val editedPrefs = context.getSharedPreferences(TranscriptionRunner.EDITS_PREFS, Context.MODE_PRIVATE)
     private val _hasEdits = MutableStateFlow(false)
     val hasEdits: StateFlow<Boolean> = _hasEdits
+
+    init {
+        viewModelScope.launch { transcriptionRunner.outcomes.collect { onTranscriptionOutcome(it) } }
+    }
 
     val activeSegmentIndex: StateFlow<Int> = currentPositionMs.map { posMs ->
         val segs = _transcriptSegments.value
@@ -192,15 +194,15 @@ class PlayerViewModel @Inject constructor(
     fun consumeFocus() { _focusMs.value = null }
 
     /** Loads a recording by id and starts it at [startMs]; calls [onReady] once it is loaded (main thread). */
-    fun openRecordingAt(recordingId: String, startMs: Long?, onReady: () -> Unit) {
+    fun openRecordingAt(recordingId: String, startMs: Long?, autoPlay: Boolean = true, onReady: () -> Unit) {
         viewModelScope.launch {
             val rec = recordingRepository.getRecordingById(recordingId) ?: return@launch
-            loadRecording(rec, startMs)
+            loadRecording(rec, startMs, autoPlay)
             onReady()
         }
     }
 
-    fun loadRecording(recording: Recording, focusMs: Long? = null) {
+    fun loadRecording(recording: Recording, focusMs: Long? = null, autoPlay: Boolean = true) {
         savePosition() // the recording being switched away from, if any
         _audioMissing.value = !File(recording.fileUri).exists()
         _focusMs.value = focusMs
@@ -214,7 +216,7 @@ class PlayerViewModel @Inject constructor(
         _trimStart.value = 0f
         _trimEnd.value = 1f
         // A Find/Ask focus wins; otherwise resume where the user left off.
-        playerService.play(recording.fileUri, startPositionMs = focusMs ?: positionStore.get(recording.id) ?: 0L)
+        playerService.play(recording.fileUri, autoPlay = autoPlay, startPositionMs = focusMs ?: positionStore.get(recording.id) ?: 0L)
 
         viewModelScope.launch(Dispatchers.IO) {
             _waveformSamples.value = cachedWaveform(recording.id, recording.fileUri)
@@ -285,87 +287,57 @@ class PlayerViewModel @Inject constructor(
         _summaryState.value = SummaryUiState.None
     }
 
-    // Transcription
-    fun transcribe(boost: Boolean = false) {
-        val rec = _currentRecording.value ?: return
-        if (transcriptionService.isTranscribing.value) return
+    // Transcription. The run itself lives in [TranscriptionRunner] (application scope), so leaving this screen or the app does
+    // not stop it; this view model only shows its progress and outcome for the recording on screen.
+    fun transcribe(boost: Boolean = false) = startTranscription(boost, TranscriptionRunner.Trigger.MANUAL)
 
+    /**
+     * Right after a recording is saved: starts its transcription without a tap, unless it already has text or the first model
+     * download is too big for mobile data (then the usual "Transcribe" prompt stays). See [TranscriptionRunner.mayAutoStart].
+     */
+    fun autoTranscribe() {
+        val rec = _currentRecording.value ?: return
+        if (!rec.transcript.isNullOrBlank()) return
+        viewModelScope.launch {
+            if (!transcriptionRunner.mayAutoStart()) return@launch
+            if (_currentRecording.value?.id != rec.id) return@launch
+            Funnel.transcriptionAutoStarted()
+            startTranscription(boost = false, trigger = TranscriptionRunner.Trigger.AUTO)
+        }
+    }
+
+    private fun startTranscription(boost: Boolean, trigger: TranscriptionRunner.Trigger) {
+        val rec = _currentRecording.value ?: return
+        if (transcriptionRunner.runningId.value == rec.id) return
         _transcriptionError.value = null
         _transcriptionQuiet.value = false
-        savePosition() // transcription releases the player
-        Funnel.transcriptionStarted()
+        if (transcriptionRunner.runningId.value == null) savePosition() // transcription releases the player
+        transcriptionRunner.start(rec.id, boost, trigger)
+    }
 
-        viewModelScope.launch(Dispatchers.Main) {
-            when (val result = transcriptionService.transcribe(rec.fileUri, boost)) {
-                is TranscriptionResult.Success -> {
-                    Funnel.transcriptionCompleted(result.engine, rec.duration)
-                    if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscribed()
-                    _transcriptionResult.value = result.text
-                    _transcriptSegments.value = result.segments
-                    _transcriptionError.value = null
-                    setEdited(rec.id, false)
-                    val segJson = if (result.segments.isNotEmpty()) result.segments.toJson() else null
-                    // Snapshot the live global transcription language onto the recording NOW,
-                    // rather than reading it later at upload time.
-                    val languageAtTranscribeTime = settingsRepository.transcriptionLanguage.first()
-                    val updatedRec = rec.copy(
-                        transcript = result.text,
-                        transcriptSegmentsJson = segJson,
-                        contributionLanguage = languageAtTranscribeTime
-                    )
-                    recordingRepository.updateRecording(updatedRec)
-                    _currentRecording.value = updatedRec
-                    loadStoredSummary(updatedRec) // marks an existing summary as out of date
-                    // Magic moment: the user now has their finished transcript. The user may be anywhere by now, so the
-                    // success is remembered and the ask happens on the next screen that shows it (AskForRatingWhenSettled).
-                    if (result.text.isNotBlank()) {
-                        RatingKit.recordSuccess(context)
-                        com.kreativekoala.enjoy.Enjoy.recordSuccess(context, "transcript_ready")
-                        _finishedTranscripts.value++
-                    }
-                    val contributeVoiceData = settingsRepository.contributeVoiceData.first()
-                    enqueueContributionUpload(updatedRec.id)
-                    // Auto-copy transcript
-                    if (settingsRepository.autoCopyTranscript.first()) {
-                        val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                        clipboard.setPrimaryClip(ClipData.newPlainText("Transcript", result.text))
-                    }
-                    // Auto-delete audio. If the user also opted into voice-data
-                    // contribution, do NOT delete synchronously here: the upload is
-                    // enqueued on WorkManager and may run well after this call
-                    // returns, so deleting now would race the worker off the file
-                    // (WorkManager already no-ops silently if the file is gone,
-                    // which is exactly how a contribution used to vanish silently).
-                    // Instead mark the recording pendingContribution so the worker
-                    // performs the deletion itself once the upload has actually
-                    // succeeded or is otherwise definitively moot (mirrors the
-                    // worker's own upload preconditions).
-                    if (settingsRepository.autoDeleteAudioAfterTranscription.first()) {
-                        val deferToWorker = contributeVoiceData && result.text.isNotBlank()
-                        if (deferToWorker) {
-                            val deferredRec = updatedRec.copy(pendingContribution = true)
-                            recordingRepository.updateRecording(deferredRec)
-                            _currentRecording.value = deferredRec
-                        } else {
-                            withContext(Dispatchers.IO) {
-                                try { File(rec.fileUri).delete() } catch (_: Exception) {}
-                            }
-                        }
-                    }
-                }
-                is TranscriptionResult.Error -> {
-                    Funnel.transcriptionFailed(result.message)
-                    if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscriptionFailed(result.message)
-                    RatingKit.reportError() // stay quiet for a while after a visible failure
-                    _transcriptionError.value = result.message
-                    _transcriptionQuiet.value = result.quiet
-                }
+    private fun onTranscriptionOutcome(outcome: TranscriptionRunner.Outcome) {
+        if (cleared || _currentRecording.value?.id != outcome.recordingId) return
+        when (outcome) {
+            is TranscriptionRunner.Outcome.Done -> {
+                _transcriptionResult.value = outcome.text
+                _transcriptSegments.value = outcome.segments
+                _transcriptionError.value = null
+                _transcriptionQuiet.value = false
+                _hasEdits.value = false
+                _currentRecording.value = outcome.recording
+                loadStoredSummary(outcome.recording) // marks an existing summary as out of date
+                if (outcome.text.isNotBlank()) _finishedTranscripts.value++
             }
-            // Transcription releases the player to free the decoder; bring it back, paused,
-            // unless the user left this recording or the audio was auto-deleted.
-            if (_showPlayback.value && _currentRecording.value?.id == rec.id && File(rec.fileUri).exists()) {
-                playerService.play(rec.fileUri, autoPlay = false, startPositionMs = positionStore.get(rec.id) ?: 0L)
+            is TranscriptionRunner.Outcome.Failed -> {
+                _transcriptionError.value = outcome.message
+                _transcriptionQuiet.value = outcome.quiet
             }
+        }
+        // Transcription releases the player to free the decoder; bring it back, paused, unless the user left this
+        // recording or the audio was auto-deleted.
+        val fileUri = outcome.let { (it as? TranscriptionRunner.Outcome.Done)?.recording?.fileUri } ?: _currentRecording.value?.fileUri
+        if (_showPlayback.value && fileUri != null && File(fileUri).exists()) {
+            playerService.play(fileUri, autoPlay = false, startPositionMs = positionStore.get(outcome.recordingId) ?: 0L)
         }
     }
 
@@ -411,21 +383,6 @@ class PlayerViewModel @Inject constructor(
 
     fun clearTranscriptionError() {
         _transcriptionError.value = null
-    }
-
-    // Voice-data contribution: enqueue the opt-in upload right after a transcript now
-    // exists and a language was captured. The worker itself checks the live
-    // contributeVoiceData setting and no-ops if the user hasn't opted in (or opted out
-    // since) — Wi-Fi only for now; a cellular toggle is future work.
-    private fun enqueueContributionUpload(recordingId: String) {
-        val constraints = Constraints.Builder()
-            .setRequiredNetworkType(NetworkType.UNMETERED)
-            .build()
-        val request = OneTimeWorkRequestBuilder<ContributionUploadWorker>()
-            .setConstraints(constraints)
-            .setInputData(Data.Builder().putString(ContributionUploadWorker.KEY_RECORDING_ID, recordingId).build())
-            .build()
-        WorkManager.getInstance(context).enqueue(request)
     }
 
     fun isTranscriptionAvailable(): Boolean = transcriptionService.isAvailable()
@@ -590,10 +547,11 @@ class PlayerViewModel @Inject constructor(
     }
 
     private companion object {
-        const val KEY_EDITED = "edited_ids"
+        const val KEY_EDITED = TranscriptionRunner.EDITS_KEY
     }
 
     override fun onCleared() {
+        cleared = true
         super.onCleared()
         savePosition()
         if (playerService.onPlaybackEnded === clearOnEnd) playerService.onPlaybackEnded = null

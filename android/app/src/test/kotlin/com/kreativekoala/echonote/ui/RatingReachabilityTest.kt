@@ -11,7 +11,8 @@ class RatingReachabilityTest {
 
     @Test
     fun theViewModelsRememberTheSuccessInsteadOfEmittingToOneScreen() {
-        assertTrue(text("ui/playback/PlayerViewModel.kt").contains("RatingKit.recordSuccess(context)"))
+        // The player's transcription runs in TranscriptionRunner (application scope) since 1.15.22.
+        assertTrue(text("service/TranscriptionRunner.kt").contains("RatingKit.recordSuccess(context)"))
         assertTrue(text("ui/editing/EditorViewModel.kt").contains("RatingKit.recordSuccess(context)"))
         assertFalse(text("ui/playback/PlayerViewModel.kt").contains("triggerReview"))
     }
