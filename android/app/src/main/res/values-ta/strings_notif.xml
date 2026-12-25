@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Transcript-ready notification (owner-approved wording 2026-12-25). Also the label of its Settings switch. -->
+    <string name="notif_transcript_ready_title">எழுத்துப்படி தயார்</string>
+    <string name="notif_transcript_ready_body">“%1$s” எழுத்தாக மாற்றப்பட்டது. படிக்கத் தட்டவும்.</string>
+</resources>

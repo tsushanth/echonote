@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Transcript-ready notification (owner-approved wording 2026-12-25). Also the label of its Settings switch. -->
+    <string name="notif_transcript_ready_title">ట్రాన్స్‌క్రిప్ట్ సిద్ధంగా ఉంది</string>
+    <string name="notif_transcript_ready_body">“%1$s” ట్రాన్స్‌క్రైబ్ అయింది. చదవడానికి నొక్కండి.</string>
+</resources>

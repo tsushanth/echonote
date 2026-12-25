@@ -79,6 +79,9 @@ class TranscriptionRunner @Inject constructor(
         com.kreativekoala.enjoy.Enjoy.recordSuccess(context, "transcript_ready")
     }
 
+    /** Post the transcription notifications (off in unit tests, which have no Android framework). */
+    internal var notify: Boolean = true
+
     /** Stay quiet for a while after a visible failure; replaced in unit tests. */
     internal var reportError: () -> Unit = { RatingKit.reportError() }
 
@@ -128,6 +131,7 @@ class TranscriptionRunner @Inject constructor(
         val req = queue.removeFirstOrNull() ?: return
         _runningId.value = req.recordingId
         pending.begin(req.recordingId)
+        if (notify) TranscriptNotifier.runStarted(context, req.recordingId)
         scope.launch {
             try {
                 run(req)
@@ -139,6 +143,7 @@ class TranscriptionRunner @Inject constructor(
                 pending.end()
                 _runningId.value = null
                 runNext()
+                if (notify && _runningId.value == null) TranscriptNotifier.allRunsEnded(context)
             }
         }
     }
@@ -191,6 +196,9 @@ class TranscriptionRunner @Inject constructor(
             } else {
                 withContext(Dispatchers.IO) { try { File(rec.fileUri).delete() } catch (_: Exception) {} }
             }
+        }
+        if (notify && result.text.isNotBlank()) {
+            TranscriptNotifier.transcriptReady(context, saved.id, saved.title, settingsRepository.transcriptReadyNotif.first())
         }
         _outcomes.emit(Outcome.Done(rec.id, saved, result.text, result.segments))
     }

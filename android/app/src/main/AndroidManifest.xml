@@ -84,6 +84,11 @@
             android:name=".service.RecordingForegroundService"
             android:exported="false"
             android:foregroundServiceType="microphone" />
+        <!-- Keeps a transcription alive with the ongoing "Transcribing…" notice. shortService: no extra permission or Play declaration. -->
+        <service
+            android:name=".service.TranscribingService"
+            android:exported="false"
+            android:foregroundServiceType="shortService" />
 
         <!-- Buttons on the Listen notification (play/pause/skip/stop). Only our own PendingIntents reach it. -->
         <receiver

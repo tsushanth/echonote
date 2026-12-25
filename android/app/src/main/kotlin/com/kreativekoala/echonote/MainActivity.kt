@@ -62,6 +62,7 @@ class MainActivity : AppCompatActivity() {
         requestPermissionsIfNeeded()
         // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
         if (savedInstanceState == null) openRequest = intent?.toOpenRequest()
+        if (savedInstanceState == null) com.kreativekoala.echonote.service.TranscriptNotifier.onLaunchIntent(intent)
         setContent {
             EchoNoteTheme {
                 EchoNoteNavigation(
@@ -86,6 +87,7 @@ class MainActivity : AppCompatActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
+        com.kreativekoala.echonote.service.TranscriptNotifier.onLaunchIntent(intent)
         intent.toOpenRequest()?.let { openRequest = it }
     }
 
@@ -107,13 +109,7 @@ class MainActivity : AppCompatActivity() {
 
         // Location is not asked for here: Settings asks for it when the user turns on place tagging.
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            if (ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS)
-                != PackageManager.PERMISSION_GRANTED
-            ) {
-                permissions.add(Manifest.permission.POST_NOTIFICATIONS)
-            }
-        }
+        // Notifications are not asked for here: the app asks when the first recording stops (RecordingScreen, owner 2026-12-25).
 
         if (permissions.isNotEmpty()) {
             permissionLauncher.launch(permissions.toTypedArray())

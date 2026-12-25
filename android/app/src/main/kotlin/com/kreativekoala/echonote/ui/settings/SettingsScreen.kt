@@ -64,6 +64,7 @@ fun SettingsScreen(
     val totalDuration by viewModel.totalDuration.collectAsState()
     val availableSpace by viewModel.availableSpace.collectAsState()
     val autoCopyTranscript by viewModel.autoCopyTranscript.collectAsState()
+    val transcriptReadyNotif by viewModel.transcriptReadyNotif.collectAsState()
     val autoDeleteAudio by viewModel.autoDeleteAudioAfterTranscription.collectAsState()
     val soundEffectsEnabled by viewModel.soundEffectsEnabled.collectAsState()
     val hapticFeedbackEnabled by viewModel.hapticFeedbackEnabled.collectAsState()
@@ -374,6 +375,27 @@ fun SettingsScreen(
                     )
                 }
                 Switch(checked = autoCopyTranscript, onCheckedChange = { viewModel.setAutoCopyTranscript(it) })
+            }
+
+            HorizontalDivider(modifier = Modifier.padding(start = 56.dp))
+
+            // Off switch for the "Transcript ready" notification; its label is the notification's own approved title.
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable { viewModel.setTranscriptReadyNotif(!transcriptReadyNotif) }
+                    .padding(horizontal = 16.dp, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(
+                    Icons.Default.Notifications,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.size(24.dp)
+                )
+                Spacer(modifier = Modifier.width(16.dp))
+                Text(stringResource(R.string.notif_transcript_ready_title), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                Switch(checked = transcriptReadyNotif, onCheckedChange = { viewModel.setTranscriptReadyNotif(it) })
             }
 
             HorizontalDivider(modifier = Modifier.padding(start = 56.dp))

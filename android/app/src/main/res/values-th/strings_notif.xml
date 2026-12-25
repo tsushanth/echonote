@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Transcript-ready notification (owner-approved wording 2026-12-25). Also the label of its Settings switch. -->
+    <string name="notif_transcript_ready_title">ถอดเสียงเสร็จแล้ว</string>
+    <string name="notif_transcript_ready_body">ถอดเสียง “%1$s” เสร็จแล้ว แตะเพื่ออ่าน</string>
+</resources>
