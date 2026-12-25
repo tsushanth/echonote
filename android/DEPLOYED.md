@@ -1,5 +1,14 @@
 # Deployed to Google Play
 
+## 2026-12-25 13:18 PT Android 1.15.22 (71) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 06196964477798149404; read back: production holds only 1.15.22 (71) completed (replaces 1.15.21 / 70, uploaded by the robot-tagging agent the same day). Google review and storefront availability are separate.
+- Contents (#141, main `8a0919f`, tag `play/1.15.22-71`; also carries #140 and RatingKit-Android master `97c76a7`): transcription starts on its own after Save (player opens paused; not on mobile data when the first model download is over 60 MB); TranscriptionRunner runs and saves transcriptions on the application scope, so leaving the screen or closing the app with Back no longer cancels them; a run cut short by process death is restarted once at the next app open; events `transcription_auto_started`, `transcription_interrupted`, `transcription_resumed`. No new user-facing text.
+- Bundle SHA-256 `5fcc1c0e7ff7346108e32399e424927c238baa53ccce1cd0e97833441dcd584d` (upload-key signed, jar verified), built from the branch tree identical to main `8a0919f` (empty `git diff`), minify off as before; copy `~/Documents/ClearVoice-releases/1.15.22-71/app-release.aab`. `:app:testDebugUnitTest` 617 tests, 0 failures.
+- S22 (SM-S901U), `.prtest` release build of the same tree: (1) record 18 s, Save: player opened paused and the transcript appeared about 10 s later with no tap (logcat "transcribe finished in 10035 ms", including the first English model download); (2) 42 s recording, Save, Back twice right away: the activity was gone (launcher on top, no MainActivity record) and the run finished 22 s later; the transcript was in the list on reopening; (3) 29 s recording, Save, `am force-stop` during the run: the next open restarted it and saved the transcript (6.6 s). No FATAL in logcat. prtest uninstalled afterwards.
+- Release note (en-US): "Transcription now starts by itself after you save a recording, and keeps going if you leave the app."
+- Rollback: upload 70 again is not possible (lower code); build a 1.15.23 from `ecdc00a` with versionCode 72 and commit it as completed.
+
 ## 2026-12-23 22:15 PT Android 1.15.19 (68) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 04657330817496047965; read back: production holds only 1.15.19 (68) completed (replaces 1.15.18 / 67). Google review and storefront availability are separate.
