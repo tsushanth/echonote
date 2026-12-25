@@ -59,7 +59,11 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         FacebookSDKHelper.initialize(this)
         RatingKit.init(this, appId = "clearvoice", config = CLEARVOICE_RATING_CONFIG)
         // Counters, reasons and timings only: tells us whether the review ask is ever reached.
-        RatingKit.setEventListener { Funnel.rating(it.analyticsName, it.analyticsParams) }
+        // Also id-free daily counters on our own server (feedback/RatingCounters.kt, app_lifecycle.prompt_counters), like the other apps.
+        RatingKit.setEventListener {
+            Funnel.rating(it.analyticsName, it.analyticsParams)
+            com.kreativekoala.echonote.feedback.RatingCounters.onRating(it)
+        }
         // "Update available / What's new" card (RatingKit-Android :whatsnew): one background feed fetch, silent on failure.
         com.kreativekoala.whatsnew.WhatsNew.init(this, com.kreativekoala.whatsnew.WhatsNew.Config(notificationSmallIcon = R.drawable.ic_mic_notification))
         com.kreativekoala.whatsnew.WhatsNew.setEventListener { name, params -> Funnel.rating(name, params) }
