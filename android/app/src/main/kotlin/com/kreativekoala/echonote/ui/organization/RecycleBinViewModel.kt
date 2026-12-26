@@ -17,7 +17,10 @@ class RecycleBinViewModel @Inject constructor(
     val deletedRecordings = repository.getDeletedRecordings()
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
-    fun restore(r: Recording) = viewModelScope.launch { repository.restoreRecording(r) }
+    fun restore(r: Recording) = viewModelScope.launch {
+        repository.restoreRecording(r)
+        com.kreativekoala.echonote.service.Funnel.recycleRestore()
+    }
     fun permanentlyDelete(r: Recording) = viewModelScope.launch { repository.permanentlyDelete(r) }
     fun emptyTrash() = viewModelScope.launch { repository.emptyTrash() }
 }

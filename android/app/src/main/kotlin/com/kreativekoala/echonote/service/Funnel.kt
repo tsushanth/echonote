@@ -97,13 +97,19 @@ class FunnelTracker(
         sink.log("notif_permission", mapOf("result" to if (granted) "granted" else "denied", "source" to oneOf(source, NOTIF_SOURCES)))
     fun notifSetting(enabled: Boolean) = sink.log("notif_setting", mapOf("kind" to "transcript_ready", "enabled" to flag(enabled)))
 
-    // --- Language funnel (flag `language_funnel`, default off). Nothing below sends anything while the gate is off. ---
-
-    /** Runs [block] (a model download) and reports start, success or failure with closed labels; [info] is only built while the gate is on. Always rethrows. */
+    /**
+     * Runs [block] (a model download) and reports start, success or failure with closed labels. Always rethrows.
+     * Since 1.15.25 the download events are sent whatever the language-funnel flag says (they never reached Analytics:
+     * the flag was off and release builds have no flag address). Only `engine`, `size`, `free` and `reason` go always;
+     * the language labels `lang` and `ui_lang` are still added only while the gate is on.
+     */
     fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T {
-        if (!gate.on()) return block()
         val i = try { info() } catch (_: Throwable) { return block() }
-        val base = linkedMapOf("lang" to i.language, "engine" to i.engine, "size" to i.size, "free" to i.free, "ui_lang" to gate.uiLanguage())
+        val base = linkedMapOf("engine" to i.engine, "size" to i.size, "free" to i.free)
+        if (gate.on()) {
+            base["lang"] = i.language
+            base["ui_lang"] = gate.uiLanguage()
+        }
         sink.log("model_download_started", base)
         try {
             return block().also { sink.log("model_download_completed", base) }
@@ -114,6 +120,8 @@ class FunnelTracker(
             throw e
         }
     }
+
+    // --- Language funnel (flag `language_funnel`, default off). Nothing below sends anything while the gate is off. ---
 
     /** Once per install: the first run of a build with the flag on. */
     fun firstLaunch() {
@@ -211,7 +219,25 @@ class FunnelTracker(
 
     fun premiumSheetOpened() = sink.log("premium_sheet_opened")
 
+    // --- Organisation and editing (feature events 2026-12-26). Fixed names and closed labels only: never folder names,
+    // titles or transcript text. ---
+
+    /** A folder was created. [folderCount] is the number of folders before this one, as a bucket. */
+    fun folderCreated(folderCount: Int) = sink.log("folder_created", mapOf("folders" to countBucket(folderCount)))
+
+    /** A recording's star was flipped. [on] is the new state; [source] is where: `list`, `folder`, `favorites`. */
+    fun favoriteToggled(on: Boolean, source: String) =
+        sink.log("favorite_toggled", mapOf("on" to flag(on), "source" to oneOf(source, FAVORITE_SOURCES)))
+
+    /** The transcript editor opened. [kind]: `paragraph` (timed words) or `plain` (older recording without timings). */
+    fun editorOpened(kind: String) = sink.log("editor_opened", mapOf("kind" to oneOf(kind, EDITOR_KINDS)))
+
+    /** A recording was taken back out of the recycle bin. */
+    fun recycleRestore() = sink.log("recycle_restore")
+
     companion object {
+        val FAVORITE_SOURCES = setOf("list", "folder", "favorites")
+        val EDITOR_KINDS = setOf("paragraph", "plain")
         private val LISTEN_SOURCES = setOf("summary", "segment", "transcript", "passage")
         private val INPUTS = setOf("typed", "voice")
         private val SCOPES = setOf("all", "recording")
@@ -323,6 +349,10 @@ object Funnel {
     fun shareTranscriptionFailed(message: String) { tracker?.shareTranscriptionFailed(message) }
     fun premiumRowViewed() { tracker?.premiumRowViewed() }
     fun premiumSheetOpened() { tracker?.premiumSheetOpened() }
+    fun folderCreated(folderCount: Int) { tracker?.folderCreated(folderCount) }
+    fun favoriteToggled(on: Boolean, source: String) { tracker?.favoriteToggled(on, source) }
+    fun editorOpened(kind: String) { tracker?.editorOpened(kind) }
+    fun recycleRestore() { tracker?.recycleRestore() }
 
     fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T = tracker?.trackModelDownload(info, block) ?: block()
     fun firstLaunch() { tracker?.firstLaunch() }

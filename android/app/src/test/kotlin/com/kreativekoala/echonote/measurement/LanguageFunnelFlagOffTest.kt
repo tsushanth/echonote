@@ -17,7 +17,8 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertSame
 import org.junit.Test
 
-/** With the flag off (or no flag address at all) the funnel behaves exactly as it did before the language funnel existed. */
+/** With the flag off (or no flag address at all) the funnel behaves exactly as it did before the language funnel existed,
+ * except that model downloads are reported without language labels since 1.15.25. */
 @Suppress("OPT_IN_USAGE")
 class LanguageFunnelFlagOffTest {
     private class Sink : FunnelSink {
@@ -97,15 +98,34 @@ class LanguageFunnelFlagOffTest {
         t.firstLaunch()
         t.installReferrer("ads", "exp100_c")
         t.languageProperties()
-        var infoBuilt = false
-        var ran = 0
-        val result = t.trackModelDownload({ infoBuilt = true; ModelDownloadInfo("indonesian", "starling", "150_300mb", "1_2gb") }) { ran++; "done" }
-        assertEquals("done", result)
-        assertEquals(1, ran)
-        assertFalse("the labels must not even be computed while off", infoBuilt)
         assertEquals(emptyList<Pair<String, Map<String, String>>>(), s.events)
         assertEquals(emptyList<Pair<String, String?>>(), s.properties)
         assertEquals("nothing may be stored while off", emptyList<String>(), o.asked)
+    }
+
+    /** Since 1.15.25 model downloads are reported with the flag off too, but without any language label (and nothing stored). */
+    @Test fun aDownloadWhileOffSendsClosedLabelsWithoutLanguages() {
+        val s = Sink(); val o = Once()
+        val t = FunnelTracker(s, o, OffAndSilent)
+        var ran = 0
+        val result = t.trackModelDownload({ ModelDownloadInfo("indonesian", "starling", "150_300mb", "1_2gb") }) { ran++; "done" }
+        assertEquals("done", result)
+        assertEquals(1, ran)
+        val base = mapOf("engine" to "starling", "size" to "150_300mb", "free" to "1_2gb")
+        assertEquals(listOf("model_download_started" to base, "model_download_completed" to base), s.events)
+        assertEquals(emptyList<Pair<String, String?>>(), s.properties)
+        assertEquals(emptyList<String>(), o.asked)
+
+        val failed = Sink()
+        try {
+            FunnelTracker(failed, Once(), OffAndSilent).trackModelDownload({ ModelDownloadInfo("indonesian", "starling", "150_300mb", "1_2gb") }) {
+                throw ModelDownloadException(DownloadErrorCode.NO_SPACE)
+            }
+            error("no throw")
+        } catch (_: ModelDownloadException) { }
+        assertEquals(listOf("model_download_started", "model_download_failed"), failed.events.map { it.first })
+        assertEquals("no_space", failed.events.last().second["reason"])
+        assertFalse(failed.events.any { "lang" in it.second || "ui_lang" in it.second })
     }
 
     @Test fun aFailingDownloadStillThrowsTheSameExceptionWhileOff() {

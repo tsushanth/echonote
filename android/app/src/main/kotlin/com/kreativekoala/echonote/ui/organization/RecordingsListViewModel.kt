@@ -79,6 +79,7 @@ class RecordingsListViewModel @Inject constructor(
     }
 
     fun toggleFavorite(recording: Recording) {
+        com.kreativekoala.echonote.service.Funnel.favoriteToggled(!recording.isFavorite, "list")
         viewModelScope.launch {
             recordingRepository.updateRecording(recording.copy(isFavorite = !recording.isFavorite))
         }
