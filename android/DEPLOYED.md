@@ -1,5 +1,14 @@
 # Deployed to Google Play
 
+## 2026-12-26 12:5x PT Android 1.15.25 (74) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 05438320144049385560; read back: production holds only 1.15.25 (74) completed (replaces 73). Google review and storefront availability are separate.
+- Contents (#146, main `450c5e3`): GA4 events folder_created {folders}, favorite_toggled {on, source}, editor_opened {kind}, recycle_restore; model_download_started/completed/failed now sent without the language-funnel gate (engine, size, free, reason; lang/ui_lang still gated). They never reached GA4 before because the gate was never on (app-flags.json false, and release builds have no clearvoice.funnelFlagUrl).
+- Bundle SHA-256 prefix `b9f9111d6966`, built from branch head 72f024b whose android tree is identical to main 450c5e3 (squash). `:app:testDebugUnitTest` passed.
+- S22 (Android 14), `.prtest` release build, fresh install: folder_created {folders=0}, a 3 s recording -> model_download_started/completed {engine=vosk, size=lt_50mb, free=gt_5gb} (no lang), favorite_toggled {on=1, source=list}, swipe to bin + Restore -> recycle_restore; each uploaded to GA4 (FA-SVC upload lines). editor_opened not exercised (silent test recording had no transcript). prtest uninstalled.
+- Release note (en-US): "Improvements and fixes."
+- Rollback: build 1.15.24 from `02179c9` with versionCode 75 and commit it as completed.
+
 ## 2026-12-25 14:52 PT Android 1.15.23 (72) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 10827635770590340373; read back: production holds only 1.15.23 (72) completed (replaces 71). Google review and storefront availability are separate.
