@@ -58,6 +58,7 @@ class FolderViewModel @Inject constructor(
     }
 
     fun createFolder(name: String, iconName: String = "folder", colorHex: String = "FF3B4F") {
+        com.kreativekoala.echonote.service.Funnel.folderCreated(folders.value.size)
         viewModelScope.launch {
             folderRepository.insertFolder(
                 RecordingFolder(name = name, iconName = iconName, colorHex = colorHex)
@@ -85,6 +86,7 @@ class FolderViewModel @Inject constructor(
     }
 
     fun toggleFavorite(recording: Recording) {
+        com.kreativekoala.echonote.service.Funnel.favoriteToggled(!recording.isFavorite, "folder")
         viewModelScope.launch {
             recordingRepository.updateRecording(recording.copy(isFavorite = !recording.isFavorite))
         }

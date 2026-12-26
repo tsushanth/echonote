@@ -35,7 +35,7 @@ All values are one of a short closed list. No free text, no names, no paths, no 
 | `transcription_started` (existing) | user starts transcribing | adds `ui_lang`, `lang` |
 | `first_transcription_completed`, `transcription_completed` (existing) | transcript produced | adds `ui_lang`, `lang`, `engine`, `duration` (length of the recording, existing buckets) |
 | `transcription_failed` (existing) | transcription error | keeps `error_code`, adds `ui_lang`, `lang` |
-| `model_download_started` | a model download actually begins (not when the model is already on the phone) | `lang`, `engine`, `size`, `free`, `ui_lang` |
+| `model_download_started` | a model download actually begins (not when the model is already on the phone). Since 1.15.25 sent with the flag off too, as `engine`, `size`, `free` only (see metrics.md) | adds `lang`, `ui_lang` |
 | `model_download_completed` | that download finished and was verified | same |
 | `model_download_failed` | it failed for good; a cancelled download is not a failure | same plus `reason` |
 

@@ -139,3 +139,21 @@ Sent from the RatingKit listener through `Funnel.rating`: `rating_moment` (sourc
 `rating_blocked` (reason), `rating_ask` (attempt), `rating_request_failed`, `rating_flow` (elapsed_ms, likely_shown).
 Google never says whether the sheet was shown; `likely_shown` only means the call took at least a second. Experiment from
 2026-12-03: no day gate (first transcript on install day can be asked about); read after four weeks against Play ratings.
+
+## Organisation, editing and model downloads (since 1.15.25)
+
+Sent from `service/Funnel.kt`, closed labels only (never folder names, titles or transcript text):
+
+| Event | When | Params |
+| --- | --- | --- |
+| `folder_created` | a folder was created | `folders`: folders before it, as a count bucket |
+| `favorite_toggled` | a recording's star was flipped | `on` (`1`/`0`), `source` (`list`, `folder`, `favorites`) |
+| `editor_opened` | the transcript editor dialog opened | `kind` (`paragraph`, `plain`) |
+| `recycle_restore` | a recording was restored from the recycle bin | none |
+| `model_download_started` / `_completed` / `_failed` | a speech model download | `engine`, `size`, `free`, and `reason` on failure; `lang` and `ui_lang` only while the language-funnel flag is on |
+
+Why `model_download_*` never reached Analytics before 1.15.25: they were sent only while the `language_funnel` gate was on, and
+it never was (`app-flags.json` has `"language_funnel": false`, and release builds carry no `clearvoice.funnelFlagUrl`, so the
+app never fetches the flag file at all). The download events now go without the gate; only the language labels stay behind it.
+
+The old trim/cut `EditorScreen` is not reachable from any screen, so it sends nothing.

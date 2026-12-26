@@ -32,6 +32,7 @@ class FavoritesViewModel @Inject constructor(
     fun setSearchQuery(query: String) { _searchQuery.value = query }
 
     fun toggleFavorite(recording: Recording) {
+        com.kreativekoala.echonote.service.Funnel.favoriteToggled(!recording.isFavorite, "favorites")
         viewModelScope.launch {
             recordingRepository.updateRecording(recording.copy(isFavorite = !recording.isFavorite))
         }

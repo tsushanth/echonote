@@ -416,6 +416,8 @@ fun PlaybackScreen(
     }
 
     editTarget?.let { target ->
+        // One editor_opened per dialog opened; the kind is a closed label, the text is never sent.
+        LaunchedEffect(target) { com.kreativekoala.echonote.service.Funnel.editorOpened(if (target.first < 0) "plain" else "paragraph") }
         TranscriptEditDialog(
             target = target,
             onSave = { text ->
