@@ -33,6 +33,26 @@ class UpdateAfterFolderDeletedTest {
             if (row.folderId != null) throw mockk<SQLiteConstraintException>(relaxed = true)
             stored += row
         }
+        coEvery { dao.insert(any()) } answers {
+            val row = firstArg<Recording>()
+            if (row.folderId != null) throw mockk<SQLiteConstraintException>(relaxed = true)
+            stored += row
+        }
+    }
+
+    @Test
+    fun aNewCopyOfARecordingWhoseFolderWasDeletedIsSavedWithoutTheFolder() = runTest {
+        // The editor's vocals layer copies the recording, folder included, after a long separation.
+        val vocals = stale.copy(id = "vocals", hasVocalLayer = true)
+        repository.insertRecording(vocals)
+        assertEquals(listOf(vocals.copy(folderId = null)), stored)
+    }
+
+    @Test
+    fun anotherConstraintOnInsertIsNotHidden() = runTest {
+        coEvery { dao.insert(any()) } throws mockk<SQLiteConstraintException>(relaxed = true)
+        val error = runCatching { repository.insertRecording(stale.copy(folderId = null)) }.exceptionOrNull()
+        assertTrue(error is SQLiteConstraintException)
     }
 
     @After
