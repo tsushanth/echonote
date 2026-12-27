@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- First run (1.15.25): big Record button on the empty list and a bundled sample transcript. PENDING owner wording OK. -->
+    <string name="firstrun_tap_to_record">Tap to record</string>
+    <string name="firstrun_see_sample">See a sample transcript</string>
+    <string name="sample_title">Sample transcript</string>
+    <string name="sample_note">This is an example. Your own recordings get a transcript like this one.</string>
+    <string name="sample_record_own">Record your own</string>
+    <string name="sample_line_1">Okay, quick recap of today\'s plan.</string>
+    <string name="sample_line_2">The tiles arrive on Tuesday, so the fitter starts Wednesday morning.</string>
+    <string name="sample_line_3">I\'ll call the plumber tomorrow to check he can come on Thursday.</string>
+    <string name="sample_line_4">The budget is still on track, about two hundred under.</string>
+    <string name="sample_line_5">Next check-in is Friday at ten.</string>
+</resources>

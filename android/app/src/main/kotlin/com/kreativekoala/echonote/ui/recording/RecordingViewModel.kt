@@ -160,6 +160,11 @@ class RecordingViewModel @Inject constructor(
         }
     }
 
+    /** The microphone question was answered No: same dialog as a failed start, with its way back to Settings. */
+    fun showMicDenied() {
+        _showPermissionError.value = true
+    }
+
     fun dismissPermissionError() {
         _showPermissionError.value = false
     }

@@ -54,7 +54,11 @@ class FunnelTracker(
     }
 
     fun recordingStarted() {
-        if (once.firstTime("recording_started")) sink.log("first_recording_started", languageParams())
+        if (once.firstTime("recording_started")) {
+            sink.log("first_recording_started", languageParams())
+            // Their own first recording, after they had opened the sample transcript (1.15.25+).
+            if (once.seen(SAMPLE_OPENED)) sink.log("first_recording_after_sample")
+        }
         sink.log("recording_started")
     }
 
@@ -105,6 +109,27 @@ class FunnelTracker(
     fun notifOpened(kind: String) = sink.log("notif_opened", mapOf("kind" to oneOf(kind, NOTIF_KINDS)))
     fun notifPermission(granted: Boolean, source: String) =
         sink.log("notif_permission", mapOf("result" to if (granted) "granted" else "denied", "source" to oneOf(source, NOTIF_SOURCES)))
+    // --- First run (1.15.25): big Record button on the empty list, mic asked on tap, sample transcript. ---
+
+    /** A Record button was tapped. [source]: `first_run` (big empty-list button), `list` (round button), `recorder`, `sample`. */
+    fun recordTapped(source: String) = sink.log("record_tapped", mapOf("source" to oneOf(source, RECORD_SOURCES)))
+
+    /** The answer to the microphone question, asked when Record is tapped (no longer at launch). */
+    fun micPermission(granted: Boolean) {
+        val result = if (granted) "granted" else "denied"
+        if (once.firstTime("mic_permission")) sink.log("first_mic_permission", mapOf("result" to result))
+        sink.log("mic_permission", mapOf("result" to result))
+    }
+
+    /** "Open Settings" in the microphone dialog: the way back after a denial. */
+    fun micSettingsOpened() = sink.log("mic_settings_opened")
+
+    /** The bundled sample transcript was opened (it is not a recording and never counts as one). */
+    fun sampleOpened() {
+        if (once.firstTime(SAMPLE_OPENED)) sink.log("first_sample_opened")
+        sink.log("sample_opened")
+    }
+
     fun notifSetting(enabled: Boolean) = sink.log("notif_setting", mapOf("kind" to "transcript_ready", "enabled" to flag(enabled)))
 
     /**
@@ -283,6 +308,8 @@ class FunnelTracker(
             "engine_unavailable", "needs_bigger_phone", "exception"
         )
         private const val MAIN_OPENED = "main_opened"
+        private const val SAMPLE_OPENED = "sample_opened"
+        val RECORD_SOURCES = setOf("first_run", "list", "recorder", "sample")
         private const val SHARE_OPENED = "share_opened"
         private const val VIA_SHARE = "via_share_first_session"
 
@@ -375,6 +402,10 @@ object Funnel {
     fun notifOpened(kind: String) { tracker?.notifOpened(kind) }
     fun notifPermission(granted: Boolean, source: String) { tracker?.notifPermission(granted, source) }
     fun notifSetting(enabled: Boolean) { tracker?.notifSetting(enabled) }
+    fun recordTapped(source: String) { tracker?.recordTapped(source) }
+    fun micPermission(granted: Boolean) { tracker?.micPermission(granted) }
+    fun micSettingsOpened() { tracker?.micSettingsOpened() }
+    fun sampleOpened() { tracker?.sampleOpened() }
     fun shared(what: String) { tracker?.shared(what) }
     fun listenStarted(source: String) { tracker?.listenStarted(source) }
     fun listenCompleted(source: String) { tracker?.listenCompleted(source) }
