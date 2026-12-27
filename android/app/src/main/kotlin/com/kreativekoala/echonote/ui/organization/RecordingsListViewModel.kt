@@ -107,10 +107,12 @@ class RecordingsListViewModel @Inject constructor(
      * Same path as Share-to-app: size cap, decode check, cleanup on failure. A failure is sent once on [importFailures]
      * so the screen can say why; nothing is added to the list.
      */
-    fun importFile(uri: Uri) {
+    /** [onDone] gets the new recording's id, or null when the file could not be imported (main thread). */
+    fun importFile(uri: Uri, onDone: (String?) -> Unit = {}) {
         viewModelScope.launch {
             val outcome = importer.import(uri, 0)
             if (outcome is SharedAudioImporter.Outcome.Fail) _importFailures.send(outcome.failure)
+            onDone((outcome as? SharedAudioImporter.Outcome.Ok)?.recordingId)
         }
     }
 }

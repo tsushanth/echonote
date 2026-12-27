@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">நேரலை எழுத்துப்படி நிறுத்தப்பட்டது. பதிவு தொடரும்.</string>
     <string name="settings_live_transcript_title">பதிவு செய்யும்போது நேரலை எழுத்துப்படி</string>
     <string name="settings_live_transcript_subtitle">நீங்கள் பேசும்போதே சொற்களைக் காட்டும். பேட்டரி அதிகம் செலவாகும். உங்கள் மொழிக்கு வேகமான மாடல் தேவை (Android 10 அல்லது புதியது).</string>
+    <string name="settings_live_transcript_subtitle_v2">நீங்கள் பேசும்போதே சொற்களைக் காட்டும். பேட்டரி அதிகம் செலவாகும். வேகமான மாடலுடன் இணையமின்றி வேலை செய்யும், அல்லது Android 13 அல்லது புதியதில் உங்கள் தொலைபேசியின் இணையமற்ற பேச்சு அறிதலுடன் வேலை செய்யும்.</string>
 </resources>

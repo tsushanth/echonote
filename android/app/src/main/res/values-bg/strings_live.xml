@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Транскрипцията на живо спря. Записът продължава.</string>
     <string name="settings_live_transcript_title">Транскрипция на живо по време на запис</string>
     <string name="settings_live_transcript_subtitle">Показва думите, докато говорите. Използва повече батерия. Изисква модела Бърз за вашия език (Android 10 или по-нов).</string>
+    <string name="settings_live_transcript_subtitle_v2">Показва думите, докато говорите. Използва повече батерия. Работи офлайн с модела Бърз или на Android 13 или по-нов с офлайн разпознаване на речта на телефона ви.</string>
 </resources>

@@ -327,6 +327,14 @@ fun EchoNoteNavigation(
                         onRecordClick = { openRecorder(autoStart = false) },
                         onFirstRecordClick = { openRecorder(autoStart = true) },
                         onSampleClick = { showSample = true },
+                        // A file picked on the first-run screen opens like a saved recording, and its transcription starts on its own.
+                        onFirstRunImported = { id ->
+                            playerViewModel.openRecordingAt(id, null, autoPlay = false) {
+                                showRecycleBin = false; showFind = false; showFolderDetail = false
+                                showPlaybackScreen = true
+                                playerViewModel.autoTranscribe()
+                            }
+                        },
                         onRecordingClick = { recording ->
                             playerViewModel.loadRecording(recording)
                             showPlaybackScreen = true

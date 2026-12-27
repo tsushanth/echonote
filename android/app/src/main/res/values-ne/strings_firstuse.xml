@@ -10,4 +10,5 @@
     <string name="sample_line_3">बिहीबार आउन सक्छन् कि भनेर सोध्न म भोलि प्लम्बरलाई फोन गर्छु।</string>
     <string name="sample_line_4">बजेट अझै ठिक छ, करिब दुई सय कम खर्च भएको छ।</string>
     <string name="sample_line_5">अर्को भेट शुक्रबार दस बजे।</string>
+    <string name="firstrun_pick_file">अडियो फाइल छान्नुहोस्</string>
 </resources>

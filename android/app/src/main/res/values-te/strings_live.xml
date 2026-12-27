@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">ప్రత్యక్ష ట్రాన్స్‌క్రిప్ట్ ఆగిపోయింది. రికార్డింగ్ కొనసాగుతుంది.</string>
     <string name="settings_live_transcript_title">రికార్డింగ్ సమయంలో ప్రత్యక్ష ట్రాన్స్‌క్రిప్ట్</string>
     <string name="settings_live_transcript_subtitle">మీరు మాట్లాడుతుండగానే పదాలను చూపిస్తుంది. ఎక్కువ బ్యాటరీ ఉపయోగిస్తుంది. మీ భాషకు వేగవంతమైన మోడల్ అవసరం (Android 10 లేదా కొత్తది).</string>
+    <string name="settings_live_transcript_subtitle_v2">మీరు మాట్లాడుతుండగానే పదాలను చూపిస్తుంది. ఎక్కువ బ్యాటరీ ఉపయోగిస్తుంది. వేగవంతమైన మోడల్‌తో ఆఫ్‌లైన్‌లో పనిచేస్తుంది, లేదా Android 13 లేదా కొత్తదిలో మీ ఫోన్ ఆఫ్‌లైన్ స్పీచ్ గుర్తింపుతో పనిచేస్తుంది.</string>
 </resources>

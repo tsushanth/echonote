@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">ਲਾਈਵ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਰੁਕ ਗਈ। ਰਿਕਾਰਡਿੰਗ ਜਾਰੀ ਹੈ।</string>
     <string name="settings_live_transcript_title">ਰਿਕਾਰਡਿੰਗ ਦੌਰਾਨ ਲਾਈਵ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ</string>
     <string name="settings_live_transcript_subtitle">ਤੁਹਾਡੇ ਬੋਲਦੇ ਹੀ ਸ਼ਬਦ ਦਿਖਾਉਂਦਾ ਹੈ। ਬੈਟਰੀ ਵੱਧ ਵਰਤਦਾ ਹੈ। ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਲਈ ਤੇਜ਼ ਮਾਡਲ ਚਾਹੀਦਾ ਹੈ (Android 10 ਜਾਂ ਨਵਾਂ)।</string>
+    <string name="settings_live_transcript_subtitle_v2">ਤੁਹਾਡੇ ਬੋਲਦੇ ਹੀ ਸ਼ਬਦ ਦਿਖਾਉਂਦਾ ਹੈ। ਬੈਟਰੀ ਵੱਧ ਵਰਤਦਾ ਹੈ। ਤੇਜ਼ ਮਾਡਲ ਨਾਲ ਔਫਲਾਈਨ, ਜਾਂ Android 13 ਜਾਂ ਨਵੇਂ ਉੱਤੇ ਫ਼ੋਨ ਦੀ ਔਫਲਾਈਨ ਸਪੀਚ ਪਛਾਣ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ।</string>
 </resources>

@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">ການຖອດຄວາມສົດຢຸດແລ້ວ. ການບັນທຶກຍັງດຳເນີນຕໍ່.</string>
     <string name="settings_live_transcript_title">ຖອດຄວາມສົດໃນຂະນະບັນທຶກ</string>
     <string name="settings_live_transcript_subtitle">ສະແດງຄຳເວົ້າໃນຂະນະທີ່ທ່ານເວົ້າ. ໃຊ້ແບັດເຕີຣີຫຼາຍຂຶ້ນ. ຕ້ອງໃຊ້ໂມເດວແບບໄວສຳລັບພາສາຂອງທ່ານ (Android 10 ຫຼືໃໝ່ກວ່າ).</string>
+    <string name="settings_live_transcript_subtitle_v2">ສະແດງຄຳເວົ້າໃນຂະນະທີ່ທ່ານເວົ້າ. ໃຊ້ແບັດເຕີຣີຫຼາຍຂຶ້ນ. ເຮັດວຽກແບບອອບລາຍດ້ວຍໂມເດວແບບໄວສຳລັບພາສາຂອງທ່ານ ຫຼື ໃນ Android 13 ຫຼືໃໝ່ກວ່າ ດ້ວຍການຮັບຮູ້ສຽງແບບອອບລາຍຂອງໂທລະສັບທ່ານ.</string>
 </resources>

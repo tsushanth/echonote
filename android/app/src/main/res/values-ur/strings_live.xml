@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">لائیو ٹرانسکرپٹ رک گیا۔ ریکارڈنگ جاری ہے۔</string>
     <string name="settings_live_transcript_title">ریکارڈنگ کے دوران لائیو ٹرانسکرپٹ</string>
     <string name="settings_live_transcript_subtitle">بولتے وقت الفاظ دکھاتا ہے۔ زیادہ بیٹری استعمال ہوتی ہے۔ آپ کی زبان کے لیے تیز ماڈل درکار ہے (Android 10 یا نیا)۔</string>
+    <string name="settings_live_transcript_subtitle_v2">بولتے وقت الفاظ دکھاتا ہے۔ زیادہ بیٹری استعمال ہوتی ہے۔ تیز ماڈل کے ساتھ آف لائن کام کرتا ہے، یا Android 13 یا نئے ورژن پر فون کی آف لائن اسپیچ شناخت کے ساتھ کام کرتا ہے۔</string>
 </resources>

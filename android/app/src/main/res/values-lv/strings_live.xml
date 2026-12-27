@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Tiešraides atšifrējums apstājās. Ieraksts turpinās.</string>
     <string name="settings_live_transcript_title">Tiešraides atšifrējums ierakstīšanas laikā</string>
     <string name="settings_live_transcript_subtitle">Rāda vārdus, kamēr runājat. Izmanto vairāk akumulatora. Nepieciešams Ātrais modelis jūsu valodai (Android 10 vai jaunāks).</string>
+    <string name="settings_live_transcript_subtitle_v2">Rāda vārdus, kamēr runājat. Izmanto vairāk akumulatora. Darbojas bezsaistē ar Ātro modeli vai Android 13 vai jaunākā versijā ar tālruņa bezsaistes runas atpazīšanu.</string>
 </resources>

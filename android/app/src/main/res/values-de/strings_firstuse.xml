@@ -10,4 +10,5 @@
     <string name="sample_line_3">Ich ruf morgen den Klempner an und frag, ob er Donnerstag kommen kann.</string>
     <string name="sample_line_4">Das Budget passt noch, etwa zweihundert drunter.</string>
     <string name="sample_line_5">Nächste Besprechung ist Freitag um zehn.</string>
+    <string name="firstrun_pick_file">Audiodatei auswählen</string>
 </resources>

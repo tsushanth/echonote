@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">थेट ट्रान्सक्रिप्ट थांबले. रेकॉर्डिंग सुरू आहे.</string>
     <string name="settings_live_transcript_title">रेकॉर्डिंग करताना थेट ट्रान्सक्रिप्ट</string>
     <string name="settings_live_transcript_subtitle">तुम्ही बोलताना शब्द दाखवते. जास्त बॅटरी वापरते. तुमच्या भाषेसाठी जलद मॉडेल लागते (Android 10 किंवा नवीन).</string>
+    <string name="settings_live_transcript_subtitle_v2">तुम्ही बोलताना शब्द दाखवते. जास्त बॅटरी वापरते. जलद मॉडेलसह ऑफलाइन किंवा Android 13 किंवा नवीन आवृत्तीवर फोनच्या ऑफलाइन भाषण ओळखीसह काम करते.</string>
 </resources>

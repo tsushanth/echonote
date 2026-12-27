@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Түз транскрипция токтоду. Жаздыруу уланат.</string>
     <string name="settings_live_transcript_title">Жаздырып жатканда түз транскрипция</string>
     <string name="settings_live_transcript_subtitle">Сүйлөгөн сайын сөздөрдү көрсөтөт. Батареяны көбүрөөк тытат. Тилиңиз үчүн Ыкчам модель керек (Android 10 же жаңыраак).</string>
+    <string name="settings_live_transcript_subtitle_v2">Сүйлөгөн сайын сөздөрдү көрсөтөт. Батареяны көбүрөөк тытат. Тилиңиз үчүн Ыкчам модель менен оффлайн иштейт же Android 13 же жаңыраак версиясында телефонуңуздун оффлайн кеп таануусу менен.</string>
 </resources>

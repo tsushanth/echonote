@@ -10,4 +10,5 @@
     <string name="sample_line_3">Rytoj paskambinsiu santechnikui ir pasitikslinsiu, ar jis gali atvažiuoti ketvirtadienį.</string>
     <string name="sample_line_4">Biudžetas vis dar laikosi, apie du šimtus mažiau nei planuota.</string>
     <string name="sample_line_5">Kitas susitikimas penktadienį dešimtą.</string>
+    <string name="firstrun_pick_file">Pasirinkti garso failą</string>
 </resources>

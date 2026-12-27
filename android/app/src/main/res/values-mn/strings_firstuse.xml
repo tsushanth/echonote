@@ -10,4 +10,5 @@
     <string name="sample_line_3">Маргааш сантехникч рүү залгаж, пүрэв гарагт ирж чадах эсэхийг нь асууна.</string>
     <string name="sample_line_4">Төсөв төлөвлөсний дагуу явж байна, ойролцоогоор хоёр зуугаар бага зарцуулсан.</string>
     <string name="sample_line_5">Дараагийн уулзалт баасан гарагт арван цагт.</string>
+    <string name="firstrun_pick_file">Аудио файл сонгох</string>
 </resources>

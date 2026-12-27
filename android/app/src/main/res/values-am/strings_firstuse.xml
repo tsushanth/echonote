@@ -10,4 +10,5 @@
     <string name="sample_line_3">ነገ ለቧንቧ ሰራተኛው ደውዬ ሐሙስ መምጣት ይችል እንደሆነ አረጋግጣለሁ።</string>
     <string name="sample_line_4">በጀቱ አሁንም በእቅዱ መሰረት ነው፣ ሁለት መቶ ያህል ተርፏል።</string>
     <string name="sample_line_5">ቀጣዩ ግምገማ አርብ 10 ሰዓት ላይ ነው።</string>
+    <string name="firstrun_pick_file">የኦዲዮ ፋይል ይምረጡ</string>
 </resources>

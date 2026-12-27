@@ -10,4 +10,5 @@
     <string name="sample_line_3">Sutra ću nazvati vodoinstalatera da provjerim može li doći u četvrtak.</string>
     <string name="sample_line_4">Budžet je i dalje u okvirima, oko dvjesto ispod.</string>
     <string name="sample_line_5">Sljedeći dogovor je u petak u deset.</string>
+    <string name="firstrun_pick_file">Odaberi audio datoteku</string>
 </resources>

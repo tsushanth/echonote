@@ -10,4 +10,5 @@
     <string name="sample_line_3">Jutri pokličem vodovodarja, da preverim, ali lahko pride v četrtek.</string>
     <string name="sample_line_4">Proračun je še vedno v okvirih, okoli dvesto pod.</string>
     <string name="sample_line_5">Naslednji pregled je v petek ob desetih.</string>
+    <string name="firstrun_pick_file">Izberite zvočno datoteko</string>
 </resources>

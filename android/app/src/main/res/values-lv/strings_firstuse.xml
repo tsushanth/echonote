@@ -10,4 +10,5 @@
     <string name="sample_line_3">Rīt piezvanīšu santehniķim, lai pārliecinātos, vai viņš var atnākt ceturtdien.</string>
     <string name="sample_line_4">Budžets joprojām ir kārtībā, apmēram par divsimt mazāk nekā plānots.</string>
     <string name="sample_line_5">Nākamā tikšanās piektdien desmitos.</string>
+    <string name="firstrun_pick_file">Izvēlēties audio failu</string>
 </resources>

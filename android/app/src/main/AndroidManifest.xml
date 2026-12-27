@@ -25,6 +25,12 @@
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
+        <!-- 1.15.30: SpeechRecognizer.isOnDeviceRecognitionAvailable() resolves the recognizer service through the package
+             manager, which hides it without this (Android 11+ package visibility). Seen on a Pixel 9 (Android 17):
+             live words reported "no recognizer" with the recognizer installed. Voice search uses the same check. -->
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
     </queries>
 
     <application

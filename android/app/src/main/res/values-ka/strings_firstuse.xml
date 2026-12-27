@@ -10,4 +10,5 @@
     <string name="sample_line_3">ხვალ სანტექნიკოსს დავურეკავ და გავარკვევ, ხუთშაბათს თუ შეძლებს მოსვლას.</string>
     <string name="sample_line_4">ბიუჯეტი ჯერ კიდევ ნორმაშია, დაახლოებით ორასით ნაკლები დაგვიხარჯავს.</string>
     <string name="sample_line_5">შემდეგი შეხვედრა პარასკევს, ათ საათზეა.</string>
+    <string name="firstrun_pick_file">აირჩიეთ აუდიო ფაილი</string>
 </resources>

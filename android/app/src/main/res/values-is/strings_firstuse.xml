@@ -10,4 +10,5 @@
     <string name="sample_line_3">Ég hringi í píparann á morgun til að athuga hvort hann komist á fimmtudaginn.</string>
     <string name="sample_line_4">Fjárhagsáætlunin heldur enn, við erum um tvö hundruð undir.</string>
     <string name="sample_line_5">Næsti fundur er á föstudaginn klukkan tíu.</string>
+    <string name="firstrun_pick_file">Veldu hljóðskrá</string>
 </resources>

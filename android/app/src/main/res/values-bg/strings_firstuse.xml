@@ -10,4 +10,5 @@
     <string name="sample_line_3">Утре ще звънна на водопроводчика да проверя дали може да дойде в четвъртък.</string>
     <string name="sample_line_4">Бюджетът все още е в рамките, с около двеста по-малко.</string>
     <string name="sample_line_5">Следващата среща е в петък в десет.</string>
+    <string name="firstrun_pick_file">Избери аудиофайл</string>
 </resources>

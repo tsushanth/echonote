@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">La transcripció en directe s\'ha aturat. L\'enregistrament continua.</string>
     <string name="settings_live_transcript_title">Transcripció en directe durant l\'enregistrament</string>
     <string name="settings_live_transcript_subtitle">Mostra les paraules mentre parleu. Consumeix més bateria. Necessita el model Ràpid per al vostre idioma (Android 10 o posterior).</string>
+    <string name="settings_live_transcript_subtitle_v2">Mostra les paraules mentre parleu. Consumeix més bateria. Funciona sense connexió amb el model Ràpid, o a Android 13 o posterior amb el reconeixement de veu sense connexió del telèfon.</string>
 </resources>

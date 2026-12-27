@@ -10,4 +10,5 @@
     <string name="sample_line_3">พรุ่งนี้จะโทรหาช่างประปาเพื่อเช็กว่าเขามาวันพฤหัสได้ไหม</string>
     <string name="sample_line_4">งบยังเป็นไปตามแผน ต่ำกว่าประมาณสองร้อย</string>
     <string name="sample_line_5">นัดเช็กครั้งต่อไปคือวันศุกร์ สิบโมง</string>
+    <string name="firstrun_pick_file">เลือกไฟล์เสียง</string>
 </resources>

@@ -51,6 +51,15 @@ class AudioRecorderService @Inject constructor(
      */
     var onRecorderDied: (() -> Unit)? = null
 
+    /**
+     * True while Android feeds the recorder silence because another capture took priority (Android 10+ input sharing).
+     * Read-only; false when unknown. Live words use it to stop themselves at once if they ever cause it.
+     */
+    fun isSilencedBySystem(): Boolean {
+        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.Q) return false
+        return try { mediaRecorder?.activeRecordingConfiguration?.isClientSilenced == true } catch (_: Throwable) { false }
+    }
+
     private fun isFatal(what: Int) =
         what == MediaRecorder.MEDIA_RECORDER_ERROR_UNKNOWN || what == MediaRecorder.MEDIA_ERROR_SERVER_DIED
 

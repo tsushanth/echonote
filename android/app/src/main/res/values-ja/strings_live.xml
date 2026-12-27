@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">話している間に文字を表示します。電池の消費が増えます。お使いの言語の高速モデルが必要です(Android 10以降)。</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">この言語ではライブ表示の単語は利用できません。録音は停止したときに文字起こしされます。</string>
+    <string name="settings_live_transcript_subtitle_v2">話している間に文字を表示します。電池の消費が増えます。お使いの言語の高速モデルでオフラインで動作します。または Android 13 以降で、お使いの端末のオフライン音声認識を使用します。</string>
 </resources>

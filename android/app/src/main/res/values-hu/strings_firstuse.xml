@@ -10,4 +10,5 @@
     <string name="sample_line_3">Holnap felhívom a vízvezeték-szerelőt, hogy el tud-e jönni csütörtökön.</string>
     <string name="sample_line_4">A költségvetés még tartja magát, nagyjából kétszázzal alatta vagyunk.</string>
     <string name="sample_line_5">A következő egyeztetés pénteken tízkor lesz.</string>
+    <string name="firstrun_pick_file">Hangfájl kiválasztása</string>
 </resources>

@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Direkttranskriptionen stoppades. Inspelningen fortsätter.</string>
     <string name="settings_live_transcript_title">Direkttranskription under inspelning</string>
     <string name="settings_live_transcript_subtitle">Visar ord medan du talar. Använder mer batteri. Kräver modellen Snabb för ditt språk (Android 10 eller senare).</string>
+    <string name="settings_live_transcript_subtitle_v2">Visar ord medan du talar. Använder mer batteri. Fungerar offline med modellen Snabb, eller på Android 13 eller senare med telefonens offlineigenkänning av tal.</string>
 </resources>

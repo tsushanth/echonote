@@ -10,4 +10,5 @@
     <string name="sample_line_3">Jeg ringer til VVS\'eren i morgen for at høre, om han kan komme torsdag.</string>
     <string name="sample_line_4">Budgettet holder stadig, cirka to hundrede under.</string>
     <string name="sample_line_5">Næste opfølgning er fredag klokken ti.</string>
+    <string name="firstrun_pick_file">Vælg en lydfil</string>
 </resources>

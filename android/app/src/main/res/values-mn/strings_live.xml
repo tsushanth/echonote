@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Шууд бичвэр зогссон. Бичлэг үргэлжилнэ.</string>
     <string name="settings_live_transcript_title">Бичлэг хийх үеийн шууд бичвэр</string>
     <string name="settings_live_transcript_subtitle">Таныг ярихад үгсийг харуулна. Батерейг илүү их ашиглана. Таны хэлний Хурдан загвар хэрэгтэй (Android 10 буюу түүнээс шинэ).</string>
+    <string name="settings_live_transcript_subtitle_v2">Таныг ярихад үгсийг харуулна. Батерейг илүү их ашиглана. Хурдан загвараар офлайнаар эсвэл Android 13 ба түүнээс шинэ дээр утасны офлайн яриа танигчаар ажиллана.</string>
 </resources>

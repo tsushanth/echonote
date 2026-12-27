@@ -282,8 +282,9 @@ fun RecordingScreen(
                     Spacer(modifier = Modifier.height(120.dp))
                 }
 
-                // Live transcript (Settings switch, default off; nothing is added to the layout when off)
-                if (isRecording && liveEnabled) {
+                // Live transcript (Settings switch, ON for fresh installs of 1.15.30+; nothing is added to the layout when off
+                // or when no engine on this phone can give live words)
+                if (isRecording && liveEnabled && liveState.status != LiveStatus.NO_ENGINE) {
                     Spacer(modifier = Modifier.height(16.dp))
                     LiveTranscriptArea(liveState)
                 }
@@ -506,7 +507,7 @@ private fun LiveTranscriptArea(state: LiveTranscriptState) {
         LiveStatus.NOT_FOR_LANGUAGE -> stringResource(R.string.live_transcript_not_for_language)
         LiveStatus.STARTING -> stringResource(R.string.live_transcript_starting)
         LiveStatus.LISTENING -> if (state.text.isEmpty()) stringResource(R.string.live_transcript_listening) else null
-        LiveStatus.OFF -> null
+        LiveStatus.OFF, LiveStatus.NO_ENGINE -> null
     }
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
         Text(

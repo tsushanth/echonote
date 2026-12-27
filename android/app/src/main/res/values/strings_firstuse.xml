@@ -3,6 +3,8 @@
     <!-- First run (1.15.29): big Record button on the empty list and a bundled sample transcript. Wording approved by the owner 2026-12-26. -->
     <string name="firstrun_tap_to_record">Tap to record</string>
     <string name="firstrun_see_sample">See a sample transcript</string>
+    <!-- 1.15.30 activation push: approved by the owner 2026-12-27 (status item act-clearvoice-wording). -->
+    <string name="firstrun_pick_file">Pick an audio file</string>
     <string name="sample_title">Sample transcript</string>
     <string name="sample_note">This is an example. Your own recordings get a transcript like this one.</string>
     <string name="sample_record_own">Record your own</string>

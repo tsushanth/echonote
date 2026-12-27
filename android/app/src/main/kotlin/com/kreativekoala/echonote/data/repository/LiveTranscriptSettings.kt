@@ -20,12 +20,31 @@ class LiveTranscriptSettings @Inject constructor(
 ) {
     private val key = booleanPreferencesKey("enabled")
 
-    /** Default OFF. A read error counts as OFF. */
+    /** OFF until [seedDefault] has written a value (or the person flips the switch). A read error counts as OFF. */
     val enabled: Flow<Boolean> = context.liveDataStore.data
         .map { it[key] ?: false }
         .catch { emit(false) }
 
     suspend fun setEnabled(value: Boolean) {
         context.liveDataStore.edit { it[key] = value }
+    }
+
+    /**
+     * Activation push 1.15.30 (79): live words are ON for people who install this version or later, so the first recording
+     * shows words at once; everyone who installed earlier keeps what they had (OFF unless they switched it on).
+     * Writes once, only while no value is stored; a fresh install is one whose first install time equals its last update time.
+     */
+    suspend fun seedDefault() {
+        try {
+            val fresh = isFreshInstall(context)
+            context.liveDataStore.edit { if (it[key] == null) it[key] = fresh }
+        } catch (_: Throwable) {}
+    }
+
+    companion object {
+        fun isFreshInstall(context: Context): Boolean = try {
+            val info = context.packageManager.getPackageInfo(context.packageName, 0)
+            info.firstInstallTime == info.lastUpdateTime
+        } catch (_: Throwable) { false }
     }
 }

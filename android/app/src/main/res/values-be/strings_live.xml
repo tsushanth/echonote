@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Транскрыпцыя ў рэальным часе спынена. Запіс працягваецца.</string>
     <string name="settings_live_transcript_title">Транскрыпцыя ў рэальным часе падчас запісу</string>
     <string name="settings_live_transcript_subtitle">Паказвае словы падчас гаворкі. Расходуе больш зараду. Патрэбна Хуткая мадэль для вашай мовы (Android 10 або навейшая).</string>
+    <string name="settings_live_transcript_subtitle_v2">Паказвае словы падчас гаворкі. Расходуе больш зараду. Працуе аўтаномна з Хуткай мадэллю або на Android 13 і навейшых версіях з аўтаномным распазнаваннем мовы вашага тэлефона.</string>
 </resources>

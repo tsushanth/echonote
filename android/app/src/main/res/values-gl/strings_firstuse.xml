@@ -10,4 +10,5 @@
     <string name="sample_line_3">Mañá chamo ao fontaneiro para ver se pode vir o xoves.</string>
     <string name="sample_line_4">O orzamento segue ben, uns douscentos por debaixo.</string>
     <string name="sample_line_5">A próxima revisión é o venres ás dez.</string>
+    <string name="firstrun_pick_file">Escoller un ficheiro de audio</string>
 </resources>

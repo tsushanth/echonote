@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">Menampilkan kata saat Anda berbicara. Lebih boros baterai. Perlu model Cepat untuk bahasa Anda (Android 10 atau lebih baru).</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">Kata langsung tidak tersedia untuk bahasa ini. Rekaman Anda ditranskripsikan saat Anda berhenti.</string>
+    <string name="settings_live_transcript_subtitle_v2">Menampilkan kata saat Anda berbicara. Lebih boros baterai. Berfungsi offline dengan model Cepat, atau di Android 13 atau lebih baru dengan pengenalan ucapan offline ponsel Anda.</string>
 </resources>

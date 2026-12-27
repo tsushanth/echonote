@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">Показывает слова, пока вы говорите. Расходует больше заряда. Нужна быстрая модель для вашего языка (Android 10 или новее).</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">Слова в реальном времени недоступны для этого языка. Запись будет расшифрована, когда вы её остановите.</string>
+    <string name="settings_live_transcript_subtitle_v2">Показывает слова, пока вы говорите. Расходует больше заряда. Работает офлайн с быстрой моделью или на Android 13 и новее с офлайн-распознаванием речи телефона.</string>
 </resources>

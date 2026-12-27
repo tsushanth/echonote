@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">Affiche les mots pendant que vous parlez. Consomme plus de batterie. Nécessite le modèle Rapide de votre langue (Android 10 ou plus récent).</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">Les mots en direct ne sont pas disponibles pour cette langue. Votre enregistrement est transcrit à l\'arrêt.</string>
+    <string name="settings_live_transcript_subtitle_v2">Affiche les mots pendant que vous parlez. Consomme plus de batterie. Fonctionne hors ligne avec le modèle Rapide de votre langue, ou sur Android 13 ou plus récent avec la reconnaissance vocale hors ligne de votre téléphone.</string>
 </resources>

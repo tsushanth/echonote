@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">แสดงคำขณะที่คุณพูด ใช้แบตเตอรี่มากขึ้น ต้องมีโมเดลแบบเร็วของภาษาคุณ (Android 10 ขึ้นไป)</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">คำแบบสดไม่พร้อมใช้งานสำหรับภาษานี้ การบันทึกของคุณจะถูกถอดเสียงเมื่อคุณหยุด</string>
+    <string name="settings_live_transcript_subtitle_v2">แสดงคำขณะที่คุณพูด ใช้แบตเตอรี่มากขึ้น ทำงานแบบออฟไลน์ด้วยโมเดลแบบเร็ว หรือบน Android 13 ขึ้นไปด้วยการรู้จำเสียงพูดแบบออฟไลน์ของโทรศัพท์</string>
 </resources>

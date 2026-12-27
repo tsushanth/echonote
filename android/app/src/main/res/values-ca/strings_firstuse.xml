@@ -10,4 +10,5 @@
     <string name="sample_line_3">Demà trucaré al lampista per confirmar que pot venir dijous.</string>
     <string name="sample_line_4">El pressupost encara va bé, uns dos-cents per sota.</string>
     <string name="sample_line_5">La propera revisió és divendres a les deu.</string>
+    <string name="firstrun_pick_file">Tria un fitxer d\'àudio</string>
 </resources>

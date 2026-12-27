@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Direkte transkripsjon stoppet. Opptaket fortsetter.</string>
     <string name="settings_live_transcript_title">Direkte transkripsjon under opptak</string>
     <string name="settings_live_transcript_subtitle">Viser ord mens du snakker. Bruker mer batteri. Krever Rask-modellen for språket ditt (Android 10 eller nyere).</string>
+    <string name="settings_live_transcript_subtitle_v2">Viser ord mens du snakker. Bruker mer batteri. Fungerer offline med Rask-modellen, eller på Android 13 eller nyere med telefonens offline talegjenkjenning.</string>
 </resources>

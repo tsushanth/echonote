@@ -10,4 +10,5 @@
     <string name="sample_line_3">明日配管業者に電話して、木曜に来られるか確認する。</string>
     <string name="sample_line_4">予算は今のところ順調で、二百ほど下回ってる。</string>
     <string name="sample_line_5">次の打ち合わせは金曜の10時。</string>
+    <string name="firstrun_pick_file">音声ファイルを選択</string>
 </resources>

@@ -10,4 +10,5 @@
     <string name="sample_line_3">Ертең сантехникке қоңырау шалып, бейсенбіде келе алатынын нақтылаймын.</string>
     <string name="sample_line_4">Бюджет әлі жоспар бойынша, шамамен екі жүз үнемдеп отырмыз.</string>
     <string name="sample_line_5">Келесі кездесу жұма күні сағат онда.</string>
+    <string name="firstrun_pick_file">Аудио файлын таңдау</string>
 </resources>

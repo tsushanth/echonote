@@ -10,4 +10,5 @@
     <string name="sample_line_3">Jag ringer rörmokaren i morgon och kollar att han kan komma på torsdag.</string>
     <string name="sample_line_4">Budgeten håller fortfarande, ungefär tvåhundra under.</string>
     <string name="sample_line_5">Nästa avstämning är fredag klockan tio.</string>
+    <string name="firstrun_pick_file">Välj en ljudfil</string>
 </resources>

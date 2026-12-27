@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">တိုက်ရိုက်စာသား ရပ်သွားပါပြီ။ အသံသွင်းခြင်း ဆက်လုပ်နေပါသည်။</string>
     <string name="settings_live_transcript_title">အသံသွင်းနေစဉ် တိုက်ရိုက်စာသား</string>
     <string name="settings_live_transcript_subtitle">သင်ပြောသည်နှင့်အမျှ စကားလုံးများ ပြပေးသည်။ ဘက်ထရီ ပိုသုံးသည်။ သင့်ဘာသာစကားအတွက် မြန်ဆန်မော်ဒယ် လိုအပ်သည် (Android 10 သို့မဟုတ် ပိုအသစ်)။</string>
+    <string name="settings_live_transcript_subtitle_v2">သင်ပြောသည်နှင့်အမျှ စကားလုံးများ ပြပေးသည်။ ဘက်ထရီ ပိုသုံးသည်။ မြန်ဆန်မော်ဒယ်ဖြင့် အော့ဖ်လိုင်းအနေဖြင့် သို့မဟုတ် Android 13 သို့မဟုတ် ပိုအသစ်တွင် ဖုန်း၏ အော့ဖ်လိုင်း အသံမှတ်ခြင်းဖြင့် အလုပ်လုပ်သည်။</string>
 </resources>

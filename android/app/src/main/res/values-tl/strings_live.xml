@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">Ipinapakita ang mga salita habang nagsasalita ka. Mas malakas sa baterya. Kailangan ang Mabilis na model ng wika mo (Android 10 o mas bago).</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">Hindi available ang mga live na salita para sa wikang ito. Ita-transcribe ang recording mo kapag huminto ka.</string>
+    <string name="settings_live_transcript_subtitle_v2">Ipinapakita ang mga salita habang nagsasalita ka. Mas malakas sa baterya. Gumagana offline gamit ang Mabilis na model, o sa Android 13 o mas bago gamit ang offline speech recognition ng telepono mo.</string>
 </resources>

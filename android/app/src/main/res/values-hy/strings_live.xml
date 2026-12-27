@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Կենդանի տառադարձությունը կանգ առավ։ Ձայնագրությունը շարունակվում է։</string>
     <string name="settings_live_transcript_title">Կենդանի տառադարձություն ձայնագրելիս</string>
     <string name="settings_live_transcript_subtitle">Ցույց է տալիս բառերը, երբ խոսում եք։ Ավելի շատ մարտկոց է սպառում։ Անհրաժեշտ է ձեր լեզվի Արագ մոդելը (Android 10 կամ ավելի նոր)։</string>
+    <string name="settings_live_transcript_subtitle_v2">Ցույց է տալիս բառերը, երբ խոսում եք։ Ավելի շատ մարտկոց է սպառում։ Աշխատում է առանց ինտերնետի՝ ձեր լեզվի Արագ մոդելով, կամ Android 13 կամ ավելի նոր տարբերակում՝ հեռախոսի առանց ինտերնետի խոսքի ճանաչմամբ։</string>
 </resources>

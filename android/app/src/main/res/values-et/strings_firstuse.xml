@@ -10,4 +10,5 @@
     <string name="sample_line_3">Helistan homme torumehele ja uurin, kas ta saab neljapäeval tulla.</string>
     <string name="sample_line_4">Eelarve on ikka kontrolli all, umbes kakssada jääb üle.</string>
     <string name="sample_line_5">Järgmine kokkusaamine on reedel kell kümme.</string>
+    <string name="firstrun_pick_file">Vali helifail</string>
 </resources>

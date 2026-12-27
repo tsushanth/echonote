@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Transkript uživo je zaustavljen. Snimanje se nastavlja.</string>
     <string name="settings_live_transcript_title">Transkript uživo tijekom snimanja</string>
     <string name="settings_live_transcript_subtitle">Prikazuje riječi dok govorite. Troši više baterije. Zahtijeva brzi model za vaš jezik (Android 10 ili noviji).</string>
+    <string name="settings_live_transcript_subtitle_v2">Prikazuje riječi dok govorite. Troši više baterije. Radi offline s brzim modelom za vaš jezik ili na Androidu 13 ili noviji s offline prepoznavanjem govora vašeg telefona.</string>
 </resources>

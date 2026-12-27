@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">პირდაპირი ტრანსკრიპტი შეჩერდა. ჩაწერა გრძელდება.</string>
     <string name="settings_live_transcript_title">პირდაპირი ტრანსკრიპტი ჩაწერისას</string>
     <string name="settings_live_transcript_subtitle">აჩვენებს სიტყვებს საუბრისას. ხარჯავს მეტ ბატარეას. საჭიროა თქვენი ენის სწრაფი მოდელი (Android 10 ან უფრო new ახალი).</string>
+    <string name="settings_live_transcript_subtitle_v2">აჩვენებს სიტყვებს საუბრისას. ხარჯავს მეტ ბატარეას. მუშაობს ოფლაინ თქვენი ენის სწრაფი მოდელით, ან Android 13 ან უფრო ახალზე თქვენი ტელეფონის ოფლაინ მეტყველების ამოცნობით.</string>
 </resources>

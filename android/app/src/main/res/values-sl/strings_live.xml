@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Prepis v živo se je ustavil. Snemanje se nadaljuje.</string>
     <string name="settings_live_transcript_title">Prepis v živo med snemanjem</string>
     <string name="settings_live_transcript_subtitle">Prikaže besede med govorjenjem. Porabi več baterije. Potrebuje model Hitro za vaš jezik (Android 10 ali novejši).</string>
+    <string name="settings_live_transcript_subtitle_v2">Prikaže besede med govorjenjem. Porabi več baterije. Deluje brez povezave z modelom Hitro ali na Androidu 13 ali novejšem z brezpovezavnim prepoznavanjem govora v telefonu.</string>
 </resources>

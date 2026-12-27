@@ -10,4 +10,5 @@
     <string name="sample_line_3">Վաղը կզանգեմ սանտեխնիկին՝ ճշտելու, թե արդյոք նա կարող է գալ հինգշաբթի։</string>
     <string name="sample_line_4">Բյուջեն դեռ նախատեսվածի սահմաններում է, մոտ երկու հարյուրով պակաս ենք ծախսել։</string>
     <string name="sample_line_5">Հաջորդ քննարկումը ուրբաթ օրը ժամը տասին է։</string>
+    <string name="firstrun_pick_file">Ընտրել աուդիո ֆայլ</string>
 </resources>

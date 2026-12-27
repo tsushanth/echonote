@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Lewendige transkripsie het gestop. Opname gaan voort.</string>
     <string name="settings_live_transcript_title">Lewendige transkripsie tydens opname</string>
     <string name="settings_live_transcript_subtitle">Wys woorde terwyl jy praat. Gebruik meer battery. Vereis die Vinnig-model vir jou taal (Android 10 of nuwer).</string>
+    <string name="settings_live_transcript_subtitle_v2">Wys woorde terwyl jy praat. Gebruik meer battery. Werk vanlyn met die Vinnig-model, of op Android 13 of nuwer met jou foon se vanlyn spraakherkenning.</string>
 </resources>

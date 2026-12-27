@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Jonli transkript to\'xtadi. Yozib olish davom etadi.</string>
     <string name="settings_live_transcript_title">Yozib olish paytida jonli transkript</string>
     <string name="settings_live_transcript_subtitle">Gapirayotganingizda so\'zlarni ko\'rsatadi. Batareyani ko\'proq sarflaydi. Tilingiz uchun Tezkor model kerak (Android 10 yoki yangiroq).</string>
+    <string name="settings_live_transcript_subtitle_v2">Gapirayotganingizda so\'zlarni ko\'rsatadi. Batareyani ko\'proq sarflaydi. Tezkor model bilan oflaynda ishlaydi, yoki Android 13 yoki yangiroqda telefoningizning oflayn nutqni tanish funksiyasi bilan ishlaydi.</string>
 </resources>

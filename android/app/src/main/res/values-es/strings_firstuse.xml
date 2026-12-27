@@ -10,4 +10,5 @@
     <string name="sample_line_3">Mañana llamo al fontanero para ver si puede venir el jueves.</string>
     <string name="sample_line_4">El presupuesto sigue en orden, unos doscientos por debajo.</string>
     <string name="sample_line_5">La próxima revisión es el viernes a las diez.</string>
+    <string name="firstrun_pick_file">Elige un archivo de audio</string>
 </resources>

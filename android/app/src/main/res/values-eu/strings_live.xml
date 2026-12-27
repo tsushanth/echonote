@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Zuzeneko transkripzioa gelditu da. Grabaketak jarraitzen du.</string>
     <string name="settings_live_transcript_title">Zuzeneko transkripzioa grabatzean</string>
     <string name="settings_live_transcript_subtitle">Hitzak hitz egin ahala erakusten ditu. Bateria gehiago erabiltzen du. Zure hizkuntzarako Azkarra eredua behar du (Android 10 edo berriagoa).</string>
+    <string name="settings_live_transcript_subtitle_v2">Hitzak hitz egin ahala erakusten ditu. Bateria gehiago erabiltzen du. Azkarra eredua erabilita konexiorik gabe funtzionatzen du, edo Android 13 edo berriagoan telefonoaren konexiorik gabeko hizketa-ezagutzarekin.</string>
 </resources>
