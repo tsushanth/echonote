@@ -311,7 +311,7 @@ fun RecordingsListScreen(
             if (!isSelectionMode) FirstRunLanguageCard()
 
             if (recordings.isEmpty() && searchQuery.isEmpty()) {
-                // First run / empty list (1.15.25): one big Record button that starts recording at once, and a sample transcript.
+                // First run / empty list (1.15.29): one big Record button that starts recording at once, and a sample transcript.
                 BoxWithConstraints(
                     modifier = Modifier
                         .fillMaxSize()

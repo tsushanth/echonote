@@ -56,7 +56,7 @@ class FunnelTracker(
     fun recordingStarted() {
         if (once.firstTime("recording_started")) {
             sink.log("first_recording_started", languageParams())
-            // Their own first recording, after they had opened the sample transcript (1.15.25+).
+            // Their own first recording, after they had opened the sample transcript (1.15.29+).
             if (once.seen(SAMPLE_OPENED)) sink.log("first_recording_after_sample")
         }
         sink.log("recording_started")
@@ -109,7 +109,7 @@ class FunnelTracker(
     fun notifOpened(kind: String) = sink.log("notif_opened", mapOf("kind" to oneOf(kind, NOTIF_KINDS)))
     fun notifPermission(granted: Boolean, source: String) =
         sink.log("notif_permission", mapOf("result" to if (granted) "granted" else "denied", "source" to oneOf(source, NOTIF_SOURCES)))
-    // --- First run (1.15.25): big Record button on the empty list, mic asked on tap, sample transcript. ---
+    // --- First run (1.15.29): big Record button on the empty list, mic asked on tap, sample transcript. ---
 
     /** A Record button was tapped. [source]: `first_run` (big empty-list button), `list` (round button), `recorder`, `sample`. */
     fun recordTapped(source: String) = sink.log("record_tapped", mapOf("source" to oneOf(source, RECORD_SOURCES)))

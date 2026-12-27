@@ -27,7 +27,7 @@ Custom, sent from `service/Funnel.kt`:
 | `transcription_resumed` | that interrupted transcription was started again (once per recording) | none |
 | `first_share` / `share` | audio or transcript sent through the share sheet or export | `what`: `recording` or `transcript` |
 
-### First run (1.15.25)
+### First run (1.15.29)
 The empty list is one big Record button that opens the recorder and starts recording at once; the microphone is asked when Record is first tapped (no longer at launch); a bundled sample transcript opens from the empty list. Funnel: `first_open` (GA4 automatic) -> `record_tapped{first_run}` -> `first_mic_permission{granted}` -> `first_recording_started` -> `first_recording_completed`.
 
 | Event | When | Params |

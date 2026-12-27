@@ -50,7 +50,7 @@ class MainActivity : AppCompatActivity() {
         if (savedInstanceState == null) QuietApology.onColdStart(this) // decides once whether the empty-transcripts apology is owed
         // A transcription the system cut short (process killed) is started again, once per recording.
         if (savedInstanceState == null) transcriptionRunner.resumeInterrupted()
-        // No permission is asked at launch: the microphone is asked when Record is first tapped (RecordingScreen, 1.15.25),
+        // No permission is asked at launch: the microphone is asked when Record is first tapped (RecordingScreen, 1.15.29),
         // notifications when the first recording stops, location when place tagging is turned on.
         // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
         if (savedInstanceState == null) openRequest = intent?.toOpenRequest()

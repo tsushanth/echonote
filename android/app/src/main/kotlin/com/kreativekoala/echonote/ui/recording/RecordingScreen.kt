@@ -117,7 +117,7 @@ fun RecordingScreen(
         viewModel.startRecording()
     }
 
-    // The microphone is asked here, when Record is tapped, not at launch (1.15.25). A denial shows the dialog below, whose
+    // The microphone is asked here, when Record is tapped, not at launch (1.15.29). A denial shows the dialog below, whose
     // "Open Settings" button is the way back once the system stops asking.
     val micLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
         androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
