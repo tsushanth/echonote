@@ -1,5 +1,14 @@
 # Deployed to Google Play
 
+## 2026-12-27 00:35 PT Android 1.15.28 (77) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 15188017288398591409; read back: production holds only 1.15.28 (77) completed (replaces 76). Google review and storefront availability are separate.
+- Contents (#152, main `2f71602`): error-card engine offer button reads "Try with Accurate" / "Try with Fast" (owner-approved wording via the main session), new strings engine_offer_accurate / engine_offer_fast in all 75 locales; the repeat guard remembers whether the last counted failure was very quiet, so the stopped card (both engines failed twice) still shows "Try again with boost" (boosted runs are counted separately).
+- Built from detached main `2f71602`: `:app:testDebugUnitTest` + `:app:bundleRelease` passed; AAB signed with the upload key (jarsigner verified). R8 is off in this app's release config (unchanged).
+- Pixel 9 (.prtest 77 from main): silent M4A failed twice -> "Try with Accurate" under "Try again with boost"; two Accurate failures, then the 5th tap did not run and the card still showed "Try again with boost"; boost ran. App language German: "Mit Genau versuchen". prtest uninstalled.
+- Release note (en-US): "Improvements and fixes."
+- Rollback: build 1.15.27 from `1ce8799` with versionCode 79+ (78 is reserved) and commit it as completed.
+
 ## 2026-12-26 23:00 PT Android 1.15.27 (76) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 01305498195322628204 (release note added in edit 11592878663173673765); read back: production holds only 1.15.27 (76) completed (replaces 75). Google review and storefront availability are separate.
