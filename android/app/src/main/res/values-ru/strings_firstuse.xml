@@ -10,4 +10,5 @@
     <string name="sample_line_3">Завтра позвоню сантехнику, узнаю, сможет ли он прийти в четверг.</string>
     <string name="sample_line_4">В бюджет укладываемся, около двухсот ещё в запасе.</string>
     <string name="sample_line_5">Следующая сверка в пятницу в десять.</string>
+    <string name="firstrun_pick_file">Выбрать аудиофайл</string>
 </resources>

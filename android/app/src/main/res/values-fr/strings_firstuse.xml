@@ -10,4 +10,5 @@
     <string name="sample_line_3">J\'appelle le plombier demain pour vérifier qu\'il peut venir jeudi.</string>
     <string name="sample_line_4">Le budget tient toujours, environ deux cents en dessous.</string>
     <string name="sample_line_5">Prochain point vendredi à dix heures.</string>
+    <string name="firstrun_pick_file">Choisir un fichier audio</string>
 </resources>

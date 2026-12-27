@@ -335,8 +335,9 @@ fun RecordingsListScreen(
                     contentAlignment = Alignment.Center
                 ) {
                     // The button shrinks to keep the label and the sample link on screen when the first-run language card
-                    // (or a large font) takes the room; the column still scrolls as a last resort.
-                    val buttonSize = (maxHeight - 130.dp).coerceIn(72.dp, 120.dp)
+                    // (or a large font) takes the room; the column still scrolls as a last resort. The reserve covers
+                    // the label and both links (sample + "Pick an audio file", 1.15.30): about 190 dp below the button.
+                    val buttonSize = (maxHeight - 190.dp).coerceIn(56.dp, 120.dp)
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.verticalScroll(rememberScrollState())

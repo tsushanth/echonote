@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">የቀጥታ ቅጂ ጽሑፍ ቆሟል። ቀረጻው ይቀጥላል።</string>
     <string name="settings_live_transcript_title">በሚቀዱበት ጊዜ የቀጥታ ቅጂ ጽሑፍ</string>
     <string name="settings_live_transcript_subtitle">በሚናገሩበት ጊዜ ቃላትን ያሳያል። ብዙ ባትሪ ይጠቀማል። ለቋንቋዎ ፈጣን ሞዴል ያስፈልገዋል (Android 10 ወይም አዲስ)።</string>
+    <string name="settings_live_transcript_subtitle_v2">በሚናገሩበት ጊዜ ቃላትን ያሳያል። ብዙ ባትሪ ይጠቀማል። ከመስመር ውጭ በፈጣን ሞዴል ይሰራል፣ ወይም በAndroid 13 ወይም አዲስ ላይ በስልክዎ ከመስመር ውጭ የንግግር ማወቂያ ይሰራል።</string>
 </resources>

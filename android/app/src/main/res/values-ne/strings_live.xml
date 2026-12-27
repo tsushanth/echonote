@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">प्रत्यक्ष ट्रान्सक्रिप्ट रोकियो। रेकर्डिङ जारी रहन्छ।</string>
     <string name="settings_live_transcript_title">रेकर्डिङका बेला प्रत्यक्ष ट्रान्सक्रिप्ट</string>
     <string name="settings_live_transcript_subtitle">तपाईं बोल्दै गर्दा शब्दहरू देखाउँछ। बढी ब्याट्री खर्च हुन्छ। तपाईंको भाषाका लागि छिटो मोडेल चाहिन्छ (Android 10 वा नयाँ)।</string>
+    <string name="settings_live_transcript_subtitle_v2">तपाईं बोल्दै गर्दा शब्दहरू देखाउँछ। बढी ब्याट्री खर्च हुन्छ। छिटो मोडेलसहित अफलाइन, वा Android 13 वा नयाँमा फोनको अफलाइन बोली पहिचानसहित काम गर्छ।</string>
 </resources>

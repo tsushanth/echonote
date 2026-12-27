@@ -10,4 +10,5 @@
     <string name="sample_line_3">Утре ќе му се јавам на водоинсталатерот да проверам дали може да дојде во четврток.</string>
     <string name="sample_line_4">Буџетот сè уште е во ред, околу двесте помалку од планираното.</string>
     <string name="sample_line_5">Следната средба е во петок во десет.</string>
+    <string name="firstrun_pick_file">Избери аудио датотека</string>
 </resources>

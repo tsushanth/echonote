@@ -10,4 +10,5 @@
     <string name="sample_line_3">Эртең сантехникке чалып, бейшембиде келе алабы, билип алам.</string>
     <string name="sample_line_4">Бюджет дагы эле пландагыдай, болжол менен эки жүз үнөмдөп жатабыз.</string>
     <string name="sample_line_5">Кийинки жолугушуу жума күнү саат ондо.</string>
+    <string name="firstrun_pick_file">Аудио файлды тандоо</string>
 </resources>

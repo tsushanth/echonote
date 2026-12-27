@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Η ζωντανή μεταγραφή σταμάτησε. Η εγγραφή συνεχίζεται.</string>
     <string name="settings_live_transcript_title">Ζωντανή μεταγραφή κατά την εγγραφή</string>
     <string name="settings_live_transcript_subtitle">Εμφανίζει λέξεις καθώς μιλάτε. Καταναλώνει περισσότερη μπαταρία. Χρειάζεται το μοντέλο Γρήγορη για τη γλώσσα σας (Android 10 ή νεότερο).</string>
+    <string name="settings_live_transcript_subtitle_v2">Εμφανίζει λέξεις καθώς μιλάτε. Καταναλώνει περισσότερη μπαταρία. Λειτουργεί offline με το μοντέλο Γρήγορη ή σε Android 13 ή νεότερο με την εκτός σύνδεσης αναγνώριση ομιλίας του τηλεφώνου σας.</string>
 </resources>

@@ -10,4 +10,5 @@
     <string name="sample_line_3">我明天會打電話給水喉師傅，確認他星期四能否過來。</string>
     <string name="sample_line_4">預算仍在掌握之中，大約還省了二百。</string>
     <string name="sample_line_5">下次跟進是星期五十點。</string>
+    <string name="firstrun_pick_file">選擇音頻檔案</string>
 </resources>

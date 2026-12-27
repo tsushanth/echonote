@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Тікелей транскрипт тоқтады. Жазба жалғасады.</string>
     <string name="settings_live_transcript_title">Жазу кезіндегі тікелей транскрипт</string>
     <string name="settings_live_transcript_subtitle">Сөйлегенде сөздерді көрсетеді. Батареяны көбірек пайдаланады. Тіліңіз үшін Жылдам модель қажет (Android 10 немесе жаңарақ).</string>
+    <string name="settings_live_transcript_subtitle_v2">Сөйлегенде сөздерді көрсетеді. Батареяны көбірек пайдаланады. Тіліңіз үшін Жылдам модельмен офлайн жұмыс істейді, немесе Android 13 немесе жаңарақ нұсқада телефонның офлайн сөйлеуді тануымен.</string>
 </resources>

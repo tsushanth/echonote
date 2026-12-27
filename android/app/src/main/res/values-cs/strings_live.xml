@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Živý přepis se zastavil. Nahrávání pokračuje.</string>
     <string name="settings_live_transcript_title">Živý přepis během nahrávání</string>
     <string name="settings_live_transcript_subtitle">Zobrazuje slova při mluvení. Spotřebuje více baterie. Vyžaduje model Rychlý pro váš jazyk (Android 10 nebo novější).</string>
+    <string name="settings_live_transcript_subtitle_v2">Zobrazuje slova při mluvení. Spotřebuje více baterie. Funguje offline s modelem Rychlý nebo na Androidu 13 a novějším s offline rozpoznáváním řeči v telefonu.</string>
 </resources>

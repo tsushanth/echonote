@@ -8,6 +8,6 @@
     <string name="live_transcript_unavailable">Live transcript stopped. Recording continues.</string>
     <string name="settings_live_transcript_title">Live transcript while recording</string>
     <string name="settings_live_transcript_subtitle">Shows words as you speak. Uses more battery. Needs the Fast model for your language (Android 10 or newer).</string>
-    <!-- 1.15.30 activation push: PENDING owner approval (status item act-clearvoice-wording); translate after approval. -->
+    <!-- 1.15.30 activation push: approved by the owner 2026-12-27 (status item act-clearvoice-wording). -->
     <string name="settings_live_transcript_subtitle_v2">Shows words as you speak. Uses more battery. Works offline with the Fast model, or on Android 13+ with your phone\'s offline speech recognition.</string>
 </resources>

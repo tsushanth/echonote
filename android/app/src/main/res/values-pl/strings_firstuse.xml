@@ -10,4 +10,5 @@
     <string name="sample_line_3">Jutro zadzwonię do hydraulika i zapytam, czy może przyjść w czwartek.</string>
     <string name="sample_line_4">Mieścimy się w budżecie, jesteśmy jakieś dwieście na plusie.</string>
     <string name="sample_line_5">Następne spotkanie w piątek o dziesiątej.</string>
+    <string name="firstrun_pick_file">Wybierz plik audio</string>
 </resources>

@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Reaaliaikainen litteraatti pysähtyi. Äänitys jatkuu.</string>
     <string name="settings_live_transcript_title">Reaaliaikainen litteraatti äänityksen aikana</string>
     <string name="settings_live_transcript_subtitle">Näyttää sanat puhuessasi. Kuluttaa enemmän akkua. Tarvitsee kielesi Nopea-mallin (Android 10 tai uudempi).</string>
+    <string name="settings_live_transcript_subtitle_v2">Näyttää sanat puhuessasi. Kuluttaa enemmän akkua. Toimii offline Nopea-mallilla tai Android 13:sta uudemmissa laitteissa puhelimen offline-puheentunnistuksella.</string>
 </resources>

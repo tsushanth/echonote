@@ -10,4 +10,5 @@
     <string name="sample_line_3">Bihar iturginari deituko diot ostegunean etor daitekeen galdetzeko.</string>
     <string name="sample_line_4">Aurrekontua ondo doa oraindik, berrehun inguru gutxiago.</string>
     <string name="sample_line_5">Hurrengo bilera ostiralean da, hamarretan.</string>
+    <string name="firstrun_pick_file">Aukeratu audio-fitxategi bat</string>
 </resources>

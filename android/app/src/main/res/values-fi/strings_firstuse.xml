@@ -10,4 +10,5 @@
     <string name="sample_line_3">Soitan huomenna putkimiehelle ja varmistan, pääseekö hän torstaina.</string>
     <string name="sample_line_4">Budjetti pysyy yhä raameissa, noin kaksisataa alle.</string>
     <string name="sample_line_5">Seuraava palaveri on perjantaina kymmeneltä.</string>
+    <string name="firstrun_pick_file">Valitse äänitiedosto</string>
 </resources>

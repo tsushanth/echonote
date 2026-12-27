@@ -10,4 +10,5 @@
     <string name="sample_line_3">Domani chiamo l\'idraulico per sapere se può venire giovedì.</string>
     <string name="sample_line_4">Il budget è ancora in linea, siamo sotto di circa duecento.</string>
     <string name="sample_line_5">Il prossimo aggiornamento è venerdì alle dieci.</string>
+    <string name="firstrun_pick_file">Scegli un file audio</string>
 </resources>

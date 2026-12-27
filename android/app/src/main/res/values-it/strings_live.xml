@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">Mostra le parole mentre parli. Usa più batteria. Richiede il modello Veloce della tua lingua (Android 10 o successivo).</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">Le parole in tempo reale non sono disponibili per questa lingua. La registrazione viene trascritta quando la fermi.</string>
+    <string name="settings_live_transcript_subtitle_v2">Mostra le parole mentre parli. Usa più batteria. Funziona offline con il modello Veloce della tua lingua, o su Android 13 o successivo con il riconoscimento vocale offline del telefono.</string>
 </resources>

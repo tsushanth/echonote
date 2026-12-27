@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Canlı transkript dayandı. Yazı davam edir.</string>
     <string name="settings_live_transcript_title">Yazı zamanı canlı transkript</string>
     <string name="settings_live_transcript_subtitle">Danışdıqca sözləri göstərir. Daha çox batareya işlədir. Dilinizin Sürətli modeli lazımdır (Android 10 və ya daha yeni).</string>
+    <string name="settings_live_transcript_subtitle_v2">Danışdıqca sözləri göstərir. Daha çox batareya işlədir. Sürətli modellə oflayn işləyir, və ya Android 13 və daha yeni versiyada telefonunuzun oflayn nitq tanınması ilə.</string>
 </resources>

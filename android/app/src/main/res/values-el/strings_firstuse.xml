@@ -10,4 +10,5 @@
     <string name="sample_line_3">Θα πάρω τηλέφωνο τον υδραυλικό αύριο να δω αν μπορεί να έρθει την Πέμπτη.</string>
     <string name="sample_line_4">Ο προϋπολογισμός είναι ακόμα εντάξει, γύρω στα διακόσια κάτω.</string>
     <string name="sample_line_5">Το επόμενο ραντεβού είναι Παρασκευή στις δέκα.</string>
+    <string name="firstrun_pick_file">Επίλεξε ένα αρχείο ήχου</string>
 </resources>

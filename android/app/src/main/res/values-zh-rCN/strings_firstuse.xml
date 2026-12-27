@@ -10,4 +10,5 @@
     <string name="sample_line_3">我明天给水管工打电话，确认他周四能不能来。</string>
     <string name="sample_line_4">预算还在控制范围内，大概还省了两百。</string>
     <string name="sample_line_5">下次碰头是周五十点。</string>
+    <string name="firstrun_pick_file">选择音频文件</string>
 </resources>

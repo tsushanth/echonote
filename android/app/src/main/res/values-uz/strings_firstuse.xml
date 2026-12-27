@@ -10,4 +10,5 @@
     <string name="sample_line_3">Ertaga santexnikka qo‘ng‘iroq qilib, payshanba kuni kela oladimi, bilib olaman.</string>
     <string name="sample_line_4">Byudjet hali ham reja bo‘yicha, taxminan ikki yuzga kam.</string>
     <string name="sample_line_5">Keyingi uchrashuv juma kuni soat o‘nda.</string>
+    <string name="firstrun_pick_file">Audio fayl tanlang</string>
 </resources>

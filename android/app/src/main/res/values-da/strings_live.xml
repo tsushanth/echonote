@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Live-transskription er stoppet. Optagelsen fortsætter.</string>
     <string name="settings_live_transcript_title">Live-transskription under optagelse</string>
     <string name="settings_live_transcript_subtitle">Viser ord, mens du taler. Bruger mere batteri. Kræver Hurtig-modellen for dit sprog (Android 10 eller nyere).</string>
+    <string name="settings_live_transcript_subtitle_v2">Viser ord, mens du taler. Bruger mere batteri. Virker offline med Hurtig-modellen eller på Android 13 eller nyere med telefonens offline talegenkendelse.</string>
 </resources>

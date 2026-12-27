@@ -10,4 +10,5 @@
     <string name="sample_line_3">വ്യാഴാഴ്ച വരാൻ പറ്റുമോ എന്ന് ചോദിക്കാൻ നാളെ പ്ലംബറെ വിളിക്കാം.</string>
     <string name="sample_line_4">ബജറ്റ് ഇപ്പോഴും ശരിയായ വഴിക്കാണ്, ഏകദേശം ഇരുനൂറ് കുറവാണ് ചെലവായത്.</string>
     <string name="sample_line_5">അടുത്ത മീറ്റിംഗ് വെള്ളിയാഴ്ച പത്ത് മണിക്ക്.</string>
+    <string name="firstrun_pick_file">ഒരു ഓഡിയോ ഫയൽ തിരഞ്ഞെടുക്കുക</string>
 </resources>

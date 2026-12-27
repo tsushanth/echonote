@@ -10,4 +10,5 @@
     <string name="sample_line_3">목요일에 올 수 있는지 내일 배관공한테 전화해서 확인할게.</string>
     <string name="sample_line_4">예산은 아직 괜찮아, 이백 정도 덜 썼어.</string>
     <string name="sample_line_5">다음 점검은 금요일 10시야.</string>
+    <string name="firstrun_pick_file">오디오 파일 선택</string>
 </resources>

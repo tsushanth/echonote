@@ -10,4 +10,5 @@
     <string name="sample_line_3">Yarın tesisatçıyı arayıp perşembe gelebilir mi diye soracağım.</string>
     <string name="sample_line_4">Bütçe hâlâ yolunda, iki yüz kadar altındayız.</string>
     <string name="sample_line_5">Bir sonraki kontrol cuma saat onda.</string>
+    <string name="firstrun_pick_file">Bir ses dosyası seç</string>
 </resources>

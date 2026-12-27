@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">يعرض الكلمات أثناء حديثك. يستهلك مزيدًا من البطارية. يحتاج إلى النموذج السريع للغتك (Android 10 أو أحدث).</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">الكلمات المباشرة غير متاحة لهذه اللغة. يتم تحويل تسجيلك إلى نص عند إيقافه.</string>
+    <string name="settings_live_transcript_subtitle_v2">يعرض الكلمات أثناء حديثك. يستهلك مزيدًا من البطارية. يعمل دون اتصال بالنموذج السريع، أو على Android 13 أو أحدث باستخدام التعرف على الكلام دون اتصال في هاتفك.</string>
 </resources>

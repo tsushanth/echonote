@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">සජීවී පිටපත නතර විය. පටිගත කිරීම දිගටම සිදු වේ.</string>
     <string name="settings_live_transcript_title">පටිගත කරන අතරතුර සජීවී පිටපත</string>
     <string name="settings_live_transcript_subtitle">ඔබ කථා කරන විට වචන පෙන්වයි. බැටරිය වැඩියෙන් භාවිත කරයි. ඔබේ භාෂාව සඳහා වේගවත් ආකෘතිය අවශ්‍යයි (Android 10 හෝ ඊට නව).</string>
+    <string name="settings_live_transcript_subtitle_v2">ඔබ කථා කරන විට වචන පෙන්වයි. බැටරිය වැඩියෙන් භාවිත කරයි. වේගවත් ආකෘතිය සමඟ නොබැඳි ලෙස, හෝ Android 13 හෝ ඊට නව ජංගම දුරකථනයේ නොබැඳි කථන හඳුනාගැනීම සමඟ ක්‍රියා කරයි.</string>
 </resources>

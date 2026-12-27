@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">Zeigt Wörter beim Sprechen. Braucht mehr Akku. Benötigt das Schnell-Modell für deine Sprache (Android 10 oder neuer).</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">Live-Wörter sind für diese Sprache nicht verfügbar. Ihre Aufnahme wird transkribiert, wenn Sie stoppen.</string>
+    <string name="settings_live_transcript_subtitle_v2">Zeigt Wörter beim Sprechen. Braucht mehr Akku. Funktioniert offline mit dem Schnell-Modell oder auf Android 13 oder neuer mit der Offline-Spracherkennung deines Telefons.</string>
 </resources>

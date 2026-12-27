@@ -10,4 +10,5 @@
     <string name="sample_line_3">Ik bel morgen de loodgieter om te checken of hij donderdag kan komen.</string>
     <string name="sample_line_4">Het budget zit nog goed, ongeveer tweehonderd eronder.</string>
     <string name="sample_line_5">Volgende overleg is vrijdag om tien uur.</string>
+    <string name="firstrun_pick_file">Kies een audiobestand</string>
 </resources>

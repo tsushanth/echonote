@@ -10,4 +10,5 @@
     <string name="sample_line_3">Esok saya telefon tukang paip untuk pastikan dia boleh datang hari Khamis.</string>
     <string name="sample_line_4">Bajet masih ikut rancangan, jimat lebih kurang dua ratus.</string>
     <string name="sample_line_5">Perjumpaan seterusnya hari Jumaat pukul sepuluh.</string>
+    <string name="firstrun_pick_file">Pilih fail audio</string>
 </resources>

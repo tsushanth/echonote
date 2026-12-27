@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">A transcrición en directo detívose. A gravación continúa.</string>
     <string name="settings_live_transcript_title">Transcrición en directo durante a gravación</string>
     <string name="settings_live_transcript_subtitle">Mostra as palabras mentres falas. Usa máis batería. Necesita o modelo Rápido para o teu idioma (Android 10 ou posterior).</string>
+    <string name="settings_live_transcript_subtitle_v2">Mostra as palabras mentres falas. Usa máis batería. Funciona sen conexión co modelo Rápido para o teu idioma, ou en Android 13 ou posterior coa recoñecemento de voz sen conexión do teléfono.</string>
 </resources>

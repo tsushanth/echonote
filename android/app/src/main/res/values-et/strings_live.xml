@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Otsetranskriptsioon peatus. Salvestamine jätkub.</string>
     <string name="settings_live_transcript_title">Otsetranskriptsioon salvestamise ajal</string>
     <string name="settings_live_transcript_subtitle">Näitab sõnu rääkimise ajal. Kasutab rohkem akut. Vajab teie keele Kiiret mudelit (Android 10 või uuem).</string>
+    <string name="settings_live_transcript_subtitle_v2">Näitab sõnu rääkimise ajal. Kasutab rohkem akut. Töötab võrguühenduseta Kiire mudeliga või Android 13 või uuemal versioonil telefoni võrguühenduseta kõnetuvastusega.</string>
 </resources>

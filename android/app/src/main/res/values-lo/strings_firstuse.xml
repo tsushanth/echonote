@@ -10,4 +10,5 @@
     <string name="sample_line_3">ມື້ອື່ນຂ້ອຍຈະໂທຫາຊ່າງປະປາ ເພື່ອຖາມວ່າລາວມາໄດ້ວັນພະຫັດບໍ່.</string>
     <string name="sample_line_4">ງົບປະມານຍັງເປັນໄປຕາມແຜນ, ໃຊ້ໜ້ອຍກວ່າແຜນປະມານສອງຮ້ອຍ.</string>
     <string name="sample_line_5">ນັດກວດຄັ້ງຕໍ່ໄປແມ່ນວັນສຸກ ເວລາສິບໂມງ.</string>
+    <string name="firstrun_pick_file">ເລືອກໄຟລ໌ສຽງ</string>
 </resources>

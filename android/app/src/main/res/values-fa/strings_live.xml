@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">متن زنده متوقف شد. ضبط ادامه می‌یابد.</string>
     <string name="settings_live_transcript_title">متن زنده هنگام ضبط</string>
     <string name="settings_live_transcript_subtitle">کلمات را هم‌زمان با صحبت شما نشان می‌دهد. باتری بیشتری مصرف می‌کند. به مدل سریع زبان شما نیاز دارد (Android 10 یا جدیدتر).</string>
+    <string name="settings_live_transcript_subtitle_v2">کلمات را هم‌زمان با صحبت شما نشان می‌دهد. باتری بیشتری مصرف می‌کند. با مدل سریع به‌صورت آفلاین کار می‌کند، یا روی Android 13 یا جدیدتر با تشخیص گفتار آفلاین تلفن.</string>
 </resources>

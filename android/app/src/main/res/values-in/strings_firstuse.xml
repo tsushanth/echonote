@@ -10,4 +10,5 @@
     <string name="sample_line_3">Besok aku telepon tukang ledeng buat memastikan dia bisa datang hari Kamis.</string>
     <string name="sample_line_4">Anggarannya masih sesuai rencana, sisa sekitar dua ratus.</string>
     <string name="sample_line_5">Pertemuan berikutnya hari Jumat jam sepuluh.</string>
+    <string name="firstrun_pick_file">Pilih file audio</string>
 </resources>

@@ -10,4 +10,5 @@
     <string name="sample_line_3">কাল প্লাম্বারকে ফোন করে দেখব সে বৃহস্পতিবার আসতে পারবে কিনা।</string>
     <string name="sample_line_4">বাজেট এখনও ঠিকঠাক আছে, প্রায় দুশো কম খরচ হয়েছে।</string>
     <string name="sample_line_5">পরের মিটিং শুক্রবার দশটায়।</string>
+    <string name="firstrun_pick_file">একটি অডিও ফাইল বাছুন</string>
 </resources>

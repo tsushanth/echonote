@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">തത്സമയ ട്രാൻസ്ക്രിപ്റ്റ് നിലച്ചു. റെക്കോർഡിംഗ് തുടരുന്നു.</string>
     <string name="settings_live_transcript_title">റെക്കോർഡ് ചെയ്യുമ്പോൾ തത്സമയ ട്രാൻസ്ക്രിപ്റ്റ്</string>
     <string name="settings_live_transcript_subtitle">നിങ്ങൾ സംസാരിക്കുമ്പോൾ വാക്കുകൾ കാണിക്കുന്നു. കൂടുതൽ ബാറ്ററി ഉപയോഗിക്കും. നിങ്ങളുടെ ഭാഷയ്ക്ക് വേഗത മോഡൽ ആവശ്യമാണ് (Android 10 അല്ലെങ്കിൽ പുതിയത്).</string>
+    <string name="settings_live_transcript_subtitle_v2">നിങ്ങൾ സംസാരിക്കുമ്പോൾ വാക്കുകൾ കാണിക്കുന്നു. കൂടുതൽ ബാറ്ററി ഉപയോഗിക്കും. വേഗത മോഡൽ ഉപയോഗിച്ച് ഓഫ്‌ലൈനായോ Android 13 അല്ലെങ്കിൽ പുതിയതിൽ ഫോണിന്റെ ഓഫ്‌ലൈൻ സംഭാഷണ തിരിച്ചറിയൽ ഉപയോഗിച്ചോ പ്രവർത്തിക്കുന്നു.</string>
 </resources>

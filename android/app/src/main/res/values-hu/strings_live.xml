@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Az élő átirat leállt. A felvétel folytatódik.</string>
     <string name="settings_live_transcript_title">Élő átirat felvétel közben</string>
     <string name="settings_live_transcript_subtitle">Beszéd közben megjeleníti a szavakat. Több akkumulátort használ. A nyelvedhez a Gyors modell szükséges (Android 10 vagy újabb).</string>
+    <string name="settings_live_transcript_subtitle_v2">Beszéd közben megjeleníti a szavakat. Több akkumulátort használ. Működik offline a Gyors modellel, vagy Android 13 vagy újabb rendszeren a telefon offline beszédfelismerésével.</string>
 </resources>

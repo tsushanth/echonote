@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Manukuu ya moja kwa moja yamesimama. Kurekodi kunaendelea.</string>
     <string name="settings_live_transcript_title">Manukuu ya moja kwa moja wakati wa kurekodi</string>
     <string name="settings_live_transcript_subtitle">Huonyesha maneno unapozungumza. Hutumia betri zaidi. Inahitaji modeli ya Haraka ya lugha yako (Android 10 au mpya zaidi).</string>
+    <string name="settings_live_transcript_subtitle_v2">Huonyesha maneno unapozungumza. Hutumia betri zaidi. Hufanya kazi nje ya mtandao kwa modeli ya Haraka, au kwenye Android 13 au mpya zaidi kwa utambuzi wa sauti wa simu yako nje ya mtandao.</string>
 </resources>

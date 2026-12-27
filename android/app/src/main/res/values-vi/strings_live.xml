@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">Hiển thị chữ khi bạn nói. Tốn pin hơn. Cần mô hình Nhanh cho ngôn ngữ của bạn (Android 10 trở lên).</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">Từ hiển thị trực tiếp không khả dụng cho ngôn ngữ này. Bản ghi âm sẽ được chép lời khi bạn dừng.</string>
+    <string name="settings_live_transcript_subtitle_v2">Hiển thị chữ khi bạn nói. Tốn pin hơn. Hoạt động ngoại tuyến với mô hình Nhanh, hoặc trên Android 13 trở lên với nhận dạng giọng nói ngoại tuyến của điện thoại.</string>
 </resources>

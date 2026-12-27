@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Umbhalo bukhoma umisiwe. Ukuqopha kuyaqhubeka.</string>
     <string name="settings_live_transcript_title">Umbhalo bukhoma ngenkathi uqopha</string>
     <string name="settings_live_transcript_subtitle">Ibonisa amazwi njengoba ukhuluma. Isebenzisa ibhethri eliningi. Idinga imodeli Esheshayo yolimi lwakho (Android 10 noma entsha).</string>
+    <string name="settings_live_transcript_subtitle_v2">Ibonisa amazwi njengoba ukhuluma. Isebenzisa ibhethri eliningi. Isebenza ngaphandle kwe-inthanethi nemodeli Esheshayo, noma ku-Android 13 noma entsha nokuqonda kwenkulumo okungaxhunyiwe kwefoni yakho.</string>
 </resources>

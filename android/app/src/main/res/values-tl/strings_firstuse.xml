@@ -10,4 +10,5 @@
     <string name="sample_line_3">Tatawagan ko bukas ang tubero para malaman kung makakapunta siya sa Huwebes.</string>
     <string name="sample_line_4">Pasok pa rin sa budget, mga dalawandaan ang tipid.</string>
     <string name="sample_line_5">Ang susunod na check-in ay sa Biyernes nang alas-diyes.</string>
+    <string name="firstrun_pick_file">Pumili ng audio file</string>
 </resources>

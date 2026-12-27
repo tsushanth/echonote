@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">बोलते समय शब्द दिखाता है। ज़्यादा बैटरी लगती है। आपकी भाषा के तेज़ मॉडल की ज़रूरत है (Android 10 या नया)।</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">इस भाषा के लिए लाइव शब्द उपलब्ध नहीं हैं। आपकी रिकॉर्डिंग रोकने पर ट्रांसक्राइब की जाती है।</string>
+    <string name="settings_live_transcript_subtitle_v2">बोलते समय शब्द दिखाता है। ज़्यादा बैटरी लगती है। अपनी भाषा के तेज़ मॉडल से ऑफ़लाइन काम करता है, या Android 13 या नए पर अपने फ़ोन की ऑफ़लाइन स्पीच पहचान से।</string>
 </resources>

@@ -10,4 +10,5 @@
     <string name="sample_line_3">ថ្ងៃស្អែកខ្ញុំនឹងទូរស័ព្ទទៅជាងទឹក ដើម្បីសួរថាគាត់អាចមកថ្ងៃព្រហស្បតិ៍បានទេ។</string>
     <string name="sample_line_4">ថវិកានៅតែតាមគម្រោង ចំណាយតិចជាងគម្រោងប្រហែលពីររយ។</string>
     <string name="sample_line_5">ការជួបពិនិត្យបន្ទាប់គឺថ្ងៃសុក្រ ម៉ោងដប់។</string>
+    <string name="firstrun_pick_file">ជ្រើសរើសឯកសារសំឡេង</string>
 </resources>

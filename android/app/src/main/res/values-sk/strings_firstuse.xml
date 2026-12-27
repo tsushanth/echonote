@@ -10,4 +10,5 @@
     <string name="sample_line_3">Zajtra zavolám inštalatérovi, či môže prísť vo štvrtok.</string>
     <string name="sample_line_4">Rozpočet stále sedí, sme asi o dvesto pod.</string>
     <string name="sample_line_5">Ďalšia kontrola je v piatok o desiatej.</string>
+    <string name="firstrun_pick_file">Vybrať zvukový súbor</string>
 </resources>

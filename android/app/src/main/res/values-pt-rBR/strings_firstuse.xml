@@ -10,4 +10,5 @@
     <string name="sample_line_3">Vou ligar pro encanador amanhã pra ver se ele pode vir na quinta.</string>
     <string name="sample_line_4">O orçamento continua dentro do previsto, sobrando uns duzentos.</string>
     <string name="sample_line_5">A próxima conversa é sexta às dez.</string>
+    <string name="firstrun_pick_file">Escolha um arquivo de áudio</string>
 </resources>

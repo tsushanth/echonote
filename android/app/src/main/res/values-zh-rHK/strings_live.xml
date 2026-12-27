@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">在你説話時顯示文字。更耗電。需要所用語言的快速模型(Android 10 或更高版本)。</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">此語言不支持實時顯示文字。停止錄音後會進行轉寫。</string>
+    <string name="settings_live_transcript_subtitle_v2">在你説話時顯示文字。更耗電。可用快速模型離線運行，或在 Android 13 或更高版本上使用手機的離線語音辨識。</string>
 </resources>

@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">Розшифровку наживо зупинено. Запис триває.</string>
     <string name="settings_live_transcript_title">Розшифровка наживо під час запису</string>
     <string name="settings_live_transcript_subtitle">Показує слова, поки ви говорите. Витрачає більше заряду. Потрібна модель Швидкий для вашої мови (Android 10 або новіший).</string>
+    <string name="settings_live_transcript_subtitle_v2">Показує слова, поки ви говорите. Витрачає більше заряду. Працює офлайн з моделлю Швидкий або на Android 13 або новішому з офлайн-розпізнаванням мовлення телефона.</string>
 </resources>

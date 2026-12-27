@@ -9,4 +9,5 @@
     <string name="settings_live_transcript_subtitle">Pokazuje słowa, gdy mówisz. Zużywa więcej baterii. Wymaga modelu Szybki dla Twojego języka (Android 10 lub nowszy).</string>
     <!-- Machine translation, needs native-speaker review. -->
     <string name="live_transcript_not_for_language">Słowa na żywo nie są dostępne dla tego języka. Nagranie zostanie przepisane po zatrzymaniu.</string>
+    <string name="settings_live_transcript_subtitle_v2">Pokazuje słowa, gdy mówisz. Zużywa więcej baterii. Działa offline z modelem Szybki lub na Androidzie 13 i nowszym z rozpoznawaniem mowy offline w telefonie.</string>
 </resources>

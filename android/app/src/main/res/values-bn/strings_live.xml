@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">লাইভ ট্রান্সক্রিপ্ট বন্ধ হয়েছে। রেকর্ডিং চলতে থাকবে।</string>
     <string name="settings_live_transcript_title">রেকর্ডিংয়ের সময় লাইভ ট্রান্সক্রিপ্ট</string>
     <string name="settings_live_transcript_subtitle">আপনি বলার সঙ্গে সঙ্গে শব্দ দেখায়। বেশি ব্যাটারি লাগে। আপনার ভাষার জন্য দ্রুত মডেল দরকার (Android 10 বা নতুন)।</string>
+    <string name="settings_live_transcript_subtitle_v2">আপনি বলার সঙ্গে সঙ্গে শব্দ দেখায়। বেশি ব্যাটারি লাগে। দ্রুত মডেলের মাধ্যমে অফলাইনে কাজ করে, অথবা Android 13 বা নতুনে ফোনের অফলাইন স্পিচ রিকগনিশনের মাধ্যমে।</string>
 </resources>

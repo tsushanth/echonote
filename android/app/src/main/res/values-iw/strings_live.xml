@@ -9,4 +9,5 @@
     <string name="live_transcript_unavailable">התמלול החי הופסק. ההקלטה נמשכת.</string>
     <string name="settings_live_transcript_title">תמלול חי בזמן הקלטה</string>
     <string name="settings_live_transcript_subtitle">מציג מילים בזמן שאתם מדברים. צורך יותר סוללה. דורש את המודל המהיר לשפה שלכם (Android 10 ומעלה).</string>
+    <string name="settings_live_transcript_subtitle_v2">מציג מילים בזמן שאתם מדברים. צורך יותר סוללה. עובד ללא חיבור עם המודל המהיר לשפה שלכם, או ב-Android 13 ומעלה עם זיהוי הדיבור הלא מקוון של הטלפון.</string>
 </resources>
