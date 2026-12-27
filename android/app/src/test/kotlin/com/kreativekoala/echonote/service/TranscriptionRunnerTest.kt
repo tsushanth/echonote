@@ -267,6 +267,21 @@ class TranscriptionRepeatTest {
         assertEquals("No speech detected in this recording", outcomes[4].message)
     }
 
+    @Test fun aStoppedVeryQuietFileStillOffersBoost() = runTest {
+        coEvery { service.transcribe(any(), any(), any()) } answers {
+            engines += thirdArg<TranscriptionEngine?>()
+            TranscriptionResult.Error("We could not hear enough speech.", quiet = true, code = "quiet", content = true)
+        }
+        val r = runner()
+        val outcomes = mutableListOf<TranscriptionRunner.Outcome.Failed>()
+        backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { r.outcomes.collect { outcomes += it as TranscriptionRunner.Outcome.Failed } }
+        repeat(5) { r.start("r") }
+        assertEquals(4, engines.size) // 5th tap did not run
+        assertTrue(outcomes[4].quiet) // but the card still offers "Try again with boost"
+        r.start("r", boost = true) // boosted runs are counted separately, so boost still runs
+        assertEquals(5, engines.size)
+    }
+
     @Test fun transientFailuresAreNotCounted() = runTest {
         coEvery { service.transcribe(any(), any(), any()) } answers {
             engines += thirdArg<TranscriptionEngine?>()
@@ -302,6 +317,17 @@ class RepeatGuardTest {
         h.clear("b")
         assertEquals(0, h.count("b", TranscriptionEngine.FAST, "ENGLISH", false))
         assertNull(h.lastMessage("b"))
+    }
+
+    @Test fun remembersWhetherTheLastFailureWasQuiet() {
+        val g = RepeatGuard(MapStore(), version = "1")
+        g.recordFailure("a", TranscriptionEngine.FAST, "ENGLISH", false, "q", quiet = true)
+        assertTrue(g.lastQuiet("a"))
+        g.recordFailure("a", TranscriptionEngine.ACCURATE, "ENGLISH", false, "n", quiet = false)
+        assertFalse(g.lastQuiet("a"))
+        g.recordFailure("a", TranscriptionEngine.ACCURATE, "ENGLISH", false, "q", quiet = true)
+        g.clear("a")
+        assertFalse(g.lastQuiet("a"))
     }
 }
 

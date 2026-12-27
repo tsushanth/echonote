@@ -167,7 +167,9 @@ class TranscriptionRunner @Inject constructor(
                 engine = other
             } else {
                 Funnel.transcriptionRepeatStopped()
-                _outcomes.emit(Outcome.Failed(rec.id, repeats.lastMessage(rec.id) ?: context.getString(com.kreativekoala.echonote.R.string.err_no_speech), quiet = false))
+                // A very quiet file can still be tried with boost (boosted runs are counted separately), so keep that button.
+                val quiet = !req.boost && repeats.lastQuiet(rec.id)
+                _outcomes.emit(Outcome.Failed(rec.id, repeats.lastMessage(rec.id) ?: context.getString(com.kreativekoala.echonote.R.string.err_no_speech), quiet = quiet))
                 return
             }
         }
@@ -181,7 +183,7 @@ class TranscriptionRunner @Inject constructor(
                 Funnel.transcriptionFailed(result.message, result.code)
                 if (SharedAudio.isSharedIn(File(rec.fileUri).name)) Funnel.shareTranscriptionFailed(result.message, result.code)
                 reportError()
-                if (result.content) repeats.recordFailure(rec.id, engine, language, req.boost, result.message)
+                if (result.content) repeats.recordFailure(rec.id, engine, language, req.boost, result.message, result.quiet)
                 val offer = if (repeats.exhausted(rec.id, engine, language, req.boost)) {
                     transcriptionService.otherEngine(engine)?.takeUnless { repeats.exhausted(rec.id, it, language, req.boost) }
                 } else null
@@ -271,7 +273,7 @@ class TranscriptionRunner @Inject constructor(
 class RepeatGuard(private val store: PendingTranscription.Store, private val version: String = com.kreativekoala.echonote.BuildConfig.VERSION_NAME) {
     private fun load(): MutableMap<String, Int> {
         if (store.get(KEY_VERSION) != version) {
-            store.put(KEY_COUNTS, null); store.put(KEY_MESSAGES, null); store.put(KEY_VERSION, version)
+            store.put(KEY_COUNTS, null); store.put(KEY_MESSAGES, null); store.put(KEY_QUIET, null); store.put(KEY_VERSION, version)
         }
         return store.get(KEY_COUNTS).orEmpty().split('\n').mapNotNull { line ->
             val i = line.lastIndexOf('=')
@@ -290,7 +292,7 @@ class RepeatGuard(private val store: PendingTranscription.Store, private val ver
     fun exhausted(id: String, engine: TranscriptionEngine, language: String, boost: Boolean): Boolean = count(id, engine, language, boost) >= LIMIT
 
     @Synchronized
-    fun recordFailure(id: String, engine: TranscriptionEngine, language: String, boost: Boolean, message: String) {
+    fun recordFailure(id: String, engine: TranscriptionEngine, language: String, boost: Boolean, message: String, quiet: Boolean = false) {
         val map = load()
         val k = key(id, engine, language, boost)
         val n = (map.remove(k) ?: 0) + 1
@@ -298,6 +300,17 @@ class RepeatGuard(private val store: PendingTranscription.Store, private val ver
         save(map)
         val messages = messages().apply { remove(id); put(id, message.replace('\n', ' ').replace('\t', ' ')) }
         store.put(KEY_MESSAGES, messages.entries.toList().takeLast(MAX_ENTRIES).joinToString("\n") { "${it.key}\t${it.value}" })
+        val q = quietIds().apply { remove(id); if (quiet) add(id) }
+        store.put(KEY_QUIET, q.toList().takeLast(MAX_ENTRIES).joinToString("\n"))
+    }
+
+    /** Whether the last counted failure of [id] was the "very quiet" kind (the player then offers boost). */
+    @Synchronized
+    fun lastQuiet(id: String): Boolean = id in quietIds()
+
+    private fun quietIds(): LinkedHashSet<String> {
+        load()
+        return store.get(KEY_QUIET).orEmpty().split('\n').filter { it.isNotEmpty() }.toCollection(LinkedHashSet())
     }
 
     @Synchronized
@@ -311,6 +324,8 @@ class RepeatGuard(private val store: PendingTranscription.Store, private val ver
         if (messages.remove(id) != null) {
             store.put(KEY_MESSAGES, messages.entries.joinToString("\n") { "${it.key}\t${it.value}" })
         }
+        val q = quietIds()
+        if (q.remove(id)) store.put(KEY_QUIET, q.joinToString("\n"))
     }
 
     private fun messages(): LinkedHashMap<String, String> {
@@ -327,6 +342,7 @@ class RepeatGuard(private val store: PendingTranscription.Store, private val ver
         private const val KEY_COUNTS = "repeat_counts"
         private const val KEY_MESSAGES = "repeat_messages"
         private const val KEY_VERSION = "repeat_version"
+        private const val KEY_QUIET = "repeat_quiet"
     }
 }
 
