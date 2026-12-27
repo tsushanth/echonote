@@ -39,4 +39,18 @@ class OrganisationEventsTest {
         )
     }
 
+    @Test fun editorOutcomesCarryOnlyClosedLabels() {
+        val s = Sink(); val t = FunnelTracker(s, Once())
+        t.editorSaved("plain")
+        t.editorSaveFailed("paragraph", "write")
+        t.editorSaveFailed("paragraph", "SQLiteFullException: database or disk is full")
+        assertEquals(
+            listOf(
+                "editor_saved" to mapOf("kind" to "plain"),
+                "editor_save_fail" to mapOf("kind" to "paragraph", "reason" to "write"),
+                "editor_save_fail" to mapOf("kind" to "paragraph", "reason" to "other"),
+            ),
+            s.events
+        )
+    }
 }

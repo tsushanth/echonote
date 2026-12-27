@@ -73,6 +73,8 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         // The ONE Enjoy listener (a second setEventListener call would replace it): analytics plus the id-free daily counters
         // (feedback/RatingCounters.kt, app_lifecycle.prompt_counters).
         com.kreativekoala.echonote.feedback.RatingCounters.init(this)
+        // Feature outcome counters step.<name> (feedback/FeatureEvents.kt, app_lifecycle.prompt_counters), same key and rules.
+        com.kreativekoala.echonote.feedback.FeatureEvents.init(this)
         com.kreativekoala.enjoy.Enjoy.setEventListener { name, params ->
             Funnel.rating(name, params)
             com.kreativekoala.echonote.feedback.RatingCounters.onEnjoy(name, params)
