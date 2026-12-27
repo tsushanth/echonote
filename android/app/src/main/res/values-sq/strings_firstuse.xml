@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Prek për të regjistruar</string>
+    <string name="firstrun_see_sample">Shiko një shembull transkriptimi</string>
+    <string name="sample_title">Shembull transkriptimi</string>
+    <string name="sample_note">Ky është një shembull. Regjistrimet e tua marrin një transkriptim si ky.</string>
+    <string name="sample_record_own">Regjistro tëndin</string>
+    <string name="sample_line_1">Mirë, një përmbledhje e shpejtë e planit të sotëm.</string>
+    <string name="sample_line_2">Pllakat vijnë të martën, kështu që montuesi fillon të mërkurën në mëngjes.</string>
+    <string name="sample_line_3">Nesër do t\'i telefonoj hidraulikut të shoh nëse mund të vijë të enjten.</string>
+    <string name="sample_line_4">Buxheti është ende në rregull, rreth dyqind më pak.</string>
+    <string name="sample_line_5">Kontrolli tjetër është të premten në orën dhjetë.</string>
+</resources>

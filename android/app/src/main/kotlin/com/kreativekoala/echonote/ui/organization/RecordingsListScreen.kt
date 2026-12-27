@@ -38,6 +38,8 @@ import com.kreativekoala.echonote.ui.components.lip
 import com.kreativekoala.echonote.ui.settings.FirstRunLanguageCard
 import com.kreativekoala.echonote.ui.theme.*
 import java.io.File
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable
@@ -48,6 +50,9 @@ fun RecordingsListScreen(
     onMoveToFolder: (Recording, String?) -> Unit = { _, _ -> },
     onRecycleBinClick: () -> Unit = {},
     onSearchTranscripts: () -> Unit = {},
+    /** The big first-run Record button: opens the recorder and starts recording at once. */
+    onFirstRecordClick: () -> Unit = onRecordClick,
+    onSampleClick: () -> Unit = {},
     viewModel: RecordingsListViewModel = hiltViewModel()
 ) {
     val recordings by viewModel.recordings.collectAsState()
@@ -234,7 +239,8 @@ fun RecordingsListScreen(
                             )
                         }
                     }
-                    Box(modifier = Modifier.padding(bottom = 4.dp)) {
+                    // On the empty list the big centred Record button is the one to tap; a second red button would compete with it.
+                    if (recordings.isNotEmpty() || searchQuery.isNotEmpty()) Box(modifier = Modifier.padding(bottom = 4.dp)) {
                         Box(
                             modifier = Modifier
                                 .size(64.dp)
@@ -244,6 +250,7 @@ fun RecordingsListScreen(
                                 .then(
                                     Modifier.combinedClickable(
                                         onClick = {
+                                            com.kreativekoala.echonote.service.Funnel.recordTapped("list")
                                             if (viewModel.canCreateRecording()) onRecordClick()
                                         }
                                     )
@@ -303,8 +310,57 @@ fun RecordingsListScreen(
 
             if (!isSelectionMode) FirstRunLanguageCard()
 
-            if (recordings.isEmpty()) {
-                // Empty state
+            if (recordings.isEmpty() && searchQuery.isEmpty()) {
+                // First run / empty list (1.15.29): one big Record button that starts recording at once, and a sample transcript.
+                BoxWithConstraints(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(horizontal = 32.dp, vertical = 8.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    // The button shrinks to keep the label and the sample link on screen when the first-run language card
+                    // (or a large font) takes the room; the column still scrolls as a last resort.
+                    val buttonSize = (maxHeight - 130.dp).coerceIn(72.dp, 120.dp)
+                    Column(
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        modifier = Modifier.verticalScroll(rememberScrollState())
+                    ) {
+                        Box(modifier = Modifier.padding(top = 4.dp, bottom = 6.dp)) {
+                            Box(
+                                modifier = Modifier
+                                    .size(buttonSize)
+                                    .lip(CircleShape, color = EchoTheme.colors.recordWash, depth = 6.dp)
+                                    .clip(CircleShape)
+                                    .background(EchoTheme.colors.record)
+                                    .combinedClickable(onClick = {
+                                        com.kreativekoala.echonote.service.Funnel.recordTapped("first_run")
+                                        if (viewModel.canCreateRecording()) onFirstRecordClick()
+                                    }),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Icon(
+                                    Icons.Default.Mic,
+                                    contentDescription = stringResource(R.string.recordings_record),
+                                    tint = Color.White,
+                                    modifier = Modifier.size(buttonSize * 0.45f)
+                                )
+                            }
+                        }
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Text(
+                            text = stringResource(R.string.firstrun_tap_to_record),
+                            style = MaterialTheme.typography.headlineMedium,
+                            color = MaterialTheme.colorScheme.onSurface,
+                            textAlign = TextAlign.Center
+                        )
+                        Spacer(modifier = Modifier.height(4.dp))
+                        TextButton(onClick = onSampleClick) {
+                            Text(stringResource(R.string.firstrun_see_sample))
+                        }
+                    }
+                }
+            } else if (recordings.isEmpty()) {
+                // No search results
                 Box(
                     modifier = Modifier
                         .fillMaxSize()
@@ -312,31 +368,14 @@ fun RecordingsListScreen(
                     contentAlignment = Alignment.Center
                 ) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Box(
-                            modifier = Modifier
-                                .size(88.dp)
-                                .clip(CircleShape)
-                                .background(MaterialTheme.colorScheme.surfaceVariant),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Icon(
-                                Icons.Default.Mic,
-                                contentDescription = null,
-                                modifier = Modifier.size(40.dp),
-                                tint = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-                        Spacer(modifier = Modifier.height(20.dp))
                         Text(
-                            text = if (searchQuery.isNotEmpty()) stringResource(R.string.recordings_no_results)
-                            else stringResource(R.string.recordings_no_recordings),
+                            text = stringResource(R.string.recordings_no_results),
                             style = MaterialTheme.typography.headlineMedium,
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         Spacer(modifier = Modifier.height(8.dp))
                         Text(
-                            text = if (searchQuery.isNotEmpty()) stringResource(R.string.recordings_try_different_search)
-                            else stringResource(R.string.recordings_tap_to_start),
+                            text = stringResource(R.string.recordings_try_different_search),
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             textAlign = TextAlign.Center

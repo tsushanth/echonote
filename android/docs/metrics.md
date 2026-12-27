@@ -27,6 +27,17 @@ Custom, sent from `service/Funnel.kt`:
 | `transcription_resumed` | that interrupted transcription was started again (once per recording) | none |
 | `first_share` / `share` | audio or transcript sent through the share sheet or export | `what`: `recording` or `transcript` |
 
+### First run (1.15.29)
+The empty list is one big Record button that opens the recorder and starts recording at once; the microphone is asked when Record is first tapped (no longer at launch); a bundled sample transcript opens from the empty list. Funnel: `first_open` (GA4 automatic) -> `record_tapped{first_run}` -> `first_mic_permission{granted}` -> `first_recording_started` -> `first_recording_completed`.
+
+| Event | When | Params |
+|---|---|---|
+| `record_tapped` | a Record button was tapped | `source`: `first_run` (big empty-list button), `list` (round button), `recorder` (record button inside the recorder), `sample` ("Record your own" on the sample) |
+| `first_mic_permission` / `mic_permission` | the answer to the microphone question (first one once per install) | `result`: `granted` or `denied` |
+| `mic_settings_opened` | "Open Settings" in the microphone dialog (the way back after a denial) | none |
+| `first_sample_opened` / `sample_opened` | the bundled sample transcript was opened (never a recording, never counted as one) | none |
+| `first_recording_after_sample` | their own first recording started after they had opened the sample | none |
+
 ### Listen, Find, Ask (1.12.0)
 
 All on-device features. Params are whitelisted in `FunnelTracker`; anything outside the list is sent as `other`.

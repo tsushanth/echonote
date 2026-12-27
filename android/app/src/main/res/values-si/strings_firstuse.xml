@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">පටිගත කිරීමට තට්ටු කරන්න</string>
+    <string name="firstrun_see_sample">නියැදි පිටපතක් බලන්න</string>
+    <string name="sample_title">නියැදි පිටපත</string>
+    <string name="sample_note">මෙය උදාහරණයකි. ඔබේ පටිගත කිරීම්වලටත් මෙවැනි පිටපතක් ලැබේ.</string>
+    <string name="sample_record_own">ඔබේම එකක් පටිගත කරන්න</string>
+    <string name="sample_line_1">හරි, අද සැලැස්ම ගැන කෙටි සාරාංශයක්.</string>
+    <string name="sample_line_2">ටයිල් අඟහරුවාදා එනවා, ඒ නිසා සවි කරන කෙනා බදාදා උදේ පටන් ගන්නවා.</string>
+    <string name="sample_line_3">හෙට බට කාර්මිකයාට කතා කරලා බ්‍රහස්පතින්දා එන්න පුළුවන්ද කියලා බලන්නම්.</string>
+    <string name="sample_line_4">අයවැය තාම හරියට යනවා, දෙසීයක් විතර අඩුවෙන්.</string>
+    <string name="sample_line_5">ඊළඟ හමුව සිකුරාදා දහයට.</string>
+</resources>

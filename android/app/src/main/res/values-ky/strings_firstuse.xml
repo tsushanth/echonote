@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Жаздыруу үчүн басыңыз</string>
+    <string name="firstrun_see_sample">Транскрипциянын үлгүсүн көрүү</string>
+    <string name="sample_title">Транскрипциянын үлгүсү</string>
+    <string name="sample_note">Бул мисал. Өз жазууларыңыз да ушундай транскрипция алат.</string>
+    <string name="sample_record_own">Өзүңүз жаздырыңыз</string>
+    <string name="sample_line_1">Макул, бүгүнкү пландын кыскача жыйынтыгы.</string>
+    <string name="sample_line_2">Плиткалар шейшембиде келет, ошондуктан уста шаршемби күнү эртең менен баштайт.</string>
+    <string name="sample_line_3">Эртең сантехникке чалып, бейшембиде келе алабы, билип алам.</string>
+    <string name="sample_line_4">Бюджет дагы эле пландагыдай, болжол менен эки жүз үнөмдөп жатабыз.</string>
+    <string name="sample_line_5">Кийинки жолугушуу жума күнү саат ондо.</string>
+</resources>

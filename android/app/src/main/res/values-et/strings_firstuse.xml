@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Puuduta salvestamiseks</string>
+    <string name="firstrun_see_sample">Vaata näidistranskriptsiooni</string>
+    <string name="sample_title">Näidistranskriptsioon</string>
+    <string name="sample_note">See on näide. Sinu enda salvestised saavad samasuguse transkriptsiooni.</string>
+    <string name="sample_record_own">Salvesta ise</string>
+    <string name="sample_line_1">Okei, kiire kokkuvõte tänasest plaanist.</string>
+    <string name="sample_line_2">Plaadid tulevad teisipäeval, nii et plaatija alustab kolmapäeva hommikul.</string>
+    <string name="sample_line_3">Helistan homme torumehele ja uurin, kas ta saab neljapäeval tulla.</string>
+    <string name="sample_line_4">Eelarve on ikka kontrolli all, umbes kakssada jääb üle.</string>
+    <string name="sample_line_5">Järgmine kokkusaamine on reedel kell kümme.</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Palieskite, kad įrašytumėte</string>
+    <string name="firstrun_see_sample">Peržiūrėti transkripcijos pavyzdį</string>
+    <string name="sample_title">Transkripcijos pavyzdys</string>
+    <string name="sample_note">Tai pavyzdys. Jūsų įrašams bus sukurta panaši transkripcija.</string>
+    <string name="sample_record_own">Įrašyti savo</string>
+    <string name="sample_line_1">Gerai, trumpai apie šiandienos planą.</string>
+    <string name="sample_line_2">Plytelės atvažiuoja antradienį, tai meistras pradeda trečiadienio rytą.</string>
+    <string name="sample_line_3">Rytoj paskambinsiu santechnikui ir pasitikslinsiu, ar jis gali atvažiuoti ketvirtadienį.</string>
+    <string name="sample_line_4">Biudžetas vis dar laikosi, apie du šimtus mažiau nei planuota.</string>
+    <string name="sample_line_5">Kitas susitikimas penktadienį dešimtą.</string>
+</resources>

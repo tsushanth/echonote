@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Atinge pentru a înregistra</string>
+    <string name="firstrun_see_sample">Vezi un exemplu de transcriere</string>
+    <string name="sample_title">Exemplu de transcriere</string>
+    <string name="sample_note">Acesta este un exemplu. Înregistrările tale vor avea o transcriere ca aceasta.</string>
+    <string name="sample_record_own">Înregistrează și tu</string>
+    <string name="sample_line_1">Bun, un rezumat rapid al planului de azi.</string>
+    <string name="sample_line_2">Faianța vine marți, deci meseriașul începe miercuri dimineață.</string>
+    <string name="sample_line_3">Îl sun mâine pe instalator să văd dacă poate veni joi.</string>
+    <string name="sample_line_4">Bugetul e în continuare în grafic, cam cu două sute sub.</string>
+    <string name="sample_line_5">Următoarea discuție e vineri la zece.</string>
+</resources>

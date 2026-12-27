@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Tapnite za snemanje</string>
+    <string name="firstrun_see_sample">Ogled vzorčnega prepisa</string>
+    <string name="sample_title">Vzorčni prepis</string>
+    <string name="sample_note">To je primer. Vaši posnetki dobijo prepis, kot je ta.</string>
+    <string name="sample_record_own">Posnemite svojega</string>
+    <string name="sample_line_1">Dobro, hiter povzetek današnjega načrta.</string>
+    <string name="sample_line_2">Ploščice pridejo v torek, zato polagalec začne v sredo zjutraj.</string>
+    <string name="sample_line_3">Jutri pokličem vodovodarja, da preverim, ali lahko pride v četrtek.</string>
+    <string name="sample_line_4">Proračun je še vedno v okvirih, okoli dvesto pod.</string>
+    <string name="sample_line_5">Naslednji pregled je v petek ob desetih.</string>
+</resources>

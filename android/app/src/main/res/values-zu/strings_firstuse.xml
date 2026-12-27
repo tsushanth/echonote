@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Thepha ukuze uqophe</string>
+    <string name="firstrun_see_sample">Bona isibonelo sombhalo</string>
+    <string name="sample_title">Isibonelo sombhalo</string>
+    <string name="sample_note">Lesi yisibonelo. Okuqoshiwe kwakho kuthola umbhalo onjengalona.</string>
+    <string name="sample_record_own">Qopha okwakho</string>
+    <string name="sample_line_1">Kulungile, ukubuyekeza okusheshayo kohlelo lwanamuhla.</string>
+    <string name="sample_line_2">Amathayili afika ngoLwesibili, ngakho ufundi uqala ngoLwesithathu ekuseni.</string>
+    <string name="sample_line_3">Ngizoshayela umpompi kusasa ngibone ukuthi angafika yini ngoLwesine.</string>
+    <string name="sample_line_4">Isabelomali sisahamba kahle, singaphansi ngamakhulu amabili cishe.</string>
+    <string name="sample_line_5">Ukuhlola okulandelayo kungoLwesihlanu ngehora leshumi.</string>
+</resources>

@@ -1,9 +1,6 @@
 package com.kreativekoala.echonote
 
-import android.Manifest
-import android.content.pm.PackageManager
 import android.content.Intent
-import android.os.Build
 import android.os.Bundle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -22,8 +19,6 @@ import com.kreativekoala.echonote.ui.navigation.OpenRequest
 import androidx.appcompat.app.AppCompatActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.activity.result.contract.ActivityResultContracts
-import androidx.core.content.ContextCompat
 import com.kreativekoala.echonote.ui.navigation.EchoNoteNavigation
 import com.kreativekoala.echonote.ui.theme.EchoNoteTheme
 import com.kreativekoala.ratingkit.RatingKit
@@ -34,10 +29,6 @@ class MainActivity : AppCompatActivity() {
 
     @Inject lateinit var recordingRepository: RecordingRepository
     @Inject lateinit var transcriptionRunner: com.kreativekoala.echonote.service.TranscriptionRunner
-
-    private val permissionLauncher = registerForActivityResult(
-        ActivityResultContracts.RequestMultiplePermissions()
-    ) { _ -> }
 
     /** What the share target just added; the navigation shows it, then clears this. */
     private var openRequest by mutableStateOf<OpenRequest?>(null)
@@ -59,7 +50,8 @@ class MainActivity : AppCompatActivity() {
         if (savedInstanceState == null) QuietApology.onColdStart(this) // decides once whether the empty-transcripts apology is owed
         // A transcription the system cut short (process killed) is started again, once per recording.
         if (savedInstanceState == null) transcriptionRunner.resumeInterrupted()
-        requestPermissionsIfNeeded()
+        // No permission is asked at launch: the microphone is asked when Record is first tapped (RecordingScreen, 1.15.29),
+        // notifications when the first recording stops, location when place tagging is turned on.
         // After a rotation or a process restart the old intent is still here; only a fresh launch may open a recording.
         if (savedInstanceState == null) openRequest = intent?.toOpenRequest()
         if (savedInstanceState == null) com.kreativekoala.echonote.service.TranscriptNotifier.onLaunchIntent(intent)
@@ -96,23 +88,5 @@ class MainActivity : AppCompatActivity() {
         const val EXTRA_OPEN_LIST = "com.kreativekoala.echonote.OPEN_LIST"
         /** Set by the home-screen widget's "Tap to record": open the recorder straight away. */
         const val EXTRA_START_RECORDING = "com.kreativekoala.echonote.START_RECORDING"
-    }
-
-    private fun requestPermissionsIfNeeded() {
-        val permissions = mutableListOf<String>()
-
-        if (ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO)
-            != PackageManager.PERMISSION_GRANTED
-        ) {
-            permissions.add(Manifest.permission.RECORD_AUDIO)
-        }
-
-        // Location is not asked for here: Settings asks for it when the user turns on place tagging.
-
-        // Notifications are not asked for here: the app asks when the first recording stops (RecordingScreen, owner 2026-12-25).
-
-        if (permissions.isNotEmpty()) {
-            permissionLauncher.launch(permissions.toTypedArray())
-        }
     }
 }

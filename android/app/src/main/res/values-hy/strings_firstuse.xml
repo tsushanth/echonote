@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Հպեք՝ ձայնագրելու համար</string>
+    <string name="firstrun_see_sample">Դիտել սղագրության օրինակ</string>
+    <string name="sample_title">Սղագրության օրինակ</string>
+    <string name="sample_note">Սա օրինակ է։ Ձեր ձայնագրությունները նույնպես կստանան նման սղագրություն։</string>
+    <string name="sample_record_own">Ձայնագրեք ձերը</string>
+    <string name="sample_line_1">Լավ, կարճ ամփոփեմ այսօրվա պլանը։</string>
+    <string name="sample_line_2">Սալիկները կգան երեքշաբթի, այնպես որ վարպետը կսկսի չորեքշաբթի առավոտյան։</string>
+    <string name="sample_line_3">Վաղը կզանգեմ սանտեխնիկին՝ ճշտելու, թե արդյոք նա կարող է գալ հինգշաբթի։</string>
+    <string name="sample_line_4">Բյուջեն դեռ նախատեսվածի սահմաններում է, մոտ երկու հարյուրով պակաս ենք ծախսել։</string>
+    <string name="sample_line_5">Հաջորդ քննարկումը ուրբաթ օրը ժամը տասին է։</string>
+</resources>

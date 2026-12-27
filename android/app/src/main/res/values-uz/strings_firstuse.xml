@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Yozib olish uchun bosing</string>
+    <string name="firstrun_see_sample">Namuna matnni ko‘rish</string>
+    <string name="sample_title">Namuna matn</string>
+    <string name="sample_note">Bu namuna. Sizning yozuvlaringiz ham shunday matnga aylanadi.</string>
+    <string name="sample_record_own">O‘zingiz yozib oling</string>
+    <string name="sample_line_1">Xo‘sh, bugungi rejani qisqacha takrorlaymiz.</string>
+    <string name="sample_line_2">Kafellar seshanba kuni keladi, shuning uchun usta chorshanba ertalab boshlaydi.</string>
+    <string name="sample_line_3">Ertaga santexnikka qo‘ng‘iroq qilib, payshanba kuni kela oladimi, bilib olaman.</string>
+    <string name="sample_line_4">Byudjet hali ham reja bo‘yicha, taxminan ikki yuzga kam.</string>
+    <string name="sample_line_5">Keyingi uchrashuv juma kuni soat o‘nda.</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">အသံဖမ်းရန် တို့ပါ</string>
+    <string name="firstrun_see_sample">နမူနာ စာသားမှတ်တမ်းကို ကြည့်ရန်</string>
+    <string name="sample_title">နမူနာ စာသားမှတ်တမ်း</string>
+    <string name="sample_note">ဤသည်မှာ နမူနာဖြစ်သည်။ သင့်အသံဖမ်းချက်များအတွက်လည်း ဤကဲ့သို့ စာသားမှတ်တမ်း ရရှိပါမည်။</string>
+    <string name="sample_record_own">ကိုယ်တိုင် အသံဖမ်းရန်</string>
+    <string name="sample_line_1">အိုကေ၊ ဒီနေ့ အစီအစဉ်ကို အတိုချုပ် ပြန်ပြောမယ်။</string>
+    <string name="sample_line_2">ကြွေပြားတွေက အင်္ဂါနေ့ ရောက်မှာဆိုတော့ ဆရာက ဗုဒ္ဓဟူးနေ့ မနက် စလုပ်မယ်။</string>
+    <string name="sample_line_3">ကြာသပတေးနေ့ လာနိုင်မလား မေးဖို့ မနက်ဖြန် ပိုက်ဆရာကို ဖုန်းဆက်မယ်။</string>
+    <string name="sample_line_4">ဘတ်ဂျက်က အစီအစဉ်အတိုင်းပဲ၊ နှစ်ရာလောက် လျော့သုံးထားတယ်။</string>
+    <string name="sample_line_5">နောက်တစ်ကြိမ် ဆွေးနွေးမှုက သောကြာနေ့ ဆယ်နာရီ။</string>
+</resources>

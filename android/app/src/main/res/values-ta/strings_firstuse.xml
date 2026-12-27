@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">பதிவுசெய்ய தட்டவும்</string>
+    <string name="firstrun_see_sample">மாதிரி எழுத்துப்படியைப் பார்க்கவும்</string>
+    <string name="sample_title">மாதிரி எழுத்துப்படி</string>
+    <string name="sample_note">இது ஒரு உதாரணம். உங்கள் பதிவுகளுக்கும் இதுபோன்ற எழுத்துப்படி கிடைக்கும்.</string>
+    <string name="sample_record_own">உங்களுடையதைப் பதிவுசெய்யவும்</string>
+    <string name="sample_line_1">சரி, இன்றைய திட்டத்தின் சுருக்கம்.</string>
+    <string name="sample_line_2">டைல்ஸ் செவ்வாய்க்கிழமை வருகிறது, அதனால் பொருத்துபவர் புதன்கிழமை காலை வேலையைத் தொடங்குவார்.</string>
+    <string name="sample_line_3">வியாழக்கிழமை வர முடியுமா என்று கேட்க நாளை பிளம்பருக்கு போன் செய்கிறேன்.</string>
+    <string name="sample_line_4">பட்ஜெட் இன்னும் சரியாகவே இருக்கிறது, சுமார் இருநூறு குறைவாக.</string>
+    <string name="sample_line_5">அடுத்த சந்திப்பு வெள்ளிக்கிழமை பத்து மணிக்கு.</string>
+</resources>

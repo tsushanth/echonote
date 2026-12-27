@@ -13,6 +13,31 @@ class FunnelTest {
     private class Once : OnceStore {
         private val seen = mutableSetOf<String>()
         override fun firstTime(key: String) = seen.add(key)
+        override fun seen(key: String) = key in seen
+    }
+
+    @Test fun firstRunEvents() {
+        val s = Sink(); val t = FunnelTracker(s, Once())
+        t.recordTapped("first_run"); t.recordTapped("bogus")
+        t.micPermission(false); t.micPermission(true)
+        t.micSettingsOpened()
+        t.sampleOpened(); t.sampleOpened()
+        t.recordingStarted(); t.recordingStarted()
+        assertEquals(mapOf("source" to "first_run"), s.events[0].second)
+        assertEquals(mapOf("source" to "other"), s.events[1].second)
+        val names = s.events.map { it.first }
+        assertEquals(listOf("first_mic_permission", "mic_permission", "mic_permission"), names.filter { it.contains("mic_permission") })
+        assertEquals(mapOf("result" to "denied"), s.events.first { it.first == "first_mic_permission" }.second)
+        assertEquals(1, names.count { it == "first_sample_opened" })
+        assertEquals(2, names.count { it == "sample_opened" })
+        assertEquals(1, names.count { it == "first_recording_after_sample" })
+        assertTrue(names.contains("mic_settings_opened"))
+    }
+
+    @Test fun noAfterSampleEventWithoutSample() {
+        val s = Sink(); val t = FunnelTracker(s, Once())
+        t.recordingStarted(); t.sampleOpened(); t.recordingStarted()
+        assertFalse(s.events.any { it.first == "first_recording_after_sample" })
     }
 
     @Test fun firstEventsFireOnce() {

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Додирни за снимање</string>
+    <string name="firstrun_see_sample">Погледај пример транскрипта</string>
+    <string name="sample_title">Пример транскрипта</string>
+    <string name="sample_note">Ово је пример. Твоји снимци добијају овакав транскрипт.</string>
+    <string name="sample_record_own">Сними свој</string>
+    <string name="sample_line_1">Добро, кратак преглед данашњег плана.</string>
+    <string name="sample_line_2">Плочице стижу у уторак, па мајстор почиње у среду ујутру.</string>
+    <string name="sample_line_3">Сутра ћу звати водоинсталатера да видим да ли може да дође у четвртак.</string>
+    <string name="sample_line_4">Буџет је и даље у реду, неких двеста испод.</string>
+    <string name="sample_line_5">Следећа провера је у петак у десет.</string>
+</resources>

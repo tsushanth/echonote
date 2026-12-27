@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Ukitu grabatzeko</string>
+    <string name="firstrun_see_sample">Ikusi transkripzio-adibide bat</string>
+    <string name="sample_title">Transkripzio-adibidea</string>
+    <string name="sample_note">Hau adibide bat da. Zure grabazioek honelako transkripzio bat izango dute.</string>
+    <string name="sample_record_own">Grabatu zurea</string>
+    <string name="sample_line_1">Ados, gaurko planaren laburpen azkar bat.</string>
+    <string name="sample_line_2">Baldosak asteartean iritsiko dira, beraz, instalatzailea asteazken goizean hasiko da.</string>
+    <string name="sample_line_3">Bihar iturginari deituko diot ostegunean etor daitekeen galdetzeko.</string>
+    <string name="sample_line_4">Aurrekontua ondo doa oraindik, berrehun inguru gutxiago.</string>
+    <string name="sample_line_5">Hurrengo bilera ostiralean da, hamarretan.</string>
+</resources>

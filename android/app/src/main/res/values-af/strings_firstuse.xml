@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Tik om op te neem</string>
+    <string name="firstrun_see_sample">Sien \'n voorbeeldtranskripsie</string>
+    <string name="sample_title">Voorbeeldtranskripsie</string>
+    <string name="sample_note">Dit is \'n voorbeeld. Jou eie opnames kry \'n transkripsie soos hierdie een.</string>
+    <string name="sample_record_own">Neem jou eie op</string>
+    <string name="sample_line_1">Goed, \'n vinnige opsomming van vandag se plan.</string>
+    <string name="sample_line_2">Die teëls kom Dinsdag aan, so die teëlsetter begin Woensdagoggend.</string>
+    <string name="sample_line_3">Ek bel môre die loodgieter om seker te maak hy kan Donderdag kom.</string>
+    <string name="sample_line_4">Die begroting is nog op koers, so ongeveer tweehonderd onder.</string>
+    <string name="sample_line_5">Volgende opvolg is Vrydag om tien.</string>
+</resources>

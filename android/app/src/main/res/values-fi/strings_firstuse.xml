@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Napauta nauhoittaaksesi</string>
+    <string name="firstrun_see_sample">Katso esimerkkilitterointi</string>
+    <string name="sample_title">Esimerkkilitterointi</string>
+    <string name="sample_note">Tämä on esimerkki. Omat nauhoituksesi saavat tällaisen litteroinnin.</string>
+    <string name="sample_record_own">Nauhoita oma</string>
+    <string name="sample_line_1">Okei, nopea yhteenveto tämän päivän suunnitelmasta.</string>
+    <string name="sample_line_2">Laatat tulee tiistaina, joten laatoittaja aloittaa keskiviikkoaamuna.</string>
+    <string name="sample_line_3">Soitan huomenna putkimiehelle ja varmistan, pääseekö hän torstaina.</string>
+    <string name="sample_line_4">Budjetti pysyy yhä raameissa, noin kaksisataa alle.</string>
+    <string name="sample_line_5">Seuraava palaveri on perjantaina kymmeneltä.</string>
+</resources>

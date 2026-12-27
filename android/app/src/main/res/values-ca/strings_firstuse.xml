@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Toca per gravar</string>
+    <string name="firstrun_see_sample">Mira una transcripció d\'exemple</string>
+    <string name="sample_title">Transcripció d\'exemple</string>
+    <string name="sample_note">Això és un exemple. Les teves gravacions tindran una transcripció com aquesta.</string>
+    <string name="sample_record_own">Grava la teva</string>
+    <string name="sample_line_1">Bé, resum ràpid del pla d\'avui.</string>
+    <string name="sample_line_2">Les rajoles arriben dimarts, així que l\'instal·lador comença dimecres al matí.</string>
+    <string name="sample_line_3">Demà trucaré al lampista per confirmar que pot venir dijous.</string>
+    <string name="sample_line_4">El pressupost encara va bé, uns dos-cents per sota.</string>
+    <string name="sample_line_5">La propera revisió és divendres a les deu.</string>
+</resources>

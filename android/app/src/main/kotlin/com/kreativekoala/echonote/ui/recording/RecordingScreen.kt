@@ -25,6 +25,7 @@ import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Stop
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -55,6 +56,8 @@ fun RecordingScreen(
     onDismiss: () -> Unit,
     /** After Save: the saved recording's id (it is in the database by then). */
     onSaved: (String) -> Unit = {},
+    /** Start recording as soon as the screen opens (the big first-run button and the sample's "Record your own"). */
+    autoStart: Boolean = false,
     viewModel: RecordingViewModel = hiltViewModel()
 ) {
     val isRecording by viewModel.isRecording.collectAsState()
@@ -108,6 +111,35 @@ fun RecordingScreen(
         } catch (_: Exception) {}
     }
 
+    fun beginRecording() {
+        if (hapticFeedbackEnabled) buzz()
+        if (soundEffectsEnabled) beep(true)
+        viewModel.startRecording()
+    }
+
+    // The microphone is asked here, when Record is tapped, not at launch (1.15.29). A denial shows the dialog below, whose
+    // "Open Settings" button is the way back once the system stops asking.
+    val micLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        com.kreativekoala.echonote.service.Funnel.micPermission(granted)
+        if (granted) beginRecording() else viewModel.showMicDenied()
+    }
+
+    fun onRecordTapped() {
+        if (MicAccess.granted(context)) beginRecording()
+        else micLauncher.launch(android.Manifest.permission.RECORD_AUDIO)
+    }
+
+    // Saveable: a rotation must not start a second recording.
+    var autoStartDone by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(autoStart) {
+        if (autoStart && !autoStartDone && !isRecording) {
+            autoStartDone = true
+            onRecordTapped()
+        }
+    }
+
     // Battery optimization dialog (Xiaomi/MIUI)
     if (showBatteryOptPrompt) {
         AlertDialog(
@@ -134,7 +166,17 @@ fun RecordingScreen(
             title = { Text(stringResource(R.string.permission_microphone_rationale)) },
             text = { Text(stringResource(R.string.recording_error_permission)) },
             confirmButton = {
-                Button(onClick = { viewModel.dismissPermissionError() }) {
+                Button(onClick = {
+                    viewModel.dismissPermissionError()
+                    com.kreativekoala.echonote.service.Funnel.micSettingsOpened()
+                    MicAccess.openAppSettings(context)
+                }) {
+                    // Existing translated "Open Settings" text (first used for the battery prompt).
+                    Text(stringResource(R.string.battery_opt_open_settings))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { viewModel.dismissPermissionError() }) {
                     Text(stringResource(android.R.string.ok))
                 }
             }
@@ -327,9 +369,8 @@ fun RecordingScreen(
                                     .clip(CircleShape)
                                     .background(EchoTheme.colors.record)
                                     .clickable {
-                                        if (hapticFeedbackEnabled) buzz()
-                                        if (soundEffectsEnabled) beep(true)
-                                        viewModel.startRecording()
+                                        com.kreativekoala.echonote.service.Funnel.recordTapped("recorder")
+                                        onRecordTapped()
                                     },
                                 contentAlignment = Alignment.Center
                             ) {

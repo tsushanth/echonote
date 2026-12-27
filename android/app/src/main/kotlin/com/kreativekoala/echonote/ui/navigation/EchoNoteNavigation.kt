@@ -132,6 +132,13 @@ fun EchoNoteNavigation(
     val playerViewModel: PlayerViewModel = hiltViewModel()
     val folderViewModel: FolderViewModel = hiltViewModel()
     var showRecordingSheet by remember { mutableStateOf(false) }
+    // Set by the big first-run button and the sample's "Record your own": the recorder starts at once.
+    var recordAutoStart by remember { mutableStateOf(false) }
+    var showSample by rememberSaveable { mutableStateOf(false) }
+    fun openRecorder(autoStart: Boolean) {
+        recordAutoStart = autoStart
+        showRecordingSheet = true
+    }
     // Saveable: a rotation keeps the player (and an open Listen sheet) instead of dropping back to the list.
     var showPlaybackScreen by rememberSaveable { mutableStateOf(false) }
     var showFolderDetail by remember { mutableStateOf(false) }
@@ -189,7 +196,8 @@ fun EchoNoteNavigation(
     // Recording screen as a full-screen overlay
     if (showRecordingSheet) {
         RecordingScreen(
-            onDismiss = { showRecordingSheet = false },
+            autoStart = recordAutoStart,
+            onDismiss = { showRecordingSheet = false; recordAutoStart = false },
             // A saved recording opens in the player (paused) and its transcription starts on its own; before 1.15.22 the
             // person had to find it in the list, open it and tap Transcribe, and two in three never did.
             onSaved = { id ->
@@ -199,6 +207,15 @@ fun EchoNoteNavigation(
                     playerViewModel.autoTranscribe()
                 }
             }
+        )
+        return
+    }
+
+    // Bundled sample transcript (first run): fixed text, opens offline; "Record your own" goes straight to recording.
+    if (showSample) {
+        com.kreativekoala.echonote.ui.firstrun.SampleTranscriptScreen(
+            onBack = { showSample = false },
+            onRecordOwn = { showSample = false; openRecorder(autoStart = true) }
         )
         return
     }
@@ -307,7 +324,9 @@ fun EchoNoteNavigation(
                         }
                     }
                     RecordingsListScreen(
-                        onRecordClick = { showRecordingSheet = true },
+                        onRecordClick = { openRecorder(autoStart = false) },
+                        onFirstRecordClick = { openRecorder(autoStart = true) },
+                        onSampleClick = { showSample = true },
                         onRecordingClick = { recording ->
                             playerViewModel.loadRecording(recording)
                             showPlaybackScreen = true

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">ແຕະເພື່ອບັນທຶກສຽງ</string>
+    <string name="firstrun_see_sample">ເບິ່ງຕົວຢ່າງບົດຖອດຄວາມ</string>
+    <string name="sample_title">ຕົວຢ່າງບົດຖອດຄວາມ</string>
+    <string name="sample_note">ນີ້ແມ່ນຕົວຢ່າງ. ການບັນທຶກຂອງເຈົ້າກໍຈະມີບົດຖອດຄວາມແບບນີ້.</string>
+    <string name="sample_record_own">ບັນທຶກຂອງເຈົ້າເອງ</string>
+    <string name="sample_line_1">ໂອເຄ, ສະຫຼຸບແຜນມື້ນີ້ສັ້ນໆ.</string>
+    <string name="sample_line_2">ກະເບື້ອງຈະມາຮອດວັນອັງຄານ, ສະນັ້ນຊ່າງຈະເລີ່ມວຽກເຊົ້າວັນພຸດ.</string>
+    <string name="sample_line_3">ມື້ອື່ນຂ້ອຍຈະໂທຫາຊ່າງປະປາ ເພື່ອຖາມວ່າລາວມາໄດ້ວັນພະຫັດບໍ່.</string>
+    <string name="sample_line_4">ງົບປະມານຍັງເປັນໄປຕາມແຜນ, ໃຊ້ໜ້ອຍກວ່າແຜນປະມານສອງຮ້ອຍ.</string>
+    <string name="sample_line_5">ນັດກວດຄັ້ງຕໍ່ໄປແມ່ນວັນສຸກ ເວລາສິບໂມງ.</string>
+</resources>

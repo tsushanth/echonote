@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">రికార్డ్ చేయడానికి నొక్కండి</string>
+    <string name="firstrun_see_sample">నమూనా ట్రాన్స్‌క్రిప్ట్ చూడండి</string>
+    <string name="sample_title">నమూనా ట్రాన్స్‌క్రిప్ట్</string>
+    <string name="sample_note">ఇది ఒక ఉదాహరణ. మీ రికార్డింగ్‌లకు కూడా ఇలాంటి ట్రాన్స్‌క్రిప్ట్ వస్తుంది.</string>
+    <string name="sample_record_own">మీది రికార్డ్ చేయండి</string>
+    <string name="sample_line_1">సరే, ఈరోజు ప్లాన్ గురించి చిన్న రీక్యాప్.</string>
+    <string name="sample_line_2">టైల్స్ మంగళవారం వస్తాయి, కాబట్టి ఫిట్టర్ బుధవారం ఉదయం మొదలుపెడతాడు.</string>
+    <string name="sample_line_3">గురువారం రాగలడేమో కనుక్కోవడానికి రేపు ప్లంబర్‌కి ఫోన్ చేస్తాను.</string>
+    <string name="sample_line_4">బడ్జెట్ ఇంకా అదుపులోనే ఉంది, సుమారు రెండు వందలు తక్కువ.</string>
+    <string name="sample_line_5">తదుపరి చెక్-ఇన్ శుక్రవారం పది గంటలకు.</string>
+</resources>

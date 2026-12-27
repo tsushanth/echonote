@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Tryk for at optage</string>
+    <string name="firstrun_see_sample">Se et eksempel på en transskription</string>
+    <string name="sample_title">Eksempel på transskription</string>
+    <string name="sample_note">Det her er et eksempel. Dine egne optagelser får en transskription som denne.</string>
+    <string name="sample_record_own">Optag din egen</string>
+    <string name="sample_line_1">Okay, hurtig opsummering af dagens plan.</string>
+    <string name="sample_line_2">Fliserne kommer tirsdag, så håndværkeren starter onsdag morgen.</string>
+    <string name="sample_line_3">Jeg ringer til VVS\'eren i morgen for at høre, om han kan komme torsdag.</string>
+    <string name="sample_line_4">Budgettet holder stadig, cirka to hundrede under.</string>
+    <string name="sample_line_5">Næste opfølgning er fredag klokken ti.</string>
+</resources>

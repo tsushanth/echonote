@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Pieskarieties, lai ierakstītu</string>
+    <string name="firstrun_see_sample">Skatīt transkripcijas paraugu</string>
+    <string name="sample_title">Transkripcijas paraugs</string>
+    <string name="sample_note">Šis ir piemērs. Jūsu ierakstiem tiks izveidota līdzīga transkripcija.</string>
+    <string name="sample_record_own">Ierakstīt savu</string>
+    <string name="sample_line_1">Labi, īss šodienas plāna kopsavilkums.</string>
+    <string name="sample_line_2">Flīzes atvedīs otrdien, tāpēc meistars sāks trešdienas rītā.</string>
+    <string name="sample_line_3">Rīt piezvanīšu santehniķim, lai pārliecinātos, vai viņš var atnākt ceturtdien.</string>
+    <string name="sample_line_4">Budžets joprojām ir kārtībā, apmēram par divsimt mazāk nekā plānots.</string>
+    <string name="sample_line_5">Nākamā tikšanās piektdien desmitos.</string>
+</resources>

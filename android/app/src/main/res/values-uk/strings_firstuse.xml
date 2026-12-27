@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Торкніться, щоб записати</string>
+    <string name="firstrun_see_sample">Переглянути приклад розшифровки</string>
+    <string name="sample_title">Приклад розшифровки</string>
+    <string name="sample_note">Це приклад. Ваші записи отримають таку ж розшифровку.</string>
+    <string name="sample_record_own">Записати своє</string>
+    <string name="sample_line_1">Отже, коротко про план на сьогодні.</string>
+    <string name="sample_line_2">Плитку привезуть у вівторок, тож майстер почне в середу зранку.</string>
+    <string name="sample_line_3">Завтра зателефоную сантехніку, дізнаюся, чи зможе він прийти в четвер.</string>
+    <string name="sample_line_4">Бюджет поки в нормі, десь двісті ще в запасі.</string>
+    <string name="sample_line_5">Наступна зустріч у п\'ятницю о десятій.</string>
+</resources>

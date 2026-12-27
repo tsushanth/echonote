@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Націсні, каб запісаць</string>
+    <string name="firstrun_see_sample">Паглядзець узор транскрыпцыі</string>
+    <string name="sample_title">Узор транскрыпцыі</string>
+    <string name="sample_note">Гэта прыклад. Твае ўласныя запісы атрымаюць такую ж транскрыпцыю.</string>
+    <string name="sample_record_own">Запісаць сваё</string>
+    <string name="sample_line_1">Так, коратка пра план на сёння.</string>
+    <string name="sample_line_2">Плітка прыедзе ў аўторак, таму майстар пачне ў сераду раніцай.</string>
+    <string name="sample_line_3">Заўтра патэлефаную сантэхніку, каб даведацца, ці зможа ён прыйсці ў чацвер.</string>
+    <string name="sample_line_4">Бюджэт пакуль у норме, прыкладна на дзвесце менш.</string>
+    <string name="sample_line_5">Наступная праверка ў пятніцу а дзясятай.</string>
+</resources>

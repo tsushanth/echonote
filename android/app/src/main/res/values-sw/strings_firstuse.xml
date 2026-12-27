@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Gusa ili kurekodi</string>
+    <string name="firstrun_see_sample">Tazama mfano wa nakala</string>
+    <string name="sample_title">Mfano wa nakala</string>
+    <string name="sample_note">Huu ni mfano. Rekodi zako hupata nakala kama hii.</string>
+    <string name="sample_record_own">Rekodi yako mwenyewe</string>
+    <string name="sample_line_1">Sawa, muhtasari mfupi wa mpango wa leo.</string>
+    <string name="sample_line_2">Vigae vinafika Jumanne, kwa hiyo fundi ataanza Jumatano asubuhi.</string>
+    <string name="sample_line_3">Nitampigia fundi bomba kesho kuhakikisha kama anaweza kuja Alhamisi.</string>
+    <string name="sample_line_4">Bajeti bado iko sawa, tuko chini kwa takriban mia mbili.</string>
+    <string name="sample_line_5">Kikao kijacho ni Ijumaa saa nne asubuhi.</string>
+</resources>

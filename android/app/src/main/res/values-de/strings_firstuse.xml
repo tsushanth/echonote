@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Zum Aufnehmen tippen</string>
+    <string name="firstrun_see_sample">Beispiel-Transkript ansehen</string>
+    <string name="sample_title">Beispiel-Transkript</string>
+    <string name="sample_note">Das ist ein Beispiel. Deine eigenen Aufnahmen bekommen ein Transkript wie dieses.</string>
+    <string name="sample_record_own">Selbst aufnehmen</string>
+    <string name="sample_line_1">Okay, kurze Zusammenfassung vom heutigen Plan.</string>
+    <string name="sample_line_2">Die Fliesen kommen am Dienstag, also fängt der Fliesenleger Mittwochmorgen an.</string>
+    <string name="sample_line_3">Ich ruf morgen den Klempner an und frag, ob er Donnerstag kommen kann.</string>
+    <string name="sample_line_4">Das Budget passt noch, etwa zweihundert drunter.</string>
+    <string name="sample_line_5">Nächste Besprechung ist Freitag um zehn.</string>
+</resources>
