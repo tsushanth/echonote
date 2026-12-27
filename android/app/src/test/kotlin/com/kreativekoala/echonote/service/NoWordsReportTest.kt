@@ -75,7 +75,7 @@ class NoWordsReportTest {
      * [lateBy] > 0: the decoder first answers "try again later" that many times, as a slow decoder does after the input
      * ended, and then hands out its audio with the end-of-stream flag on the last buffer.
      */
-    private fun decoder(seconds: Int, track: Boolean = true, lateBy: Int = 0) {
+    private fun decoder(seconds: Int, track: Boolean = true, lateBy: Int = 0, amplitude: Short = 0) {
         val format = mockk<MediaFormat>()
         every { format.getString(MediaFormat.KEY_MIME) } returns "audio/mp4a-latm"
         every { format.getInteger(MediaFormat.KEY_SAMPLE_RATE) } returns 16_000
@@ -92,6 +92,7 @@ class NoWordsReportTest {
         every { codec.dequeueInputBuffer(any()) } returns 0
         var late = lateBy
         var left = seconds
+        every { codec.start() } answers { left = seconds; Unit } // every decode of the file hands out the whole file
         every { codec.dequeueOutputBuffer(any(), any()) } answers {
             when {
                 late-- > 0 -> MediaCodec.INFO_TRY_AGAIN_LATER
@@ -103,7 +104,15 @@ class NoWordsReportTest {
                 else -> MediaCodec.INFO_TRY_AGAIN_LATER
             }
         }
-        every { codec.getOutputBuffer(any()) } answers { ByteBuffer.allocate(32_000) }
+        every { codec.getOutputBuffer(any()) } answers {
+            val buf = ByteBuffer.allocate(32_000).order(java.nio.ByteOrder.LITTLE_ENDIAN)
+            if (amplitude != 0.toShort()) {
+                var sign = 1
+                while (buf.hasRemaining()) { buf.putShort((amplitude * sign).toShort()); sign = -sign }
+                buf.clear()
+            }
+            buf
+        }
         mockkStatic(MediaCodec::class)
         every { MediaCodec.createDecoderByType(any()) } returns codec
     }
@@ -139,6 +148,37 @@ class NoWordsReportTest {
         val report = transcribe()
         assertEquals("empty_result", report.getString("message"))
         assertEquals("10s_1m", report.ctx("duration"))
+    }
+
+    /**
+     * Up to 1.15.29 the Fast engine heard quiet speech at its recorded level only, gave nothing back and reported
+     * `empty_result` ("No speech"), while the Accurate engines turn every window up first. Now it retries once turned up.
+     */
+    @Test
+    fun quietSpeechIsTurnedUpAndTranscribedOnTheFastEngine() {
+        decoder(seconds = 12, amplitude = 300) // about -41 dBFS: quiet, but well above the silence gate
+        // A recognizer that only makes out words at a normal speaking level.
+        every { recognizer.acceptWaveForm(any<ByteArray>(), any()) } answers {
+            val bytes = firstArg<ByteArray>()
+            (0 until secondArg<Int>() / 2).any { i ->
+                kotlin.math.abs(((bytes[2 * i + 1].toInt() shl 8) or (bytes[2 * i].toInt() and 0xFF)).toShort().toInt()) >= 2000
+            }
+        }
+        every { recognizer.result } returns """{"text" : "hello there"}"""
+        val context = mockk<Context>(relaxed = true)
+        val settings = mockk<SettingsRepository>(relaxed = true)
+        every { settings.transcriptionLanguage } returns flowOf(TranscriptionLanguage.ENGLISH)
+        every { settings.transcriptionEngine } returns flowOf(TranscriptionEngine.FAST)
+        val service = TranscriptionService(context, mockk(relaxed = true), settings).apply { newRecognizer = { recognizer } }
+        val cache = TranscriptionService::class.java.getDeclaredField("modelCache").apply { isAccessible = true }
+        @Suppress("UNCHECKED_CAST")
+        (cache.get(service) as MutableMap<TranscriptionLanguage, Model>)[TranscriptionLanguage.ENGLISH] = mockk(relaxed = true)
+        runTest {
+            val result = service.transcribe(tmp.newFile("quiet.m4a").path)
+            assertTrue("expected a transcript, got $result", result is TranscriptionResult.Success)
+            assertTrue((result as TranscriptionResult.Success).text.startsWith("hello there"))
+        }
+        assertTrue("nothing failed, so nothing is reported", transport.reports.isEmpty())
     }
 
     @Test
