@@ -337,7 +337,10 @@ fun RecordingsListScreen(
                     // The button shrinks to keep the label and the sample link on screen when the first-run language card
                     // (or a large font) takes the room; the column still scrolls as a last resort. The reserve covers
                     // the label and both links (sample + "Pick an audio file", 1.15.30): about 190 dp below the button.
-                    val buttonSize = (maxHeight - 190.dp).coerceIn(56.dp, 120.dp)
+                    // On short screens with the card shown (S22: about 185 dp left) the label is dropped and the gaps
+                    // shrink, so the button and both links still fit without scrolling.
+                    val compact = maxHeight < 240.dp
+                    val buttonSize = (maxHeight - if (compact) 120.dp else 190.dp).coerceIn(56.dp, 120.dp)
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.verticalScroll(rememberScrollState())
@@ -363,13 +366,15 @@ fun RecordingsListScreen(
                                 )
                             }
                         }
-                        Spacer(modifier = Modifier.height(12.dp))
-                        Text(
-                            text = stringResource(R.string.firstrun_tap_to_record),
-                            style = MaterialTheme.typography.headlineMedium,
-                            color = MaterialTheme.colorScheme.onSurface,
-                            textAlign = TextAlign.Center
-                        )
+                        if (!compact) {
+                            Spacer(modifier = Modifier.height(12.dp))
+                            Text(
+                                text = stringResource(R.string.firstrun_tap_to_record),
+                                style = MaterialTheme.typography.headlineMedium,
+                                color = MaterialTheme.colorScheme.onSurface,
+                                textAlign = TextAlign.Center
+                            )
+                        }
                         Spacer(modifier = Modifier.height(4.dp))
                         TextButton(onClick = onSampleClick) {
                             Text(stringResource(R.string.firstrun_see_sample))
