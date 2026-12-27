@@ -1,5 +1,16 @@
 # Deployed to Google Play
 
+## 2026-12-27 12:34 PT Android 1.15.30 (79) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 05589729439991024003; read back: production holds only 1.15.30 (79) completed (replaces 78). Google review and storefront availability are separate.
+- Contents (#158, main `7deeb9f`): activation push. Live words while recording: on for new installs (existing users keep their setting). The engine is the app's own Vosk Fast model if it's on disk; otherwise, on Android 13+, the phone's on-device recognizer (`createOnDeviceSpeechRecognizer`), fed the app's own audio through `EXTRA_AUDIO_SOURCE`. The standard recognizer, which may send audio to Google, is never used. If the recognizer stops or the system silences the recorder, live words stop and the recording continues. Manifest `<queries>` gains `android.speech.RecognitionService`: without it the Pixel 9 (Android 17) hid the recognizer. First run: new "Pick an audio file" link (import, open, auto-transcribe). On short screens with the language card shown, Record and both links sit side by side. Owner-approved wording (act-clearvoice-wording, 2026-12-27), in all 74 locales.
+- Events: live_started{engine}, first_live_words_shown / live_words_shown{engine}, live_failed{engine,reason}, live_unavailable{reason}, pick_file_tapped{source}, pick_file_result{source,result}; step counters live_shown, live_failed, live_unavailable, pick_file_tapped, pick_file_ok, pick_file_fail (android/docs/metrics.md). Metric: first transcript / first open.
+- Built from detached main `7deeb9f` (tree f255f3b = the tested branch tree): `:app:testDebugUnitTest` (650 tests) + `:app:bundleRelease` passed. R8 is off in this app's release config (unchanged).
+- Phone tests (release .prtest, app and com.google.android.as/tts blocked from the network, TTS clip played on the phone): S22 (Android 16): live words offline, recognizer killed -> "Live transcript stopped. Recording continues." and the saved audio kept the later speech, Pick an audio file -> transcript in 13 s, first-run layout with and without the card. Pixel 9 (Android 17), 12:29 PT: live words offline (ondevice), recognizer killed -> recording continued, recorder not silenced; first-run layout.
+- Privacy: kreative-koala-legal #373 (ClearVoice section 15), live 20:36Z.
+- Release note (en-US): "Improvements and fixes."
+- Rollback: build 1.15.29 from `90fb45b` with versionCode 80+ and commit it as completed.
+
 ## 2026-12-27 09:05 PT Android 1.15.29 (78) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 12550454188310910355; read back: production holds only 1.15.29 (78) completed (replaces 77). Google review and storefront availability are separate.
