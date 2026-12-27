@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">ರೆಕಾರ್ಡ್ ಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="firstrun_see_sample">ಮಾದರಿ ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ ನೋಡಿ</string>
+    <string name="sample_title">ಮಾದರಿ ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್</string>
+    <string name="sample_note">ಇದು ಒಂದು ಉದಾಹರಣೆ. ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳಿಗೂ ಇದೇ ರೀತಿಯ ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ ಸಿಗುತ್ತದೆ.</string>
+    <string name="sample_record_own">ನಿಮ್ಮದೇ ರೆಕಾರ್ಡ್ ಮಾಡಿ</string>
+    <string name="sample_line_1">ಸರಿ, ಇವತ್ತಿನ ಪ್ಲಾನ್‌ನ ಸಣ್ಣ ಸಾರಾಂಶ.</string>
+    <string name="sample_line_2">ಟೈಲ್ಸ್ ಮಂಗಳವಾರ ಬರುತ್ತವೆ, ಹಾಗಾಗಿ ಫಿಟ್ಟರ್ ಬುಧವಾರ ಬೆಳಿಗ್ಗೆ ಕೆಲಸ ಶುರು ಮಾಡ್ತಾರೆ.</string>
+    <string name="sample_line_3">ಗುರುವಾರ ಬರೋಕೆ ಆಗುತ್ತಾ ಅಂತ ಕೇಳೋಕೆ ನಾಳೆ ಪ್ಲಂಬರ್‌ಗೆ ಕಾಲ್ ಮಾಡ್ತೀನಿ.</string>
+    <string name="sample_line_4">ಬಜೆಟ್ ಇನ್ನೂ ಸರಿಯಾಗಿದೆ, ಸುಮಾರು ಇನ್ನೂರು ಕಡಿಮೆ ಖರ್ಚಾಗಿದೆ.</string>
+    <string name="sample_line_5">ಮುಂದಿನ ಮೀಟಿಂಗ್ ಶುಕ್ರವಾರ ಹತ್ತು ಗಂಟೆಗೆ.</string>
+</resources>

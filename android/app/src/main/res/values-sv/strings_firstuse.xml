@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Tryck för att spela in</string>
+    <string name="firstrun_see_sample">Visa ett exempel på transkription</string>
+    <string name="sample_title">Exempel på transkription</string>
+    <string name="sample_note">Det här är ett exempel. Dina inspelningar får en transkription som den här.</string>
+    <string name="sample_record_own">Spela in din egen</string>
+    <string name="sample_line_1">Okej, snabb sammanfattning av dagens plan.</string>
+    <string name="sample_line_2">Kaklet kommer på tisdag, så plattsättaren börjar onsdag morgon.</string>
+    <string name="sample_line_3">Jag ringer rörmokaren i morgon och kollar att han kan komma på torsdag.</string>
+    <string name="sample_line_4">Budgeten håller fortfarande, ungefär tvåhundra under.</string>
+    <string name="sample_line_5">Nästa avstämning är fredag klockan tio.</string>
+</resources>

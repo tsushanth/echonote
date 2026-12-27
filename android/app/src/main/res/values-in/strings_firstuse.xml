@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Ketuk untuk merekam</string>
+    <string name="firstrun_see_sample">Lihat contoh transkrip</string>
+    <string name="sample_title">Contoh transkrip</string>
+    <string name="sample_note">Ini hanya contoh. Rekamanmu sendiri akan mendapat transkrip seperti ini.</string>
+    <string name="sample_record_own">Rekam sendiri</string>
+    <string name="sample_line_1">Oke, rangkuman singkat rencana hari ini.</string>
+    <string name="sample_line_2">Keramiknya datang hari Selasa, jadi tukangnya mulai Rabu pagi.</string>
+    <string name="sample_line_3">Besok aku telepon tukang ledeng buat memastikan dia bisa datang hari Kamis.</string>
+    <string name="sample_line_4">Anggarannya masih sesuai rencana, sisa sekitar dua ratus.</string>
+    <string name="sample_line_5">Pertemuan berikutnya hari Jumat jam sepuluh.</string>
+</resources>

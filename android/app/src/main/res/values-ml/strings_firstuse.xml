@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">റെക്കോർഡ് ചെയ്യാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="firstrun_see_sample">സാമ്പിൾ ട്രാൻസ്ക്രിപ്റ്റ് കാണുക</string>
+    <string name="sample_title">സാമ്പിൾ ട്രാൻസ്ക്രിപ്റ്റ്</string>
+    <string name="sample_note">ഇതൊരു ഉദാഹരണമാണ്. നിങ്ങളുടെ റെക്കോർഡിംഗുകൾക്കും ഇതുപോലൊരു ട്രാൻസ്ക്രിപ്റ്റ് ലഭിക്കും.</string>
+    <string name="sample_record_own">സ്വന്തമായി റെക്കോർഡ് ചെയ്യുക</string>
+    <string name="sample_line_1">ശരി, ഇന്നത്തെ പ്ലാനിന്റെ ഒരു ചെറിയ റീക്യാപ്പ്.</string>
+    <string name="sample_line_2">ടൈലുകൾ ചൊവ്വാഴ്ച എത്തും, അതുകൊണ്ട് ഫിറ്റർ ബുധനാഴ്ച രാവിലെ പണി തുടങ്ങും.</string>
+    <string name="sample_line_3">വ്യാഴാഴ്ച വരാൻ പറ്റുമോ എന്ന് ചോദിക്കാൻ നാളെ പ്ലംബറെ വിളിക്കാം.</string>
+    <string name="sample_line_4">ബജറ്റ് ഇപ്പോഴും ശരിയായ വഴിക്കാണ്, ഏകദേശം ഇരുനൂറ് കുറവാണ് ചെലവായത്.</string>
+    <string name="sample_line_5">അടുത്ത മീറ്റിംഗ് വെള്ളിയാഴ്ച പത്ത് മണിക്ക്.</string>
+</resources>

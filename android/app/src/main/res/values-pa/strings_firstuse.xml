@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">ਰਿਕਾਰਡ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="firstrun_see_sample">ਨਮੂਨਾ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਦੇਖੋ</string>
+    <string name="sample_title">ਨਮੂਨਾ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ</string>
+    <string name="sample_note">ਇਹ ਇੱਕ ਉਦਾਹਰਨ ਹੈ। ਤੁਹਾਡੀਆਂ ਰਿਕਾਰਡਿੰਗਾਂ ਦੀ ਵੀ ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਬਣੇਗੀ।</string>
+    <string name="sample_record_own">ਆਪਣੀ ਰਿਕਾਰਡਿੰਗ ਕਰੋ</string>
+    <string name="sample_line_1">ਠੀਕ ਹੈ, ਅੱਜ ਦੀ ਯੋਜਨਾ ਦਾ ਛੋਟਾ ਜਿਹਾ ਸਾਰ।</string>
+    <string name="sample_line_2">ਟਾਈਲਾਂ ਮੰਗਲਵਾਰ ਨੂੰ ਆਉਣਗੀਆਂ, ਇਸ ਲਈ ਮਿਸਤਰੀ ਬੁੱਧਵਾਰ ਸਵੇਰੇ ਕੰਮ ਸ਼ੁਰੂ ਕਰੇਗਾ।</string>
+    <string name="sample_line_3">ਮੈਂ ਕੱਲ੍ਹ ਪਲੰਬਰ ਨੂੰ ਫ਼ੋਨ ਕਰਕੇ ਪੁੱਛਾਂਗਾ ਕਿ ਉਹ ਵੀਰਵਾਰ ਨੂੰ ਆ ਸਕਦਾ ਹੈ ਜਾਂ ਨਹੀਂ।</string>
+    <string name="sample_line_4">ਬਜਟ ਅਜੇ ਵੀ ਠੀਕ ਹੈ, ਲਗਭਗ ਦੋ ਸੌ ਘੱਟ ਖਰਚ ਹੋਇਆ ਹੈ।</string>
+    <string name="sample_line_5">ਅਗਲੀ ਮੀਟਿੰਗ ਸ਼ੁੱਕਰਵਾਰ ਦਸ ਵਜੇ ਹੈ।</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Appuie pour enregistrer</string>
+    <string name="firstrun_see_sample">Voir un exemple de transcription</string>
+    <string name="sample_title">Exemple de transcription</string>
+    <string name="sample_note">Ceci est un exemple. Tes enregistrements auront une transcription comme celle-ci.</string>
+    <string name="sample_record_own">Enregistre le tien</string>
+    <string name="sample_line_1">Bon, petit récap du plan d\'aujourd\'hui.</string>
+    <string name="sample_line_2">Le carrelage arrive mardi, donc le carreleur commence mercredi matin.</string>
+    <string name="sample_line_3">J\'appelle le plombier demain pour vérifier qu\'il peut venir jeudi.</string>
+    <string name="sample_line_4">Le budget tient toujours, environ deux cents en dessous.</string>
+    <string name="sample_line_5">Prochain point vendredi à dix heures.</string>
+</resources>

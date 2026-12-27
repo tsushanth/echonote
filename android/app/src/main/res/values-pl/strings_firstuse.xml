@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Dotknij, aby nagrać</string>
+    <string name="firstrun_see_sample">Zobacz przykładową transkrypcję</string>
+    <string name="sample_title">Przykładowa transkrypcja</string>
+    <string name="sample_note">To tylko przykład. Twoje nagrania otrzymają taką transkrypcję jak ta.</string>
+    <string name="sample_record_own">Nagraj własne</string>
+    <string name="sample_line_1">Dobra, szybkie podsumowanie dzisiejszego planu.</string>
+    <string name="sample_line_2">Płytki przychodzą we wtorek, więc glazurnik zaczyna w środę rano.</string>
+    <string name="sample_line_3">Jutro zadzwonię do hydraulika i zapytam, czy może przyjść w czwartek.</string>
+    <string name="sample_line_4">Mieścimy się w budżecie, jesteśmy jakieś dwieście na plusie.</string>
+    <string name="sample_line_5">Następne spotkanie w piątek o dziesiątej.</string>
+</resources>

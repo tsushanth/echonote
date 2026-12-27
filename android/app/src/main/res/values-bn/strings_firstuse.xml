@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">রেকর্ড করতে ট্যাপ করুন</string>
+    <string name="firstrun_see_sample">নমুনা ট্রান্সক্রিপ্ট দেখুন</string>
+    <string name="sample_title">নমুনা ট্রান্সক্রিপ্ট</string>
+    <string name="sample_note">এটি একটি উদাহরণ। আপনার নিজের রেকর্ডিংগুলোরও এরকম ট্রান্সক্রিপ্ট তৈরি হবে।</string>
+    <string name="sample_record_own">নিজে রেকর্ড করুন</string>
+    <string name="sample_line_1">আচ্ছা, আজকের পরিকল্পনাটা একটু ঝালিয়ে নিই।</string>
+    <string name="sample_line_2">টাইলস মঙ্গলবার আসবে, তাই মিস্ত্রি বুধবার সকালে কাজ শুরু করবে।</string>
+    <string name="sample_line_3">কাল প্লাম্বারকে ফোন করে দেখব সে বৃহস্পতিবার আসতে পারবে কিনা।</string>
+    <string name="sample_line_4">বাজেট এখনও ঠিকঠাক আছে, প্রায় দুশো কম খরচ হয়েছে।</string>
+    <string name="sample_line_5">পরের মিটিং শুক্রবার দশটায়।</string>
+</resources>

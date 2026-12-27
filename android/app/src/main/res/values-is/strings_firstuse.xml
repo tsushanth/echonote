@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Ýttu til að taka upp</string>
+    <string name="firstrun_see_sample">Sjá sýnishorn af uppskrift</string>
+    <string name="sample_title">Sýnishorn af uppskrift</string>
+    <string name="sample_note">Þetta er dæmi. Þínar eigin upptökur fá uppskrift eins og þessa.</string>
+    <string name="sample_record_own">Taktu upp þína eigin</string>
+    <string name="sample_line_1">Jæja, stutt samantekt á plani dagsins.</string>
+    <string name="sample_line_2">Flísarnar koma á þriðjudaginn, svo iðnaðarmaðurinn byrjar á miðvikudagsmorgun.</string>
+    <string name="sample_line_3">Ég hringi í píparann á morgun til að athuga hvort hann komist á fimmtudaginn.</string>
+    <string name="sample_line_4">Fjárhagsáætlunin heldur enn, við erum um tvö hundruð undir.</string>
+    <string name="sample_line_5">Næsti fundur er á föstudaginn klukkan tíu.</string>
+</resources>

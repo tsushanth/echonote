@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Докосни, за да записваш</string>
+    <string name="firstrun_see_sample">Виж примерна транскрипция</string>
+    <string name="sample_title">Примерна транскрипция</string>
+    <string name="sample_note">Това е пример. Твоите записи получават транскрипция като тази.</string>
+    <string name="sample_record_own">Запиши свой</string>
+    <string name="sample_line_1">Добре, накратко за плана за днес.</string>
+    <string name="sample_line_2">Плочките пристигат във вторник, така че майсторът започва в сряда сутринта.</string>
+    <string name="sample_line_3">Утре ще звънна на водопроводчика да проверя дали може да дойде в четвъртък.</string>
+    <string name="sample_line_4">Бюджетът все още е в рамките, с около двеста по-малко.</string>
+    <string name="sample_line_5">Следващата среща е в петък в десет.</string>
+</resources>

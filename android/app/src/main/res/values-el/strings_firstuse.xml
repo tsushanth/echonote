@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Πάτα για εγγραφή</string>
+    <string name="firstrun_see_sample">Δες ένα δείγμα απομαγνητοφώνησης</string>
+    <string name="sample_title">Δείγμα απομαγνητοφώνησης</string>
+    <string name="sample_note">Αυτό είναι ένα παράδειγμα. Οι δικές σου ηχογραφήσεις παίρνουν απομαγνητοφώνηση σαν αυτή.</string>
+    <string name="sample_record_own">Ηχογράφησε τη δική σου</string>
+    <string name="sample_line_1">Λοιπόν, μια γρήγορη ανακεφαλαίωση του σημερινού πλάνου.</string>
+    <string name="sample_line_2">Τα πλακάκια έρχονται την Τρίτη, οπότε ο τεχνίτης ξεκινάει Τετάρτη πρωί.</string>
+    <string name="sample_line_3">Θα πάρω τηλέφωνο τον υδραυλικό αύριο να δω αν μπορεί να έρθει την Πέμπτη.</string>
+    <string name="sample_line_4">Ο προϋπολογισμός είναι ακόμα εντάξει, γύρω στα διακόσια κάτω.</string>
+    <string name="sample_line_5">Το επόμενο ραντεβού είναι Παρασκευή στις δέκα.</string>
+</resources>

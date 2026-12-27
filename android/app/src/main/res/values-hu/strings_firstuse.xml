@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Koppints a felvételhez</string>
+    <string name="firstrun_see_sample">Mintaátirat megtekintése</string>
+    <string name="sample_title">Mintaátirat</string>
+    <string name="sample_note">Ez egy példa. A saját felvételeid is ilyen átiratot kapnak.</string>
+    <string name="sample_record_own">Készíts sajátot</string>
+    <string name="sample_line_1">Oké, gyors összefoglaló a mai tervről.</string>
+    <string name="sample_line_2">A csempe kedden érkezik, úgyhogy a burkoló szerda reggel kezd.</string>
+    <string name="sample_line_3">Holnap felhívom a vízvezeték-szerelőt, hogy el tud-e jönni csütörtökön.</string>
+    <string name="sample_line_4">A költségvetés még tartja magát, nagyjából kétszázzal alatta vagyunk.</string>
+    <string name="sample_line_5">A következő egyeztetés pénteken tízkor lesz.</string>
+</resources>

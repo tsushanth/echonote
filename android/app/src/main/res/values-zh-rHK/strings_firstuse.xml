@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">輕按即可錄音</string>
+    <string name="firstrun_see_sample">查看示範文字稿</string>
+    <string name="sample_title">示範文字稿</string>
+    <string name="sample_note">這是示範。你的錄音也會產生類似的文字稿。</string>
+    <string name="sample_record_own">自己錄一段</string>
+    <string name="sample_line_1">好，快速重溫一下今日的安排。</string>
+    <string name="sample_line_2">瓷磚星期二到，所以師傅星期三早上開工。</string>
+    <string name="sample_line_3">我明天會打電話給水喉師傅，確認他星期四能否過來。</string>
+    <string name="sample_line_4">預算仍在掌握之中，大約還省了二百。</string>
+    <string name="sample_line_5">下次跟進是星期五十點。</string>
+</resources>

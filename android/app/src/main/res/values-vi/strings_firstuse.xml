@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Nhấn để ghi âm</string>
+    <string name="firstrun_see_sample">Xem bản chép lời mẫu</string>
+    <string name="sample_title">Bản chép lời mẫu</string>
+    <string name="sample_note">Đây là ví dụ. Bản ghi âm của bạn cũng sẽ có bản chép lời như thế này.</string>
+    <string name="sample_record_own">Tự ghi âm</string>
+    <string name="sample_line_1">Được rồi, tóm tắt nhanh kế hoạch hôm nay.</string>
+    <string name="sample_line_2">Gạch sẽ về vào thứ Ba, nên thợ sẽ bắt đầu vào sáng thứ Tư.</string>
+    <string name="sample_line_3">Mai mình sẽ gọi thợ sửa ống nước xem anh ấy có đến được vào thứ Năm không.</string>
+    <string name="sample_line_4">Ngân sách vẫn ổn, còn dư khoảng hai trăm.</string>
+    <string name="sample_line_5">Lần kiểm tra tiếp theo là thứ Sáu lúc mười giờ.</string>
+</resources>

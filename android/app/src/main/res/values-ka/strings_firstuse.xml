@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">შეეხეთ ჩასაწერად</string>
+    <string name="firstrun_see_sample">ტრანსკრიპტის ნიმუშის ნახვა</string>
+    <string name="sample_title">ტრანსკრიპტის ნიმუში</string>
+    <string name="sample_note">ეს მაგალითია. თქვენს ჩანაწერებსაც ასეთი ტრანსკრიპტი ექნება.</string>
+    <string name="sample_record_own">ჩაწერეთ საკუთარი</string>
+    <string name="sample_line_1">კარგი, მოკლედ შევაჯამოთ დღევანდელი გეგმა.</string>
+    <string name="sample_line_2">ფილები სამშაბათს მოვა, ასე რომ ხელოსანი ოთხშაბათს დილით დაიწყებს.</string>
+    <string name="sample_line_3">ხვალ სანტექნიკოსს დავურეკავ და გავარკვევ, ხუთშაბათს თუ შეძლებს მოსვლას.</string>
+    <string name="sample_line_4">ბიუჯეტი ჯერ კიდევ ნორმაშია, დაახლოებით ორასით ნაკლები დაგვიხარჯავს.</string>
+    <string name="sample_line_5">შემდეგი შეხვედრა პარასკევს, ათ საათზეა.</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">タップして録音</string>
+    <string name="firstrun_see_sample">文字起こしのサンプルを見る</string>
+    <string name="sample_title">文字起こしのサンプル</string>
+    <string name="sample_note">これはサンプルです。あなたの録音にも、このような文字起こしが作成されます。</string>
+    <string name="sample_record_own">自分で録音する</string>
+    <string name="sample_line_1">えっと、今日の予定をざっとおさらいします。</string>
+    <string name="sample_line_2">タイルは火曜日に届くから、職人さんは水曜の朝から作業開始。</string>
+    <string name="sample_line_3">明日配管業者に電話して、木曜に来られるか確認する。</string>
+    <string name="sample_line_4">予算は今のところ順調で、二百ほど下回ってる。</string>
+    <string name="sample_line_5">次の打ち合わせは金曜の10時。</string>
+</resources>

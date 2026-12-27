@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Бичлэг хийхийн тулд товшино уу</string>
+    <string name="firstrun_see_sample">Жишээ бичвэрийг харах</string>
+    <string name="sample_title">Жишээ бичвэр</string>
+    <string name="sample_note">Энэ бол жишээ. Таны бичлэгүүд ч мөн ийм бичвэртэй болно.</string>
+    <string name="sample_record_own">Өөрөө бичлэг хийх</string>
+    <string name="sample_line_1">За, өнөөдрийн төлөвлөгөөг товчхон дүгнэе.</string>
+    <string name="sample_line_2">Хавтанцар мягмар гарагт ирэх тул засварчин лхагва гарагийн өглөө ажлаа эхэлнэ.</string>
+    <string name="sample_line_3">Маргааш сантехникч рүү залгаж, пүрэв гарагт ирж чадах эсэхийг нь асууна.</string>
+    <string name="sample_line_4">Төсөв төлөвлөсний дагуу явж байна, ойролцоогоор хоёр зуугаар бага зарцуулсан.</string>
+    <string name="sample_line_5">Дараагийн уулзалт баасан гарагт арван цагт.</string>
+</resources>

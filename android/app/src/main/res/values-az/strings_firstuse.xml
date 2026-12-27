@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Yazmaq üçün toxun</string>
+    <string name="firstrun_see_sample">Nümunə transkriptə bax</string>
+    <string name="sample_title">Nümunə transkript</string>
+    <string name="sample_note">Bu bir nümunədir. Öz yazılarının da belə transkripti olacaq.</string>
+    <string name="sample_record_own">Özününkünü yaz</string>
+    <string name="sample_line_1">Yaxşı, bugünkü planın qısa xülasəsi.</string>
+    <string name="sample_line_2">Kafellər çərşənbə axşamı gəlir, ona görə də usta çərşənbə səhəri başlayır.</string>
+    <string name="sample_line_3">Sabah santexnikə zəng edib cümə axşamı gələ biləcəyini soruşacağam.</string>
+    <string name="sample_line_4">Büdcə hələ də qaydasındadır, təxminən iki yüz qənaət var.</string>
+    <string name="sample_line_5">Növbəti yoxlama cümə günü saat ondadır.</string>
+</resources>

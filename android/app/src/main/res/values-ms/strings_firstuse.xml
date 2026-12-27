@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Ketik untuk merakam</string>
+    <string name="firstrun_see_sample">Lihat contoh transkrip</string>
+    <string name="sample_title">Contoh transkrip</string>
+    <string name="sample_note">Ini hanya contoh. Rakaman anda sendiri akan mendapat transkrip seperti ini.</string>
+    <string name="sample_record_own">Rakam sendiri</string>
+    <string name="sample_line_1">Okey, ringkasan cepat rancangan hari ini.</string>
+    <string name="sample_line_2">Jubin sampai hari Selasa, jadi tukang mula pagi Rabu.</string>
+    <string name="sample_line_3">Esok saya telefon tukang paip untuk pastikan dia boleh datang hari Khamis.</string>
+    <string name="sample_line_4">Bajet masih ikut rancangan, jimat lebih kurang dua ratus.</string>
+    <string name="sample_line_5">Perjumpaan seterusnya hari Jumaat pukul sepuluh.</string>
+</resources>

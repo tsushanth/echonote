@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">I-tap para mag-record</string>
+    <string name="firstrun_see_sample">Tingnan ang sample na transcript</string>
+    <string name="sample_title">Sample na transcript</string>
+    <string name="sample_note">Halimbawa lang ito. Magkakaroon din ng ganitong transcript ang sarili mong mga recording.</string>
+    <string name="sample_record_own">Mag-record ng sarili mo</string>
+    <string name="sample_line_1">Okay, mabilis na recap ng plano ngayong araw.</string>
+    <string name="sample_line_2">Darating ang tiles sa Martes, kaya magsisimula ang installer sa Miyerkules ng umaga.</string>
+    <string name="sample_line_3">Tatawagan ko bukas ang tubero para malaman kung makakapunta siya sa Huwebes.</string>
+    <string name="sample_line_4">Pasok pa rin sa budget, mga dalawandaan ang tipid.</string>
+    <string name="sample_line_5">Ang susunod na check-in ay sa Biyernes nang alas-diyes.</string>
+</resources>

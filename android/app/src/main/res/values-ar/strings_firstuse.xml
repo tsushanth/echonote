@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">اضغط للتسجيل</string>
+    <string name="firstrun_see_sample">اعرض نموذجًا لنص مكتوب</string>
+    <string name="sample_title">نموذج نص مكتوب</string>
+    <string name="sample_note">هذا مثال. ستحصل تسجيلاتك على نص مكتوب مثل هذا.</string>
+    <string name="sample_record_own">سجّل بنفسك</string>
+    <string name="sample_line_1">حسنًا، ملخص سريع لخطة اليوم.</string>
+    <string name="sample_line_2">البلاط يصل يوم الثلاثاء، لذا سيبدأ عامل التركيب صباح الأربعاء.</string>
+    <string name="sample_line_3">سأتصل بالسبّاك غدًا لأتأكد أنه يستطيع الحضور يوم الخميس.</string>
+    <string name="sample_line_4">الميزانية ما زالت ضمن الخطة، أقل بحوالي مئتين.</string>
+    <string name="sample_line_5">موعد المتابعة القادم يوم الجمعة الساعة العاشرة.</string>
+</resources>

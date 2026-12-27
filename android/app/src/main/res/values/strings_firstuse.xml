@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- First run (1.15.25): big Record button on the empty list and a bundled sample transcript. PENDING owner wording OK. -->
+    <!-- First run (1.15.29): big Record button on the empty list and a bundled sample transcript. Wording approved by the owner 2026-12-26. -->
     <string name="firstrun_tap_to_record">Tap to record</string>
     <string name="firstrun_see_sample">See a sample transcript</string>
     <string name="sample_title">Sample transcript</string>

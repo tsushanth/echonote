@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Klepni pro nahrávání</string>
+    <string name="firstrun_see_sample">Zobrazit ukázkový přepis</string>
+    <string name="sample_title">Ukázkový přepis</string>
+    <string name="sample_note">Tohle je ukázka. Tvoje nahrávky dostanou přepis jako tenhle.</string>
+    <string name="sample_record_own">Nahraj si vlastní</string>
+    <string name="sample_line_1">Dobře, rychlé shrnutí dnešního plánu.</string>
+    <string name="sample_line_2">Dlaždičky dorazí v úterý, takže obkladač začne ve středu ráno.</string>
+    <string name="sample_line_3">Zítra zavolám instalatérovi, jestli může přijít ve čtvrtek.</string>
+    <string name="sample_line_4">Rozpočet pořád sedí, zhruba o dvě stě níž.</string>
+    <string name="sample_line_5">Další kontrola je v pátek v deset.</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">הקשה להקלטה</string>
+    <string name="firstrun_see_sample">לצפייה בתמליל לדוגמה</string>
+    <string name="sample_title">תמליל לדוגמה</string>
+    <string name="sample_note">זו דוגמה. גם ההקלטות שלך יקבלו תמליל כזה.</string>
+    <string name="sample_record_own">להקלטה משלך</string>
+    <string name="sample_line_1">אוקיי, סיכום קצר של התוכנית להיום.</string>
+    <string name="sample_line_2">האריחים מגיעים ביום שלישי, אז הרצף מתחיל ביום רביעי בבוקר.</string>
+    <string name="sample_line_3">מחר אני מתקשר לאינסטלטור לבדוק אם הוא יכול להגיע ביום חמישי.</string>
+    <string name="sample_line_4">התקציב עדיין במסגרת, בערך מאתיים פחות מהמתוכנן.</string>
+    <string name="sample_line_5">הפגישה הבאה ביום שישי בעשר.</string>
+</resources>

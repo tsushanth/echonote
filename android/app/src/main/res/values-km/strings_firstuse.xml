@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">ចុចដើម្បីថត</string>
+    <string name="firstrun_see_sample">មើលប្រតិចារិកគំរូ</string>
+    <string name="sample_title">ប្រតិចារិកគំរូ</string>
+    <string name="sample_note">នេះគ្រាន់តែជាឧទាហរណ៍។ ការថតរបស់អ្នកក៏នឹងមានប្រតិចារិកដូចនេះដែរ។</string>
+    <string name="sample_record_own">ថតដោយខ្លួនឯង</string>
+    <string name="sample_line_1">អូខេ សង្ខេបផែនការថ្ងៃនេះបន្តិច។</string>
+    <string name="sample_line_2">ការ៉ូនឹងមកដល់ថ្ងៃអង្គារ ដូច្នេះជាងនឹងចាប់ផ្តើមព្រឹកថ្ងៃពុធ។</string>
+    <string name="sample_line_3">ថ្ងៃស្អែកខ្ញុំនឹងទូរស័ព្ទទៅជាងទឹក ដើម្បីសួរថាគាត់អាចមកថ្ងៃព្រហស្បតិ៍បានទេ។</string>
+    <string name="sample_line_4">ថវិកានៅតែតាមគម្រោង ចំណាយតិចជាងគម្រោងប្រហែលពីររយ។</string>
+    <string name="sample_line_5">ការជួបពិនិត្យបន្ទាប់គឺថ្ងៃសុក្រ ម៉ោងដប់។</string>
+</resources>

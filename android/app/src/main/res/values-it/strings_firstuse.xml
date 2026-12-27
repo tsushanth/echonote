@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Tocca per registrare</string>
+    <string name="firstrun_see_sample">Vedi una trascrizione di esempio</string>
+    <string name="sample_title">Trascrizione di esempio</string>
+    <string name="sample_note">Questo è un esempio. Le tue registrazioni avranno una trascrizione come questa.</string>
+    <string name="sample_record_own">Registra la tua</string>
+    <string name="sample_line_1">Ok, breve riepilogo del programma di oggi.</string>
+    <string name="sample_line_2">Le piastrelle arrivano martedì, quindi il posatore inizia mercoledì mattina.</string>
+    <string name="sample_line_3">Domani chiamo l\'idraulico per sapere se può venire giovedì.</string>
+    <string name="sample_line_4">Il budget è ancora in linea, siamo sotto di circa duecento.</string>
+    <string name="sample_line_5">Il prossimo aggiornamento è venerdì alle dieci.</string>
+</resources>

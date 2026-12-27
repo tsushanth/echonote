@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">แตะเพื่อบันทึก</string>
+    <string name="firstrun_see_sample">ดูตัวอย่างข้อความถอดเสียง</string>
+    <string name="sample_title">ตัวอย่างข้อความถอดเสียง</string>
+    <string name="sample_note">นี่คือตัวอย่าง การบันทึกของคุณจะได้ข้อความถอดเสียงแบบนี้</string>
+    <string name="sample_record_own">บันทึกของคุณเอง</string>
+    <string name="sample_line_1">โอเค สรุปแผนวันนี้สั้นๆ นะ</string>
+    <string name="sample_line_2">กระเบื้องจะมาถึงวันอังคาร ช่างเลยจะเริ่มงานเช้าวันพุธ</string>
+    <string name="sample_line_3">พรุ่งนี้จะโทรหาช่างประปาเพื่อเช็กว่าเขามาวันพฤหัสได้ไหม</string>
+    <string name="sample_line_4">งบยังเป็นไปตามแผน ต่ำกว่าประมาณสองร้อย</string>
+    <string name="sample_line_5">นัดเช็กครั้งต่อไปคือวันศุกร์ สิบโมง</string>
+</resources>

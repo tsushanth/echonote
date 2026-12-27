@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">点按录音</string>
+    <string name="firstrun_see_sample">查看示例转写</string>
+    <string name="sample_title">示例转写</string>
+    <string name="sample_note">这是一个示例。你的录音也会生成这样的转写。</string>
+    <string name="sample_record_own">自己录一段</string>
+    <string name="sample_line_1">好，快速回顾一下今天的安排。</string>
+    <string name="sample_line_2">瓷砖周二到，所以师傅周三早上开工。</string>
+    <string name="sample_line_3">我明天给水管工打电话，确认他周四能不能来。</string>
+    <string name="sample_line_4">预算还在控制范围内，大概还省了两百。</string>
+    <string name="sample_line_5">下次碰头是周五十点。</string>
+</resources>

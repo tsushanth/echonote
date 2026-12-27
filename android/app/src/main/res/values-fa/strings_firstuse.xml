@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">برای ضبط ضربه بزن</string>
+    <string name="firstrun_see_sample">دیدن نمونه رونوشت</string>
+    <string name="sample_title">نمونه رونوشت</string>
+    <string name="sample_note">این یک نمونه است. ضبط‌های خودت هم رونوشتی مثل این می‌گیرند.</string>
+    <string name="sample_record_own">خودت ضبط کن</string>
+    <string name="sample_line_1">خب، یه مرور سریع از برنامه امروز.</string>
+    <string name="sample_line_2">کاشی‌ها سه‌شنبه می‌رسن، پس کاشی‌کار چهارشنبه صبح شروع می‌کنه.</string>
+    <string name="sample_line_3">فردا به لوله‌کش زنگ می‌زنم ببینم پنجشنبه می‌تونه بیاد یا نه.</string>
+    <string name="sample_line_4">بودجه هنوز طبق برنامه‌ست، حدود دویست کمتر.</string>
+    <string name="sample_line_5">قرار بعدی جمعه ساعت ده‌ست.</string>
+</resources>

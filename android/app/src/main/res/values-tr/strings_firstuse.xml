@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">Kaydetmek için dokun</string>
+    <string name="firstrun_see_sample">Örnek bir döküm gör</string>
+    <string name="sample_title">Örnek döküm</string>
+    <string name="sample_note">Bu bir örnek. Kendi kayıtların da buna benzer bir döküm alır.</string>
+    <string name="sample_record_own">Kendin kaydet</string>
+    <string name="sample_line_1">Tamam, bugünkü plana kısaca bir göz atalım.</string>
+    <string name="sample_line_2">Fayanslar salı geliyor, yani usta çarşamba sabahı başlıyor.</string>
+    <string name="sample_line_3">Yarın tesisatçıyı arayıp perşembe gelebilir mi diye soracağım.</string>
+    <string name="sample_line_4">Bütçe hâlâ yolunda, iki yüz kadar altındayız.</string>
+    <string name="sample_line_5">Bir sonraki kontrol cuma saat onda.</string>
+</resources>

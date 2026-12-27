@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firstrun_tap_to_record">ለመቅዳት ይንኩ</string>
+    <string name="firstrun_see_sample">የናሙና ግልባጭ ይመልከቱ</string>
+    <string name="sample_title">የናሙና ግልባጭ</string>
+    <string name="sample_note">ይህ ምሳሌ ነው። የእርስዎ ቅጂዎችም እንደዚህ ያለ ግልባጭ ያገኛሉ።</string>
+    <string name="sample_record_own">የራስዎን ይቅዱ</string>
+    <string name="sample_line_1">እሺ፣ የዛሬውን እቅድ በአጭሩ ልድገመው።</string>
+    <string name="sample_line_2">ሰድሮቹ ማክሰኞ ይደርሳሉ፣ ስለዚህ ሰድር አንጣፊው ረቡዕ ጠዋት ይጀምራል።</string>
+    <string name="sample_line_3">ነገ ለቧንቧ ሰራተኛው ደውዬ ሐሙስ መምጣት ይችል እንደሆነ አረጋግጣለሁ።</string>
+    <string name="sample_line_4">በጀቱ አሁንም በእቅዱ መሰረት ነው፣ ሁለት መቶ ያህል ተርፏል።</string>
+    <string name="sample_line_5">ቀጣዩ ግምገማ አርብ 10 ሰዓት ላይ ነው።</string>
+</resources>
