@@ -35,7 +35,17 @@ object FeatureEvents {
         const val EDITOR_SAVED = "editor_saved"
         const val EDITOR_SAVE_FAIL_REJECTED = "editor_save_fail_rejected"
         const val EDITOR_SAVE_FAIL_WRITE = "editor_save_fail_write"
-        val ALL = setOf(EDITOR_SAVED, EDITOR_SAVE_FAIL_REJECTED, EDITOR_SAVE_FAIL_WRITE)
+        // Activation push 1.15.30 (79): live words while recording and "Pick an audio file" on first run.
+        const val LIVE_SHOWN = "live_shown"
+        const val LIVE_FAILED = "live_failed"
+        const val LIVE_UNAVAILABLE = "live_unavailable"
+        const val PICK_FILE_TAPPED = "pick_file_tapped"
+        const val PICK_FILE_OK = "pick_file_ok"
+        const val PICK_FILE_FAIL = "pick_file_fail"
+        val ALL = setOf(
+            EDITOR_SAVED, EDITOR_SAVE_FAIL_REJECTED, EDITOR_SAVE_FAIL_WRITE,
+            LIVE_SHOWN, LIVE_FAILED, LIVE_UNAVAILABLE, PICK_FILE_TAPPED, PICK_FILE_OK, PICK_FILE_FAIL
+        )
 
         fun editorFail(reason: String) = if (reason == "write") EDITOR_SAVE_FAIL_WRITE else EDITOR_SAVE_FAIL_REJECTED
     }

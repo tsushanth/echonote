@@ -20,6 +20,8 @@ data class LiveHypothesis(val text: String, val isFinal: Boolean)
 interface LiveRecognizer {
     fun accept(buf: ByteArray, len: Int): LiveHypothesis
     fun close()
+    /** Called from any thread when the session is asked to stop, so a recognizer blocked inside [accept] can be released. */
+    fun abort() {}
 }
 
 /**
@@ -59,7 +61,10 @@ class LiveTranscriptSession(
     fun setPaused(value: Boolean) { paused.set(value) }
 
     /** Asks both threads to finish; returns immediately. */
-    fun stop() { running.set(false) }
+    fun stop() {
+        running.set(false)
+        try { recognizer.abort() } catch (_: Throwable) {}
+    }
 
     private fun spawn(name: String, priority: Int, body: () -> Unit) {
         val t = Thread({ body() }, name)

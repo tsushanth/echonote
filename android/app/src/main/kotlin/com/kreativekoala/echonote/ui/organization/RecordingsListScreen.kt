@@ -53,6 +53,8 @@ fun RecordingsListScreen(
     /** The big first-run Record button: opens the recorder and starts recording at once. */
     onFirstRecordClick: () -> Unit = onRecordClick,
     onSampleClick: () -> Unit = {},
+    /** A file picked from the first-run screen is in the list: open it (its transcription starts on its own). */
+    onFirstRunImported: (String) -> Unit = {},
     viewModel: RecordingsListViewModel = hiltViewModel()
 ) {
     val recordings by viewModel.recordings.collectAsState()
@@ -72,6 +74,20 @@ fun RecordingsListScreen(
         contract = ActivityResultContracts.OpenDocument()
     ) { uri ->
         uri?.let { viewModel.importFile(it) }
+    }
+
+    // First-run "Pick an audio file" (1.15.30): same importer, then the file opens like a fresh recording.
+    val firstRunPicker = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        if (uri == null) {
+            com.kreativekoala.echonote.service.Funnel.pickFileResult("first_run", "cancel")
+        } else {
+            viewModel.importFile(uri) { id ->
+                com.kreativekoala.echonote.service.Funnel.pickFileResult("first_run", if (id != null) "ok" else "fail")
+                if (id != null) onFirstRunImported(id)
+            }
+        }
     }
 
     val snackbarHostState = remember { SnackbarHostState() }
@@ -356,6 +372,12 @@ fun RecordingsListScreen(
                         Spacer(modifier = Modifier.height(4.dp))
                         TextButton(onClick = onSampleClick) {
                             Text(stringResource(R.string.firstrun_see_sample))
+                        }
+                        TextButton(onClick = {
+                            com.kreativekoala.echonote.service.Funnel.pickFileTapped("first_run")
+                            if (viewModel.canCreateRecording()) firstRunPicker.launch(arrayOf("audio/*", "video/*"))
+                        }) {
+                            Text(stringResource(R.string.firstrun_pick_file))
                         }
                     }
                 }

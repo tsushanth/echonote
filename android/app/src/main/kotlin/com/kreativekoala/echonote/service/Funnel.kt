@@ -130,6 +130,32 @@ class FunnelTracker(
         sink.log("sample_opened")
     }
 
+    // --- Activation push 1.15.30 (79): live words while recording, "Pick an audio file" on first run. Closed labels only. ---
+
+    /** A live-words session is running. [engine]: `vosk` (Fast model) or `ondevice` (the phone's on-device recognizer). */
+    fun liveStarted(engine: String) = sink.log("live_started", mapOf("engine" to oneOf(engine, LIVE_ENGINES)))
+
+    /** The first words appeared on screen during this recording (success). Also `first_live_words_shown` once per install. */
+    fun liveWordsShown(engine: String) {
+        val e = oneOf(engine, LIVE_ENGINES)
+        if (once.firstTime("live_words_shown")) sink.log("first_live_words_shown", mapOf("engine" to e))
+        sink.log("live_words_shown", mapOf("engine" to e))
+    }
+
+    /** Live words stopped during a recording (the recording carries on). */
+    fun liveFailed(engine: String, reason: String) =
+        sink.log("live_failed", mapOf("engine" to oneOf(engine, LIVE_ENGINES), "reason" to oneOf(reason, LIVE_REASONS)))
+
+    /** Live words are on but nothing on this phone can give them for this recording. */
+    fun liveUnavailable(reason: String) = sink.log("live_unavailable", mapOf("reason" to oneOf(reason, LIVE_REASONS)))
+
+    /** "Pick an audio file" tapped on the first-run screen. */
+    fun pickFileTapped(source: String) = sink.log("pick_file_tapped", mapOf("source" to oneOf(source, PICK_SOURCES)))
+
+    /** Outcome of a picked file: `ok` (in the list, opened), `cancel` (picker closed), `fail` (could not be read). */
+    fun pickFileResult(source: String, result: String) =
+        sink.log("pick_file_result", mapOf("source" to oneOf(source, PICK_SOURCES), "result" to oneOf(result, PICK_RESULTS)))
+
     fun notifSetting(enabled: Boolean) = sink.log("notif_setting", mapOf("kind" to "transcript_ready", "enabled" to flag(enabled)))
 
     /**
@@ -310,6 +336,15 @@ class FunnelTracker(
         private const val MAIN_OPENED = "main_opened"
         private const val SAMPLE_OPENED = "sample_opened"
         val RECORD_SOURCES = setOf("first_run", "list", "recorder", "sample")
+        val LIVE_ENGINES = setOf("vosk", "ondevice")
+        val LIVE_REASONS = setOf(
+            "old_android", "no_model_below_13", "no_model_no_recognizer", "no_recognizer", "language_not_installed",
+            "no_support_answer", "support_language", "support_client", "support_other", "support_server", "support_create",
+            "recorder_silenced", "pipe", "ended", "audio", "client", "permission", "network", "busy", "server", "language",
+            "too_many", "start", "load", "session", "other"
+        )
+        val PICK_SOURCES = setOf("first_run")
+        val PICK_RESULTS = setOf("ok", "cancel", "fail")
         private const val SHARE_OPENED = "share_opened"
         private const val VIA_SHARE = "via_share_first_session"
 
@@ -406,6 +441,30 @@ object Funnel {
     fun micPermission(granted: Boolean) { tracker?.micPermission(granted) }
     fun micSettingsOpened() { tracker?.micSettingsOpened() }
     fun sampleOpened() { tracker?.sampleOpened() }
+    fun liveStarted(engine: String) { tracker?.liveStarted(engine) }
+    fun liveWordsShown(engine: String) {
+        tracker?.liveWordsShown(engine)
+        com.kreativekoala.echonote.feedback.FeatureEvents.step(com.kreativekoala.echonote.feedback.FeatureEvents.Steps.LIVE_SHOWN)
+    }
+    fun liveFailed(engine: String, reason: String) {
+        tracker?.liveFailed(engine, reason)
+        com.kreativekoala.echonote.feedback.FeatureEvents.step(com.kreativekoala.echonote.feedback.FeatureEvents.Steps.LIVE_FAILED)
+    }
+    fun liveUnavailable(reason: String) {
+        tracker?.liveUnavailable(reason)
+        com.kreativekoala.echonote.feedback.FeatureEvents.step(com.kreativekoala.echonote.feedback.FeatureEvents.Steps.LIVE_UNAVAILABLE)
+    }
+    fun pickFileTapped(source: String) {
+        tracker?.pickFileTapped(source)
+        com.kreativekoala.echonote.feedback.FeatureEvents.step(com.kreativekoala.echonote.feedback.FeatureEvents.Steps.PICK_FILE_TAPPED)
+    }
+    fun pickFileResult(source: String, result: String) {
+        tracker?.pickFileResult(source, result)
+        when (result) {
+            "ok" -> com.kreativekoala.echonote.feedback.FeatureEvents.step(com.kreativekoala.echonote.feedback.FeatureEvents.Steps.PICK_FILE_OK)
+            "fail" -> com.kreativekoala.echonote.feedback.FeatureEvents.step(com.kreativekoala.echonote.feedback.FeatureEvents.Steps.PICK_FILE_FAIL)
+        }
+    }
     fun shared(what: String) { tracker?.shared(what) }
     fun listenStarted(source: String) { tracker?.listenStarted(source) }
     fun listenCompleted(source: String) { tracker?.listenCompleted(source) }

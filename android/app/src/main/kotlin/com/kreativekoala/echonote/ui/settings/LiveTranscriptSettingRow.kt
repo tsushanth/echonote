@@ -60,7 +60,7 @@ fun LiveTranscriptSettingRow(viewModel: LiveTranscriptSettingViewModel = hiltVie
         Column(modifier = Modifier.weight(1f)) {
             Text(stringResource(R.string.settings_live_transcript_title), style = MaterialTheme.typography.bodyLarge)
             Text(
-                stringResource(R.string.settings_live_transcript_subtitle),
+                stringResource(R.string.settings_live_transcript_subtitle_v2),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )

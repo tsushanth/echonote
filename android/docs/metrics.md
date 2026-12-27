@@ -38,6 +38,20 @@ The empty list is one big Record button that opens the recorder and starts recor
 | `first_sample_opened` / `sample_opened` | the bundled sample transcript was opened (never a recording, never counted as one) | none |
 | `first_recording_after_sample` | their own first recording started after they had opened the sample | none |
 
+### Live words and "Pick an audio file" (1.15.30, activation push 2026-12-27)
+Live words are ON for fresh installs of 1.15.30+ (earlier installs keep their setting). Engine: the Vosk Fast model when it is on the phone, else the phone's ON-DEVICE recognizer (`SpeechRecognizer.createOnDeviceSpeechRecognizer`, Android 13+, installed languages only, fed our own 16 kHz capture through `EXTRA_AUDIO_SOURCE`). The default recognizer, which may send audio to a server, is never used. Nothing leaves the phone; the events below carry closed labels only.
+
+| Event | When | Params |
+|---|---|---|
+| `live_started` | a live-words session is running | `engine`: `vosk` / `ondevice` |
+| `first_live_words_shown` / `live_words_shown` | the first words appeared on screen in this recording (success) | `engine` |
+| `live_failed` | live words stopped during a recording; the recording carries on | `engine`, `reason` (closed set, e.g. `recorder_silenced`, `ended`, `pipe`, `audio`, `busy`, `load`, `session`) |
+| `live_unavailable` | live words on, but nothing on the phone can give them | `reason`: `old_android`, `no_model_below_13`, `no_model_no_recognizer`, `language_not_installed`, `no_recognizer`, `no_support_answer`, `support_*` |
+| `pick_file_tapped` | "Pick an audio file" on the first-run screen | `source`: `first_run` |
+| `pick_file_result` | outcome of that pick (the import also sends `share_decode_ok/fail`) | `source`, `result`: `ok` / `cancel` / `fail` |
+
+Id-free daily counters (app_lifecycle.prompt_counters, app `clearvoice`): `step.live_shown`, `step.live_failed`, `step.live_unavailable`, `step.pick_file_tapped`, `step.pick_file_ok`, `step.pick_file_fail`.
+
 ### Listen, Find, Ask (1.12.0)
 
 All on-device features. Params are whitelisted in `FunnelTracker`; anything outside the list is sent as `other`.

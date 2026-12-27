@@ -35,6 +35,7 @@ class EchoNoteApplication : Application(), Configuration.Provider {
     @Inject lateinit var settings: SettingsRepository
     @Inject lateinit var recordingRecovery: RecordingRecovery
     @Inject lateinit var recordingJournal: RecordingJournal
+    @Inject lateinit var liveSettings: com.kreativekoala.echonote.data.repository.LiveTranscriptSettings
 
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
@@ -80,6 +81,8 @@ class EchoNoteApplication : Application(), Configuration.Provider {
             com.kreativekoala.echonote.feedback.RatingCounters.onEnjoy(name, params)
         }
         appOpenTracker.incrementOpenCount()
+        // Live words ON for fresh installs of 1.15.30+ (writes once; earlier installs keep their setting).
+        appScope.launch { liveSettings.seedDefault() }
         // Restore on launch: ask Google Play which legacy subscriptions are active. Read-only; gates nothing.
         appScope.launch { entitlements.refresh() }
         // A new process has no recorder running, so anything still marked in progress, or any audio file with no row, is a

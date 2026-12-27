@@ -58,7 +58,7 @@ class RecordingViewModel @Inject constructor(
     val elapsedTimeMs = recorderService.elapsedTimeMs
     val meterLevels = recorderService.meterLevels
 
-    /** Live transcript (Settings switch, default off). Everything here is best-effort and never affects recording. */
+    /** Live transcript (Settings switch; ON for fresh installs of 1.15.30+). Everything here is best-effort and never affects recording. */
     val liveEnabled: StateFlow<Boolean> = liveSettings.enabled
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
     val liveState = liveTranscriber.state
@@ -177,7 +177,7 @@ class RecordingViewModel @Inject constructor(
                 val language = settingsRepository.transcriptionLanguage.first()
                 // The user may have stopped while the settings were being read.
                 if (!recorderService.isRecording.value) return@launch
-                liveTranscriber.start(language)
+                liveTranscriber.start(language) { recorderService.isSilencedBySystem() }
                 if (recorderService.isPaused.value) liveTranscriber.setPaused(true)
             } catch (e: kotlinx.coroutines.CancellationException) {
                 throw e
