@@ -3,6 +3,7 @@ package com.kreativekoala.echonote.service
 import android.content.Context
 import android.content.SharedPreferences
 import com.kreativekoala.echonote.data.model.Recording
+import com.kreativekoala.echonote.data.model.TranscriptionEngine
 import com.kreativekoala.echonote.data.model.TranscriptionLanguage
 import com.kreativekoala.echonote.data.repository.RecordingRepository
 import com.kreativekoala.echonote.data.repository.SettingsRepository
@@ -72,6 +73,10 @@ class TranscriptionRunnerTest {
         every { settings.contributeVoiceData } returns flowOf(false)
         every { settings.autoCopyTranscript } returns flowOf(false)
         every { settings.autoDeleteAudioAfterTranscription } returns flowOf(false)
+        coEvery { service.effectiveEngine(any()) } returns TranscriptionEngine.FAST
+        coEvery { service.otherEngine(TranscriptionEngine.FAST) } returns TranscriptionEngine.ACCURATE
+        coEvery { service.otherEngine(TranscriptionEngine.ACCURATE) } returns TranscriptionEngine.FAST
+        coEvery { service.languageKey() } returns "ENGLISH"
     }
 
     @After
@@ -97,7 +102,7 @@ class TranscriptionRunnerTest {
     @Test fun savesTheTranscriptItselfAndKeepsARenameMadeDuringTheRun() = runTest {
         val rec = recording("a")
         val gate = CompletableDeferred<Unit>()
-        coEvery { service.transcribe(rec.fileUri, false) } coAnswers { gate.await(); TranscriptionResult.Success("hello there") }
+        coEvery { service.transcribe(rec.fileUri, false, any()) } coAnswers { gate.await(); TranscriptionResult.Success("hello there") }
         val r = runner()
         val outcomes = mutableListOf<TranscriptionRunner.Outcome>()
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { r.outcomes.collect { outcomes += it } }
@@ -118,7 +123,7 @@ class TranscriptionRunnerTest {
 
     @Test fun aFailureIsPassedOnWithTheQuietFlagAndSavesNothing() = runTest {
         recording("q")
-        coEvery { service.transcribe(any(), any()) } returns TranscriptionResult.Error("very quiet", quiet = true)
+        coEvery { service.transcribe(any(), any(), any()) } returns TranscriptionResult.Error("very quiet", quiet = true)
         val r = runner()
         val outcomes = mutableListOf<TranscriptionRunner.Outcome>()
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { r.outcomes.collect { outcomes += it } }
@@ -136,8 +141,8 @@ class TranscriptionRunnerTest {
     @Test fun aSecondRequestWaitsForTheFirstAndADuplicateIsIgnored() = runTest {
         val a = recording("a"); val b = recording("b")
         val gate = CompletableDeferred<Unit>()
-        coEvery { service.transcribe(a.fileUri, any()) } coAnswers { gate.await(); TranscriptionResult.Success("A") }
-        coEvery { service.transcribe(b.fileUri, any()) } returns TranscriptionResult.Success("B")
+        coEvery { service.transcribe(a.fileUri, any(), any()) } coAnswers { gate.await(); TranscriptionResult.Success("A") }
+        coEvery { service.transcribe(b.fileUri, any(), any()) } returns TranscriptionResult.Success("B")
         val r = runner()
 
         r.start("a"); r.start("b"); r.start("b"); r.start("a")
@@ -147,46 +152,156 @@ class TranscriptionRunnerTest {
 
         assertEquals("A", rows["a"]!!.transcript)
         assertEquals("B", rows["b"]!!.transcript)
-        coVerify(exactly = 1) { service.transcribe(b.fileUri, any()) }
+        coVerify(exactly = 1) { service.transcribe(b.fileUri, any(), any()) }
         assertFalse(r.isQueued("b"))
     }
 
     @Test fun aRunCutShortByProcessDeathIsStartedOnceAtTheNextLaunch() = runTest {
         val rec = recording("k")
-        coEvery { service.transcribe(rec.fileUri, any()) } coAnswers { CompletableDeferred<Unit>().await(); error("unreachable") }
+        coEvery { service.transcribe(rec.fileUri, any(), any()) } coAnswers { CompletableDeferred<Unit>().await(); error("unreachable") }
         runner().start("k") // the process dies here: the run never ends
 
-        coEvery { service.transcribe(rec.fileUri, any()) } returns TranscriptionResult.Success("back")
+        coEvery { service.transcribe(rec.fileUri, any(), any()) } returns TranscriptionResult.Success("back")
         runner().resumeInterrupted() // next launch
         assertEquals("back", rows["k"]!!.transcript)
 
         // and a run that kills the process every time is not started on every launch
         rows["k"] = rows["k"]!!.copy(transcript = null)
-        coEvery { service.transcribe(rec.fileUri, any()) } coAnswers { CompletableDeferred<Unit>().await(); error("unreachable") }
+        coEvery { service.transcribe(rec.fileUri, any(), any()) } coAnswers { CompletableDeferred<Unit>().await(); error("unreachable") }
         runner().start("k")
         runner().resumeInterrupted()
-        coVerify(exactly = 3) { service.transcribe(rec.fileUri, any()) } // start, resume, start, and no second resume
+        coVerify(exactly = 3) { service.transcribe(rec.fileUri, any(), any()) } // start, resume, start, and no second resume
     }
 
     @Test fun reopeningTheAppWhileTheRunGoesOnDoesNotCountAsAnInterruption() = runTest {
         val rec = recording("live")
         val gate = CompletableDeferred<Unit>()
-        coEvery { service.transcribe(rec.fileUri, any()) } coAnswers { gate.await(); TranscriptionResult.Success("ok") }
+        coEvery { service.transcribe(rec.fileUri, any(), any()) } coAnswers { gate.await(); TranscriptionResult.Success("ok") }
         val r = runner()
         r.start("live")
         r.resumeInterrupted() // activity recreated in the same process
         gate.complete(Unit)
-        coVerify(exactly = 1) { service.transcribe(rec.fileUri, any()) }
+        coVerify(exactly = 1) { service.transcribe(rec.fileUri, any(), any()) }
         assertEquals("ok", rows["live"]!!.transcript)
     }
 
     @Test fun nothingIsResumedForARecordingThatAlreadyHasText() = runTest {
         val rec = recording("t")
-        coEvery { service.transcribe(rec.fileUri, any()) } coAnswers { CompletableDeferred<Unit>().await(); error("unreachable") }
+        coEvery { service.transcribe(rec.fileUri, any(), any()) } coAnswers { CompletableDeferred<Unit>().await(); error("unreachable") }
         runner().start("t")
         rows["t"] = rows["t"]!!.copy(transcript = "typed by hand")
         runner().resumeInterrupted()
-        coVerify(exactly = 1) { service.transcribe(rec.fileUri, any()) }
+        coVerify(exactly = 1) { service.transcribe(rec.fileUri, any(), any()) }
+    }
+}
+
+
+/** The same failing file is not re-run without end (one person ran one file 38 times on 1.15.17-1.15.25). */
+@OptIn(ExperimentalCoroutinesApi::class)
+class TranscriptionRepeatTest {
+    @get:Rule val tmp = TemporaryFolder()
+    private val prefsData = HashMap<String, Any?>()
+    private val rows = HashMap<String, Recording>()
+    private val service = mockk<TranscriptionService>(relaxed = true)
+    private val repo = mockk<RecordingRepository>()
+    private val settings = mockk<SettingsRepository>()
+    private lateinit var context: Context
+    private val engines = mutableListOf<TranscriptionEngine?>()
+
+    @Before
+    fun setUp() {
+        Dispatchers.setMain(UnconfinedTestDispatcher())
+        val editor = mockk<SharedPreferences.Editor>()
+        every { editor.putString(any(), any()) } answers { prefsData[firstArg()] = secondArg<String?>(); editor }
+        every { editor.commit() } returns true
+        val prefs = mockk<SharedPreferences>()
+        every { prefs.getString(any(), any()) } answers { prefsData[firstArg()] as String? ?: secondArg() }
+        every { prefs.edit() } returns editor
+        context = mockk(relaxed = true)
+        every { context.getSharedPreferences(any(), any()) } returns prefs
+        every { context.getString(any()) } returns "No speech detected in this recording"
+        coEvery { repo.getRecordingById(any()) } answers { rows[firstArg()] }
+        coEvery { service.effectiveEngine(any()) } answers { firstArg<TranscriptionEngine?>() ?: TranscriptionEngine.FAST }
+        coEvery { service.otherEngine(TranscriptionEngine.FAST) } returns TranscriptionEngine.ACCURATE
+        coEvery { service.otherEngine(TranscriptionEngine.ACCURATE) } returns TranscriptionEngine.FAST
+        coEvery { service.languageKey() } returns "ENGLISH"
+        coEvery { service.transcribe(any(), any(), any()) } answers {
+            engines += thirdArg<TranscriptionEngine?>()
+            TranscriptionResult.Error("No speech detected in this recording", code = "no_speech", content = true)
+        }
+        val f = tmp.newFile("r.m4a")
+        rows["r"] = Recording(id = "r", title = "t", fileUri = f.absolutePath)
+    }
+
+    @After
+    fun tearDown() {
+        Dispatchers.resetMain()
+        unmockkAll()
+    }
+
+    private fun runner() = TranscriptionRunner(context, service, repo, settings).also {
+        it.recordSuccess = {}
+        it.reportError = {}
+        it.notify = false
+    }
+
+    @Test fun afterTwoFailuresTheOtherEngineIsOfferedAndUsedThenRunsStop() = runTest {
+        val r = runner()
+        val outcomes = mutableListOf<TranscriptionRunner.Outcome.Failed>()
+        backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { r.outcomes.collect { outcomes += it as TranscriptionRunner.Outcome.Failed } }
+
+        r.start("r"); r.start("r")
+        assertEquals(listOf(TranscriptionEngine.FAST, TranscriptionEngine.FAST), engines)
+        assertNull(outcomes[0].offer)
+        assertEquals(TranscriptionEngine.ACCURATE, outcomes[1].offer)
+
+        r.start("r") // a plain tap now runs the other engine, not the failing one a third time
+        assertEquals(TranscriptionEngine.ACCURATE, engines[2])
+        r.start("r", engine = TranscriptionEngine.ACCURATE) // the offer button
+        assertEquals(TranscriptionEngine.ACCURATE, engines[3])
+        assertNull(outcomes[3].offer) // nothing left to offer
+
+        r.start("r") // both engines failed twice: no run, the last failure is shown again
+        assertEquals(4, engines.size)
+        assertEquals(5, outcomes.size)
+        assertEquals("No speech detected in this recording", outcomes[4].message)
+    }
+
+    @Test fun transientFailuresAreNotCounted() = runTest {
+        coEvery { service.transcribe(any(), any(), any()) } answers {
+            engines += thirdArg<TranscriptionEngine?>()
+            TranscriptionResult.Error("Could not download", code = "model_download")
+        }
+        val r = runner()
+        repeat(4) { r.start("r") }
+        assertEquals(List(4) { TranscriptionEngine.FAST }, engines)
+    }
+}
+
+class RepeatGuardTest {
+    private class MapStore : PendingTranscription.Store {
+        val m = HashMap<String, String?>()
+        override fun get(key: String) = m[key]
+        override fun put(key: String, value: String?) { m[key] = value }
+    }
+
+    @Test fun countsPerEngineLanguageAndBoostAndResetsOnSuccessOrUpdate() {
+        val store = MapStore()
+        val g = RepeatGuard(store, version = "1")
+        g.recordFailure("a", TranscriptionEngine.FAST, "ENGLISH", false, "m1")
+        g.recordFailure("a", TranscriptionEngine.FAST, "ENGLISH", false, "m2")
+        assertTrue(g.exhausted("a", TranscriptionEngine.FAST, "ENGLISH", false))
+        assertFalse(g.exhausted("a", TranscriptionEngine.FAST, "ENGLISH", true))
+        assertFalse(g.exhausted("a", TranscriptionEngine.FAST, "SPANISH", false))
+        assertFalse(g.exhausted("a", TranscriptionEngine.ACCURATE, "ENGLISH", false))
+        assertEquals("m2", g.lastMessage("a"))
+        assertFalse(RepeatGuard(store, version = "2").exhausted("a", TranscriptionEngine.FAST, "ENGLISH", false))
+        val h = RepeatGuard(store, version = "2")
+        h.recordFailure("b", TranscriptionEngine.FAST, "ENGLISH", false, "x")
+        h.recordFailure("b", TranscriptionEngine.FAST, "ENGLISH", false, "x")
+        h.clear("b")
+        assertEquals(0, h.count("b", TranscriptionEngine.FAST, "ENGLISH", false))
+        assertNull(h.lastMessage("b"))
     }
 }
 

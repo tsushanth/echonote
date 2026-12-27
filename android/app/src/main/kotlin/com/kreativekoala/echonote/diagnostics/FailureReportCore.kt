@@ -28,7 +28,8 @@ enum class ReportFlow(val code: String) {
     RECORDING_WRITE("recording.write"),
     RECORDING_PAUSE("recording.pause"),
     RECORDING_STOP("recording.stop"),
-    BILLING_ENTITLEMENT("billing.entitlement")
+    BILLING_ENTITLEMENT("billing.entitlement"),
+    SHARE_IMPORT("share.import")
 }
 
 /** Why a flow failed. An enum so that no free text can be passed as a reason. */

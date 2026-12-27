@@ -59,6 +59,26 @@ class ShareFunnelTest {
         assertTrue(s.events.last().second.isEmpty())
     }
 
+    @Test fun decodeEventsCarryClosedFileTypeLabels() {
+        val s = Sink(); val t = FunnelTracker(s, Once())
+        t.shareDecode(ok = false, reason = "unreadable", container = "ogg", codec = "opus", stage = "configure")
+        assertEquals(mapOf("container" to "ogg", "codec" to "opus", "reason" to "unreadable", "stage" to "configure"), s.events.last().second)
+        t.shareDecode(ok = false, reason = "unreadable", container = "/sdcard/x.ogg", codec = "audio/secret", stage = "boom")
+        assertEquals(mapOf("container" to "other", "codec" to "other", "reason" to "unreadable", "stage" to "other"), s.events.last().second)
+        t.shareDecode(ok = true, reason = null, container = "amr_nb", codec = "amr_nb", decoder = "amr")
+        assertEquals(mapOf("container" to "amr_nb", "codec" to "amr_nb", "decoder" to "amr"), s.events.last().second)
+    }
+
+    @Test fun transcriptionFailuresCarryTheirFixedCode() {
+        val s = Sink(); val t = FunnelTracker(s, Once())
+        t.shareTranscriptionFailed("Nous n'avons pas entendu", code = "quiet")
+        assertEquals("quiet", s.events.last().second["error_code"])
+        t.shareTranscriptionFailed("x", code = "made_up")
+        assertEquals("other", s.events.last().second["error_code"])
+        t.transcriptionEngineOffer("accurate", tapped = true)
+        assertEquals(mapOf("engine" to "accurate", "tapped" to "1"), s.events.last().second)
+    }
+
     @Test fun transcriptFailureUsesFixedErrorCodes() {
         val s = Sink(); val t = FunnelTracker(s, Once())
         t.shareTranscriptionFailed("Transcription failed: /storage/x/secret.ogg exploded")

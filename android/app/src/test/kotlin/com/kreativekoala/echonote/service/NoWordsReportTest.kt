@@ -96,6 +96,7 @@ class NoWordsReportTest {
             when {
                 late-- > 0 -> MediaCodec.INFO_TRY_AGAIN_LATER
                 left-- > 0 -> {
+                    firstArg<MediaCodec.BufferInfo>().size = 32_000
                     if (lateBy > 0 && left == 0) firstArg<MediaCodec.BufferInfo>().flags = MediaCodec.BUFFER_FLAG_END_OF_STREAM
                     0
                 }

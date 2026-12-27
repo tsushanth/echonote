@@ -66,4 +66,50 @@ object QuietAudio {
     /** The first [count] samples as floats in -1..1, multiplied by [gain] and clipped. */
     fun toFloats(samples: ShortArray, count: Int, gain: Float): FloatArray =
         FloatArray(count) { (samples[it] / 32768f * gain).coerceIn(-1f, 1f) }
+
+    /** The first [count] samples multiplied by [gain] and clipped, in place. */
+    fun amplify(samples: ShortArray, count: Int, gain: Float) {
+        if (gain == 1f) return
+        for (i in 0 until count) samples[i] = (samples[i] * gain).toInt().coerceIn(-32768, 32767).toShort()
+    }
+}
+
+/**
+ * Loudness of a whole recording as it streams past, measured like the accurate engines' windows: the [QuietAudio.p95FrameRms]
+ * of each 1 s window, and the loudest of those. Used by the Fast (Vosk) path, which has no windows of its own, to tell a silent
+ * or very quiet recording apart from one with speech the engine could not read.
+ */
+class LevelMeter(private val window: Int = 16_000) {
+    private val buf = ShortArray(window)
+    private var pos = 0
+
+    /** Samples seen so far. */
+    var samples = 0L
+        private set
+
+    /** Loudest window so far, as a 95th-percentile frame RMS in sample units. */
+    var loudestP95 = 0.0
+        private set
+
+    val loudestDbfs: Double get() = QuietAudio.dbfs(loudestP95)
+
+    fun accept(samples: ShortArray, count: Int) {
+        this.samples += count
+        var i = 0
+        while (i < count) {
+            val n = minOf(count - i, window - pos)
+            System.arraycopy(samples, i, buf, pos, n)
+            pos += n
+            i += n
+            if (pos == window) flush()
+        }
+    }
+
+    /** Measures the last partial window. */
+    fun finish() { if (pos > 0) flush() }
+
+    private fun flush() {
+        loudestP95 = maxOf(loudestP95, QuietAudio.p95FrameRms(buf, pos))
+        pos = 0
+    }
 }

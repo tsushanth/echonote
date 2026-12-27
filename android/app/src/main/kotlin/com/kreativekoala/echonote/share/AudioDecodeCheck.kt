@@ -1,98 +1,56 @@
 package com.kreativekoala.echonote.share
 
-import android.media.MediaCodec
-import android.media.MediaCodecList
-import android.media.MediaExtractor
-import android.media.MediaFormat
 import android.media.MediaMetadataRetriever
 import android.os.SystemClock
+import com.kreativekoala.echonote.service.audio.AudioPcmDecoder
+import com.kreativekoala.echonote.service.audio.AudioSniff
 import java.io.File
 
 /**
- * Opens a copied file the way transcription will (MediaExtractor, then a MediaCodec decoder) and decodes the first moment
- * of it. This is what "decode ok" means for the share events: an audio track exists, a decoder for it exists on this phone,
- * and it produced samples. It does not run speech recognition.
+ * Opens a copied file the way transcription will ([AudioPcmDecoder]: the platform extractor and decoders, then the WAV,
+ * Ogg Opus and AMR fallbacks) and decodes the first moment of it. This is what "decode ok" means for the share events: an
+ * audio track exists, something on this phone decodes it, and it produced samples. It does not run speech recognition.
  *
- * Ogg Opus (WhatsApp voice notes) goes through the platform Opus decoder, which Android has shipped since 5.0.
+ * [Result.info] carries closed labels (container, codec, decoder, failure stage) for analytics; never names or paths.
  */
 object AudioDecodeCheck {
 
     sealed interface Result {
-        data class Ok(val durationMs: Long, val mime: String) : Result
-        data class Fail(val failure: ShareFailure) : Result
+        val info: AudioPcmDecoder.Info
+        data class Ok(val durationMs: Long, val codec: String, override val info: AudioPcmDecoder.Info) : Result
+        data class Fail(val failure: ShareFailure, override val info: AudioPcmDecoder.Info) : Result
     }
 
-    private const val DEADLINE_MS = 4_000L
+    /** Time allowed for the first samples, fallbacks included. */
+    private const val DEADLINE_MS = 6_000L
 
     fun check(file: File): Result {
-        val extractor = MediaExtractor()
-        var codec: MediaCodec? = null
-        try {
-            try {
-                extractor.setDataSource(file.absolutePath)
-            } catch (_: Exception) {
-                return Result.Fail(ShareFailure.UNREADABLE)
-            }
-            var index = -1
-            var format: MediaFormat? = null
-            for (i in 0 until extractor.trackCount) {
-                val f = extractor.getTrackFormat(i)
-                if (f.getString(MediaFormat.KEY_MIME)?.startsWith("audio/") == true) { index = i; format = f; break }
-            }
-            if (index < 0 || format == null) return Result.Fail(ShareFailure.NO_AUDIO)
-            val mime = format.getString(MediaFormat.KEY_MIME) ?: return Result.Fail(ShareFailure.NO_AUDIO)
+        var durationMs = try { AudioPcmDecoder.durationMs(file.absolutePath) } catch (_: Exception) { 0L }
+        if (durationMs <= 0L) durationMs = retrieverDurationMs(file)
 
-            var durationMs = if (format.containsKey(MediaFormat.KEY_DURATION)) format.getLong(MediaFormat.KEY_DURATION) / 1000 else 0L
-            if (durationMs <= 0L) durationMs = retrieverDurationMs(file)
-
-            // Enforce the length limit before spending time decoding.
-            ShareLimits.verdict(durationMs, file.length())?.let { return Result.Fail(it) }
-
-            val decoderName = try { MediaCodecList(MediaCodecList.REGULAR_CODECS).findDecoderForFormat(format) } catch (_: Exception) { null }
-            codec = try {
-                if (decoderName != null) MediaCodec.createByCodecName(decoderName) else MediaCodec.createDecoderByType(mime)
-            } catch (_: Exception) { null }
-            if (codec == null) return Result.Fail(ShareFailure.UNREADABLE)
-
-            extractor.selectTrack(index)
-            codec.configure(format, null, null, 0)
-            codec.start()
-            val info = MediaCodec.BufferInfo()
-            val deadline = SystemClock.elapsedRealtime() + DEADLINE_MS
-            var inputDone = false
-            while (SystemClock.elapsedRealtime() < deadline) {
-                if (!inputDone) {
-                    val inIndex = codec.dequeueInputBuffer(10_000)
-                    if (inIndex >= 0) {
-                        val buf = codec.getInputBuffer(inIndex) ?: return Result.Fail(ShareFailure.UNREADABLE)
-                        val size = extractor.readSampleData(buf, 0)
-                        if (size < 0) {
-                            codec.queueInputBuffer(inIndex, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM)
-                            inputDone = true
-                        } else {
-                            codec.queueInputBuffer(inIndex, 0, size, extractor.sampleTime, 0)
-                            extractor.advance()
-                        }
-                    }
-                }
-                val outIndex = codec.dequeueOutputBuffer(info, 10_000)
-                if (outIndex >= 0) {
-                    val produced = info.size > 0
-                    codec.releaseOutputBuffer(outIndex, false)
-                    if (produced) return Result.Ok(durationMs, mime)
-                    if (info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0) break
-                } else if (outIndex == MediaCodec.INFO_TRY_AGAIN_LATER && inputDone) {
-                    break
-                }
-            }
-            return Result.Fail(ShareFailure.UNREADABLE)
-        } catch (_: Exception) {
-            return Result.Fail(ShareFailure.UNREADABLE)
-        } finally {
-            try { codec?.stop() } catch (_: Exception) {}
-            try { codec?.release() } catch (_: Exception) {}
-            try { extractor.release() } catch (_: Exception) {}
+        // Enforce the length limit before spending time decoding.
+        ShareLimits.verdict(durationMs, file.length())?.let { failure ->
+            val info = AudioPcmDecoder.Info().apply { container = AudioSniff.container(file); stage = "limit" }
+            return Result.Fail(failure, info)
         }
+
+        val deadline = SystemClock.elapsedRealtime() + DEADLINE_MS
+        var gotSamples = false
+        val result = try {
+            AudioPcmDecoder.decode(
+                file.absolutePath,
+                shouldStop = { gotSamples || SystemClock.elapsedRealtime() > deadline }
+            ) { mono, _ -> if (mono.isNotEmpty()) gotSamples = true }
+        } catch (e: Exception) {
+            val info = AudioPcmDecoder.Info().apply { container = AudioSniff.container(file); stage = "decode"; error = e }
+            return Result.Fail(ShareFailure.UNREADABLE, info)
+        }
+        val info = result.info
+        if (result.ok) {
+            if (durationMs <= 0L) durationMs = info.durationMs
+            return Result.Ok(durationMs, info.codec, info)
+        }
+        return Result.Fail(if (info.stage == "no_track") ShareFailure.NO_AUDIO else ShareFailure.UNREADABLE, info)
     }
 
     private fun retrieverDurationMs(file: File): Long {

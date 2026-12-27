@@ -19,7 +19,9 @@ Custom, sent from `service/Funnel.kt`:
 | `transcription_started` | user starts transcribing | none |
 | `transcription_completed` | transcript produced | none |
 | `first_transcription_completed` | first transcript, once per install (the value moment) | none |
-| `transcription_failed` | transcription error | `error_code`: `file_missing`, `no_speech`, `no_audio`, `low_memory`, `model_download`, `engine_unavailable`, `other` |
+| `transcription_failed` | transcription error | `error_code`: `file_missing`, `no_speech`, `no_audio`, `quiet`, `low_memory`, `model_download`, `model_load`, `engine_unavailable`, `needs_bigger_phone`, `exception`, `other` (from 1.15.26 the code is set where the failure happens, not parsed from the localized message) |
+| `transcription_engine_offer` | the same recording failed twice with one engine (no audio, no speech or very quiet), so the error card offers the other engine; logged when shown (`tapped`=0) and when tapped (`tapped`=1) | `engine`: `fast`, `accurate`; `tapped` |
+| `transcription_repeat_stopped` | Transcribe was tapped on a recording that already failed twice with both engines; the last failure is shown again without a run | none |
 | `transcription_auto_started` | a transcription started on its own right after a recording was saved (1.15.22+) | none |
 | `transcription_interrupted` | at launch: the previous process was killed while a transcription ran | none |
 | `transcription_resumed` | that interrupted transcription was started again (once per recording) | none |
@@ -51,8 +53,8 @@ requested; the sender grants read access to the shared URI. Params are fixed cod
 | Event | When | Params |
 |---|---|---|
 | `share_target_opened` | someone picked ClearVoice in the share sheet | `source`: `whatsapp`, `whatsapp_business`, `telegram`, `other`, `unknown` (URI authority first, caller package second); `files`: count bucket; `first_session`: `1` when the app had never been opened from the launcher before this share |
-| `share_decode_ok` | one file was copied, opened with MediaExtractor and its first samples decoded by a MediaCodec decoder (this is "decodes", not speech recognition) | none |
-| `share_decode_fail` | one file could not be imported | `reason`: `copy_failed`, `no_space`, `too_long` (over 2 h or 300 MB), `no_audio`, `unreadable` |
+| `share_decode_ok` | one file was copied and its first samples decoded (platform extractor + decoder, else the WAV / Ogg Opus / AMR fallbacks; this is "decodes", not speech recognition) | `container` (from the file header: `ogg`, `mp4`, `3gp`, `amr_nb`, `amr_wb`, `wav`, `mp3`, `webm`, `flac`, `aac_adts`, `caf`, `empty`, `other`), `codec` (`opus`, `vorbis`, `aac`, `amr_nb`, `amr_wb`, `mp3`, `flac`, `raw`, `g711`, `other`, `none`), `decoder` (`platform`, `platform_alt`, `wav`, `ogg_opus`, `amr`) |
+| `share_decode_fail` | one file could not be imported | `reason`: `copy_failed`, `no_space`, `too_long` (over 2 h or 300 MB), `no_audio`, `unreadable`; for files that copied: `container`, `codec` (as above) and `stage` (`extractor`, `no_track`, `no_decoder`, `configure`, `decode`, `no_output`, `fallback_header`, `limit`). The same labels plus the sender's MIME class go to the failure reporter as flow `share.import` |
 | `share_retry` | the person tapped Try again | none |
 | `share_completed` | every file is in the list and the person is handed to the app | `files`, `failed` (count buckets), `retried`, `first_session` (`1` for installs that arrived through a share) |
 | `share_transcript_completed` | a transcript of shared-in audio finished | `first_session` |

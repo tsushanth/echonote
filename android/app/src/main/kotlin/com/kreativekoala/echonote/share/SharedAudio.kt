@@ -91,6 +91,43 @@ object SharedAudio {
         }
     }
 
+    /** File extension for a file whose header says it is [container] ([AudioSniff] label); null to fall back to [extensionFor]. */
+    fun extensionForContainer(container: String): String? = when (container) {
+        "ogg" -> "ogg"
+        "amr_nb", "amr_wb" -> "amr"
+        "3gp" -> "3gp" // i18n-ok: file extension
+        "wav" -> "wav"
+        "mp3" -> "mp3"
+        "flac" -> "flac"
+        "webm" -> "webm"
+        "aac_adts" -> "aac"
+        "mp4" -> "m4a"
+        else -> null
+    }
+
+    /** Closed label for the MIME type the sending app gave (never the raw value). */
+    fun mimeClass(mime: String?): String {
+        val m = mime?.lowercase(Locale.ROOT)?.substringBefore(';')?.trim() ?: return "none"
+        return when {
+            m.isEmpty() -> "none"
+            m == "application/ogg" -> "application_ogg"
+            m == "application/octet-stream" -> "octet"
+            m.startsWith("video/") -> "video"
+            !m.startsWith("audio/") -> "other"
+            "ogg" in m -> "audio_ogg"
+            "opus" in m -> "audio_opus"
+            "amr" in m -> "audio_amr"
+            "3gp" in m -> "audio_3gpp"
+            "mp4" in m || "m4a" in m -> "audio_mp4"
+            "wav" in m || "wave" in m -> "audio_wav"
+            "mpeg" in m || "mp3" in m -> "audio_mpeg"
+            "aac" in m -> "audio_aac"
+            "flac" in m -> "audio_flac"
+            "webm" in m -> "audio_webm"
+            else -> "audio_other"
+        }
+    }
+
     const val MAX_TITLE_LENGTH = 100
 
     /**

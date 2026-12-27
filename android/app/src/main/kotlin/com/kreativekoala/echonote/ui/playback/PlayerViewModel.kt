@@ -111,6 +111,9 @@ class PlayerViewModel @Inject constructor(
     /** The error is "this recording is very quiet": the card offers "Try again with boost". */
     private val _transcriptionQuiet = MutableStateFlow(false)
     val transcriptionQuiet: StateFlow<Boolean> = _transcriptionQuiet
+    /** The same file failed twice with one engine: the card offers this other one (null: no offer). */
+    private val _transcriptionOffer = MutableStateFlow<com.kreativekoala.echonote.data.model.TranscriptionEngine?>(null)
+    val transcriptionOffer: StateFlow<com.kreativekoala.echonote.data.model.TranscriptionEngine?> = _transcriptionOffer
 
     private val _transcriptSegments = MutableStateFlow<List<TranscriptSegment>>(emptyList())
     val transcriptSegments: StateFlow<List<TranscriptSegment>> = _transcriptSegments
@@ -291,6 +294,13 @@ class PlayerViewModel @Inject constructor(
     // not stop it; this view model only shows its progress and outcome for the recording on screen.
     fun transcribe(boost: Boolean = false) = startTranscription(boost, TranscriptionRunner.Trigger.MANUAL)
 
+    /** The error card's offer: run the other engine once (Settings stay as they are). */
+    fun transcribeWithOffer() {
+        val engine = _transcriptionOffer.value ?: return
+        Funnel.transcriptionEngineOffer(engine.name.lowercase(), tapped = true)
+        startTranscription(boost = false, trigger = TranscriptionRunner.Trigger.MANUAL, engine = engine)
+    }
+
     /**
      * Right after a recording is saved: starts its transcription without a tap, unless it already has text or the first model
      * download is too big for mobile data (then the usual "Transcribe" prompt stays). See [TranscriptionRunner.mayAutoStart].
@@ -306,13 +316,18 @@ class PlayerViewModel @Inject constructor(
         }
     }
 
-    private fun startTranscription(boost: Boolean, trigger: TranscriptionRunner.Trigger) {
+    private fun startTranscription(
+        boost: Boolean,
+        trigger: TranscriptionRunner.Trigger,
+        engine: com.kreativekoala.echonote.data.model.TranscriptionEngine? = null
+    ) {
         val rec = _currentRecording.value ?: return
         if (transcriptionRunner.runningId.value == rec.id) return
         _transcriptionError.value = null
         _transcriptionQuiet.value = false
+        _transcriptionOffer.value = null
         if (transcriptionRunner.runningId.value == null) savePosition() // transcription releases the player
-        transcriptionRunner.start(rec.id, boost, trigger)
+        transcriptionRunner.start(rec.id, boost, trigger, engine)
     }
 
     private fun onTranscriptionOutcome(outcome: TranscriptionRunner.Outcome) {
@@ -323,6 +338,7 @@ class PlayerViewModel @Inject constructor(
                 _transcriptSegments.value = outcome.segments
                 _transcriptionError.value = null
                 _transcriptionQuiet.value = false
+                _transcriptionOffer.value = null
                 _hasEdits.value = false
                 _currentRecording.value = outcome.recording
                 loadStoredSummary(outcome.recording) // marks an existing summary as out of date
@@ -331,6 +347,7 @@ class PlayerViewModel @Inject constructor(
             is TranscriptionRunner.Outcome.Failed -> {
                 _transcriptionError.value = outcome.message
                 _transcriptionQuiet.value = outcome.quiet
+                _transcriptionOffer.value = outcome.offer
             }
         }
         // Transcription releases the player to free the decoder; bring it back, paused, unless the user left this
