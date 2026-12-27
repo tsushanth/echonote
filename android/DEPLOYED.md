@@ -1,5 +1,15 @@
 # Deployed to Google Play
 
+## 2026-12-26 21:3x PT Android 1.15.26 (75) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 12996336290863769127; read back: production holds only 1.15.26 (75) completed (replaces 74). Google review and storefront availability are separate.
+- Contents (#148, main `fddda43`): failure counts for the transcript editor. GA4 `editor_saved {kind}` / `editor_save_fail {kind, reason rejected|write}`; id-free daily counters (new `feedback/FeatureEvents.kt`, app_lifecycle.prompt_counters, once per install per UTC day, same key and device tags as RatingCounters) `step.editor_saved`, `step.editor_save_fail_rejected`, `step.editor_save_fail_write`. A transcript-edit database write that throws is now counted instead of crashing. No purchase counters (no purchase flow). No new user-facing text.
+- Bundle SHA-256 `f33ec107280b15714808f9ebf008d6c382b417e7d4b638813a569e8afed04dc4` (jar verified), built from branch head 36f4ac4 whose android tree a54b4ab8 is identical to main fddda43 (squash); copy `~/Documents/ClearVoice-releases/1.15.26-75/app-release.aab`. `:app:testDebugUnitTest` passed (new EditorEventsTest 4, FeatureEventsTest 2, OrganisationEventsTest +1).
+- S22 (Android 14), `.prtest` release build (non-debuggable; a temporary untracked `app/src/release/google-services.json` with a `.prtest` client, deleted after): imported a TTS m4a through Import, transcribed (Fast), edited the paragraph and saved -> `step.editor_saved.robot.prtest` row in app_lifecycle.prompt_counters (prtest=true). Failure paths not reachable safely in the UI (Save is disabled for blank text, editing is off while transcribing); covered by unit tests. prtest uninstalled, test file deleted.
+- Privacy: kreativekoala.llc/privacy section 15 gains "Feature counts (version 1.15.26 and later)" (kreative-koala-legal #341, 57b58ff, live).
+- Release note (en-US): "Improvements and fixes."
+- Rollback: build 1.15.25 from `1fa75c6` with versionCode 76 and commit it as completed.
+
 ## 2026-12-26 12:5x PT Android 1.15.25 (74) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 05438320144049385560; read back: production holds only 1.15.25 (74) completed (replaces 73). Google review and storefront availability are separate.
