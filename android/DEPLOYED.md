@@ -1,5 +1,15 @@
 # Deployed to Google Play
 
+## 2026-12-27 09:05 PT Android 1.15.29 (78) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 12550454188310910355; read back: production holds only 1.15.29 (78) completed (replaces 77). Google review and storefront availability are separate.
+- Contents (#153, main `b652d9b`): first run (dashboard row 22: 85 of 221 new users never started a recording). No microphone request at launch; the mic is asked the first time Record is tapped and recording starts right after Allow (open -> Record -> Allow = 2 taps). Empty list: big Record button, "Tap to record", "See a sample transcript" (bundled 5-line sample, opens offline, "Record your own"). Denied mic: dialog button "Open Settings" opens the app info page. Owner-approved wording (cv-firstrun-wording, via the main session), new strings in strings_firstuse.xml in all 75 languages.
+- Events: record_tapped{source}, first_mic_permission / mic_permission{result}, mic_settings_opened, first_sample_opened / sample_opened, first_recording_after_sample (android/docs/metrics.md). Metric: recording_started / first_open, then recording_completed.
+- Built from detached main `b652d9b` (tree e6f17e3) after RatingKit be20d12 (Enjoying? Yes wait 3 days): `:app:testDebugUnitTest` + `:app:bundleRelease` passed. R8 is off in this app's release config (unchanged).
+- Pixel 9 (.prtest 78 from main, 09:03 PT): fresh install, no mic prompt at launch; sample opens; Record -> Allow records (first_recording_after_sample logged); reinstall, Don't allow -> "Open Settings" -> app info (mic_settings_opened). Earlier the same feature code passed with the app's network blocked (sample offline).
+- Release note (en-US): "Improvements and fixes."
+- Rollback: build 1.15.28 from `2f71602` with versionCode 79+ and commit it as completed.
+
 ## 2026-12-27 00:35 PT Android 1.15.28 (77) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 15188017288398591409; read back: production holds only 1.15.28 (77) completed (replaces 76). Google review and storefront availability are separate.
