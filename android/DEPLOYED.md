@@ -1,5 +1,14 @@
 # Deployed to Google Play
 
+## 2026-12-26 23:00 PT Android 1.15.27 (76) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 01305498195322628204 (release note added in edit 11592878663173673765); read back: production holds only 1.15.27 (76) completed (replaces 75). Google review and storefront availability are separate.
+- Contents (#149, main `1ce8799`): shared/imported audio decodes through a new AudioPcmDecoder (platform MediaCodec, software decoder first, 8/16/24/32-bit/float PCM; fallbacks: WAV incl. A-law/mu-law/float, Ogg Opus demux, raw AMR-NB/WB); share_decode_ok/fail carry container/codec/decoder/stage, failure reporter flow share.import; repeat guard (2 failures per recording+engine+language, then the other engine, then stop) with an offer button using existing strings; Fast-engine quiet/no-audio check after decode, Accurate silence check before a first model download; fixed error_code on every transcription error.
+- Built from detached main `1ce8799`: `:app:testDebugUnitTest` (642 tests) + `:app:bundleRelease` passed; AAB signed with the upload key (jarsigner verified). R8 is off in this app's release config (unchanged).
+- S22 (.prtest, release build of the same code): WhatsApp-style .opus, .oga, WebM Opus, M4A, AMR, 3GP AMR, WAV float/24-bit/8-bit/mu-law (WAV fallback)/ADPCM all imported and transcribed; silent M4A shows the quiet card; 2 failures -> Use Accurate offer; Accurate silence check ran without a download; 5th tap stopped without running. Pixel 9 (.prtest 76 from main): opus + AMR transcribed, silent -> quiet card. prtest uninstalled on both.
+- Release note (en-US): "Improvements and fixes."
+- Rollback: build 1.15.26 from `fddda43` with versionCode 77 and commit it as completed.
+
 ## 2026-12-26 21:3x PT Android 1.15.26 (75) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 12996336290863769127; read back: production holds only 1.15.26 (75) completed (replaces 74). Google review and storefront availability are separate.
