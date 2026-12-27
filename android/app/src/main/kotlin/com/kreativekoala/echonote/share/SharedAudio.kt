@@ -95,7 +95,7 @@ object SharedAudio {
     fun extensionForContainer(container: String): String? = when (container) {
         "ogg" -> "ogg"
         "amr_nb", "amr_wb" -> "amr"
-        "3gp" -> "3gp"
+        "3gp" -> "3gp" // i18n-ok: file extension
         "wav" -> "wav"
         "mp3" -> "mp3"
         "flac" -> "flac"

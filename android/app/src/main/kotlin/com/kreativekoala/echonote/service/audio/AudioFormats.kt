@@ -36,7 +36,7 @@ object AudioSniff {
             at(0, "#!AMR\n") -> "amr_nb"
             at(0, "RIFF") && at(8, "WAVE") -> "wav"
             at(0, "RF64") -> "wav"
-            at(4, "ftyp") && at(8, "3g") -> "3gp"
+            at(4, "ftyp") && at(8, "3g") -> "3gp" // i18n-ok: container label
             at(4, "ftyp") -> "mp4"
             at(0, "ID3") -> "mp3"
             at(0, "fLaC") -> "flac"
