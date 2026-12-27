@@ -331,19 +331,21 @@ fun RecordingsListScreen(
                 BoxWithConstraints(
                     modifier = Modifier
                         .fillMaxSize()
-                        .padding(horizontal = 32.dp, vertical = 8.dp),
+                        .padding(horizontal = 32.dp),
                     contentAlignment = Alignment.Center
                 ) {
                     // The button shrinks to keep the label and the sample link on screen when the first-run language card
                     // (or a large font) takes the room; the column still scrolls as a last resort. The reserve covers
                     // the label and both links (sample + "Pick an audio file", 1.15.30): about 190 dp below the button.
-                    // On short screens with the card shown (S22: about 185 dp left) the label is dropped and the gaps
-                    // shrink, so the button and both links still fit without scrolling.
-                    val compact = maxHeight < 240.dp
-                    val buttonSize = (maxHeight - if (compact) 120.dp else 190.dp).coerceIn(56.dp, 120.dp)
+                    // On short screens with the card shown (S22: about 185 dp left) the label and the outer 8 dp gaps
+                    // are dropped, so the button and both links still fit without scrolling.
+                    val compact = maxHeight < 256.dp
+                    val buttonSize = (maxHeight - if (compact) 124.dp else 206.dp).coerceIn(48.dp, 120.dp)
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
-                        modifier = Modifier.verticalScroll(rememberScrollState())
+                        modifier = Modifier
+                            .verticalScroll(rememberScrollState())
+                            .padding(vertical = if (compact) 0.dp else 8.dp)
                     ) {
                         Box(modifier = Modifier.padding(top = 4.dp, bottom = 6.dp)) {
                             Box(
