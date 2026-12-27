@@ -235,9 +235,17 @@ class FunnelTracker(
     /** A recording was taken back out of the recycle bin. */
     fun recycleRestore() = sink.log("recycle_restore")
 
+    /** A transcript edit was written. [kind]: `paragraph` or `plain`. The text is never sent. */
+    fun editorSaved(kind: String) = sink.log("editor_saved", mapOf("kind" to oneOf(kind, EDITOR_KINDS)))
+
+    /** A transcript edit could not be written. [reason]: `rejected` (blank, stale range, transcribing) or `write` (database). */
+    fun editorSaveFailed(kind: String, reason: String) =
+        sink.log("editor_save_fail", mapOf("kind" to oneOf(kind, EDITOR_KINDS), "reason" to oneOf(reason, EDITOR_FAIL_REASONS)))
+
     companion object {
         val FAVORITE_SOURCES = setOf("list", "folder", "favorites")
         val EDITOR_KINDS = setOf("paragraph", "plain")
+        val EDITOR_FAIL_REASONS = setOf("rejected", "write")
         private val LISTEN_SOURCES = setOf("summary", "segment", "transcript", "passage")
         private val INPUTS = setOf("typed", "voice")
         private val SCOPES = setOf("all", "recording")
@@ -353,6 +361,8 @@ object Funnel {
     fun favoriteToggled(on: Boolean, source: String) { tracker?.favoriteToggled(on, source) }
     fun editorOpened(kind: String) { tracker?.editorOpened(kind) }
     fun recycleRestore() { tracker?.recycleRestore() }
+    fun editorSaved(kind: String) { tracker?.editorSaved(kind) }
+    fun editorSaveFailed(kind: String, reason: String) { tracker?.editorSaveFailed(kind, reason) }
 
     fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T = tracker?.trackModelDownload(info, block) ?: block()
     fun firstLaunch() { tracker?.firstLaunch() }

@@ -346,22 +346,22 @@ class PlayerViewModel @Inject constructor(
      * and the plain transcript. Returns false (and changes nothing) when the text is blank or the range is stale.
      */
     fun editParagraph(first: Int, end: Int, text: String): Boolean {
-        val rec = _currentRecording.value ?: return false
-        if (transcriptionService.isTranscribing.value) return false
-        val edited = applyParagraphEdit(_transcriptSegments.value, first, end, text) ?: return false
-        saveEdit(rec, transcriptText(edited), edited)
+        val rec = _currentRecording.value ?: return EditorEvents.rejected(EditorEvents.PARAGRAPH)
+        if (transcriptionService.isTranscribing.value) return EditorEvents.rejected(EditorEvents.PARAGRAPH)
+        val edited = applyParagraphEdit(_transcriptSegments.value, first, end, text) ?: return EditorEvents.rejected(EditorEvents.PARAGRAPH)
+        saveEdit(rec, transcriptText(edited), edited, EditorEvents.PARAGRAPH)
         return true
     }
 
     /** Edits the plain text of an older recording that has no word timings. Returns false when blank. */
     fun editPlainTranscript(text: String): Boolean {
-        val rec = _currentRecording.value ?: return false
-        if (transcriptionService.isTranscribing.value || text.isBlank()) return false
-        saveEdit(rec, text.trim(), emptyList())
+        val rec = _currentRecording.value ?: return EditorEvents.rejected(EditorEvents.PLAIN)
+        if (transcriptionService.isTranscribing.value || text.isBlank()) return EditorEvents.rejected(EditorEvents.PLAIN)
+        saveEdit(rec, text.trim(), emptyList(), EditorEvents.PLAIN)
         return true
     }
 
-    private fun saveEdit(rec: Recording, text: String, segments: List<TranscriptSegment>) {
+    private fun saveEdit(rec: Recording, text: String, segments: List<TranscriptSegment>, kind: String) {
         _transcriptionResult.value = text
         _transcriptSegments.value = segments
         val updated = rec.copy(
@@ -371,7 +371,7 @@ class PlayerViewModel @Inject constructor(
         )
         _currentRecording.value = updated
         setEdited(rec.id, true)
-        viewModelScope.launch(Dispatchers.IO) { recordingRepository.updateRecording(updated) }
+        viewModelScope.launch(Dispatchers.IO) { EditorEvents.write(kind) { recordingRepository.updateRecording(updated) } }
     }
 
     private fun setEdited(recordingId: String, edited: Boolean) {
