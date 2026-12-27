@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Error card button after the same recording failed twice with one engine: run the other engine (Accurate = Whisper, Fast = Vosk). -->
+<resources>
+    <string name="engine_offer_accurate">Kokeile Tarkkaa</string>
+    <string name="engine_offer_fast">Kokeile Nopeaa</string>
+</resources>

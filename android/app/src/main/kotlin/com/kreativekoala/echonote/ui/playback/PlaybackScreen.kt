@@ -553,11 +553,11 @@ private fun ErrorCard(
                         Text(stringResource(R.string.transcription_quiet_boost), color = MaterialTheme.colorScheme.onErrorContainer)
                     }
                 }
-                // The same file failed twice with one engine: offer the other one (existing labels until new wording is approved).
+                // The same file failed twice with one engine: offer the other one.
                 if (offer != null) {
                     TextButton(onClick = onOffer, contentPadding = PaddingValues(horizontal = 0.dp, vertical = 4.dp)) {
                         Text(
-                            stringResource(if (offer == TranscriptionEngine.ACCURATE) R.string.first_run_engine_use else R.string.engine_fast),
+                            stringResource(if (offer == TranscriptionEngine.ACCURATE) R.string.engine_offer_accurate else R.string.engine_offer_fast),
                             color = MaterialTheme.colorScheme.onErrorContainer
                         )
                     }
