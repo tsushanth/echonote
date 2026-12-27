@@ -27,6 +27,7 @@ object LifecycleVocabulary {
         ReportFlow.RECORDING_PAUSE -> "rec_pause"
         ReportFlow.RECORDING_STOP -> "rec_stop"
         ReportFlow.BILLING_ENTITLEMENT -> "billing"
+        ReportFlow.SHARE_IMPORT -> "share_import"
     }
 
     /** A recording an earlier process lost track of was put back (not a flow of the failure reporter). */

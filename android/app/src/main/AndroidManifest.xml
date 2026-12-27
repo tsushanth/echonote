@@ -63,12 +63,16 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <data android:mimeType="audio/*" />
                 <data android:mimeType="application/ogg" />
+                <!-- .3gp voice/call recordings: file managers and some recorders label them video/3gpp. -->
+                <data android:mimeType="video/3gpp" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.SEND_MULTIPLE" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <data android:mimeType="audio/*" />
                 <data android:mimeType="application/ogg" />
+                <!-- .3gp voice/call recordings: file managers and some recorders label them video/3gpp. -->
+                <data android:mimeType="video/3gpp" />
             </intent-filter>
         </activity>
 

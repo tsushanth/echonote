@@ -4,10 +4,6 @@ import com.kreativekoala.echonote.R
 import android.content.Context
 import android.os.Build
 import androidx.annotation.ChecksSdkIntAtLeast
-import android.media.MediaCodec
-import android.media.MediaCodecList
-import android.media.MediaExtractor
-import android.media.MediaFormat
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -27,11 +23,10 @@ import com.kreativekoala.echonote.modeldl.DownloadFile
 import com.kreativekoala.echonote.modeldl.ModelDownloadException
 import com.kreativekoala.echonote.measurement.FunnelLabels
 import com.kreativekoala.echonote.measurement.ModelDownloadInfo
+import com.kreativekoala.echonote.service.audio.AudioPcmDecoder
 import org.vosk.Model
 import org.vosk.Recognizer
 import java.io.File
-import java.nio.ByteBuffer
-import java.nio.ByteOrder
 import javax.inject.Inject
 import kotlinx.coroutines.flow.first
 import org.json.JSONObject
@@ -39,8 +34,12 @@ import org.json.JSONObject
 sealed class TranscriptionResult {
     /** [engine] is the engine that produced the text; it only feeds the closed `engine` label of the language funnel. */
     data class Success(val text: String, val segments: List<TranscriptSegment> = emptyList(), val engine: AsrEngine = AsrEngine.VOSK) : TranscriptionResult()
-    /** [quiet]: no words came back from a very quiet recording; the screen offers "Try again with boost". */
-    data class Error(val message: String, val quiet: Boolean = false) : TranscriptionResult()
+    /**
+     * [quiet]: no words came back from a very quiet recording; the screen offers "Try again with boost".
+     * [code]: fixed analytics code (one of FunnelTracker.ERROR_CODES); [content] is true when the engine ran over the audio
+     * and found nothing usable, so running the same engine on the same file again would fail the same way.
+     */
+    data class Error(val message: String, val quiet: Boolean = false, val code: String = "exception", val content: Boolean = false) : TranscriptionResult()
 }
 
 class TranscriptionService @Inject constructor(
@@ -105,6 +104,32 @@ class TranscriptionService @Inject constructor(
 
     fun isAvailable(): Boolean = true
 
+    /** The quality a run really uses with [override] (or the Settings value), after the language and memory rules. */
+    suspend fun effectiveEngine(override: TranscriptionEngine? = null): TranscriptionEngine {
+        val language = settingsRepository.transcriptionLanguage.first()
+        val accurate = (override ?: settingsRepository.transcriptionEngine.first()) == TranscriptionEngine.ACCURATE
+        if (!accurate && EnginePlan.fastIsUsable(language)) return TranscriptionEngine.FAST
+        return when (val plan = EnginePlan.resolve(language, DeviceMemory.totalBytes(context))) {
+            is Resolution.Run -> if (plan.engine != AsrEngine.VOSK) TranscriptionEngine.ACCURATE else TranscriptionEngine.FAST
+            is Resolution.NeedsBiggerPhone -> if (EnginePlan.fastIsUsable(language)) TranscriptionEngine.FAST else TranscriptionEngine.ACCURATE
+        }
+    }
+
+    /** The other quality, when it runs a different engine for the current language on this phone; null when there is none. */
+    suspend fun otherEngine(current: TranscriptionEngine): TranscriptionEngine? {
+        val language = settingsRepository.transcriptionLanguage.first()
+        return when (current) {
+            TranscriptionEngine.ACCURATE -> if (language.hasVosk && EnginePlan.fastIsUsable(language)) TranscriptionEngine.FAST else null
+            TranscriptionEngine.FAST -> when (val plan = EnginePlan.resolve(language, DeviceMemory.totalBytes(context))) {
+                is Resolution.Run -> if (plan.engine != AsrEngine.VOSK) TranscriptionEngine.ACCURATE else null
+                is Resolution.NeedsBiggerPhone -> null
+            }
+        }
+    }
+
+    /** Identifies the language setting, so failure counts reset when the person changes it. */
+    suspend fun languageKey(): String = settingsRepository.transcriptionLanguage.first().name
+
     /**
      * About how many MB the next [transcribe] would download first (0 when its model is already on the phone). Follows the
      * same engine choice as [transcribe]; Int.MAX_VALUE when it cannot tell, so a caller deciding about mobile data waits.
@@ -136,12 +161,16 @@ class TranscriptionService @Inject constructor(
         }
     }
 
-    /** [boost]: "Try again with boost" after a very quiet result: no silence gate and a higher gain cap. */
-    suspend fun transcribe(fileUri: String, boost: Boolean = false): TranscriptionResult = withContext(Dispatchers.IO) {
+    /**
+     * [boost]: "Try again with boost" after a very quiet result: no silence gate and a higher gain cap.
+     * [engine]: run this quality instead of the one in Settings, for this run only (the error card's offer of the other
+     * engine after repeated failures); Settings are not changed.
+     */
+    suspend fun transcribe(fileUri: String, boost: Boolean = false, engine: TranscriptionEngine? = null): TranscriptionResult = withContext(Dispatchers.IO) {
         val file = File(fileUri)
         if (!file.exists()) {
             FailureReporter.failure(ReportFlow.TRANSCRIPTION_RUN, reason = ReportReason.FILE_MISSING)
-            return@withContext TranscriptionResult.Error(context.getString(R.string.err_file_not_found))
+            return@withContext TranscriptionResult.Error(context.getString(R.string.err_file_not_found), code = "file_missing")
         }
 
         downloadCancelRequested = false
@@ -164,7 +193,7 @@ class TranscriptionService @Inject constructor(
             // Fast. Languages whose Fast (Vosk) model is missing or too poor (see EnginePlan.fastIsUsable) always take their
             // Accurate engine. On a phone with too little RAM for an engine the next one down runs, and when none fits the
             // user is told the language needs a bigger phone (see EnginePlan.resolve).
-            val accurateSetting = settingsRepository.transcriptionEngine.first() == TranscriptionEngine.ACCURATE
+            val accurateSetting = (engine ?: settingsRepository.transcriptionEngine.first()) == TranscriptionEngine.ACCURATE
             if (accurateSetting || !EnginePlan.fastIsUsable(language)) {
                 when (val plan = EnginePlan.resolve(language, DeviceMemory.totalBytes(context))) {
                     is Resolution.Run -> if (plan.engine != AsrEngine.VOSK) {
@@ -173,7 +202,8 @@ class TranscriptionService @Inject constructor(
                     }
                     is Resolution.NeedsBiggerPhone -> if (!EnginePlan.fastIsUsable(language)) {
                         return@withContext TranscriptionResult.Error(
-                            context.getString(R.string.err_needs_bigger_phone, language.displayName, plan.best.engine.displayName, plan.best.engine.downloadMb)
+                            context.getString(R.string.err_needs_bigger_phone, language.displayName, plan.best.engine.displayName, plan.best.engine.downloadMb),
+                            code = "needs_bigger_phone"
                         )
                     }
                 }
@@ -182,24 +212,38 @@ class TranscriptionService @Inject constructor(
             // Ensure model is ready
             val model = getOrDownloadModel(language)
                 ?: return@withContext TranscriptionResult.Error(
-                    context.getString(R.string.err_model_load)
+                    context.getString(R.string.err_model_load), code = "model_load"
                 )
 
             _statusMessage.value = context.getString(R.string.status_transcribing)
             _progress.value = 0.3f
 
+            // "Try again with boost" on the Fast engine: measure the whole recording first, then lift it to speech level.
+            val gain = if (boost) {
+                val level = measureLevel(fileUri)
+                QuietAudio.gain(level.loudestP95, QuietAudio.BOOST_MAX_GAIN)
+            } else 1f
+
             // Decode and transcribe in one streaming pass — no full PCM buffer in memory
             var decodeError: Throwable? = null
-            var decodedSamples = 0L // for the failure report
-            val output = decodeAndRecognize(fileUri, model, onError = { decodeError = it }, onDecoded = { decodedSamples += it }) { partial ->
+            val meter = LevelMeter()
+            val output = decodeAndRecognize(fileUri, model, onError = { decodeError = it }, gain = gain, meter = meter) { partial ->
                 _partialTranscript.value = partial
             }
+            meter.finish()
+            val decodedSamples = meter.samples
 
             _progress.value = 1f
 
             if (output == null || output.text.isBlank()) {
-                reportNoText(AsrEngine.VOSK, decodeError, decodedSamples)
-                TranscriptionResult.Error(context.getString(R.string.err_no_speech))
+                val quiet = decodedSamples > 0 && meter.loudestDbfs < QuietAudio.QUIET_RECORDING_DBFS
+                reportNoText(AsrEngine.VOSK, decodeError, decodedSamples, mapOf("quiet" to quiet.toString(), "boost" to boost.toString()))
+                when {
+                    decodedSamples == 0L -> TranscriptionResult.Error(context.getString(R.string.err_no_audio), code = "no_audio", content = true)
+                    // Silent or very quiet: say so and offer "Try again with boost" (no boost left to offer after a boosted run).
+                    quiet && !boost -> TranscriptionResult.Error(context.getString(R.string.transcription_quiet_body), quiet = true, code = "quiet", content = true)
+                    else -> TranscriptionResult.Error(context.getString(R.string.err_no_speech), code = "no_speech", content = true)
+                }
             } else {
                 TranscriptionResult.Success(output.text, output.segments)
             }
@@ -207,7 +251,7 @@ class TranscriptionService @Inject constructor(
             throw e // the user (or the screen going away) cancelled: control flow, not a failure; nothing is reported or asked
         } catch (e: Exception) {
             FailureReporter.failure(ReportFlow.TRANSCRIPTION_RUN, e, ReportReason.EXCEPTION, mapOf("engine" to engineInUse.name))
-            TranscriptionResult.Error(context.getString(R.string.err_transcription_failed, e.message ?: context.getString(R.string.err_unknown)))
+            TranscriptionResult.Error(context.getString(R.string.err_transcription_failed, e.message ?: context.getString(R.string.err_unknown)), code = "exception")
         } finally {
             android.util.Log.i("TranscriptionService", "transcribe finished in ${android.os.SystemClock.elapsedRealtime() - startedAtMs} ms")
             _isTranscribing.value = false
@@ -291,31 +335,12 @@ class TranscriptionService @Inject constructor(
     }
 
     /**
-     * Find a software-only decoder for the given MIME type.
-     * Software decoders don't share the hardware codec pool with ExoPlayer.
-     * Null before Android 10, where codecs cannot be asked (calling `isSoftwareOnly` there crashes): the caller then
-     * takes the system's default decoder.
-     */
-    private fun findSoftwareDecoder(mime: String): MediaCodec? {
-        if (!canFindSoftwareDecoder()) return null
-        val list = MediaCodecList(MediaCodecList.ALL_CODECS)
-        for (info in list.codecInfos) {
-            if (info.isEncoder) continue
-            if (!info.isSoftwareOnly) continue
-            if (info.supportedTypes.any { it.equals(mime, ignoreCase = true) }) {
-                return try { MediaCodec.createByCodecName(info.name) } catch (_: Exception) { null }
-            }
-        }
-        return null
-    }
-
-    /**
      * Accurate path: download the language's model once, decode the recording into 16 kHz mono chunks,
      * and optionally label speakers afterwards. Memory is held to one 28 s window plus, when speakers are
      * requested, the audio itself (recordings up to 30 minutes).
      */
     private suspend fun transcribeWithSherpa(fileUri: String, language: TranscriptionLanguage, engine: AsrEngine, boost: Boolean = false): TranscriptionResult {
-        val layout = SherpaModels.forEngine(engine) ?: return TranscriptionResult.Error("Fast engine selected")
+        val layout = SherpaModels.forEngine(engine) ?: return TranscriptionResult.Error("Fast engine selected", code = "engine_unavailable")
         val dirName = layout.dirName
         val files = layout.files
         val modelDir = File(context.filesDir, dirName)
@@ -326,6 +351,20 @@ class TranscriptionService @Inject constructor(
 
         var fetching = dirName // which model a download failure is about
         val env = newDownloadEnvironment()
+        // Before a large first download, check that the recording has audio at all and is not silent: a silent or undecodable
+        // file would otherwise cost a 60-490 MB download and then fail anyway.
+        if (!ModelDownloader.isReady(modelDir, files)) {
+            val level = measureLevel(fileUri)
+            if (level.samples == 0L) {
+                reportNoText(engine, lastDecodeError, 0L, mapOf("stage" to "precheck"))
+                return TranscriptionResult.Error(context.getString(R.string.err_no_audio), code = "no_audio", content = true)
+            }
+            if (!boost && level.loudestDbfs < QuietAudio.SILENCE_DBFS) {
+                reportNoText(engine, null, level.samples, mapOf("stage" to "precheck", "quiet" to "true"))
+                return TranscriptionResult.Error(context.getString(R.string.transcription_quiet_body), quiet = true, code = "quiet", content = true)
+            }
+        }
+
         try {
             if (!ModelDownloader.isReady(modelDir, files)) {
                 _statusMessage.value = context.getString(R.string.status_downloading_engine_model, language.displayName, engine.downloadMb)
@@ -350,7 +389,7 @@ class TranscriptionService @Inject constructor(
             throw e // the user cancelled the download; the partial file is kept and continues next time
         } catch (e: Exception) {
             ModelDownloader.reportFailure(e, fetching, engine)
-            return TranscriptionResult.Error(context.getString(R.string.err_accurate_download, e.message ?: context.getString(R.string.err_unknown)))
+            return TranscriptionResult.Error(context.getString(R.string.err_accurate_download, e.message ?: context.getString(R.string.err_unknown)), code = "model_download")
         }
 
         _statusMessage.value = context.getString(R.string.status_transcribing)
@@ -384,7 +423,7 @@ class TranscriptionService @Inject constructor(
                 }
                 if (!hasAudio) {
                     reportNoText(engine, decodeError, decodedSamples)
-                    return TranscriptionResult.Error(context.getString(R.string.err_no_audio))
+                    return TranscriptionResult.Error(context.getString(R.string.err_no_audio), code = "no_audio", content = true)
                 }
                 transcriber.finish()
 
@@ -423,7 +462,7 @@ class TranscriptionService @Inject constructor(
             }
         } catch (e: OutOfMemoryError) {
             FailureReporter.failure(ReportFlow.TRANSCRIPTION_RUN, e, ReportReason.OUT_OF_MEMORY, mapOf("engine" to engine.name))
-            return TranscriptionResult.Error(context.getString(R.string.err_out_of_memory))
+            return TranscriptionResult.Error(context.getString(R.string.err_out_of_memory), code = "low_memory")
         }
 
         // The main model is closed now, so its memory is free for the Vosk pass.
@@ -528,12 +567,28 @@ class TranscriptionService @Inject constructor(
      */
     private fun reportNoText(engine: AsrEngine, decodeError: Throwable?, decodedSamples: Long, extra: Map<String, String> = emptyMap()) {
         val hadAudio = decodedSamples > 0
+        val decode = lastDecodeInfo
         FailureReporter.failure(
-            ReportFlow.TRANSCRIPTION_RUN, decodeError, TranscriptionFailure.noTextReason(decodeError, hadAudio),
+            ReportFlow.TRANSCRIPTION_RUN, decodeError, TranscriptionFailure.noTextReason(if (hadAudio) null else decodeError, hadAudio),
             mapOf("engine" to engine.name) +
                 (if (hadAudio) mapOf("duration" to FunnelTracker.durationBucket(decodedSamples / 16)) else emptyMap()) +
+                (if (decode != null) decodeLabels(decode) else emptyMap()) +
                 extra
         )
+    }
+
+    /** Closed labels of the last decode (what the file is, which decoder ran, where it failed) for failure reports. */
+    private fun decodeLabels(info: AudioPcmDecoder.Info): Map<String, String> =
+        mapOf("container" to info.container, "codec" to info.codec, "decoder" to info.decoder) +
+            (if (info.stage.isNotEmpty()) mapOf("decode_stage" to info.stage) else emptyMap())
+
+    /** Decodes the whole recording once without recognising it: how much audio there is and how loud its loudest second is. */
+    private fun measureLevel(fileUri: String): LevelMeter {
+        val meter = LevelMeter()
+        lastDecodeError = null
+        decodeAudio(fileUri, onError = { lastDecodeError = it }) { samples, count -> meter.accept(samples, count) }
+        meter.finish()
+        return meter
     }
 
     /**
@@ -566,9 +621,9 @@ class TranscriptionService @Inject constructor(
         }
         reportNoText(engine, decodeError = null, decodedSamples, report + ("quiet" to (loudestDbfs < QuietAudio.QUIET_RECORDING_DBFS).toString()))
         return if (loudestDbfs < QuietAudio.QUIET_RECORDING_DBFS) {
-            TranscriptionResult.Error(context.getString(R.string.transcription_quiet_body), quiet = true)
+            TranscriptionResult.Error(context.getString(R.string.transcription_quiet_body), quiet = true, code = "quiet", content = true)
         } else {
-            TranscriptionResult.Error(context.getString(R.string.err_no_speech))
+            TranscriptionResult.Error(context.getString(R.string.err_no_speech), code = "no_speech", content = true)
         }
     }
 
@@ -586,10 +641,14 @@ class TranscriptionService @Inject constructor(
         }
     )
 
+    /** Labels of the most recent decode, for failure reports (one transcription runs at a time). */
+    @Volatile private var lastDecodeInfo: AudioPcmDecoder.Info? = null
+    @Volatile private var lastDecodeError: Throwable? = null
+
     /**
-     * Decodes [fileUri] to 16 kHz mono PCM and hands it to [onChunk] as it is produced, so the
-     * whole recording is never held in memory. Returns false when the file has no audio track, or when
-     * decoding failed, in which case [onError] is told why.
+     * Decodes [fileUri] to 16 kHz mono PCM and hands it to [onChunk] as it is produced, so the whole recording is never held
+     * in memory. Returns false when nothing could be decoded (no audio track, no decoder, or every decoder and fallback
+     * failed), in which case [onError] is told why if an exception said so. See [AudioPcmDecoder] for the decoders tried.
      */
     private fun decodeAudio(
         fileUri: String,
@@ -597,112 +656,23 @@ class TranscriptionService @Inject constructor(
         onError: (Throwable) -> Unit = {},
         onChunk: (ShortArray, Int) -> Unit
     ): Boolean {
-        val extractor = MediaExtractor()
-        try {
-            extractor.setDataSource(fileUri)
-
-            var audioTrackIndex = -1
-            for (i in 0 until extractor.trackCount) {
-                val format = extractor.getTrackFormat(i)
-                val mime = format.getString(MediaFormat.KEY_MIME)
-                if (mime?.startsWith("audio/") == true) {
-                    audioTrackIndex = i
-                    break
-                }
-            }
-            if (audioTrackIndex < 0) return false
-
-            extractor.selectTrack(audioTrackIndex)
-            val format = extractor.getTrackFormat(audioTrackIndex)
-            var sampleRate = format.getInteger(MediaFormat.KEY_SAMPLE_RATE)
-            var channelCount = format.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
-            val mime = format.getString(MediaFormat.KEY_MIME) ?: return false
-            android.util.Log.d("TranscriptionService", "Audio: mime=$mime sampleRate=$sampleRate channels=$channelCount")
-            val totalDurationUs = if (format.containsKey(MediaFormat.KEY_DURATION))
-                format.getLong(MediaFormat.KEY_DURATION) else 0L
-
-            // Prefer a software-only decoder — hardware decoders may be exhausted by ExoPlayer
-            val codec = findSoftwareDecoder(mime) ?: MediaCodec.createDecoderByType(mime)
-            codec.configure(format, null, null, 0)
-            codec.start()
-
-            val bufferInfo = MediaCodec.BufferInfo()
-            var isEos = false
-            var srcOffset = 0.0
-            var ratio = sampleRate.toDouble() / 16000.0
-            // Polls with nothing to hand out since the end of the input was queued; see DECODER_DRAIN_TRIES.
-            var idleAfterEos = 0
-
-            try {
-                while (true) {
-                    if (!isEos) {
-                        val inputIndex = codec.dequeueInputBuffer(10_000)
-                        if (inputIndex >= 0) {
-                            val inputBuffer = codec.getInputBuffer(inputIndex)!!
-                            val sampleSize = extractor.readSampleData(inputBuffer, 0)
-                            if (sampleSize < 0) {
-                                codec.queueInputBuffer(inputIndex, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM)
-                                isEos = true
-                            } else {
-                                val sampleTimeUs = extractor.sampleTime
-                                codec.queueInputBuffer(inputIndex, 0, sampleSize, sampleTimeUs, 0)
-                                extractor.advance()
-                                if (totalDurationUs > 0) onProgress((sampleTimeUs.toFloat() / totalDurationUs).coerceIn(0f, 1f))
-                            }
-                        }
-                    }
-
-                    val outputIndex = codec.dequeueOutputBuffer(bufferInfo, 10_000)
-                    if (outputIndex >= 0) {
-                        idleAfterEos = 0
-                        val outputBuffer = codec.getOutputBuffer(outputIndex)!!
-                        val shortBuf = outputBuffer.order(ByteOrder.LITTLE_ENDIAN).asShortBuffer()
-                        val decoded = ShortArray(shortBuf.remaining())
-                        shortBuf.get(decoded)
-
-                        // Mix to mono
-                        val frames = decoded.size / channelCount
-                        val mono = if (channelCount > 1) {
-                            ShortArray(frames) { i ->
-                                var sum = 0L
-                                for (ch in 0 until channelCount) sum += decoded[i * channelCount + ch]
-                                (sum / channelCount).toShort()
-                            }
-                        } else decoded
-
-                        val (resampled, nextOffset) = resampleByAveraging(mono, ratio, srcOffset)
-                        srcOffset = nextOffset
-                        if (resampled.isNotEmpty()) onChunk(resampled, resampled.size)
-
-                        codec.releaseOutputBuffer(outputIndex, false)
-                        if (bufferInfo.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0) break
-                    } else if (outputIndex == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
-                        // Some decoders only report the real PCM layout here (e.g. HE-AAC doubles the rate)
-                        val outFormat = codec.outputFormat
-                        if (outFormat.containsKey(MediaFormat.KEY_CHANNEL_COUNT))
-                            channelCount = outFormat.getInteger(MediaFormat.KEY_CHANNEL_COUNT).coerceAtLeast(1)
-                        if (outFormat.containsKey(MediaFormat.KEY_SAMPLE_RATE)) {
-                            sampleRate = outFormat.getInteger(MediaFormat.KEY_SAMPLE_RATE)
-                            ratio = sampleRate.toDouble() / 16000.0
-                        }
-                    } else if (outputIndex == MediaCodec.INFO_TRY_AGAIN_LATER && isEos) {
-                        // The decoder still holds the tail (for a short recording: all of it) until it hands out
-                        // the end-of-stream buffer. Stopping at the first empty poll lost that audio ("no_audio").
-                        if (++idleAfterEos >= DECODER_DRAIN_TRIES) break
-                    }
-                }
-            } finally {
-                try { codec.stop() } catch (_: Exception) {}
-                try { codec.release() } catch (_: Exception) {}
-            }
-            return true
-        } catch (e: Exception) {
-            android.util.Log.e("TranscriptionService", "decodeAudio failed", e)
-            onError(e)
-            return false
-        } finally {
-            extractor.release()
+        var rate = -1
+        var ratio = 1.0
+        var srcOffset = 0.0
+        val result = AudioPcmDecoder.decode(fileUri, onProgress) { mono, sampleRate ->
+            if (sampleRate != rate) { rate = sampleRate; ratio = sampleRate.toDouble() / 16000.0; srcOffset = 0.0 }
+            val (resampled, nextOffset) = resampleByAveraging(mono, ratio, srcOffset)
+            srcOffset = nextOffset
+            if (resampled.isNotEmpty()) onChunk(resampled, resampled.size)
         }
+        lastDecodeInfo = result.info
+        val info = result.info
+        android.util.Log.i(
+            "TranscriptionService",
+            "decode: container=${info.container} codec=${info.codec} decoder=${info.decoder} stage=${info.stage} samples=${result.samples}"
+        )
+        if (!result.ok) info.error?.let(onError)
+        return result.ok
     }
 
     /** Vosk path: stream the decoded audio into a Vosk recognizer and keep every sentence it finishes. */
@@ -711,6 +681,8 @@ class TranscriptionService @Inject constructor(
         model: Model,
         onError: (Throwable) -> Unit,
         onDecoded: (Int) -> Unit = {},
+        gain: Float = 1f,
+        meter: LevelMeter? = null,
         onPartial: (String) -> Unit = {}
     ): TranscriptionOutput? {
         val recognizer = newRecognizer(model)
@@ -738,6 +710,8 @@ class TranscriptionService @Inject constructor(
                 onError = onError
             ) { samples, count ->
                 onDecoded(count)
+                meter?.accept(samples, count) // level before any boost: it decides "very quiet"
+                QuietAudio.amplify(samples, count, gain)
                 for (i in 0 until count) {
                     val s = samples[i].toInt()
                     voskChunk[voskChunkPos++] = (s and 0xFF).toByte()

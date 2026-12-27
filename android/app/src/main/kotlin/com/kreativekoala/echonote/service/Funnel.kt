@@ -78,8 +78,18 @@ class FunnelTracker(
         sink.log("transcription_completed", params)
     }
 
-    fun transcriptionFailed(message: String) =
-        sink.log("transcription_failed", mapOf("error_code" to errorCode(message)) + languageParams())
+    /** [code] is the fixed code the transcription set ([TranscriptionResult.Error.code]); the message is only parsed without it. */
+    fun transcriptionFailed(message: String, code: String? = null) =
+        sink.log("transcription_failed", mapOf("error_code" to errorCode(message, code)) + languageParams())
+
+    /**
+     * The same recording failed twice with one engine: the error card offers the other one ([engine] `fast`/`accurate`,
+     * [tapped] when the person took it). [blocked]: both engines had failed twice and the run was not repeated.
+     */
+    fun transcriptionEngineOffer(engine: String, tapped: Boolean) =
+        sink.log("transcription_engine_offer", mapOf("engine" to oneOf(engine, ENGINES), "tapped" to flag(tapped)))
+
+    fun transcriptionRepeatStopped() = sink.log("transcription_repeat_stopped")
 
     /** A transcription started on its own right after a recording was saved (before its transcription_started). */
     fun transcriptionAutoStarted() = sink.log("transcription_auto_started")
@@ -193,10 +203,23 @@ class FunnelTracker(
         )
     }
 
-    /** One file was copied and decoded ([ok]) or could not be ([reason] is a fixed code). */
-    fun shareDecode(ok: Boolean, reason: String?) {
-        if (ok) sink.log("share_decode_ok")
-        else sink.log("share_decode_fail", mapOf("reason" to oneOf(reason.orEmpty(), SHARE_REASONS)))
+    /**
+     * One file was copied and decoded ([ok]) or could not be ([reason] is a fixed code). [container] and [codec] are closed
+     * labels from [com.kreativekoala.echonote.service.audio.AudioSniff] (what the file is), [decoder] which decoder worked
+     * (`platform`, `platform_alt`, `wav`, `ogg_opus`, `amr`) and [stage] where a failure happened. No names or paths.
+     */
+    fun shareDecode(ok: Boolean, reason: String?, container: String? = null, codec: String? = null, decoder: String? = null, stage: String? = null) {
+        val params = LinkedHashMap<String, String>()
+        if (container != null) params["container"] = oneOf(container, com.kreativekoala.echonote.service.audio.AudioSniff.CONTAINERS)
+        if (codec != null) params["codec"] = oneOf(codec, com.kreativekoala.echonote.service.audio.AudioSniff.CODECS)
+        if (ok) {
+            if (decoder != null) params["decoder"] = oneOf(decoder, DECODERS)
+            sink.log("share_decode_ok", params)
+        } else {
+            params["reason"] = oneOf(reason.orEmpty(), SHARE_REASONS)
+            if (stage != null) params["stage"] = oneOf(stage, DECODE_STAGES)
+            sink.log("share_decode_fail", params)
+        }
     }
 
     /** The shared audio is in the list and the person landed on it (or on the list for several files). */
@@ -212,8 +235,8 @@ class FunnelTracker(
     /** Transcription of shared-in audio finished. [first_session] is true for installs that arrived through a share. */
     fun shareTranscribed() = sink.log("share_transcript_completed", mapOf("first_session" to flag(once.seen(VIA_SHARE))))
 
-    fun shareTranscriptionFailed(message: String) =
-        sink.log("share_transcript_failed", mapOf("error_code" to errorCode(message), "first_session" to flag(once.seen(VIA_SHARE))))
+    fun shareTranscriptionFailed(message: String, code: String? = null) =
+        sink.log("share_transcript_failed", mapOf("error_code" to errorCode(message, code), "first_session" to flag(once.seen(VIA_SHARE))))
 
     fun premiumRowViewed() = sink.log("premium_row_viewed")
 
@@ -251,6 +274,14 @@ class FunnelTracker(
         private val SCOPES = setOf("all", "recording")
         private val SHARE_SOURCES = setOf("whatsapp", "whatsapp_business", "telegram", "other", "unknown")
         private val SHARE_REASONS = setOf("copy_failed", "no_space", "too_long", "no_audio", "unreadable")
+        val DECODERS = setOf("platform", "platform_alt", "wav", "ogg_opus", "amr", "none")
+        val DECODE_STAGES = setOf("extractor", "no_track", "no_decoder", "configure", "decode", "no_output", "fallback_header", "limit")
+        private val ENGINES = setOf("fast", "accurate")
+        /** Fixed codes a transcription failure can carry ([TranscriptionResult.Error.code]). */
+        val ERROR_CODES = setOf(
+            "file_missing", "no_speech", "no_audio", "quiet", "low_memory", "model_download", "model_load",
+            "engine_unavailable", "needs_bigger_phone", "exception"
+        )
         private const val MAIN_OPENED = "main_opened"
         private const val SHARE_OPENED = "share_opened"
         private const val VIA_SHARE = "via_share_first_session"
@@ -278,7 +309,8 @@ class FunnelTracker(
         }
 
         /** Maps a user-facing error message to a fixed code; the message itself is never sent. */
-        fun errorCode(message: String): String {
+        fun errorCode(message: String, code: String? = null): String {
+            if (code != null) return if (code in ERROR_CODES) code else "other"
             val m = message.lowercase()
             return when {
                 "not found" in m -> "file_missing"
@@ -333,7 +365,9 @@ object Funnel {
     fun recordingCompleted(durationMs: Long) { tracker?.recordingCompleted(durationMs) }
     fun transcriptionStarted() { tracker?.transcriptionStarted() }
     fun transcriptionCompleted(engine: AsrEngine? = null, recordingMs: Long = -1) { tracker?.transcriptionCompleted(engine, recordingMs) }
-    fun transcriptionFailed(message: String) { tracker?.transcriptionFailed(message) }
+    fun transcriptionFailed(message: String, code: String? = null) { tracker?.transcriptionFailed(message, code) }
+    fun transcriptionEngineOffer(engine: String, tapped: Boolean) { tracker?.transcriptionEngineOffer(engine, tapped) }
+    fun transcriptionRepeatStopped() { tracker?.transcriptionRepeatStopped() }
     fun transcriptionAutoStarted() { tracker?.transcriptionAutoStarted() }
     fun transcriptionInterrupted() { tracker?.transcriptionInterrupted() }
     fun transcriptionResumed() { tracker?.transcriptionResumed() }
@@ -350,11 +384,13 @@ object Funnel {
     fun askResultOpened(scope: String) { tracker?.askResultOpened(scope) }
     fun mainOpened() { tracker?.mainOpened() }
     fun shareTargetOpened(source: String, fileCount: Int) { tracker?.shareTargetOpened(source, fileCount) }
-    fun shareDecode(ok: Boolean, reason: String?) { tracker?.shareDecode(ok, reason) }
+    fun shareDecode(ok: Boolean, reason: String?, container: String? = null, codec: String? = null, decoder: String? = null, stage: String? = null) {
+        tracker?.shareDecode(ok, reason, container, codec, decoder, stage)
+    }
     fun shareCompleted(importedCount: Int, failedCount: Int, retried: Boolean) { tracker?.shareCompleted(importedCount, failedCount, retried) }
     fun shareRetried() { tracker?.shareRetried() }
     fun shareTranscribed() { tracker?.shareTranscribed() }
-    fun shareTranscriptionFailed(message: String) { tracker?.shareTranscriptionFailed(message) }
+    fun shareTranscriptionFailed(message: String, code: String? = null) { tracker?.shareTranscriptionFailed(message, code) }
     fun premiumRowViewed() { tracker?.premiumRowViewed() }
     fun premiumSheetOpened() { tracker?.premiumSheetOpened() }
     fun folderCreated(folderCount: Int) { tracker?.folderCreated(folderCount) }

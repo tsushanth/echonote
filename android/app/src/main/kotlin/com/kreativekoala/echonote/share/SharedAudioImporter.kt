@@ -5,7 +5,11 @@ import android.net.Uri
 import android.provider.OpenableColumns
 import com.kreativekoala.echonote.data.model.Recording
 import com.kreativekoala.echonote.data.repository.RecordingRepository
+import com.kreativekoala.echonote.diagnostics.FailureReporter
+import com.kreativekoala.echonote.diagnostics.ReportFlow
+import com.kreativekoala.echonote.diagnostics.ReportReason
 import com.kreativekoala.echonote.service.Funnel
+import com.kreativekoala.echonote.service.audio.AudioPcmDecoder
 import com.kreativekoala.echonote.util.Constants
 import com.kreativekoala.echonote.util.DateFormatting
 import dagger.hilt.android.qualifiers.ApplicationContext
@@ -59,12 +63,12 @@ class SharedAudioImporter @Inject constructor(
             if (temp.length() <= 0L) return@withContext fail(ShareFailure.COPY_FAILED)
 
             val checked = AudioDecodeCheck.check(temp)
-            if (checked is AudioDecodeCheck.Result.Fail) return@withContext fail(checked.failure)
+            if (checked is AudioDecodeCheck.Result.Fail) return@withContext fail(checked.failure, checked.info, mime)
             checked as AudioDecodeCheck.Result.Ok
 
             val stamp = System.currentTimeMillis()
             val recDir = File(context.filesDir, Constants.RECORDINGS_DIRECTORY).also { it.mkdirs() }
-            val dest = File(recDir, SharedAudio.fileName(stamp, index, SharedAudio.extensionFor(mime, displayName)))
+            val dest = File(recDir, SharedAudio.fileName(stamp, index, SharedAudio.extensionForContainer(checked.info.container) ?: SharedAudio.extensionFor(mime, displayName)))
             val size = temp.length()
             if (!temp.renameTo(dest)) {
                 try {
@@ -91,7 +95,7 @@ class SharedAudioImporter @Inject constructor(
                 dest.delete()
                 return@withContext fail(ShareFailure.COPY_FAILED)
             }
-            Funnel.shareDecode(ok = true, reason = null)
+            checked.info.let { Funnel.shareDecode(ok = true, reason = null, container = it.container, codec = it.codec, decoder = it.decoder) }
             Outcome.Ok(recording.id)
         } finally {
             temp.delete()
@@ -100,6 +104,25 @@ class SharedAudioImporter @Inject constructor(
 
     private fun fail(failure: ShareFailure): Outcome {
         Funnel.shareDecode(ok = false, reason = failure.code)
+        return Outcome.Fail(failure)
+    }
+
+    /**
+     * A file that copied but did not decode: the closed labels go to analytics and to the failure reporter (what the file is,
+     * the MIME type class the sender gave, the codec, which step failed), so the formats that still fail can be added.
+     */
+    private fun fail(failure: ShareFailure, info: AudioPcmDecoder.Info, mime: String?): Outcome {
+        Funnel.shareDecode(ok = false, reason = failure.code, container = info.container, codec = info.codec, stage = info.stage)
+        if (failure == ShareFailure.UNREADABLE || failure == ShareFailure.NO_AUDIO) {
+            FailureReporter.failure(
+                ReportFlow.SHARE_IMPORT, info.error,
+                if (failure == ShareFailure.NO_AUDIO) ReportReason.NO_AUDIO else ReportReason.DECODE_FAILED,
+                mapOf(
+                    "container" to info.container, "codec" to info.codec, "decode_stage" to info.stage.ifEmpty { "none" },
+                    "mime" to SharedAudio.mimeClass(mime)
+                )
+            )
+        }
         return Outcome.Fail(failure)
     }
 

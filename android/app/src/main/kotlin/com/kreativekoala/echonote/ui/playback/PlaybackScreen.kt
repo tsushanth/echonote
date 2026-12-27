@@ -32,6 +32,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.FileProvider
 import com.kreativekoala.echonote.R
+import com.kreativekoala.echonote.data.model.TranscriptionEngine
 import com.kreativekoala.echonote.service.joinWords
 import com.kreativekoala.echonote.service.summary.SummaryUiState
 import com.kreativekoala.echonote.tts.ListenController
@@ -77,6 +78,7 @@ fun PlaybackScreen(
     val isTranscribing by viewModel.isTranscribing.collectAsState()
     val transcriptionResult by viewModel.transcriptionResult.collectAsState()
     val transcriptionError by viewModel.transcriptionError.collectAsState()
+    val transcriptionOffer by viewModel.transcriptionOffer.collectAsState()
     val transcriptionQuiet by viewModel.transcriptionQuiet.collectAsState()
     val transcriptionStatus by viewModel.transcriptionStatus.collectAsState()
     val transcriptionProgress by viewModel.transcriptionProgress.collectAsState()
@@ -360,7 +362,9 @@ fun PlaybackScreen(
                     ErrorCard(
                         message = transcriptionError!!,
                         quiet = transcriptionQuiet,
+                        offer = transcriptionOffer,
                         onBoost = { viewModel.transcribe(boost = true) },
+                        onOffer = viewModel::transcribeWithOffer,
                         onDismiss = viewModel::clearTranscriptionError
                     )
                 }
@@ -516,7 +520,14 @@ private fun TranscribingCard(
 }
 
 @Composable
-private fun ErrorCard(message: String, quiet: Boolean = false, onBoost: () -> Unit = {}, onDismiss: () -> Unit) {
+private fun ErrorCard(
+    message: String,
+    quiet: Boolean = false,
+    offer: TranscriptionEngine? = null,
+    onBoost: () -> Unit = {},
+    onOffer: () -> Unit = {},
+    onDismiss: () -> Unit
+) {
     Surface(
         modifier = Modifier
             .fillMaxWidth()
@@ -540,6 +551,15 @@ private fun ErrorCard(message: String, quiet: Boolean = false, onBoost: () -> Un
                 if (quiet) {
                     TextButton(onClick = onBoost, contentPadding = PaddingValues(horizontal = 0.dp, vertical = 4.dp)) {
                         Text(stringResource(R.string.transcription_quiet_boost), color = MaterialTheme.colorScheme.onErrorContainer)
+                    }
+                }
+                // The same file failed twice with one engine: offer the other one (existing labels until new wording is approved).
+                if (offer != null) {
+                    TextButton(onClick = onOffer, contentPadding = PaddingValues(horizontal = 0.dp, vertical = 4.dp)) {
+                        Text(
+                            stringResource(if (offer == TranscriptionEngine.ACCURATE) R.string.first_run_engine_use else R.string.engine_fast),
+                            color = MaterialTheme.colorScheme.onErrorContainer
+                        )
                     }
                 }
             }
