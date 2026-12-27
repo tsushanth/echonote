@@ -334,19 +334,13 @@ fun RecordingsListScreen(
                         .padding(horizontal = 32.dp),
                     contentAlignment = Alignment.Center
                 ) {
-                    // The button shrinks to keep the label and the sample link on screen when the first-run language card
-                    // (or a large font) takes the room; the column still scrolls as a last resort. The reserve covers
-                    // the label and both links (sample + "Pick an audio file", 1.15.30): about 190 dp below the button.
-                    // On short screens with the card shown (S22: about 185 dp left) the label and the outer 8 dp gaps
-                    // are dropped, so the button and both links still fit without scrolling.
+                    // The button shrinks to keep the label and both links (sample + "Pick an audio file", 1.15.30) on
+                    // screen when the first-run language card (or a large font) takes the room: about 206 dp go below the
+                    // button. Short screens with the card shown (S22: about 137 dp left) put the button and the two links
+                    // side by side and drop the label until the card is closed. The content still scrolls as a last resort.
                     val compact = maxHeight < 256.dp
-                    val buttonSize = (maxHeight - if (compact) 124.dp else 206.dp).coerceIn(48.dp, 120.dp)
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        modifier = Modifier
-                            .verticalScroll(rememberScrollState())
-                            .padding(vertical = if (compact) 0.dp else 8.dp)
-                    ) {
+                    val buttonSize = if (compact) 64.dp else (maxHeight - 206.dp).coerceIn(56.dp, 120.dp)
+                    val recordButton: @Composable () -> Unit = {
                         Box(modifier = Modifier.padding(top = 4.dp, bottom = 6.dp)) {
                             Box(
                                 modifier = Modifier
@@ -368,16 +362,8 @@ fun RecordingsListScreen(
                                 )
                             }
                         }
-                        if (!compact) {
-                            Spacer(modifier = Modifier.height(12.dp))
-                            Text(
-                                text = stringResource(R.string.firstrun_tap_to_record),
-                                style = MaterialTheme.typography.headlineMedium,
-                                color = MaterialTheme.colorScheme.onSurface,
-                                textAlign = TextAlign.Center
-                            )
-                        }
-                        Spacer(modifier = Modifier.height(4.dp))
+                    }
+                    val links: @Composable () -> Unit = {
                         TextButton(onClick = onSampleClick) {
                             Text(stringResource(R.string.firstrun_see_sample))
                         }
@@ -386,6 +372,34 @@ fun RecordingsListScreen(
                             if (viewModel.canCreateRecording()) firstRunPicker.launch(arrayOf("audio/*", "video/*"))
                         }) {
                             Text(stringResource(R.string.firstrun_pick_file))
+                        }
+                    }
+                    if (compact) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            modifier = Modifier.verticalScroll(rememberScrollState())
+                        ) {
+                            recordButton()
+                            Spacer(modifier = Modifier.width(12.dp))
+                            Column(horizontalAlignment = Alignment.Start) { links() }
+                        }
+                    } else {
+                        Column(
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            modifier = Modifier
+                                .verticalScroll(rememberScrollState())
+                                .padding(vertical = 8.dp)
+                        ) {
+                            recordButton()
+                            Spacer(modifier = Modifier.height(12.dp))
+                            Text(
+                                text = stringResource(R.string.firstrun_tap_to_record),
+                                style = MaterialTheme.typography.headlineMedium,
+                                color = MaterialTheme.colorScheme.onSurface,
+                                textAlign = TextAlign.Center
+                            )
+                            Spacer(modifier = Modifier.height(4.dp))
+                            links()
                         }
                     }
                 }
