@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Ayikho i-app kule foni engakuvula lokhu.</string>
+    <string name="feedback_location_denied">Ukufinyelela indawo kuvaliwe ku-ClearVoice. Kuvule kokuthi Izilungiselelo zefoni yakho &gt; Ama-app &gt; ClearVoice &gt; Izimvume.</string>
+    <string name="feedback_audio_missing">Umsindo walokhu okurekhodiwe awusekho kule foni.Isengakwazi ukwabelana ngombhalo oshintshiwe.</string>
+    <string name="feedback_share_failed">Ayikwazanga ukwabelana ngalokhu. Zama futhi.</string>
+    <string name="feedback_recording_gone">Lokhu okurekhodiwe akusekho.</string>
+    <string name="feedback_summary_failed">Ayikwazanga ukwenza isifinyezo. Zama futhi.</string>
+    <string name="feedback_trim_failed">Ayikwazanga ukunquma lokhu okurekhodiwe. Okwasekuqaleni akushintshanga.</string>
+</resources>

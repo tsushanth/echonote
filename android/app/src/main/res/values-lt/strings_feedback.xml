@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Šiame telefone nėra programos, galinčios tai atidaryti.</string>
+    <string name="feedback_location_denied">„ClearVoice“ prieiga prie vietovės išjungta. Įjunkite ją telefono nustatymuose: Nustatymai &gt; Programos &gt; ClearVoice &gt; Leidimai.</string>
+    <string name="feedback_audio_missing">Šio įrašo garso telefone nebėra. Vis tiek galite bendrinti nuorašą.</string>
+    <string name="feedback_share_failed">Nepavyko bendrinti. Bandykite dar kartą.</string>
+    <string name="feedback_recording_gone">Šio įrašo nebėra.</string>
+    <string name="feedback_summary_failed">Nepavyko sukurti santraukos. Bandykite dar kartą.</string>
+    <string name="feedback_trim_failed">Nepavyko apkirpti šio įrašo. Originalas nepakeistas.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">هیچ برنامه‌ای در این گوشی نمی‌تواند این را باز کند.</string>
+    <string name="feedback_location_denied">دسترسی به موقعیت مکانی برای ClearVoice خاموش است. آن را در تنظیمات گوشی &gt; برنامه‌ها &gt; ClearVoice &gt; مجوزها روشن کنید.</string>
+    <string name="feedback_audio_missing">صدای این ضبط دیگر در این گوشی نیست. همچنان می‌توانید متن پیاده‌شده را به اشتراک بگذارید.</string>
+    <string name="feedback_share_failed">اشتراک‌گذاری انجام نشد. دوباره امتحان کنید.</string>
+    <string name="feedback_recording_gone">این ضبط دیگر وجود ندارد.</string>
+    <string name="feedback_summary_failed">ساخت خلاصه انجام نشد. دوباره امتحان کنید.</string>
+    <string name="feedback_trim_failed">برش این ضبط انجام نشد. نسخه اصلی تغییری نکرده است.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Ükski selle telefoni rakendus ei saa seda avada.</string>
+    <string name="feedback_location_denied">ClearVoice\'il on juurdepääs asukohale välja lülitatud. Lülita see sisse telefoni Seaded &gt; Rakendused &gt; ClearVoice &gt; Load.</string>
+    <string name="feedback_audio_missing">Selle salvestuse heli pole enam selles telefonis. Transkriptsiooni saad endiselt jagada.</string>
+    <string name="feedback_share_failed">Jagamine ebaõnnestus. Proovi uuesti.</string>
+    <string name="feedback_recording_gone">Seda salvestust enam ei ole.</string>
+    <string name="feedback_summary_failed">Kokkuvõtte tegemine ebaõnnestus. Proovi uuesti.</string>
+    <string name="feedback_trim_failed">Salvestuse kärpimine ebaõnnestus. Originaal on muutmata.</string>
+</resources>

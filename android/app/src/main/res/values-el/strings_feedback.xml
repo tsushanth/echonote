@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Καμία εφαρμογή σε αυτό το τηλέφωνο δεν μπορεί να το ανοίξει.</string>
+    <string name="feedback_location_denied">Η πρόσβαση στην τοποθεσία είναι απενεργοποιημένη για το ClearVoice. Ενεργοποιήστε την από τις Ρυθμίσεις του τηλεφώνου &gt; Εφαρμογές &gt; ClearVoice &gt; Άδειες.</string>
+    <string name="feedback_audio_missing">Ο ήχος αυτής της ηχογράφησης δεν υπάρχει πια σε αυτό το τηλέφωνο. Μπορείτε ακόμα να μοιραστείτε την απομαγνητοφώνηση.</string>
+    <string name="feedback_share_failed">Δεν ήταν δυνατή η κοινοποίηση. Δοκιμάστε ξανά.</string>
+    <string name="feedback_recording_gone">Αυτή η ηχογράφηση δεν υπάρχει πια.</string>
+    <string name="feedback_summary_failed">Δεν ήταν δυνατή η δημιουργία σύνοψης. Δοκιμάστε ξανά.</string>
+    <string name="feedback_trim_failed">Δεν ήταν δυνατή η περικοπή της ηχογράφησης. Το πρωτότυπο παραμένει αμετάβλητο.</string>
+</resources>

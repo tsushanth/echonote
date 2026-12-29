@@ -74,7 +74,11 @@ fun SettingsScreen(
     // Location is asked for only when the user turns place tagging on; a denial leaves the switch off.
     val locationPermissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission()
-    ) { granted -> viewModel.setAutoLocation(granted) }
+    ) { granted ->
+        viewModel.setAutoLocation(granted)
+        // "Don't ask again" answers No at once with no dialog: say where to turn it on instead of a switch that will not move.
+        if (!granted) com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_location_denied)
+    }
     val onAutoLocationChange: (Boolean) -> Unit = { enabled ->
         val hasPermission = ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_COARSE_LOCATION) ==
             PackageManager.PERMISSION_GRANTED ||
@@ -591,7 +595,7 @@ fun SettingsScreen(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clickable {
-                        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(Constants.Premium.PRIVACY_POLICY_URL)))
+                        com.kreativekoala.echonote.util.UiFeedback.startActivity(context, Intent(Intent.ACTION_VIEW, Uri.parse(Constants.Premium.PRIVACY_POLICY_URL)))
                     }
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
@@ -618,7 +622,7 @@ fun SettingsScreen(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clickable {
-                        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(Constants.Premium.TERMS_OF_SERVICE_URL)))
+                        com.kreativekoala.echonote.util.UiFeedback.startActivity(context, Intent(Intent.ACTION_VIEW, Uri.parse(Constants.Premium.TERMS_OF_SERVICE_URL)))
                     }
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
@@ -644,7 +648,7 @@ fun SettingsScreen(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clickable { StoreLinks.openRateListing(context) }
+                    .clickable { if (!StoreLinks.openRateListing(context)) com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_no_app) }
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -670,7 +674,7 @@ fun SettingsScreen(
                 modifier = Modifier
                     .fillMaxWidth()
                     // The structured question first (ExitFeedback); email if it cannot open. "Email us" below stays one tap away.
-                    .clickable { if (!ExitFeedback.onSettingsFeedback(context)) StoreLinks.openFeedback(context) }
+                    .clickable { if (!ExitFeedback.onSettingsFeedback(context) && !StoreLinks.openFeedback(context)) com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_no_app) }
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -694,7 +698,7 @@ fun SettingsScreen(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clickable { StoreLinks.openFeedback(context) }
+                    .clickable { if (!StoreLinks.openFeedback(context)) com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_no_app) }
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {

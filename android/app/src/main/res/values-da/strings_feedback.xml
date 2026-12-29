@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Ingen app på denne telefon kan åbne dette.</string>
+    <string name="feedback_location_denied">Adgang til lokation er slået fra for ClearVoice. Slå den til i telefonens Indstillinger &gt; Apps &gt; ClearVoice &gt; Tilladelser.</string>
+    <string name="feedback_audio_missing">Denne optagelses lyd er ikke længere på denne telefon. Du kan stadig dele transskriptionen.</string>
+    <string name="feedback_share_failed">Kunne ikke dele dette. Prøv igen.</string>
+    <string name="feedback_recording_gone">Denne optagelse findes ikke længere.</string>
+    <string name="feedback_summary_failed">Kunne ikke lave et resumé. Prøv igen.</string>
+    <string name="feedback_trim_failed">Kunne ikke beskære denne optagelse. Originalen er uændret.</string>
+</resources>

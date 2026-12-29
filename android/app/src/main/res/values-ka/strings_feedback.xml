@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">ამ ტელეფონზე არ არის აპი, რომელსაც ამის გახსნა შეუძლია.</string>
+    <string name="feedback_location_denied">ClearVoice-ისთვის მდებარეობაზე წვდომა გამორთულია. ჩართეთ ტელეფონის პარამეტრები &gt; აპები &gt; ClearVoice &gt; ნებართვები.</string>
+    <string name="feedback_audio_missing">ამ ჩანაწერის აუდიო ამ ტელეფონზე აღარ არის. ტრანსკრიპტის გაზიარება მაინც შეგიძლიათ.</string>
+    <string name="feedback_share_failed">გაზიარება ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="feedback_recording_gone">ეს ჩანაწერი აღარ არსებობს.</string>
+    <string name="feedback_summary_failed">რეზიუმეს შექმნა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="feedback_trim_failed">ჩანაწერის ამოჭრა ვერ მოხერხდა. ორიგინალი უცვლელია.</string>
+</resources>

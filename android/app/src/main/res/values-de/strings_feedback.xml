@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Keine App auf diesem Telefon kann dies öffnen.</string>
+    <string name="feedback_location_denied">Der Standortzugriff ist für ClearVoice deaktiviert. Aktiviere ihn in den Einstellungen deines Telefons unter Apps &gt; ClearVoice &gt; Berechtigungen.</string>
+    <string name="feedback_audio_missing">Das Audio dieser Aufnahme ist nicht mehr auf diesem Telefon. Du kannst das Transkript weiterhin teilen.</string>
+    <string name="feedback_share_failed">Teilen nicht möglich. Versuche es erneut.</string>
+    <string name="feedback_recording_gone">Diese Aufnahme existiert nicht mehr.</string>
+    <string name="feedback_summary_failed">Zusammenfassung konnte nicht erstellt werden. Versuche es erneut.</string>
+    <string name="feedback_trim_failed">Die Aufnahme konnte nicht gekürzt werden. Das Original bleibt unverändert.</string>
+</resources>

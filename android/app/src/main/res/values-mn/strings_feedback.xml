@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Энэ утасны ямар ч апп үүнийг нээж чадахгүй.</string>
+    <string name="feedback_location_denied">ClearVoice-д байршлын хандалт унтраалттай байна. Утасныхаа Тохиргоо &gt; Апп &gt; ClearVoice &gt; Зөвшөөрөл хэсэгт асаана уу.</string>
+    <string name="feedback_audio_missing">Энэ бичлэгийн аудио энэ утсанд байхгүй болсон. Та хуулбарыг (транскрипт) хэвээр хуваалцах боломжтой.</string>
+    <string name="feedback_share_failed">Үүнийг хуваалцаж чадсангүй. Дахин оролдоно уу.</string>
+    <string name="feedback_recording_gone">Энэ бичлэг байхгүй болсон.</string>
+    <string name="feedback_summary_failed">Хураангуй үүсгэж чадсангүй. Дахин оролдоно уу.</string>
+    <string name="feedback_trim_failed">Энэ бичлэгийг тайрч чадсангүй. Эх хувь нь өөрчлөгдөөгүй.</string>
+</resources>

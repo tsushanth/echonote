@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">На этом телефоне нет приложения, которое может это открыть.</string>
+    <string name="feedback_location_denied">Доступ к геоданным для ClearVoice выключен. Включите его в разделе «Настройки» телефона &gt; «Приложения» &gt; ClearVoice &gt; «Разрешения».</string>
+    <string name="feedback_audio_missing">Аудио этой записи больше нет на телефоне. Вы всё равно можете поделиться расшифровкой.</string>
+    <string name="feedback_share_failed">Не удалось поделиться. Повторите попытку.</string>
+    <string name="feedback_recording_gone">Этой записи больше не существует.</string>
+    <string name="feedback_summary_failed">Не удалось создать краткое содержание. Повторите попытку.</string>
+    <string name="feedback_trim_failed">Не удалось обрезать запись. Оригинал не изменён.</string>
+</resources>

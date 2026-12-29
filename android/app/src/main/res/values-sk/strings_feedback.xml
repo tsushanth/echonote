@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Žiadna aplikácia v tomto telefóne to nedokáže otvoriť.</string>
+    <string name="feedback_location_denied">Prístup k polohe je pre ClearVoice vypnutý. Zapnite ho v Nastavenia telefónu &gt; Aplikácie &gt; ClearVoice &gt; Povolenia.</string>
+    <string name="feedback_audio_missing">Zvuk tejto nahrávky už nie je v tomto telefóne. Prepis môžete stále zdieľať.</string>
+    <string name="feedback_share_failed">Nepodarilo sa to zdieľať. Skúste to znova.</string>
+    <string name="feedback_recording_gone">Táto nahrávka už neexistuje.</string>
+    <string name="feedback_summary_failed">Nepodarilo sa vytvoriť zhrnutie. Skúste to znova.</string>
+    <string name="feedback_trim_failed">Nepodarilo sa orezať túto nahrávku. Originál zostal nezmenený.</string>
+</resources>

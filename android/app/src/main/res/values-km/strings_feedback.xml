@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">គ្មានកម្មវិធីនៅលើទូរសព្ទនេះអាចបើកវាបានទេ។</string>
+    <string name="feedback_location_denied">ការចូលប្រើទីតាំងត្រូវបានបិទសម្រាប់ ClearVoice។ បើកវានៅក្នុង ការកំណត់ &gt; កម្មវិធី &gt; ClearVoice &gt; ការអនុញ្ញាត នៃទូរសព្ទរបស់អ្នក។</string>
+    <string name="feedback_audio_missing">សំឡេងនៃការថតនេះលែងមាននៅលើទូរសព្ទនេះទៀតហើយ។ អ្នកនៅតែអាចចែករំលែកប្រតិចារិកបាន។</string>
+    <string name="feedback_share_failed">មិនអាចចែករំលែកនេះបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="feedback_recording_gone">ការថតនេះលែងមានទៀតហើយ។</string>
+    <string name="feedback_summary_failed">មិនអាចបង្កើតសេចក្តីសង្ខេបបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="feedback_trim_failed">មិនអាចកាត់ការថតនេះបានទេ។ ឯកសារដើមមិនបានផ្លាស់ប្តូរទេ។</string>
+</resources>

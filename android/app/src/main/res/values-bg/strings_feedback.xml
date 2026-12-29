@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">На този телефон няма приложение, което може да отвори това.</string>
+    <string name="feedback_location_denied">Достъпът до местоположението е изключен за ClearVoice. Включете го от Настройки &gt; Приложения &gt; ClearVoice &gt; Разрешения на телефона си.</string>
+    <string name="feedback_audio_missing">Аудиото на този запис вече не е на този телефон. Все още можете да споделите транскрипцията.</string>
+    <string name="feedback_share_failed">Споделянето не беше успешно. Опитайте отново.</string>
+    <string name="feedback_recording_gone">Този запис вече не съществува.</string>
+    <string name="feedback_summary_failed">Не може да се създаде резюме. Опитайте отново.</string>
+    <string name="feedback_trim_failed">Записът не може да се изреже. Оригиналът е непроменен.</string>
+</resources>

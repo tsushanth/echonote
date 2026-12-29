@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Ниту една апликација на овој телефон не може да го отвори ова.</string>
+    <string name="feedback_location_denied">Пристапот до локацијата е исклучен за ClearVoice. Вклучете го во Поставки &gt; Апликации &gt; ClearVoice &gt; Дозволи на телефонот.</string>
+    <string name="feedback_audio_missing">Аудиото од оваа снимка веќе не е на овој телефон. Сепак може да го споделите транскриптот.</string>
+    <string name="feedback_share_failed">Не успеа да се сподели. Обидете се повторно.</string>
+    <string name="feedback_recording_gone">Оваа снимка веќе не постои.</string>
+    <string name="feedback_summary_failed">Не успеа да се направи резиме. Обидете се повторно.</string>
+    <string name="feedback_trim_failed">Не успеа да се скрати оваа снимка. Оригиналот е непроменет.</string>
+</resources>

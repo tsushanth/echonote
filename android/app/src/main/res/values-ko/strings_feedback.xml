@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">이 휴대전화에는 이 항목을 열 수 있는 앱이 없습니다.</string>
+    <string name="feedback_location_denied">ClearVoice의 위치 접근이 꺼져 있습니다. 휴대전화의 설정 &gt; 앱 &gt; ClearVoice &gt; 권한에서 켜 주세요.</string>
+    <string name="feedback_audio_missing">이 녹음의 오디오가 더 이상 이 휴대전화에 없습니다. 스크립트는 계속 공유할 수 있습니다.</string>
+    <string name="feedback_share_failed">공유하지 못했습니다. 다시 시도해 주세요.</string>
+    <string name="feedback_recording_gone">이 녹음이 더 이상 존재하지 않습니다.</string>
+    <string name="feedback_summary_failed">요약을 만들지 못했습니다. 다시 시도해 주세요.</string>
+    <string name="feedback_trim_failed">이 녹음을 자르지 못했습니다. 원본은 변경되지 않았습니다.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Hakuna programu kwenye simu hii inayoweza kufungua hiki.</string>
+    <string name="feedback_location_denied">Ufikiaji wa eneo umezimwa kwa ClearVoice. Uwashe kwenye Mipangilio ya simu yako &gt; Programu &gt; ClearVoice &gt; Ruhusa.</string>
+    <string name="feedback_audio_missing">Sauti ya rekodi hii haipo tena kwenye simu hii. Bado unaweza kushiriki unukuzi.</string>
+    <string name="feedback_share_failed">Imeshindwa kushiriki. Jaribu tena.</string>
+    <string name="feedback_recording_gone">Rekodi hii haipo tena.</string>
+    <string name="feedback_summary_failed">Imeshindwa kutengeneza muhtasari. Jaribu tena.</string>
+    <string name="feedback_trim_failed">Imeshindwa kupunguza rekodi hii. Rekodi asili haijabadilika.</string>
+</resources>

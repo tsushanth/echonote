@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">ไม่มีแอปในโทรศัพท์เครื่องนี้ที่เปิดสิ่งนี้ได้</string>
+    <string name="feedback_location_denied">การเข้าถึงตำแหน่งปิดอยู่สำหรับ ClearVoice เปิดได้ที่การตั้งค่าของโทรศัพท์ &gt; แอป &gt; ClearVoice &gt; สิทธิ์</string>
+    <string name="feedback_audio_missing">ไฟล์เสียงของการบันทึกนี้ไม่อยู่ในโทรศัพท์เครื่องนี้แล้ว แต่คุณยังแชร์ข้อความถอดเสียงได้</string>
+    <string name="feedback_share_failed">แชร์ไม่ได้ ลองอีกครั้ง</string>
+    <string name="feedback_recording_gone">ไม่มีการบันทึกนี้อีกแล้ว</string>
+    <string name="feedback_summary_failed">สร้างสรุปไม่ได้ ลองอีกครั้ง</string>
+    <string name="feedback_trim_failed">ตัดการบันทึกนี้ไม่ได้ ไฟล์ต้นฉบับไม่เปลี่ยนแปลง</string>
+</resources>

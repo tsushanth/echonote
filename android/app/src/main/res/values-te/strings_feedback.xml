@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">ఈ ఫోన్‌లోని ఏ యాప్ దీన్ని తెరవలేదు.</string>
+    <string name="feedback_location_denied">ClearVoice కోసం లొకేషన్ యాక్సెస్ ఆఫ్‌లో ఉంది. మీ ఫోన్ సెట్టింగ్‌లు &gt; యాప్‌లు &gt; ClearVoice &gt; అనుమతులలో దీన్ని ఆన్ చేయండి.</string>
+    <string name="feedback_audio_missing">ఈ రికార్డింగ్ ఆడియో ఇకపై ఈ ఫోన్‌లో లేదు. మీరు ఇప్పటికీ ట్రాన్‌స్క్రిప్ట్‌ను షేర్ చేయవచ్చు.</string>
+    <string name="feedback_share_failed">షేర్ చేయడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="feedback_recording_gone">ఈ రికార్డింగ్ ఇకపై లేదు.</string>
+    <string name="feedback_summary_failed">సారాంశాన్ని రూపొందించడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="feedback_trim_failed">ఈ రికార్డింగ్‌ను ట్రిమ్ చేయడం సాధ్యం కాలేదు. అసలు రికార్డింగ్ మారలేదు.</string>
+</resources>

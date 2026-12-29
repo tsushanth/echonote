@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Bu telefonda bunu aça bilən tətbiq yoxdur.</string>
+    <string name="feedback_location_denied">ClearVoice üçün məkan girişi söndürülüb. Telefonun Ayarlar &gt; Tətbiqlər &gt; ClearVoice &gt; İcazələr bölməsində aktiv edin.</string>
+    <string name="feedback_audio_missing">Bu yazının audiosu artıq bu telefonda yoxdur. Transkripti yenə də paylaşa bilərsiniz.</string>
+    <string name="feedback_share_failed">Paylaşmaq mümkün olmadı. Yenidən cəhd edin.</string>
+    <string name="feedback_recording_gone">Bu yazı artıq mövcud deyil.</string>
+    <string name="feedback_summary_failed">Xülasə yaratmaq mümkün olmadı. Yenidən cəhd edin.</string>
+    <string name="feedback_trim_failed">Bu yazını kəsmək mümkün olmadı. Orijinal dəyişməyib.</string>
+</resources>

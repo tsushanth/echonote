@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">На цьому телефоні немає програми, яка може це відкрити.</string>
+    <string name="feedback_location_denied">Доступ до геопозиції для ClearVoice вимкнено. Увімкніть його в налаштуваннях телефону: Налаштування &gt; Програми &gt; ClearVoice &gt; Дозволи.</string>
+    <string name="feedback_audio_missing">Аудіо цього запису більше немає на цьому телефоні. Ви все ще можете поділитися транскрипцією.</string>
+    <string name="feedback_share_failed">Не вдалося поділитися. Спробуйте ще раз.</string>
+    <string name="feedback_recording_gone">Цього запису більше не існує.</string>
+    <string name="feedback_summary_failed">Не вдалося створити підсумок. Спробуйте ще раз.</string>
+    <string name="feedback_trim_failed">Не вдалося обрізати запис. Оригінал не змінено.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Tidak ada aplikasi di ponsel ini yang dapat membukanya.</string>
+    <string name="feedback_location_denied">Akses lokasi nonaktif untuk ClearVoice. Aktifkan di Setelan &gt; Aplikasi &gt; ClearVoice &gt; Izin di ponsel Anda.</string>
+    <string name="feedback_audio_missing">Audio rekaman ini sudah tidak ada di ponsel ini. Anda masih bisa membagikan transkripnya.</string>
+    <string name="feedback_share_failed">Tidak dapat membagikan ini. Coba lagi.</string>
+    <string name="feedback_recording_gone">Rekaman ini sudah tidak ada.</string>
+    <string name="feedback_summary_failed">Tidak dapat membuat ringkasan. Coba lagi.</string>
+    <string name="feedback_trim_failed">Tidak dapat memangkas rekaman ini. File aslinya tidak berubah.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Telefono honetako ezein aplikaziok ezin du hau ireki.</string>
+    <string name="feedback_location_denied">ClearVoice aplikazioaren kokapen-sarbidea desaktibatuta dago. Aktibatu telefonoko Ezarpenak &gt; Aplikazioak &gt; ClearVoice &gt; Baimenak atalean.</string>
+    <string name="feedback_audio_missing">Grabazio honen audioa ez dago jada telefono honetan. Transkripzioa partekatzen jarraitu dezakezu.</string>
+    <string name="feedback_share_failed">Ezin izan da partekatu. Saiatu berriro.</string>
+    <string name="feedback_recording_gone">Grabazio hau ez da existitzen jada.</string>
+    <string name="feedback_summary_failed">Ezin izan da laburpena sortu. Saiatu berriro.</string>
+    <string name="feedback_trim_failed">Ezin izan da grabazioa moztu. Jatorrizkoa aldatu gabe dago.</string>
+</resources>

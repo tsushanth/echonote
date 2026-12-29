@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Бұл телефонда мұны аша алатын қолданба жоқ.</string>
+    <string name="feedback_location_denied">ClearVoice үшін орынға қол жеткізу өшірулі. Оны телефонның Параметрлер &gt; Қолданбалар &gt; ClearVoice &gt; Рұқсаттар бөлімінде қосыңыз.</string>
+    <string name="feedback_audio_missing">Бұл жазбаның аудиосы енді бұл телефонда жоқ. Транскриптпен әлі де бөлісе аласыз.</string>
+    <string name="feedback_share_failed">Бөлісу мүмкін болмады. Қайталап көріңіз.</string>
+    <string name="feedback_recording_gone">Бұл жазба енді жоқ.</string>
+    <string name="feedback_summary_failed">Түйіндеме жасау мүмкін болмады. Қайталап көріңіз.</string>
+    <string name="feedback_trim_failed">Бұл жазбаны қию мүмкін болмады. Түпнұсқа өзгермеген.</string>
+</resources>

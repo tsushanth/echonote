@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">אין בטלפון הזה אפליקציה שיכולה לפתוח את זה.</string>
+    <string name="feedback_location_denied">הגישה למיקום כבויה עבור ClearVoice. הפעילו אותה בהגדרות הטלפון &gt; אפליקציות &gt; ClearVoice &gt; הרשאות.</string>
+    <string name="feedback_audio_missing">האודיו של ההקלטה הזו כבר לא נמצא בטלפון הזה. עדיין אפשר לשתף את התמלול.</string>
+    <string name="feedback_share_failed">לא ניתן לשתף. נסו שוב.</string>
+    <string name="feedback_recording_gone">ההקלטה הזו כבר לא קיימת.</string>
+    <string name="feedback_summary_failed">לא ניתן ליצור סיכום. נסו שוב.</string>
+    <string name="feedback_trim_failed">לא ניתן לקצץ את ההקלטה הזו. המקור לא השתנה.</string>
+</resources>

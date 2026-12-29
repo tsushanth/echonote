@@ -180,6 +180,7 @@ class PlayerViewModel @Inject constructor(
             } catch (e: kotlinx.coroutines.CancellationException) {
                 throw e
             } catch (_: Exception) {
+                com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_summary_failed) // the card went back to its button with no word before
                 SummaryUiState.None
             }
             if (_currentRecording.value?.id == rec.id) _summaryState.value = state
@@ -199,7 +200,12 @@ class PlayerViewModel @Inject constructor(
     /** Loads a recording by id and starts it at [startMs]; calls [onReady] once it is loaded (main thread). */
     fun openRecordingAt(recordingId: String, startMs: Long?, autoPlay: Boolean = true, onReady: () -> Unit) {
         viewModelScope.launch {
-            val rec = recordingRepository.getRecordingById(recordingId) ?: return@launch
+            val rec = recordingRepository.getRecordingById(recordingId)
+            if (rec == null) {
+                // A Find result or a notification for a recording that was deleted since: say so instead of doing nothing.
+                com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_recording_gone)
+                return@launch
+            }
             loadRecording(rec, startMs, autoPlay)
             onReady()
         }
@@ -425,7 +431,7 @@ class PlayerViewModel @Inject constructor(
     fun performTrim() {
         val rec = _currentRecording.value ?: return
         val duration = durationMs.value
-        if (duration <= 0) return
+        if (duration <= 0) { com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_trim_failed); return }
 
         _isTrimming.value = true
 
@@ -479,6 +485,9 @@ class PlayerViewModel @Inject constructor(
                     cachedWaveform(rec.id, rec.fileUri)
                 }
                 _waveformSamples.value = waveform
+            } else {
+                // trimAudio failed before touching the original: it used to close trim mode with no word.
+                com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_trim_failed)
             }
 
             _isTrimming.value = false
@@ -493,7 +502,7 @@ class PlayerViewModel @Inject constructor(
         // Recordings transcribed before word timings were stored fall back to even spacing.
         val timedCues = _transcriptSegments.value.takeIf { it.isNotEmpty() }?.let { buildSubtitleCues(it) }
 
-        viewModelScope.launch(Dispatchers.IO) {
+        viewModelScope.launch(Dispatchers.IO) { try {
             val (ext, content) = when (format) {
                 is ExportFormat.TXT -> Pair("txt", text)
                 is ExportFormat.SRT -> Pair("srt", timedCues?.toSrt() ?: buildSrt(text, duration))
@@ -512,8 +521,11 @@ class PlayerViewModel @Inject constructor(
             val chooser = Intent.createChooser(intent, context.getString(R.string.transcript_share_chooser))
             chooser.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             Funnel.shared("transcript")
-            context.startActivity(chooser)
-        }
+            com.kreativekoala.echonote.util.UiFeedback.startActivity(context, chooser)
+        } catch (e: Exception) {
+            // Disk full or the cache folder unwritable: this used to crash the app.
+            com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_share_failed)
+        } }
     }
 
     private fun buildSrt(text: String, durationMs: Long): String {
