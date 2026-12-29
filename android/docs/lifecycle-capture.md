@@ -72,6 +72,15 @@ Question (one question with 4 answer choices and an optional note of at most 500
 and aggregate counters (`shown`, `answered`, `dismissed`) that carry no id and no text. Queued in WorkManager (network required,
 3 attempts, then dropped); the gate is checked again at send time, so withdrawing consent also stops queued answers.
 
+Outcome steps (1.15.31+, owner 2026-12-29 "add an install/session id to those counters"), `POST {base}/v1/task`: exactly
+`app`, `iid` (the same install id), `ev` = `step`, `step` (a fixed code of at most 24 characters), `ver` (`InstallSteps.KEYS`,
+pinned by a test), stored in app_lifecycle.ui_steps and removed by Delete my usage data like everything else for the id. Codes:
+`lst_<engine>` live session started, `ls_<engine>` live words shown, `lf_<reason>` live words stopped, `lu_<reason>` live words
+unavailable, `lnw_<engine>` engine heard speech but gave no words, `mds_<engine>` / `mdd_<engine>` / `mdf_<code>` a model
+download started / finished / failed, `pr_<trigger>` a question was shown. Engines, reasons and codes come from the closed
+label sets in docs/metrics.md. Same queue and consent check as the question answers. The question counters (`shown`,
+`answered`, `dismissed`) stay id-free; store robots and non-Play installs now send them with the trigger tagged `.robot`.
+
 Never sent: audio, transcripts, titles, file names, paths, location, advertising id, Android id, account data, exception text.
 
 ## When a question can appear (`RiskPromptPolicy`)

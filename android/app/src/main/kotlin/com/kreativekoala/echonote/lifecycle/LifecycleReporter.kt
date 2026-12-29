@@ -170,11 +170,24 @@ object LifecycleReporter {
         }
     }
 
+    /**
+     * One [InstallSteps] row tied to the install id. Only while the usage record is on (consent); otherwise nothing at all.
+     * [name] must already be a valid step code ([InstallSteps.name]).
+     */
+    fun step(name: String) = submit { stepNow(name) }
+
+    private fun stepNow(name: String?) {
+        if (!on || name == null) return
+        val body = InstallSteps.body(rec().installId(), name, BuildConfig.VERSION_NAME) ?: return
+        enqueue(body, SignalWorker.KIND_TASK)
+    }
+
     // ---- the one question -------------------------------------------------------------------------------------------------
 
     fun promptShown(req: PromptRequest) = submit {
         val body = controller?.shown(req, System.currentTimeMillis()) ?: run { if (_prompt.value === req) _prompt.value = null; return@submit }
         enqueueSignals(listOf(body))
+        stepNow(InstallSteps.name("pr_", req.kind.trigger))
     }
 
     fun promptAnswered(req: PromptRequest, chip: String, note: String?) = submit {
@@ -265,9 +278,11 @@ object LifecycleReporter {
 
     private fun rec(): LifecycleRecorder {
         recorder?.let { return it }
-        val r = LifecycleRecorder(FileLifecycleStore(recorderFile(appCtx!!)))
+        val c = appCtx!!
+        val r = LifecycleRecorder(FileLifecycleStore(recorderFile(c)))
         recorder = r
-        controller = RiskPromptController(r)
+        val robot = try { com.kreativekoala.ratingkit.RobotDevice.reason(c) } catch (_: Throwable) { null }
+        controller = RiskPromptController(r) { trigger -> com.kreativekoala.ratingkit.RobotDevice.tagTrigger(trigger, robot) }
         return r
     }
 
@@ -297,12 +312,13 @@ object LifecycleReporter {
     }
 
     /** Called by [SignalWorker]. The gate is checked again here, so withdrawing consent also stops answers that were queued. */
-    internal fun sendSignal(body: String): SendOutcome {
+    internal fun sendSignal(body: String, kind: String = SignalWorker.KIND_SIGNAL): SendOutcome {
         val e = exec ?: return SendOutcome.REJECTED
         return try {
             e.submit<SendOutcome> {
+                val sender = LifecycleSender(BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY)
                 if (!on) SendOutcome.REJECTED
-                else LifecycleSender(BuildConfig.LIFECYCLE_BASE_URL, BuildConfig.LIFECYCLE_APP_KEY).signal(body)
+                else (if (kind == SignalWorker.KIND_TASK) sender.task(body) else sender.signal(body))
                     .also { if (it == SendOutcome.DELETED) declineNow() } // the server holds nothing for this install any more: capture off
             }.get(60, TimeUnit.SECONDS)
         } catch (_: Throwable) {
@@ -311,13 +327,17 @@ object LifecycleReporter {
     }
 
     private fun enqueueSignals(bodies: List<String>) {
+        for (b in bodies) enqueue(b, SignalWorker.KIND_SIGNAL)
+    }
+
+    private fun enqueue(b: String, kind: String) {
         val c = appCtx ?: return
         if (!on) return
         val wm = WorkManager.getInstance(c)
-        for (b in bodies) {
+        run {
             wm.enqueue(
                 OneTimeWorkRequestBuilder<SignalWorker>()
-                    .setInputData(Data.Builder().putString(SignalWorker.KEY_BODY, b).build())
+                    .setInputData(Data.Builder().putString(SignalWorker.KEY_BODY, b).putString(SignalWorker.KEY_KIND, kind).build())
                     .setConstraints(constraints()).addTag(TAG_SIGNAL)
                     .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 30, TimeUnit.MINUTES).build()
             )
@@ -367,11 +387,18 @@ class HeartbeatWorker(context: Context, params: WorkerParameters) : Worker(conte
 class SignalWorker(context: Context, params: WorkerParameters) : Worker(context, params) {
     override fun doWork(): Result {
         val body = inputData.getString(KEY_BODY) ?: return Result.success()
-        return when (try { LifecycleReporter.sendSignal(body) } catch (_: Throwable) { SendOutcome.RETRY_LATER }) {
+        val kind = inputData.getString(KEY_KIND) ?: KIND_SIGNAL
+        return when (try { LifecycleReporter.sendSignal(body, kind) } catch (_: Throwable) { SendOutcome.RETRY_LATER }) {
             SendOutcome.RETRY_LATER -> if (runAttemptCount < 3) Result.retry() else Result.success()
             SendOutcome.SENT, SendOutcome.REJECTED, SendOutcome.DELETED -> Result.success()
         }
     }
 
-    companion object { const val KEY_BODY = "body" }
+    companion object {
+        const val KEY_BODY = "body"
+        /** Which endpoint: [KIND_SIGNAL] (/v1/signal, the default for work queued by older builds) or [KIND_TASK] (/v1/task). */
+        const val KEY_KIND = "kind"
+        const val KIND_SIGNAL = "signal"
+        const val KIND_TASK = "task"
+    }
 }

@@ -290,7 +290,7 @@ class TranscriptionService @Inject constructor(
         _progress.value = 0.05f
 
         val pack = language.vosk ?: return@withContext null
-        val tempZip = File(context.cacheDir, "vosk-model-${language.name.lowercase()}.zip")
+        val tempZip = FastModelPrefetcher.voskZipFile(context, language) // shared with the background prefetch, so a .part resumes
         val dir = modelDir(language)
         var stage = "download" // for the failure report
 

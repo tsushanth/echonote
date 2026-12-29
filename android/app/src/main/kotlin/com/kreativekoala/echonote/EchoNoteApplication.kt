@@ -22,6 +22,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.first
 import com.kreativekoala.echonote.util.Constants
 import java.io.File
 import javax.inject.Inject
@@ -36,6 +37,7 @@ class EchoNoteApplication : Application(), Configuration.Provider {
     @Inject lateinit var recordingRecovery: RecordingRecovery
     @Inject lateinit var recordingJournal: RecordingJournal
     @Inject lateinit var liveSettings: com.kreativekoala.echonote.data.repository.LiveTranscriptSettings
+    @Inject lateinit var fastModelPrefetcher: com.kreativekoala.echonote.service.FastModelPrefetcher
 
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
@@ -82,7 +84,10 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         }
         appOpenTracker.incrementOpenCount()
         // Live words ON for fresh installs of 1.15.30+ (writes once; earlier installs keep their setting).
-        appScope.launch { liveSettings.seedDefault() }
+        appScope.launch {
+            liveSettings.seedDefault()
+            prefetchFastModel()
+        }
         // Restore on launch: ask Google Play which legacy subscriptions are active. Read-only; gates nothing.
         appScope.launch { entitlements.refresh() }
         // A new process has no recorder running, so anything still marked in progress, or any audio file with no row, is a
@@ -96,6 +101,31 @@ class EchoNoteApplication : Application(), Configuration.Provider {
             } catch (_: Throwable) {
                 // Recovery is best effort; the next launch tries again.
             }
+        }
+    }
+
+    /**
+     * Start the Fast (Vosk) model download at launch so a new user's first recording has live words and its transcript does
+     * not wait for a download (2026-12-29). Only when the first transcription would download the same zip anyway, or, for
+     * live words alone, on an unmetered network. Best effort; never blocks launch.
+     */
+    private suspend fun prefetchFastModel() {
+        try {
+            val language = settings.transcriptionLanguage.first()
+            val engine = settings.transcriptionEngine.first()
+            val fastRuns = engine == com.kreativekoala.echonote.data.model.TranscriptionEngine.FAST &&
+                com.kreativekoala.echonote.service.EnginePlan.fastIsUsable(language)
+            val go = com.kreativekoala.echonote.service.FastModelPrefetchCore.shouldPrefetchAtLaunch(
+                hasVosk = language.hasVosk,
+                onDisk = fastModelPrefetcher.isOnDisk(language),
+                fastRunsTranscription = fastRuns,
+                liveEnabled = liveSettings.enabled.first(),
+                unmetered = fastModelPrefetcher.unmetered(),
+            )
+            if (go) fastModelPrefetcher.request(language)
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
+        } catch (_: Throwable) {
         }
     }
 }
