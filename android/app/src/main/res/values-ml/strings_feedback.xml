@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">ഈ റെക്കോർഡിംഗ് ഇനി നിലവിലില്ല.</string>
     <string name="feedback_summary_failed">സംഗ്രഹം ഉണ്ടാക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
     <string name="feedback_trim_failed">ഈ റെക്കോർഡിംഗ് ട്രിം ചെയ്യാനായില്ല. യഥാർത്ഥ റെക്കോർഡിംഗിന് മാറ്റമില്ല.</string>
+    <string name="settings_notifications_blocked">ClearVoice-നായി അറിയിപ്പുകൾ ഓഫാണ്, അതിനാൽ ട്രാൻസ്ക്രിപ്റ്റ് തയ്യാറാകുമ്പോൾ അത് നിങ്ങളെ അറിയിക്കാൻ കഴിയില്ല. ക്രമീകരണങ്ങളിൽ അവ ഓണാക്കുക.</string>
 </resources>

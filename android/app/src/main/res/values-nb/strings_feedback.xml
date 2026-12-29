@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Dette opptaket finnes ikke lenger.</string>
     <string name="feedback_summary_failed">Kunne ikke lage et sammendrag. Prøv igjen.</string>
     <string name="feedback_trim_failed">Kunne ikke klippe dette opptaket. Originalen er uendret.</string>
+    <string name="settings_notifications_blocked">Varsler er slått av for ClearVoice, så appen kan ikke si fra når en transkripsjon er klar. Slå dem på i Innstillinger.</string>
 </resources>

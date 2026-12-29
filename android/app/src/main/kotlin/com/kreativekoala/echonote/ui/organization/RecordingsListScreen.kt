@@ -553,7 +553,7 @@ fun RecordingsListScreen(
                                                     }
                                                     Funnel.shared("recording")
                                                     com.kreativekoala.echonote.util.UiFeedback.startActivity(context, Intent.createChooser(intent, context.getString(R.string.playback_share_recording)))
-                                                } catch (_: Exception) { com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_share_failed) }
+                                                } catch (e: Exception) { com.kreativekoala.echonote.util.UiFeedback.failure(context, R.string.feedback_share_failed, com.kreativekoala.echonote.diagnostics.ReportFlow.SHARE_EXPORT, com.kreativekoala.echonote.diagnostics.ReportReason.EXCEPTION, e) }
                                             },
                                             leadingIcon = {
                                                 Icon(Icons.Default.Share, contentDescription = null)

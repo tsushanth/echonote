@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Ky regjistrim nuk ekziston më.</string>
     <string name="feedback_summary_failed">Nuk u krijua dot përmbledhja. Provo përsëri.</string>
     <string name="feedback_trim_failed">Regjistrimi nuk u shkurtua dot. Origjinali nuk ka ndryshuar.</string>
+    <string name="settings_notifications_blocked">Njoftimet janë çaktivizuar për ClearVoice, ndaj nuk mund t\'ju njoftojë kur transkriptimi është gati. Aktivizojini te Cilësimet.</string>
 </resources>

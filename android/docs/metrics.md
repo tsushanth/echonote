@@ -145,6 +145,10 @@ and POSIX error codes (`FailureSanitizer`).
 | `recording.pause` | pause or resume failed |
 | `recording.stop` | stop failed after at least a second of recording, or the file is empty |
 | `billing.entitlement` | the legacy subscription check failed |
+| `share.import` | a shared file could not be imported |
+| `share.export` | sharing a recording's audio or exporting a transcript failed (storage error, exception) |
+| `playback.summary` | making a summary failed |
+| `playback.trim` | trimming failed |
 
 Not reported: cancellations, offline and dropped-connection errors, languages that need a bigger phone, cancelled
 purchases, phones without Play billing. Limits per install: the same failure once an hour, 3 per flow per hour, 10 a

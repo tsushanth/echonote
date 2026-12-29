@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Tato nahrávka už neexistuje.</string>
     <string name="feedback_summary_failed">Souhrn se nepodařilo vytvořit. Zkuste to znovu.</string>
     <string name="feedback_trim_failed">Nahrávku se nepodařilo oříznout. Originál zůstal beze změny.</string>
+    <string name="settings_notifications_blocked">Oznámení jsou pro ClearVoice vypnutá, takže vás nemůže upozornit, až bude přepis hotový. Zapněte je v Nastavení.</string>
 </resources>

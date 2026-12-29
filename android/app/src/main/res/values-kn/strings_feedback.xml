@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">ಈ ರೆಕಾರ್ಡಿಂಗ್ ಇನ್ನು ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ.</string>
     <string name="feedback_summary_failed">ಸಾರಾಂಶ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
     <string name="feedback_trim_failed">ಈ ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ಟ್ರಿಮ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮೂಲ ಫೈಲ್ ಬದಲಾಗಿಲ್ಲ.</string>
+    <string name="settings_notifications_blocked">ClearVoice ಗಾಗಿ ಅಧಿಸೂಚನೆಗಳನ್ನು ಆಫ್ ಮಾಡಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ ಸಿದ್ಧವಾದಾಗ ಅದು ನಿಮಗೆ ತಿಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅವುಗಳನ್ನು ಆನ್ ಮಾಡಿ.</string>
 </resources>

@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Αυτή η ηχογράφηση δεν υπάρχει πια.</string>
     <string name="feedback_summary_failed">Δεν ήταν δυνατή η δημιουργία σύνοψης. Δοκιμάστε ξανά.</string>
     <string name="feedback_trim_failed">Δεν ήταν δυνατή η περικοπή της ηχογράφησης. Το πρωτότυπο παραμένει αμετάβλητο.</string>
+    <string name="settings_notifications_blocked">Οι ειδοποιήσεις είναι απενεργοποιημένες για το ClearVoice, επομένως δεν μπορεί να σας ενημερώσει όταν μια απομαγνητοφώνηση είναι έτοιμη. Ενεργοποιήστε τις στις Ρυθμίσεις.</string>
 </resources>

@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Ez a felvétel már nem létezik.</string>
     <string name="feedback_summary_failed">Nem sikerült összefoglalót készíteni. Próbálja újra.</string>
     <string name="feedback_trim_failed">Nem sikerült körbevágni a felvételt. Az eredeti változatlan maradt.</string>
+    <string name="settings_notifications_blocked">A ClearVoice értesítései ki vannak kapcsolva, ezért nem tud szólni, ha elkészült az átirat. Kapcsold be őket a Beállításokban.</string>
 </resources>

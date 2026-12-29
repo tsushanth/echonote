@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">這則錄音已不存在。</string>
     <string name="feedback_summary_failed">無法產生摘要。請再試一次。</string>
     <string name="feedback_trim_failed">無法剪輯這則錄音。原始錄音並未變更。</string>
+    <string name="settings_notifications_blocked">ClearVoice 的通知已關閉,因此無法在逐字稿準備好時通知你。請前往「設定」開啟通知。</string>
 </resources>

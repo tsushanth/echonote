@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Оваа снимка веќе не постои.</string>
     <string name="feedback_summary_failed">Не успеа да се направи резиме. Обидете се повторно.</string>
     <string name="feedback_trim_failed">Не успеа да се скрати оваа снимка. Оригиналот е непроменет.</string>
+    <string name="settings_notifications_blocked">Известувањата се исклучени за ClearVoice, па не може да ве извести кога транскриптот е готов. Вклучете ги во Поставки.</string>
 </resources>

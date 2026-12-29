@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Այս ձայնագրությունն այլևս գոյություն չունի։</string>
     <string name="feedback_summary_failed">Չհաջողվեց ստեղծել ամփոփում։ Նորից փորձեք։</string>
     <string name="feedback_trim_failed">Չհաջողվեց կտրել ձայնագրությունը։ Բնօրինակը չի փոխվել։</string>
+    <string name="settings_notifications_blocked">ClearVoice-ի ծանուցումները անջատված են, ուստի այն չի կարող ձեզ հայտնել, երբ տառադարձությունը պատրաստ է։ Միացրեք դրանք Կարգավորումներում։</string>
 </resources>

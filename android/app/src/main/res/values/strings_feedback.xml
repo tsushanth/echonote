@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">This recording no longer exists.</string>
     <string name="feedback_summary_failed">Couldn\'t make a summary. Try again.</string>
     <string name="feedback_trim_failed">Couldn\'t trim this recording. The original is unchanged.</string>
+    <string name="settings_notifications_blocked">Notifications are turned off for ClearVoice, so it can\'t tell you when a transcript is ready. Turn them on in Settings.</string>
 </resources>

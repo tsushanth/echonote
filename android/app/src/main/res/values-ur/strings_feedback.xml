@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">یہ ریکارڈنگ اب موجود نہیں ہے۔</string>
     <string name="feedback_summary_failed">خلاصہ نہیں بن سکا۔ دوبارہ کوشش کریں۔</string>
     <string name="feedback_trim_failed">یہ ریکارڈنگ ٹرم نہیں ہو سکی۔ اصل ریکارڈنگ میں کوئی تبدیلی نہیں ہوئی۔</string>
+    <string name="settings_notifications_blocked">ClearVoice کے لیے اطلاعات بند ہیں، اس لیے یہ آپ کو نہیں بتا سکتی کہ ٹرانسکرپٹ تیار ہے۔ انہیں سیٹنگز میں آن کریں۔</string>
 </resources>

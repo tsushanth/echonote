@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Šī ieraksta vairs nav.</string>
     <string name="feedback_summary_failed">Neizdevās izveidot kopsavilkumu. Mēģiniet vēlreiz.</string>
     <string name="feedback_trim_failed">Neizdevās apgriezt šo ierakstu. Oriģināls nav mainīts.</string>
+    <string name="settings_notifications_blocked">Lietotnei ClearVoice paziņojumi ir izslēgti, tāpēc tā nevar jums paziņot, kad transkripts ir gatavs. Ieslēdziet tos iestatījumos.</string>
 </resources>

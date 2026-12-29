@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Questa registrazione non esiste più.</string>
     <string name="feedback_summary_failed">Impossibile creare un riepilogo. Riprova.</string>
     <string name="feedback_trim_failed">Impossibile tagliare questa registrazione. L\'originale non è stato modificato.</string>
+    <string name="settings_notifications_blocked">Le notifiche per ClearVoice sono disattivate, quindi l\'app non può avvisarti quando una trascrizione è pronta. Attivale nelle Impostazioni.</string>
 </resources>

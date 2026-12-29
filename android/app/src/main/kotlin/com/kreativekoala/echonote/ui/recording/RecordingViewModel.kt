@@ -315,20 +315,19 @@ class RecordingViewModel @Inject constructor(
 
     fun openBatteryOptSettings() {
         dismissBatteryOptPrompt()
-        try {
-            val intent = Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).apply {
-                data = Uri.parse("package:${context.packageName}")
-                flags = Intent.FLAG_ACTIVITY_NEW_TASK
-            }
-            context.startActivity(intent)
-        } catch (_: Exception) {
-            try {
-                val intent = Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS).apply {
-                    flags = Intent.FLAG_ACTIVITY_NEW_TASK
-                }
-                context.startActivity(intent)
-            } catch (_: Exception) { }
+        // The direct request, then the battery list, then the app's own page; with none of them (some OEM builds) say so
+        // instead of closing the prompt with nothing happening (unresponsive-tap audit round 2, 2026-12-29).
+        val request = Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).apply {
+            data = Uri.parse("package:${context.packageName}")
+            flags = Intent.FLAG_ACTIVITY_NEW_TASK
         }
+        val list = Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS).apply { flags = Intent.FLAG_ACTIVITY_NEW_TASK }
+        val details = Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:${context.packageName}"))
+            .apply { flags = Intent.FLAG_ACTIVITY_NEW_TASK }
+        val opened = listOf(request, list).any { intent ->
+            try { context.startActivity(intent); true } catch (_: Exception) { false }
+        }
+        if (!opened) com.kreativekoala.echonote.util.UiFeedback.startActivity(context, details)
     }
 
     private fun maybeShowBatteryOptPrompt() {

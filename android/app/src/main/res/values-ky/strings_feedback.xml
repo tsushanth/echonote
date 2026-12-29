@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Бул жазуу мындан ары жок.</string>
     <string name="feedback_summary_failed">Кыскача мазмун түзүлгөн жок. Кайра аракет кылыңыз.</string>
     <string name="feedback_trim_failed">Бул жазууну кесүү мүмкүн болгон жок. Оригинал өзгөрүүсүз калды.</string>
+    <string name="settings_notifications_blocked">ClearVoice үчүн билдирмелер өчүрүлгөн, ошондуктан транскрипт даяр болгондо сизге кабарлай албайт. Аларды Тууралоолордон күйгүзүңүз.</string>
 </resources>

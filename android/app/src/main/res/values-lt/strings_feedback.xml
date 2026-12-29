@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Šio įrašo nebėra.</string>
     <string name="feedback_summary_failed">Nepavyko sukurti santraukos. Bandykite dar kartą.</string>
     <string name="feedback_trim_failed">Nepavyko apkirpti šio įrašo. Originalas nepakeistas.</string>
+    <string name="settings_notifications_blocked">„ClearVoice“ pranešimai išjungti, todėl programa negali jums pranešti, kai transkripcija paruošta. Įjunkite juos nustatymuose.</string>
 </resources>

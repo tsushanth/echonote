@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">To nagranie już nie istnieje.</string>
     <string name="feedback_summary_failed">Nie udało się utworzyć podsumowania. Spróbuj ponownie.</string>
     <string name="feedback_trim_failed">Nie udało się przyciąć tego nagrania. Oryginał pozostał bez zmian.</string>
+    <string name="settings_notifications_blocked">Powiadomienia dla ClearVoice są wyłączone, więc aplikacja nie może poinformować Cię, że transkrypcja jest gotowa. Włącz je w Ustawieniach.</string>
 </resources>

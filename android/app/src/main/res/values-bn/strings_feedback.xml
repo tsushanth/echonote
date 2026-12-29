@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">এই রেকর্ডিংটি আর নেই।</string>
     <string name="feedback_summary_failed">সারসংক্ষেপ তৈরি করা যায়নি। আবার চেষ্টা করুন।</string>
     <string name="feedback_trim_failed">এই রেকর্ডিং ট্রিম করা যায়নি। মূল রেকর্ডিং অপরিবর্তিত আছে।</string>
+    <string name="settings_notifications_blocked">ClearVoice-এর জন্য বিজ্ঞপ্তি বন্ধ আছে, তাই ট্রান্সক্রিপ্ট প্রস্তুত হলে এটি আপনাকে জানাতে পারবে না। সেটিংস থেকে বিজ্ঞপ্তি চালু করুন।</string>
 </resources>

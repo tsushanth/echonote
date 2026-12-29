@@ -65,7 +65,7 @@ cold start if the day's heartbeat is due; back-off 6/12/24 h; silent on failure)
 | `installed_day` | `PackageInfo.firstInstallTime`, day precision |
 | `sessions` | cold starts counted on the phone since the record started |
 | `last_screen` | one of `recordings folders favorites settings recording playback` |
-| `last_error` | one of `crash tx_run tx_speakers tx_uncertain tx_live model_dl model_verify model_load rec_start rec_write rec_pause rec_stop billing rec_recovered` |
+| `last_error` | one of `crash tx_run tx_speakers tx_uncertain tx_live model_dl model_verify model_load rec_start rec_write rec_pause rec_stop billing share_import share_export play_summary play_trim rec_recovered` |
 
 Question (one question with 4 answer choices and an optional note of at most 500 characters), `POST {base}/v1/signal`: the answer
 (`form`, `trigger`, `sig_id` = the same install id, chosen chip, note, app version, SDK level, language, context screen/error)

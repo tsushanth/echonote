@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Этой записи больше не существует.</string>
     <string name="feedback_summary_failed">Не удалось создать краткое содержание. Повторите попытку.</string>
     <string name="feedback_trim_failed">Не удалось обрезать запись. Оригинал не изменён.</string>
+    <string name="settings_notifications_blocked">Уведомления для ClearVoice отключены, поэтому приложение не может сообщить, когда транскрипция готова. Включите их в настройках.</string>
 </resources>

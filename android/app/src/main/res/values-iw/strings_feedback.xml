@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">ההקלטה הזו כבר לא קיימת.</string>
     <string name="feedback_summary_failed">לא ניתן ליצור סיכום. נסו שוב.</string>
     <string name="feedback_trim_failed">לא ניתן לקצץ את ההקלטה הזו. המקור לא השתנה.</string>
+    <string name="settings_notifications_blocked">ההתראות של ClearVoice כבויות, ולכן האפליקציה לא יכולה להודיע לך כשהתמלול מוכן. אפשר להפעיל אותן בהגדרות.</string>
 </resources>

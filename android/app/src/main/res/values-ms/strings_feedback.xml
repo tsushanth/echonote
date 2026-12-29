@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Rakaman ini sudah tidak wujud.</string>
     <string name="feedback_summary_failed">Tidak dapat membuat ringkasan. Cuba lagi.</string>
     <string name="feedback_trim_failed">Tidak dapat memangkas rakaman ini. Rakaman asal tidak berubah.</string>
+    <string name="settings_notifications_blocked">Pemberitahuan dimatikan untuk ClearVoice, jadi ia tidak dapat memberitahu anda apabila transkrip sudah siap. Hidupkannya dalam Tetapan.</string>
 </resources>

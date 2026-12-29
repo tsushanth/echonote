@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">இந்தப் பதிவு இனி இல்லை.</string>
     <string name="feedback_summary_failed">சுருக்கத்தை உருவாக்க முடியவில்லை. மீண்டும் முயலவும்.</string>
     <string name="feedback_trim_failed">இந்தப் பதிவை டிரிம் செய்ய முடியவில்லை. அசல் பதிவு மாறவில்லை.</string>
+    <string name="settings_notifications_blocked">ClearVoice-க்கான அறிவிப்புகள் அணைக்கப்பட்டுள்ளன, எனவே டிரான்ஸ்கிரிப்ட் தயாரானதும் அது உங்களுக்குத் தெரிவிக்க முடியாது. அவற்றை அமைப்புகளில் இயக்கவும்.</string>
 </resources>

@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Ta posnetek ne obstaja več.</string>
     <string name="feedback_summary_failed">Povzetka ni bilo mogoče ustvariti. Poskusite znova.</string>
     <string name="feedback_trim_failed">Posnetka ni bilo mogoče obrezati. Izvirnik je nespremenjen.</string>
+    <string name="settings_notifications_blocked">Obvestila za ClearVoice so izklopljena, zato vas ne more obvestiti, ko je prepis pripravljen. Vklopite jih v nastavitvah.</string>
 </resources>

@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Ovaj snimak više ne postoji.</string>
     <string name="feedback_summary_failed">Pravljenje rezimea nije uspelo. Probajte ponovo.</string>
     <string name="feedback_trim_failed">Skraćivanje snimka nije uspelo. Original je nepromenjen.</string>
+    <string name="settings_notifications_blocked">Обавештења су искључена за ClearVoice, па вас не може обавестити када је транскрипт спреман. Укључите их у подешавањима.</string>
 </resources>

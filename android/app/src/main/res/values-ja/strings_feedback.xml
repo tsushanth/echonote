@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">この録音は存在しません。</string>
     <string name="feedback_summary_failed">要約を作成できませんでした。もう一度お試しください。</string>
     <string name="feedback_trim_failed">この録音をトリミングできませんでした。元の録音は変更されていません。</string>
+    <string name="settings_notifications_blocked">ClearVoiceの通知がオフになっているため、文字起こしの完了をお知らせできません。設定でオンにしてください。</string>
 </resources>

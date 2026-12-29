@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Denne optagelse findes ikke længere.</string>
     <string name="feedback_summary_failed">Kunne ikke lave et resumé. Prøv igen.</string>
     <string name="feedback_trim_failed">Kunne ikke beskære denne optagelse. Originalen er uændret.</string>
+    <string name="settings_notifications_blocked">Notifikationer er slået fra for ClearVoice, så appen kan ikke give dig besked, når en transskription er klar. Slå dem til i Indstillinger.</string>
 </resources>

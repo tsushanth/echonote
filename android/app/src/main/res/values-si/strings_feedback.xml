@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">මෙම පටිගත කිරීම තවදුරටත් නොපවතී.</string>
     <string name="feedback_summary_failed">සාරාංශයක් සෑදිය නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
     <string name="feedback_trim_failed">මෙම පටිගත කිරීම කපා කෙටි කළ නොහැකි විය. මුල් පටිගත කිරීම වෙනස් වී නැත.</string>
+    <string name="settings_notifications_blocked">ClearVoice සඳහා දැනුම්දීම් ක්‍රියාවිරහිත කර ඇත, එබැවින් පිටපත සූදානම් වූ විට එයට ඔබට දැනුම් දිය නොහැක. සැකසුම් තුළ ඒවා සක්‍රිය කරන්න.</string>
 </resources>

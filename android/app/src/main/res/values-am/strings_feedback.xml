@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">ይህ ቅጂ ከአሁን በኋላ የለም።</string>
     <string name="feedback_summary_failed">ማጠቃለያ ማዘጋጀት አልተቻለም። እንደገና ይሞክሩ።</string>
     <string name="feedback_trim_failed">ይህን ቅጂ መቁረጥ አልተቻለም። ዋናው አልተለወጠም።</string>
+    <string name="settings_notifications_blocked">ማሳወቂያዎች ለClearVoice ጠፍተዋል፣ ስለዚህ ግልባጭ ዝግጁ ሲሆን ሊያሳውቅዎ አይችልም። በቅንብሮች ውስጥ ያብሯቸው።</string>
 </resources>

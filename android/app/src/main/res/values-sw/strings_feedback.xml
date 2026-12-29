@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Rekodi hii haipo tena.</string>
     <string name="feedback_summary_failed">Imeshindwa kutengeneza muhtasari. Jaribu tena.</string>
     <string name="feedback_trim_failed">Imeshindwa kupunguza rekodi hii. Rekodi asili haijabadilika.</string>
+    <string name="settings_notifications_blocked">Arifa zimezimwa kwa ClearVoice, kwa hivyo haiwezi kukujulisha nakala ikiwa tayari. Ziwashe katika Mipangilio.</string>
 </resources>

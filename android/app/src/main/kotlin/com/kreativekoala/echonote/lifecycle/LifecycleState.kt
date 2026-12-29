@@ -28,6 +28,9 @@ object LifecycleVocabulary {
         ReportFlow.RECORDING_STOP -> "rec_stop"
         ReportFlow.BILLING_ENTITLEMENT -> "billing"
         ReportFlow.SHARE_IMPORT -> "share_import"
+        ReportFlow.SHARE_EXPORT -> "share_export"
+        ReportFlow.PLAYBACK_SUMMARY -> "play_summary"
+        ReportFlow.PLAYBACK_TRIM -> "play_trim"
     }
 
     /** A recording an earlier process lost track of was put back (not a flow of the failure reporter). */

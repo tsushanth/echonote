@@ -36,7 +36,8 @@ enum class PromptKind(val trigger: String, val family: String, val maxShows: Int
             ReportFlow.RECORDING_STOP, ReportFlow.RECORDING_WRITE -> SAVE_FAILED
             ReportFlow.CRASH, ReportFlow.TRANSCRIPTION_SPEAKERS, ReportFlow.TRANSCRIPTION_UNCERTAIN_WORDS, ReportFlow.TRANSCRIPTION_LIVE,
             ReportFlow.MODEL_LOAD, ReportFlow.RECORDING_START, ReportFlow.RECORDING_PAUSE, ReportFlow.BILLING_ENTITLEMENT,
-            ReportFlow.SHARE_IMPORT -> null
+            ReportFlow.SHARE_IMPORT, ReportFlow.SHARE_EXPORT, ReportFlow.PLAYBACK_SUMMARY,
+            ReportFlow.PLAYBACK_TRIM -> null
         }
     }
 }

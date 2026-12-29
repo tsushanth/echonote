@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Hierdie opname bestaan nie meer nie.</string>
     <string name="feedback_summary_failed">Kon nie \'n opsomming maak nie. Probeer weer.</string>
     <string name="feedback_trim_failed">Kon hierdie opname nie sny nie. Die oorspronklike is onveranderd.</string>
+    <string name="settings_notifications_blocked">Kennisgewings is vir ClearVoice afgeskakel, so dit kan jou nie laat weet wanneer \'n transkripsie gereed is nie. Skakel dit in Instellings aan.</string>
 </resources>

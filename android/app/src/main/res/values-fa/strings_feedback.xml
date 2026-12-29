@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">این ضبط دیگر وجود ندارد.</string>
     <string name="feedback_summary_failed">ساخت خلاصه انجام نشد. دوباره امتحان کنید.</string>
     <string name="feedback_trim_failed">برش این ضبط انجام نشد. نسخه اصلی تغییری نکرده است.</string>
+    <string name="settings_notifications_blocked">اعلان‌ها برای ClearVoice خاموش هستند، بنابراین نمی‌تواند آماده شدن رونویسی را به شما اطلاع دهد. آن‌ها را در تنظیمات روشن کنید.</string>
 </resources>

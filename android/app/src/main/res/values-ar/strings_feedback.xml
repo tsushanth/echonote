@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">هذا التسجيل لم يعد موجودًا.</string>
     <string name="feedback_summary_failed">تعذّر إنشاء ملخص. حاول مرة أخرى.</string>
     <string name="feedback_trim_failed">تعذّر قص هذا التسجيل. النسخة الأصلية لم تتغير.</string>
+    <string name="settings_notifications_blocked">الإشعارات متوقفة لتطبيق ClearVoice، لذلك لا يمكنه إعلامك عندما يصبح النص المكتوب جاهزًا. فعّلها من الإعدادات.</string>
 </resources>
