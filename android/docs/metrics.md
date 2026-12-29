@@ -46,9 +46,15 @@ Live words are ON for fresh installs of 1.15.30+ (earlier installs keep their se
 | `live_started` | a live-words session is running | `engine`: `vosk` / `ondevice` |
 | `first_live_words_shown` / `live_words_shown` | the first words appeared on screen in this recording (success) | `engine` |
 | `live_failed` | live words stopped during a recording; the recording carries on | `engine`, `reason` (closed set, e.g. `recorder_silenced`, `ended`, `pipe`, `audio`, `busy`, `load`, `session`) |
-| `live_unavailable` | live words on, but nothing on the phone can give them | `reason`: `old_android`, `no_model_below_13`, `no_model_no_recognizer`, `language_not_installed`, `no_recognizer`, `no_support_answer`, `support_*` |
+| `live_unavailable` | live words on, but nothing on the phone can give them | `reason`: `old_android`, `no_model_below_13`, `no_model_no_recognizer`, `language_not_installed`, `no_recognizer`, `no_support_answer`, `support_*`; 1.15.31+: `model_not_ready` (the recording ended while the Fast model was still downloading), `model_download_failed` |
 | `pick_file_tapped` | "Pick an audio file" on the first-run screen | `source`: `first_run` |
 | `pick_file_result` | outcome of that pick (the import also sends `share_decode_ok/fail`) | `source`, `result`: `ok` / `cancel` / `fail` |
+
+1.15.31+: `live_failed` reason `no_words` = the engine heard about 12 s of speech (louder than -42 dBFS) and gave no word (the
+session keeps running). The Fast model is downloaded in the background at launch (when the first transcription would fetch it
+anyway, or on an unmetered network for live words) and when a recording starts; `model_download_*` events cover those downloads
+too. With the usage record on, each of these outcomes is also sent once with the install id (docs/lifecycle-capture.md,
+"Outcome steps").
 
 Id-free daily counters (app_lifecycle.prompt_counters, app `clearvoice`): `step.live_shown`, `step.live_failed`, `step.live_unavailable`, `step.pick_file_tapped`, `step.pick_file_ok`, `step.pick_file_fail`.
 

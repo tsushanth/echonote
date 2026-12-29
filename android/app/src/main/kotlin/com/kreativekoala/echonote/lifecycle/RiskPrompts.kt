@@ -103,9 +103,20 @@ object RiskPromptPayload {
     }
 
     /** event is one of shown, answered, dismissed (the server also knows ignored, which this app does not send). */
-    fun event(kind: PromptKind, event: String): String =
+    /**
+     * [tagTrigger] marks store robots and non-Play installs (RatingKit RobotDevice: `model_download_failed.robot`), like the other
+     * id-free counters, so a Play pre-launch device's dialog is never read as a person's (2026-12-29: the one
+     * `model_download_failed` shown on 12-28 was a OnePlus A0001 test robot).
+     */
+    fun event(kind: PromptKind, event: String, tagTrigger: (String) -> String = { it }): String =
         JSONObject().put("app", HeartbeatPayload.APP).put("type", "event")
-            .put("form", kind.family).put("trigger", kind.trigger).put("event", event).put("n", 1).toString()
+            .put("form", kind.family).put("trigger", safeTag(kind.trigger, tagTrigger)).put("event", event).put("n", 1).toString()
+
+    /** The server takes `^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$`; anything else falls back to the plain trigger. */
+    internal fun safeTag(trigger: String, tagTrigger: (String) -> String): String {
+        val t = try { tagTrigger(trigger) } catch (_: Throwable) { trigger }
+        return if (Regex("^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$").matches(t)) t else trigger
+    }
 
     fun cleanNote(note: String?): String? = note?.trim()?.take(MAX_NOTE)?.trim()?.takeIf { it.isNotEmpty() }
 }
@@ -114,7 +125,7 @@ object RiskPromptPayload {
  * Decides whether a question may be asked, holds the one that is waiting, and builds what to send. Knows nothing about the
  * network or the UI: the reporter sends the returned bodies, the dialog host shows [pending].
  */
-class RiskPromptController(private val recorder: LifecycleRecorder) {
+class RiskPromptController(private val recorder: LifecycleRecorder, private val tagTrigger: (String) -> String = { it }) {
     private val lock = Any()
     private val _pending = MutableStateFlow<PromptRequest?>(null)
     val pending: StateFlow<PromptRequest?> = _pending.asStateFlow()
@@ -142,7 +153,7 @@ class RiskPromptController(private val recorder: LifecycleRecorder) {
         if (nowMs - req.createdMs > RiskPromptPolicy.PENDING_TTL_MS && !req.kind.isReturn) { _pending.value = null; return null }
         shownThisSession = true
         recorder.updatePrompts { RiskPromptPolicy.afterShown(it, req.kind, epochDay(nowMs)) }
-        RiskPromptPayload.event(req.kind, "shown")
+        RiskPromptPayload.event(req.kind, "shown", tagTrigger)
     }
 
     /** True when the host may still show [req]. */
@@ -156,21 +167,21 @@ class RiskPromptController(private val recorder: LifecycleRecorder) {
         _pending.value = null
         if (body == null) return emptyList()
         recorder.updatePrompts { RiskPromptPolicy.afterAnswer(it, epochDay(nowMs)) }
-        listOf(body, RiskPromptPayload.event(req.kind, "answered"))
+        listOf(body, RiskPromptPayload.event(req.kind, "answered", tagTrigger))
     }
 
     /** "Not now" or tapping outside. A month of quiet. */
     fun dismiss(req: PromptRequest, nowMs: Long): String = synchronized(lock) {
         _pending.value = null
         recorder.updatePrompts { RiskPromptPolicy.afterDismiss(it, epochDay(nowMs)) }
-        RiskPromptPayload.event(req.kind, "dismissed")
+        RiskPromptPayload.event(req.kind, "dismissed", tagTrigger)
     }
 
     /** "Do not ask again". */
     fun never(req: PromptRequest): String = synchronized(lock) {
         _pending.value = null
         recorder.updatePrompts { RiskPromptPolicy.afterNever(it) }
-        RiskPromptPayload.event(req.kind, "dismissed")
+        RiskPromptPayload.event(req.kind, "dismissed", tagTrigger)
     }
 
     /** Consent withdrawn or feature off: nothing may stay queued. */

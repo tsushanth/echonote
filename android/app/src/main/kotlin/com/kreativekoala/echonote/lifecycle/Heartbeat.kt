@@ -97,6 +97,9 @@ class LifecycleSender(baseUrl: String, private val appKey: String, private val p
 
     fun signal(body: String): SendOutcome = post("/v1/signal", body)
 
+    /** POST /v1/task: one [InstallSteps] row (ev = step) tied to the install id. */
+    fun task(body: String): SendOutcome = post("/v1/task", body)
+
     /** POST /v1/delete: SENT means the server confirmed the deletion (2xx); anything else is a failure. */
     fun delete(body: String): SendOutcome = post("/v1/delete", body)
 

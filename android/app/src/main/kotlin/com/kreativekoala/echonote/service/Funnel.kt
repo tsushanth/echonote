@@ -341,7 +341,9 @@ class FunnelTracker(
             "old_android", "no_model_below_13", "no_model_no_recognizer", "no_recognizer", "language_not_installed",
             "no_support_answer", "support_language", "support_client", "support_other", "support_server", "support_create",
             "recorder_silenced", "pipe", "ended", "audio", "client", "permission", "network", "busy", "server", "language",
-            "too_many", "start", "load", "session", "other"
+            "too_many", "start", "load", "session", "other",
+            // 2026-12-29: first recordings wait for the Fast model; an engine that hears speech but gives no words.
+            "no_words", "model_not_ready", "model_download_failed"
         )
         val PICK_SOURCES = setOf("first_run")
         val PICK_RESULTS = setOf("ok", "cancel", "fail")
@@ -441,17 +443,20 @@ object Funnel {
     fun micPermission(granted: Boolean) { tracker?.micPermission(granted) }
     fun micSettingsOpened() { tracker?.micSettingsOpened() }
     fun sampleOpened() { tracker?.sampleOpened() }
-    fun liveStarted(engine: String) { tracker?.liveStarted(engine) }
+    fun liveStarted(engine: String) { tracker?.liveStarted(engine); com.kreativekoala.echonote.lifecycle.InstallSteps.liveStarted(engine) }
     fun liveWordsShown(engine: String) {
         tracker?.liveWordsShown(engine)
+        com.kreativekoala.echonote.lifecycle.InstallSteps.liveShown(engine)
         com.kreativekoala.echonote.feedback.FeatureEvents.step(com.kreativekoala.echonote.feedback.FeatureEvents.Steps.LIVE_SHOWN)
     }
     fun liveFailed(engine: String, reason: String) {
         tracker?.liveFailed(engine, reason)
+        com.kreativekoala.echonote.lifecycle.InstallSteps.liveFailed(reason)
         com.kreativekoala.echonote.feedback.FeatureEvents.step(com.kreativekoala.echonote.feedback.FeatureEvents.Steps.LIVE_FAILED)
     }
     fun liveUnavailable(reason: String) {
         tracker?.liveUnavailable(reason)
+        com.kreativekoala.echonote.lifecycle.InstallSteps.liveUnavailable(reason)
         com.kreativekoala.echonote.feedback.FeatureEvents.step(com.kreativekoala.echonote.feedback.FeatureEvents.Steps.LIVE_UNAVAILABLE)
     }
     fun pickFileTapped(source: String) {
@@ -490,7 +495,20 @@ object Funnel {
     fun editorSaved(kind: String) { tracker?.editorSaved(kind) }
     fun editorSaveFailed(kind: String, reason: String) { tracker?.editorSaveFailed(kind, reason) }
 
-    fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T = tracker?.trackModelDownload(info, block) ?: block()
+    /** Also one install-id step per start / finish / failure ([com.kreativekoala.echonote.lifecycle.InstallSteps]; consent only). */
+    fun <T> trackModelDownload(info: () -> ModelDownloadInfo, block: () -> T): T {
+        val engine = try { info().engine } catch (_: Throwable) { "unknown" }
+        com.kreativekoala.echonote.lifecycle.InstallSteps.modelDownloadStarted(engine)
+        try {
+            val t = tracker
+            return (if (t != null) t.trackModelDownload(info, block) else block()).also { com.kreativekoala.echonote.lifecycle.InstallSteps.modelDownloadDone(engine) }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Throwable) {
+            com.kreativekoala.echonote.lifecycle.InstallSteps.modelDownloadFailed(FunnelLabels.downloadFailure(e))
+            throw e
+        }
+    }
     fun firstLaunch() { tracker?.firstLaunch() }
     fun installReferrer(src: String, cmp: String) { tracker?.installReferrer(src, cmp) }
     fun languageProperties() { tracker?.languageProperties() }
