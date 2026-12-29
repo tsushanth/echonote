@@ -324,6 +324,10 @@ fun EchoNoteNavigation(
                             com.kreativekoala.update.InAppUpdate.onHomeResumed(whatsNewActivity)
                         }
                     }
+                    // Leaving the list, or the recorder / player covering it, cancels this visit's pending card / Play prompt.
+                    androidx.compose.runtime.DisposableEffect(whatsNewReady) {
+                        onDispose { if (whatsNewReady) com.kreativekoala.update.InAppUpdate.onHomeLeft() }
+                    }
                     RecordingsListScreen(
                         onRecordClick = { openRecorder(autoStart = false) },
                         onFirstRecordClick = { openRecorder(autoStart = true) },
