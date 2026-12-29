@@ -13,6 +13,8 @@ import com.kreativekoala.echonote.data.model.RecordingQuality
 import com.kreativekoala.echonote.diagnostics.FailureReporter
 import com.kreativekoala.echonote.diagnostics.ReportFlow
 import com.kreativekoala.echonote.diagnostics.ReportReason
+import com.kreativekoala.echonote.feedback.ActionTrail
+import com.kreativekoala.enjoy.SessionTrail
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import java.io.File
@@ -52,6 +54,13 @@ class AudioRecorderService @Inject constructor(
     var onRecorderDied: (() -> Unit)? = null
 
     /**
+     * Fixed code of a failure in the recording in progress that still leaves a file (a fatal write error, an empty file), for
+     * the [SessionTrail] "record" outcome the caller records at save. Null when nothing went wrong. Reset at each start.
+     */
+    @Volatile var failureCode: String? = null
+        private set
+
+    /**
      * True while Android feeds the recorder silence because another capture took priority (Android 10+ input sharing).
      * Read-only; false when unknown. Live words use it to stop themselves at once if they ever cause it.
      */
@@ -79,6 +88,7 @@ class AudioRecorderService @Inject constructor(
         // A reading voice must never leak into a recording.
         com.kreativekoala.echonote.tts.ListenController.stopIfRunning()
         var stage = "setup" // for the failure report
+        failureCode = null
         try {
             val extension = format.extension
             val file = File(getRecordingsDir(), "$fileName.$extension")
@@ -96,7 +106,10 @@ class AudioRecorderService @Inject constructor(
                     ReportFlow.RECORDING_WRITE, reason = ReportReason.MEDIA_RECORDER_ERROR,
                     context = mapOf("code" to what.toString(), "status" to extra.toString())
                 )
-                if (isFatal(what) && mediaRecorder === recorder) onRecorderDied?.invoke()
+                if (isFatal(what) && mediaRecorder === recorder) {
+                    failureCode = "recording.write:$what"
+                    onRecorderDied?.invoke()
+                }
             }
 
             val audioSources = listOf(
@@ -155,6 +168,7 @@ class AudioRecorderService @Inject constructor(
             if (hasMicrophonePermission()) {
                 FailureReporter.failure(ReportFlow.RECORDING_START, e, ReportReason.EXCEPTION, mapOf("stage" to stage, "format" to format.name))
             }
+            SessionTrail.record(ActionTrail.RECORD, SessionTrail.FAILED, 0L, if (hasMicrophonePermission()) "recording.start:$stage" else "no_mic_permission")
             cleanup()
             return null
         }
@@ -200,6 +214,7 @@ class AudioRecorderService @Inject constructor(
 
             val file = outputFile ?: run {
                 FailureReporter.failure(ReportFlow.RECORDING_STOP, reason = ReportReason.NO_OUTPUT_FILE)
+                SessionTrail.record(ActionTrail.RECORD, SessionTrail.FAILED, ranForMs, "recording.stop:no_output_file")
                 return null
             }
             val elapsed = if (_isPaused.value) {
@@ -216,6 +231,7 @@ class AudioRecorderService @Inject constructor(
 
             val fileSize = file.length()
             if (fileSize == 0L) {
+                failureCode = "recording.stop:empty_file"
                 FailureReporter.failure(
                     ReportFlow.RECORDING_STOP, reason = ReportReason.EMPTY_FILE,
                     context = mapOf("duration" to FunnelTracker.durationBucket(elapsed))
@@ -236,6 +252,10 @@ class AudioRecorderService @Inject constructor(
                     mapOf("duration" to FunnelTracker.durationBucket(ranForMs))
                 )
             }
+            SessionTrail.record(
+                ActionTrail.RECORD, SessionTrail.FAILED, ranForMs,
+                if (ranForMs >= MIN_REPORTABLE_STOP_MS) "recording.stop:exception" else "recording.stop:too_short"
+            )
             cleanup()
             return null
         }

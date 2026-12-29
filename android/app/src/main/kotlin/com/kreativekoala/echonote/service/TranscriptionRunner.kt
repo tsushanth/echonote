@@ -175,7 +175,16 @@ class TranscriptionRunner @Inject constructor(
             }
         }
         Funnel.transcriptionStarted()
-        when (val result = transcriptionService.transcribe(rec.fileUri, req.boost, engine)) {
+        // "transcribe" in SessionTrail (feedback/ActionTrail.kt): ok, failed with the result's fixed code, or cancelled. Memory only.
+        val trail = com.kreativekoala.enjoy.SessionTrail.start(com.kreativekoala.echonote.feedback.ActionTrail.TRANSCRIBE)
+        val result = try {
+            transcriptionService.transcribe(rec.fileUri, req.boost, engine)
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            trail.cancelled()
+            throw e
+        }
+        com.kreativekoala.echonote.feedback.ActionTrail.transcription(trail, result)
+        when (result) {
             is TranscriptionResult.Success -> {
                 repeats.clear(rec.id)
                 onSuccess(rec, result)

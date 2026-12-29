@@ -19,6 +19,8 @@ import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
 import javax.inject.Inject
+import com.kreativekoala.echonote.feedback.ActionTrail
+import com.kreativekoala.enjoy.SessionTrail
 import javax.inject.Singleton
 
 /**
@@ -36,8 +38,26 @@ class SharedAudioImporter @Inject constructor(
         data class Fail(val failure: ShareFailure) : Outcome
     }
 
-    /** [index] only keeps names and list order stable when several files arrive in one share. */
-    suspend fun import(uri: Uri, index: Int): Outcome = withContext(Dispatchers.IO) {
+    /**
+     * [index] only keeps names and list order stable when several files arrive in one share. Each file also ends "import" in
+     * SessionTrail (feedback/ActionTrail.kt): ok, failed with the [ShareFailure] code, or cancelled. Memory only.
+     */
+    suspend fun import(uri: Uri, index: Int): Outcome {
+        val trail = SessionTrail.start(ActionTrail.IMPORT)
+        val outcome = try {
+            importOnce(uri, index)
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            trail.cancelled()
+            throw e
+        }
+        when (outcome) {
+            is Outcome.Ok -> trail.ok()
+            is Outcome.Fail -> trail.failed(outcome.failure.code)
+        }
+        return outcome
+    }
+
+    private suspend fun importOnce(uri: Uri, index: Int): Outcome = withContext(Dispatchers.IO) {
         val resolver = context.contentResolver
         val cacheDir = File(context.cacheDir, "share_in").also { it.mkdirs() }
         val temp = File(cacheDir, "in_${System.nanoTime()}.tmp")

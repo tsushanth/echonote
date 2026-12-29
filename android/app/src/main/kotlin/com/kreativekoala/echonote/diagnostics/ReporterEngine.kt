@@ -24,6 +24,8 @@ class ReporterEngine(
     private val transport: ReportTransport,
     private val executor: Executor,
     private val freeMb: () -> Long? = { null },
+    /** Context added to every report when it is built, e.g. `install_hash` (may be empty early in the process). Must not throw. */
+    private val extraContext: () -> Map<String, String> = { emptyMap() },
     now: () -> Long = System::currentTimeMillis,
     private val crashWaitMs: Long = 3000
 ) {
@@ -50,7 +52,7 @@ class ReporterEngine(
                 try {
                     if (!limiter.allow(flow.code, ReportPayload.failureMessage(t, reason))) return@execute
                     val free = freeMb()?.let { mapOf("free_mb" to it.toString()) }.orEmpty()
-                    transport.post(ReportPayload.build("failure", version, flow, t, reason, context + free, device), SEND_TIMEOUT_MS)
+                    transport.post(ReportPayload.build("failure", version, flow, t, reason, context + free + extra(), device), SEND_TIMEOUT_MS)
                 } catch (_: Throwable) {
                 }
             }
@@ -61,7 +63,7 @@ class ReporterEngine(
     private fun crash(threadName: String, t: Throwable) {
         if (!limiter.allow(ReportFlow.CRASH.code, ReportPayload.failureMessage(t, null), crash = true)) return
         val thread = if (threadName == "main") "main" else "background"
-        val body = ReportPayload.build("crash", version, ReportFlow.CRASH, t, null, mapOf("thread" to thread), device)
+        val body = ReportPayload.build("crash", version, ReportFlow.CRASH, t, null, mapOf("thread" to thread) + extra(), device)
         store.write(KEY_PENDING_CRASH, body) // first: the process is about to die and the network may be down
         // A thread of its own: the crashing thread may be the main thread, which is not allowed to open a socket.
         val sender = Thread({ sendPending(body, crashWaitMs.toInt()) }, "failure-reporter-crash")
@@ -69,6 +71,8 @@ class ReporterEngine(
         sender.start()
         sender.join(crashWaitMs)
     }
+
+    private fun extra(): Map<String, String> = try { extraContext() } catch (_: Throwable) { emptyMap() }
 
     private fun flushPendingCrash() {
         try {
