@@ -168,6 +168,8 @@ fun PlaybackScreen(
                     IconButton(onClick = {
                         try {
                             val file = File(rec.fileUri)
+                            // Audio removed after transcription (Settings auto-delete): nothing to share.
+                            if (!file.exists()) { com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_audio_missing); return@IconButton }
                             val uri = FileProvider.getUriForFile(
                                 context,
                                 "${context.packageName}.fileprovider",
@@ -179,8 +181,8 @@ fun PlaybackScreen(
                                 addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
                             }
                             Funnel.shared("recording")
-                            context.startActivity(Intent.createChooser(intent, context.getString(R.string.playback_share_recording)))
-                        } catch (_: Exception) { }
+                            com.kreativekoala.echonote.util.UiFeedback.startActivity(context, Intent.createChooser(intent, context.getString(R.string.playback_share_recording)))
+                        } catch (_: Exception) { com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_share_failed) }
                     }) {
                         Icon(Icons.Default.Share, contentDescription = stringResource(R.string.playback_share))
                     }

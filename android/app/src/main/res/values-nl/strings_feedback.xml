@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Geen enkele app op deze telefoon kan dit openen.</string>
+    <string name="feedback_location_denied">Locatietoegang staat uit voor ClearVoice. Zet dit aan via Instellingen &gt; Apps &gt; ClearVoice &gt; Rechten op je telefoon.</string>
+    <string name="feedback_audio_missing">De audio van deze opname staat niet meer op deze telefoon. Je kunt het transcript nog wel delen.</string>
+    <string name="feedback_share_failed">Delen is niet gelukt. Probeer het opnieuw.</string>
+    <string name="feedback_recording_gone">Deze opname bestaat niet meer.</string>
+    <string name="feedback_summary_failed">Samenvatting maken is niet gelukt. Probeer het opnieuw.</string>
+    <string name="feedback_trim_failed">Inkorten van deze opname is niet gelukt. Het origineel is ongewijzigd.</string>
+</resources>

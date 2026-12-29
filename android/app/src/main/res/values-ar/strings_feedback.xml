@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">لا يوجد تطبيق على هذا الهاتف يمكنه فتح هذا.</string>
+    <string name="feedback_location_denied">الوصول إلى الموقع متوقف لتطبيق ClearVoice. فعّله من إعدادات هاتفك &gt; التطبيقات &gt; ClearVoice &gt; الأذونات.</string>
+    <string name="feedback_audio_missing">صوت هذا التسجيل لم يعد موجودًا على هذا الهاتف. لا يزال بإمكانك مشاركة النص المكتوب.</string>
+    <string name="feedback_share_failed">تعذّرت المشاركة. حاول مرة أخرى.</string>
+    <string name="feedback_recording_gone">هذا التسجيل لم يعد موجودًا.</string>
+    <string name="feedback_summary_failed">تعذّر إنشاء ملخص. حاول مرة أخرى.</string>
+    <string name="feedback_trim_failed">تعذّر قص هذا التسجيل. النسخة الأصلية لم تتغير.</string>
+</resources>

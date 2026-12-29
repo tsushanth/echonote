@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Asnjë aplikacion në këtë telefon nuk mund ta hapë këtë.</string>
+    <string name="feedback_location_denied">Qasja te vendndodhja është çaktivizuar për ClearVoice. Aktivizoje te Cilësimet &gt; Aplikacionet &gt; ClearVoice &gt; Lejet e telefonit tënd.</string>
+    <string name="feedback_audio_missing">Audioja e këtij regjistrimi nuk është më në këtë telefon. Transkriptin prapë mund ta ndash.</string>
+    <string name="feedback_share_failed">Nuk u ndanë. Provo përsëri.</string>
+    <string name="feedback_recording_gone">Ky regjistrim nuk ekziston më.</string>
+    <string name="feedback_summary_failed">Nuk u krijua dot përmbledhja. Provo përsëri.</string>
+    <string name="feedback_trim_failed">Regjistrimi nuk u shkurtua dot. Origjinali nuk ka ndryshuar.</string>
+</resources>

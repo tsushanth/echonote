@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Ekkert forrit í þessum síma getur opnað þetta.</string>
+    <string name="feedback_location_denied">Slökkt er á aðgangi að staðsetningu fyrir ClearVoice. Kveiktu á honum í Stillingar &gt; Forrit &gt; ClearVoice &gt; Heimildir í símanum.</string>
+    <string name="feedback_audio_missing">Hljóð þessarar upptöku er ekki lengur í þessum síma. Þú getur samt deilt afritinu.</string>
+    <string name="feedback_share_failed">Ekki tókst að deila þessu. Reyndu aftur.</string>
+    <string name="feedback_recording_gone">Þessi upptaka er ekki lengur til.</string>
+    <string name="feedback_summary_failed">Ekki tókst að búa til samantekt. Reyndu aftur.</string>
+    <string name="feedback_trim_failed">Ekki tókst að stytta þessa upptöku. Upprunalega upptakan er óbreytt.</string>
+</resources>

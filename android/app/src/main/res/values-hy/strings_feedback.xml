@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Այս հեռախոսում չկա հավելված, որը կարող է բացել սա։</string>
+    <string name="feedback_location_denied">ClearVoice-ի համար տեղադրության հասանելիությունն անջատված է։ Միացրեք այն հեռախոսի Կարգավորումներ &gt; Հավելվածներ &gt; ClearVoice &gt; Թույլտվություններ բաժնում։</string>
+    <string name="feedback_audio_missing">Այս ձայնագրության աուդիոն այլևս չկա այս հեռախոսում։ Դուք դեռ կարող եք կիսվել տառադարձությամբ։</string>
+    <string name="feedback_share_failed">Չհաջողվեց կիսվել։ Նորից փորձեք։</string>
+    <string name="feedback_recording_gone">Այս ձայնագրությունն այլևս գոյություն չունի։</string>
+    <string name="feedback_summary_failed">Չհաջողվեց ստեղծել ամփոփում։ Նորից փորձեք։</string>
+    <string name="feedback_trim_failed">Չհաջողվեց կտրել ձայնագրությունը։ Բնօրինակը չի փոխվել։</string>
+</resources>

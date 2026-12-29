@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">በዚህ ስልክ ላይ ይህንን መክፈት የሚችል መተግበሪያ የለም።</string>
+    <string name="feedback_location_denied">ለClearVoice የአካባቢ መዳረሻ ጠፍቷል። በስልክዎ ቅንብሮች &gt; መተግበሪያዎች &gt; ClearVoice &gt; ፈቃዶች ውስጥ ያብሩት።</string>
+    <string name="feedback_audio_missing">የዚህ ቅጂ ኦዲዮ ከአሁን በኋላ በዚህ ስልክ ላይ የለም። አሁንም ጽሑፉን ማጋራት ይችላሉ።</string>
+    <string name="feedback_share_failed">ይህን ማጋራት አልተቻለም። እንደገና ይሞክሩ።</string>
+    <string name="feedback_recording_gone">ይህ ቅጂ ከአሁን በኋላ የለም።</string>
+    <string name="feedback_summary_failed">ማጠቃለያ ማዘጋጀት አልተቻለም። እንደገና ይሞክሩ።</string>
+    <string name="feedback_trim_failed">ይህን ቅጂ መቁረጥ አልተቻለም። ዋናው አልተለወጠም።</string>
+</resources>

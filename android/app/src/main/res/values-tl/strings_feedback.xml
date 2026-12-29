@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Walang app sa teleponong ito na makakapagbukas nito.</string>
+    <string name="feedback_location_denied">Naka-off ang access sa lokasyon para sa ClearVoice. I-on ito sa Settings ng telepono mo &gt; Apps &gt; ClearVoice &gt; Permissions.</string>
+    <string name="feedback_audio_missing">Wala na sa teleponong ito ang audio ng recording na ito. Maibabahagi mo pa rin ang transcript.</string>
+    <string name="feedback_share_failed">Hindi naibahagi ito. Subukan ulit.</string>
+    <string name="feedback_recording_gone">Wala na ang recording na ito.</string>
+    <string name="feedback_summary_failed">Hindi nakagawa ng buod. Subukan ulit.</string>
+    <string name="feedback_trim_failed">Hindi na-trim ang recording na ito. Hindi nagbago ang orihinal.</string>
+</resources>

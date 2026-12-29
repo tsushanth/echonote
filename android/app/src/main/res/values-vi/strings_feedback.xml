@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Không có ứng dụng nào trên điện thoại này có thể mở nội dung này.</string>
+    <string name="feedback_location_denied">Quyền truy cập vị trí đang tắt đối với ClearVoice. Hãy bật trong Cài đặt &gt; Ứng dụng &gt; ClearVoice &gt; Quyền trên điện thoại của bạn.</string>
+    <string name="feedback_audio_missing">Âm thanh của bản ghi này không còn trên điện thoại. Bạn vẫn có thể chia sẻ bản chép lời.</string>
+    <string name="feedback_share_failed">Không thể chia sẻ. Hãy thử lại.</string>
+    <string name="feedback_recording_gone">Bản ghi này không còn tồn tại.</string>
+    <string name="feedback_summary_failed">Không thể tạo bản tóm tắt. Hãy thử lại.</string>
+    <string name="feedback_trim_failed">Không thể cắt bản ghi này. Bản gốc không thay đổi.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Bu telefonda bunu açabilecek uygulama yok.</string>
+    <string name="feedback_location_denied">ClearVoice için konum erişimi kapalı. Telefonunuzda Ayarlar &gt; Uygulamalar &gt; ClearVoice &gt; İzinler bölümünden açın.</string>
+    <string name="feedback_audio_missing">Bu kaydın sesi artık bu telefonda yok. Yine de dökümü paylaşabilirsiniz.</string>
+    <string name="feedback_share_failed">Paylaşılamadı. Tekrar deneyin.</string>
+    <string name="feedback_recording_gone">Bu kayıt artık yok.</string>
+    <string name="feedback_summary_failed">Özet oluşturulamadı. Tekrar deneyin.</string>
+    <string name="feedback_trim_failed">Kayıt kırpılamadı. Orijinal kayıt değişmedi.</string>
+</resources>

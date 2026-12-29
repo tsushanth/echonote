@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Cap aplicació d\'aquest telèfon pot obrir això.</string>
+    <string name="feedback_location_denied">L\'accés a la ubicació està desactivat per a ClearVoice. Activa\'l a Configuració &gt; Aplicacions &gt; ClearVoice &gt; Permisos del telèfon.</string>
+    <string name="feedback_audio_missing">L\'àudio d\'aquest enregistrament ja no és en aquest telèfon. Encara pots compartir la transcripció.</string>
+    <string name="feedback_share_failed">No s\'ha pogut compartir. Torna-ho a provar.</string>
+    <string name="feedback_recording_gone">Aquest enregistrament ja no existeix.</string>
+    <string name="feedback_summary_failed">No s\'ha pogut crear un resum. Torna-ho a provar.</string>
+    <string name="feedback_trim_failed">No s\'ha pogut retallar l\'enregistrament. L\'original no ha canviat.</string>
+</resources>

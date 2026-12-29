@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Nicio aplicație de pe acest telefon nu poate deschide asta.</string>
+    <string name="feedback_location_denied">Accesul la locație este dezactivat pentru ClearVoice. Activează-l din Setările telefonului &gt; Aplicații &gt; ClearVoice &gt; Permisiuni.</string>
+    <string name="feedback_audio_missing">Sunetul acestei înregistrări nu se mai află pe acest telefon. Poți în continuare să distribui transcrierea.</string>
+    <string name="feedback_share_failed">Nu s-a putut distribui. Încearcă din nou.</string>
+    <string name="feedback_recording_gone">Această înregistrare nu mai există.</string>
+    <string name="feedback_summary_failed">Nu s-a putut crea un rezumat. Încearcă din nou.</string>
+    <string name="feedback_trim_failed">Nu s-a putut decupa această înregistrare. Originalul a rămas neschimbat.</string>
+</resources>

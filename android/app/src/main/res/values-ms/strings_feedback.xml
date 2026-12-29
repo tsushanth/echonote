@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Tiada apl pada telefon ini yang boleh membukanya.</string>
+    <string name="feedback_location_denied">Akses lokasi dimatikan untuk ClearVoice. Hidupkannya dalam Tetapan &gt; Apl &gt; ClearVoice &gt; Kebenaran pada telefon anda.</string>
+    <string name="feedback_audio_missing">Audio rakaman ini tiada lagi pada telefon ini. Anda masih boleh berkongsi transkrip.</string>
+    <string name="feedback_share_failed">Tidak dapat berkongsi ini. Cuba lagi.</string>
+    <string name="feedback_recording_gone">Rakaman ini sudah tidak wujud.</string>
+    <string name="feedback_summary_failed">Tidak dapat membuat ringkasan. Cuba lagi.</string>
+    <string name="feedback_trim_failed">Tidak dapat memangkas rakaman ini. Rakaman asal tidak berubah.</string>
+</resources>

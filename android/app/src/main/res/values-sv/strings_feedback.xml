@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Ingen app på den här telefonen kan öppna detta.</string>
+    <string name="feedback_location_denied">Platsåtkomst är avstängd för ClearVoice. Aktivera den i telefonens Inställningar &gt; Appar &gt; ClearVoice &gt; Behörigheter.</string>
+    <string name="feedback_audio_missing">Ljudet för den här inspelningen finns inte längre på telefonen. Du kan fortfarande dela transkriptionen.</string>
+    <string name="feedback_share_failed">Det gick inte att dela. Försök igen.</string>
+    <string name="feedback_recording_gone">Den här inspelningen finns inte längre.</string>
+    <string name="feedback_summary_failed">Det gick inte att skapa en sammanfattning. Försök igen.</string>
+    <string name="feedback_trim_failed">Det gick inte att trimma inspelningen. Originalet är oförändrat.</string>
+</resources>

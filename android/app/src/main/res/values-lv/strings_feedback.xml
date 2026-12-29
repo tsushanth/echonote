@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Šajā tālrunī nav lietotnes, kas varētu to atvērt.</string>
+    <string name="feedback_location_denied">ClearVoice piekļuve atrašanās vietai ir izslēgta. Ieslēdziet to tālruņa sadaļā Iestatījumi &gt; Lietotnes &gt; ClearVoice &gt; Atļaujas.</string>
+    <string name="feedback_audio_missing">Šī ieraksta audio šajā tālrunī vairs nav. Transkriptu joprojām varat kopīgot.</string>
+    <string name="feedback_share_failed">Neizdevās kopīgot. Mēģiniet vēlreiz.</string>
+    <string name="feedback_recording_gone">Šī ieraksta vairs nav.</string>
+    <string name="feedback_summary_failed">Neizdevās izveidot kopsavilkumu. Mēģiniet vēlreiz.</string>
+    <string name="feedback_trim_failed">Neizdevās apgriezt šo ierakstu. Oriģināls nav mainīts.</string>
+</resources>

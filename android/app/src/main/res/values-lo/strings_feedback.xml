@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">ບໍ່ມີແອັບໃນໂທລະສັບນີ້ທີ່ເປີດສິ່ງນີ້ໄດ້.</string>
+    <string name="feedback_location_denied">ການເຂົ້າເຖິງສະຖານທີ່ຖືກປິດສຳລັບ ClearVoice. ເປີດມັນໃນ ການຕັ້ງຄ່າ &gt; ແອັບ &gt; ClearVoice &gt; ການອະນຸຍາດ ຂອງໂທລະສັບຂອງທ່ານ.</string>
+    <string name="feedback_audio_missing">ສຽງຂອງການບັນທຶກນີ້ບໍ່ມີຢູ່ໃນໂທລະສັບນີ້ອີກແລ້ວ. ທ່ານຍັງສາມາດແບ່ງປັນຂໍ້ຄວາມຖອດສຽງໄດ້.</string>
+    <string name="feedback_share_failed">ບໍ່ສາມາດແບ່ງປັນສິ່ງນີ້ໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="feedback_recording_gone">ການບັນທຶກນີ້ບໍ່ມີຢູ່ອີກແລ້ວ.</string>
+    <string name="feedback_summary_failed">ບໍ່ສາມາດສ້າງບົດສະຫຼຸບໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="feedback_trim_failed">ບໍ່ສາມາດຕັດການບັນທຶກນີ້ໄດ້. ໄຟລ໌ຕົ້ນສະບັບບໍ່ປ່ຽນແປງ.</string>
+</resources>

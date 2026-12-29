@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">このスマートフォンには、これを開けるアプリがありません。</string>
+    <string name="feedback_location_denied">ClearVoiceの位置情報へのアクセスがオフです。スマートフォンの「設定」&gt;「アプリ」&gt;「ClearVoice」&gt;「権限」でオンにしてください。</string>
+    <string name="feedback_audio_missing">この録音の音声は、このスマートフォンにはもうありません。文字起こしは共有できます。</string>
+    <string name="feedback_share_failed">共有できませんでした。もう一度お試しください。</string>
+    <string name="feedback_recording_gone">この録音は存在しません。</string>
+    <string name="feedback_summary_failed">要約を作成できませんでした。もう一度お試しください。</string>
+    <string name="feedback_trim_failed">この録音をトリミングできませんでした。元の録音は変更されていません。</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Nijedna aplikacija na ovom telefonu ne može otvoriti ovo.</string>
+    <string name="feedback_location_denied">Pristup lokaciji isključen je za ClearVoice. Uključite ga u postavkama telefona: Postavke &gt; Aplikacije &gt; ClearVoice &gt; Dopuštenja.</string>
+    <string name="feedback_audio_missing">Zvuk ove snimke više nije na ovom telefonu. Transkript i dalje možete podijeliti.</string>
+    <string name="feedback_share_failed">Dijeljenje nije uspjelo. Pokušajte ponovno.</string>
+    <string name="feedback_recording_gone">Ova snimka više ne postoji.</string>
+    <string name="feedback_summary_failed">Izrada sažetka nije uspjela. Pokušajte ponovno.</string>
+    <string name="feedback_trim_failed">Skraćivanje snimke nije uspjelo. Original je nepromijenjen.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">ဤဖုန်းရှိ မည်သည့်အက်ပ်ကမျှ ဤအရာကို ဖွင့်၍မရပါ။</string>
+    <string name="feedback_location_denied">ClearVoice အတွက် တည်နေရာ ခွင့်ပြုချက် ပိတ်ထားသည်။ သင့်ဖုန်း၏ ဆက်တင်များ &gt; အက်ပ်များ &gt; ClearVoice &gt; ခွင့်ပြုချက်များ တွင် ဖွင့်ပါ။</string>
+    <string name="feedback_audio_missing">ဤအသံသွင်းချက်၏ အသံဖိုင်သည် ဤဖုန်းတွင် မရှိတော့ပါ။ စာသားမှတ်တမ်းကို မျှဝေနိုင်ပါသေးသည်။</string>
+    <string name="feedback_share_failed">ဤအရာကို မျှဝေ၍မရခဲ့ပါ။ ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="feedback_recording_gone">ဤအသံသွင်းချက် မရှိတော့ပါ။</string>
+    <string name="feedback_summary_failed">အကျဉ်းချုပ် ပြုလုပ်၍မရခဲ့ပါ။ ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="feedback_trim_failed">ဤအသံသွင်းချက်ကို ဖြတ်တောက်၍မရခဲ့ပါ။ မူရင်းမှာ မပြောင်းလဲပါ။</string>
+</resources>

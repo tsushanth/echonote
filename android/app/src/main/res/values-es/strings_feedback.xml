@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Ninguna app de este teléfono puede abrir esto.</string>
+    <string name="feedback_location_denied">El acceso a la ubicación está desactivado para ClearVoice. Actívalo en Ajustes &gt; Aplicaciones &gt; ClearVoice &gt; Permisos de tu teléfono.</string>
+    <string name="feedback_audio_missing">El audio de esta grabación ya no está en este teléfono. Aún puedes compartir la transcripción.</string>
+    <string name="feedback_share_failed">No se pudo compartir. Inténtalo de nuevo.</string>
+    <string name="feedback_recording_gone">Esta grabación ya no existe.</string>
+    <string name="feedback_summary_failed">No se pudo crear un resumen. Inténtalo de nuevo.</string>
+    <string name="feedback_trim_failed">No se pudo recortar esta grabación. El original no ha cambiado.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">આ ફોનની કોઈ એપ આને ખોલી શકતી નથી.</string>
+    <string name="feedback_location_denied">ClearVoice માટે લોકેશન ઍક્સેસ બંધ છે. તમારા ફોનના સેટિંગ &gt; એપ &gt; ClearVoice &gt; પરવાનગીઓમાં તેને ચાલુ કરો.</string>
+    <string name="feedback_audio_missing">આ રેકોર્ડિંગનો ઑડિયો હવે આ ફોન પર નથી. તમે હજી પણ ટ્રાન્સ્ક્રિપ્ટ શેર કરી શકો છો.</string>
+    <string name="feedback_share_failed">આ શેર કરી શકાયું નથી. ફરી પ્રયાસ કરો.</string>
+    <string name="feedback_recording_gone">આ રેકોર્ડિંગ હવે અસ્તિત્વમાં નથી.</string>
+    <string name="feedback_summary_failed">સારાંશ બનાવી શકાયો નથી. ફરી પ્રયાસ કરો.</string>
+    <string name="feedback_trim_failed">આ રેકોર્ડિંગ ટ્રિમ કરી શકાયું નથી. મૂળ રેકોર્ડિંગ યથાવત છે.</string>
+</resources>

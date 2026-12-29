@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">此手机上没有应用可以打开它。</string>
+    <string name="feedback_location_denied">ClearVoice 的位置信息权限已关闭。请在手机的“设置”&gt;“应用”&gt;“ClearVoice”&gt;“权限”中开启。</string>
+    <string name="feedback_audio_missing">此录音的音频已不在这部手机上。你仍可以分享转录文本。</string>
+    <string name="feedback_share_failed">无法分享。请重试。</string>
+    <string name="feedback_recording_gone">此录音已不存在。</string>
+    <string name="feedback_summary_failed">无法生成摘要。请重试。</string>
+    <string name="feedback_trim_failed">无法剪辑此录音。原录音未更改。</string>
+</resources>

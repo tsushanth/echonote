@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages for taps that could not do their job (unresponsive-tap audit 2026-12-29). -->
+<resources>
+    <string name="feedback_no_app">Bu telefonda buni ocha oladigan ilova yo‘q.</string>
+    <string name="feedback_location_denied">ClearVoice uchun joylashuvga ruxsat o‘chirilgan. Uni telefoningizdagi Sozlamalar &gt; Ilovalar &gt; ClearVoice &gt; Ruxsatlar bo‘limida yoqing.</string>
+    <string name="feedback_audio_missing">Bu yozuvning audiosi endi bu telefonda yo‘q. Transkriptni baribir ulashishingiz mumkin.</string>
+    <string name="feedback_share_failed">Ulashib bo‘lmadi. Qayta urinib ko‘ring.</string>
+    <string name="feedback_recording_gone">Bu yozuv endi mavjud emas.</string>
+    <string name="feedback_summary_failed">Xulosa yaratib bo‘lmadi. Qayta urinib ko‘ring.</string>
+    <string name="feedback_trim_failed">Yozuvni qirqib bo‘lmadi. Asl nusxa o‘zgarmadi.</string>
+</resources>
