@@ -1,5 +1,15 @@
 # Deployed to Google Play
 
+## 2026-12-29 11:25 PT Android 1.15.31 (80) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 03025733946366643693. Read back: production holds only 1.15.31 (80) completed (replaces 79). Google review and storefront availability are separate.
+- Why (server data, 12-28): the one "model download failed" dialog was a Play pre-launch robot (OnePlus A0001, lifecycle e6049e5b, `vosk-model-en` retries_exhausted 14:07Z). The person-side `live_unavailable` rows were vivo V2440 and Huawei NLA-LX1 with `language_not_installed`. The LAVA LZX419 install bc7e416b (Enjoying? No, 80 s after install) started an on-device live session that never showed a word, and its Vosk download (started only after the first recording) never finished.
+- Contents (#160, main `a1977da`): the Fast (Vosk) model downloads at launch (on any network when the first transcription would fetch it anyway; on unmetered only when just live words need it) and at each recording start. Network failures get 2 more tries (after 30 s and 2 min) on top of the downloader's resume. Live words wait for the model with the existing "Getting ready..." line and switch the same recording to Vosk when it lands, unless the on-device engine is already showing words. `live_failed` `no_words` is reported when an engine hears about 12 s of speech and gives nothing. With the usage record on, outcomes go to app_lifecycle.ui_steps with the install id (`lst_/ls_/lf_/lu_/lnw_`, `mds_/mdd_/mdf_`, `pr_`). Question counters are tagged `.robot` for store robots. No new user-facing text.
+- Built from the branch tree, identical to main `a1977da` for android/ (tree compared). `:app:testDebugUnitTest` (666 tests, 0 failures) and `:app:bundleRelease` passed. R8 is off in this app's release config (unchanged).
+- S22 (Android 16, release-config .prtest, 11:10-11:18 PT): fresh install. The English model was downloaded at launch (`mdd_vosk` within ~20 s), so the first recording had Vosk live words at once (`lst_vosk`, `ls_vosk` in ui_steps under the new install id). Second fresh install, language Catalan (not installed for the S22's on-device recognizer): Record showed "Getting ready..." while the model downloaded, and the same recording switched to Vosk 1 s after the download finished (`mds_vosk` -> `mdd_vosk` -> `lst_vosk`). No FATAL or ANR. .prtest uninstalled afterwards.
+- Release note (en-US): "Improvements and fixes."
+- Rollback: build 1.15.30 from `7deeb9f` with versionCode 81+ and commit it as completed.
+
 ## 2026-12-27 12:34 PT Android 1.15.30 (79) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 05589729439991024003; read back: production holds only 1.15.30 (79) completed (replaces 78). Google review and storefront availability are separate.
