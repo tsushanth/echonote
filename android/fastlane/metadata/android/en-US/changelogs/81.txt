@@ -1,0 +1,3 @@
+• When a new version is out, the app can offer to update it without leaving the app.
+• Buttons that used to do nothing now tell you what happened.
+• The transcript-ready notification switch now shows whether notifications are really allowed, with a link to turn them on.
