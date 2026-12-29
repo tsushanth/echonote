@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">이 녹음이 더 이상 존재하지 않습니다.</string>
     <string name="feedback_summary_failed">요약을 만들지 못했습니다. 다시 시도해 주세요.</string>
     <string name="feedback_trim_failed">이 녹음을 자르지 못했습니다. 원본은 변경되지 않았습니다.</string>
+    <string name="settings_notifications_blocked">ClearVoice의 알림이 꺼져 있어 텍스트 변환이 완료되어도 알려 드릴 수 없습니다. 설정에서 알림을 켜 주세요.</string>
 </resources>

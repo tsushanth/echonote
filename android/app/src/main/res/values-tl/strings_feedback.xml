@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Wala na ang recording na ito.</string>
     <string name="feedback_summary_failed">Hindi nakagawa ng buod. Subukan ulit.</string>
     <string name="feedback_trim_failed">Hindi na-trim ang recording na ito. Hindi nagbago ang orihinal.</string>
+    <string name="settings_notifications_blocked">Naka-off ang mga notification para sa ClearVoice, kaya hindi ka nito masasabihan kapag handa na ang transcript. I-on ang mga ito sa Settings.</string>
 </resources>

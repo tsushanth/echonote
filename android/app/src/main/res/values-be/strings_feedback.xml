@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Гэтага запісу больш не існуе.</string>
     <string name="feedback_summary_failed">Не атрымалася стварыць рэзюмэ. Паспрабуйце яшчэ раз.</string>
     <string name="feedback_trim_failed">Не атрымалася абрэзаць гэты запіс. Арыгінал не зменены.</string>
+    <string name="settings_notifications_blocked">Апавяшчэнні для ClearVoice адключаны, таму праграма не можа паведаміць вам, калі транскрыпцыя гатова. Уключыце іх у Наладах.</string>
 </resources>

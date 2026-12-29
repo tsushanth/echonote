@@ -179,8 +179,8 @@ class PlayerViewModel @Inject constructor(
                 summaryManager.generate(rec.id, text, language, segments)
             } catch (e: kotlinx.coroutines.CancellationException) {
                 throw e
-            } catch (_: Exception) {
-                com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_summary_failed) // the card went back to its button with no word before
+            } catch (e: Exception) {
+                com.kreativekoala.echonote.util.UiFeedback.failure(context, R.string.feedback_summary_failed, com.kreativekoala.echonote.diagnostics.ReportFlow.PLAYBACK_SUMMARY, com.kreativekoala.echonote.diagnostics.ReportReason.EXCEPTION, e) // the card went back to its button with no word before
                 SummaryUiState.None
             }
             if (_currentRecording.value?.id == rec.id) _summaryState.value = state
@@ -203,7 +203,7 @@ class PlayerViewModel @Inject constructor(
             val rec = recordingRepository.getRecordingById(recordingId)
             if (rec == null) {
                 // A Find result or a notification for a recording that was deleted since: say so instead of doing nothing.
-                com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_recording_gone)
+                com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_recording_gone) // deleted by the person: not an app failure
                 return@launch
             }
             loadRecording(rec, startMs, autoPlay)
@@ -431,7 +431,7 @@ class PlayerViewModel @Inject constructor(
     fun performTrim() {
         val rec = _currentRecording.value ?: return
         val duration = durationMs.value
-        if (duration <= 0) { com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_trim_failed); return }
+        if (duration <= 0) { com.kreativekoala.echonote.util.UiFeedback.failure(context, R.string.feedback_trim_failed, com.kreativekoala.echonote.diagnostics.ReportFlow.PLAYBACK_TRIM, com.kreativekoala.echonote.diagnostics.ReportReason.NO_AUDIO); return }
 
         _isTrimming.value = true
 
@@ -487,7 +487,7 @@ class PlayerViewModel @Inject constructor(
                 _waveformSamples.value = waveform
             } else {
                 // trimAudio failed before touching the original: it used to close trim mode with no word.
-                com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_trim_failed)
+                com.kreativekoala.echonote.util.UiFeedback.failure(context, R.string.feedback_trim_failed, com.kreativekoala.echonote.diagnostics.ReportFlow.PLAYBACK_TRIM, com.kreativekoala.echonote.diagnostics.ReportReason.SETUP_FAILED)
             }
 
             _isTrimming.value = false
@@ -524,7 +524,7 @@ class PlayerViewModel @Inject constructor(
             com.kreativekoala.echonote.util.UiFeedback.startActivity(context, chooser)
         } catch (e: Exception) {
             // Disk full or the cache folder unwritable: this used to crash the app.
-            com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.feedback_share_failed)
+            com.kreativekoala.echonote.util.UiFeedback.failure(context, R.string.feedback_share_failed, com.kreativekoala.echonote.diagnostics.ReportFlow.SHARE_EXPORT, com.kreativekoala.echonote.diagnostics.ReportReason.STORAGE_ERROR, e)
         } }
     }
 

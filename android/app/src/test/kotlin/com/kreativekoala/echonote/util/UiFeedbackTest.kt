@@ -4,6 +4,8 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import com.kreativekoala.echonote.R
+import com.kreativekoala.echonote.diagnostics.ReportFlow
+import com.kreativekoala.echonote.diagnostics.ReportReason
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.verify
@@ -17,10 +19,27 @@ import org.junit.Test
 /** A tap that opens another app (browser, email, Play) never crashes or does nothing when no such app is installed. */
 class UiFeedbackTest {
     private val shown = mutableListOf<Int>()
+    private val reported = mutableListOf<Pair<ReportFlow, ReportReason>>()
     private val original = UiFeedback.sink
+    private val originalReport = UiFeedback.report
 
-    @Before fun capture() { UiFeedback.sink = { _, res -> shown += res } }
-    @After fun restore() { UiFeedback.sink = original }
+    @Before fun capture() {
+        UiFeedback.sink = { _, res -> shown += res }
+        UiFeedback.report = { flow, _, reason -> reported += flow to reason }
+    }
+    @After fun restore() { UiFeedback.sink = original; UiFeedback.report = originalReport }
+
+    @Test fun anUnexpectedFailureIsShownAndReported() {
+        UiFeedback.failure(mockk(relaxed = true), R.string.feedback_trim_failed, ReportFlow.PLAYBACK_TRIM, ReportReason.SETUP_FAILED)
+        assertEquals(listOf(R.string.feedback_trim_failed), shown)
+        assertEquals(listOf(ReportFlow.PLAYBACK_TRIM to ReportReason.SETUP_FAILED), reported)
+    }
+
+    @Test fun aBrokenReporterNeverHidesTheMessage() {
+        UiFeedback.report = { _, _, _ -> throw IllegalStateException("reporter down") }
+        UiFeedback.failure(mockk(relaxed = true), R.string.feedback_share_failed, ReportFlow.SHARE_EXPORT, ReportReason.EXCEPTION)
+        assertEquals(listOf(R.string.feedback_share_failed), shown)
+    }
 
     @Test fun noAppForTheIntentShowsAMessageInsteadOfCrashing() {
         val context = mockk<Context>()

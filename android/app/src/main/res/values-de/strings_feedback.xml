@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Diese Aufnahme existiert nicht mehr.</string>
     <string name="feedback_summary_failed">Zusammenfassung konnte nicht erstellt werden. Versuche es erneut.</string>
     <string name="feedback_trim_failed">Die Aufnahme konnte nicht gekürzt werden. Das Original bleibt unverändert.</string>
+    <string name="settings_notifications_blocked">Benachrichtigungen für ClearVoice sind deaktiviert, daher kann die App dich nicht informieren, wenn ein Transkript fertig ist. Aktiviere sie in den Einstellungen.</string>
 </resources>

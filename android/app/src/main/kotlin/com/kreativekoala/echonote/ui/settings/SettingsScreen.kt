@@ -70,6 +70,53 @@ fun SettingsScreen(
     val hapticFeedbackEnabled by viewModel.hapticFeedbackEnabled.collectAsState()
     val contributeVoiceData by viewModel.contributeVoiceData.collectAsState()
     val context = LocalContext.current
+    // Whether Android lets the app post notifications; checked again whenever the app comes back (e.g. from Settings).
+    var canPostNotifs by remember { mutableStateOf(com.kreativekoala.echonote.service.TranscriptNotifier.canPost(context)) }
+    DisposableEffect(Unit) {
+        val owner = androidx.lifecycle.ProcessLifecycleOwner.get()
+        val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
+            if (event == androidx.lifecycle.Lifecycle.Event.ON_START) canPostNotifs = com.kreativekoala.echonote.service.TranscriptNotifier.canPost(context)
+        }
+        owner.lifecycle.addObserver(observer)
+        onDispose { owner.lifecycle.removeObserver(observer) }
+    }
+    val openNotifSettings = {
+        com.kreativekoala.echonote.util.UiFeedback.startActivity(
+            context,
+            Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, context.packageName)
+        ) || com.kreativekoala.echonote.util.UiFeedback.startActivity(
+            context,
+            Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", context.packageName, null))
+        )
+    }
+    val notifPermissionLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        canPostNotifs = com.kreativekoala.echonote.service.TranscriptNotifier.canPost(context)
+        // On either way: after a denial the switch shows Off with the "turned off in Settings" line and its link.
+        viewModel.setTranscriptReadyNotif(true)
+        if (!(granted && canPostNotifs)) com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.settings_notifications_blocked)
+    }
+    val setTranscriptNotif: (Boolean) -> Unit = { on ->
+        if (!on) viewModel.setTranscriptReadyNotif(false)
+        else {
+            val activity = context as? android.app.Activity
+            val canAsk = android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU &&
+                (com.kreativekoala.echonote.service.NotifPermissionAsk.shouldAsk(context) ||
+                    (activity != null && androidx.core.app.ActivityCompat.shouldShowRequestPermissionRationale(activity, Manifest.permission.POST_NOTIFICATIONS)))
+            when (NotifSwitch.onTurnOn(canPostNotifs, canAsk)) {
+                NotifSwitch.TurnOn.SET -> viewModel.setTranscriptReadyNotif(true)
+                NotifSwitch.TurnOn.ASK_PERMISSION -> {
+                    com.kreativekoala.echonote.service.NotifPermissionAsk.markAsked(context)
+                    notifPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                }
+                NotifSwitch.TurnOn.OPEN_SETTINGS -> {
+                    viewModel.setTranscriptReadyNotif(true)
+                    com.kreativekoala.echonote.util.UiFeedback.show(context, R.string.settings_notifications_blocked)
+                    openNotifSettings()
+                }
+            }
+        }
+    }
     var showAcknowledgments by remember { mutableStateOf(false) }
     // Location is asked for only when the user turns place tagging on; a denial leaves the switch off.
     val locationPermissionLauncher = rememberLauncherForActivityResult(
@@ -387,7 +434,7 @@ fun SettingsScreen(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clickable { viewModel.setTranscriptReadyNotif(!transcriptReadyNotif) }
+                    .clickable { setTranscriptNotif(!NotifSwitch.shown(transcriptReadyNotif, canPostNotifs)) }
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -399,7 +446,21 @@ fun SettingsScreen(
                 )
                 Spacer(modifier = Modifier.width(16.dp))
                 Text(stringResource(R.string.notif_transcript_ready_title), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-                Switch(checked = transcriptReadyNotif, onCheckedChange = { viewModel.setTranscriptReadyNotif(it) })
+                Switch(checked = NotifSwitch.shown(transcriptReadyNotif, canPostNotifs), onCheckedChange = { setTranscriptNotif(it) })
+            }
+            if (NotifSwitch.blocked(transcriptReadyNotif, canPostNotifs)) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(start = 56.dp, end = 16.dp, bottom = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        stringResource(R.string.settings_notifications_blocked),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.error,
+                        modifier = Modifier.weight(1f)
+                    )
+                    TextButton(onClick = { openNotifSettings() }) { Text(stringResource(R.string.battery_opt_open_settings)) }
+                }
             }
 
             HorizontalDivider(modifier = Modifier.padding(start = 56.dp))

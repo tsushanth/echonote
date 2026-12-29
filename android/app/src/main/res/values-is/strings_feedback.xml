@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Þessi upptaka er ekki lengur til.</string>
     <string name="feedback_summary_failed">Ekki tókst að búa til samantekt. Reyndu aftur.</string>
     <string name="feedback_trim_failed">Ekki tókst að stytta þessa upptöku. Upprunalega upptakan er óbreytt.</string>
+    <string name="settings_notifications_blocked">Slökkt er á tilkynningum fyrir ClearVoice og því getur forritið ekki látið þig vita þegar uppskrift er tilbúin. Kveiktu á þeim í Stillingum.</string>
 </resources>

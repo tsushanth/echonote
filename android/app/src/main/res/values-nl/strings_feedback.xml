@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Deze opname bestaat niet meer.</string>
     <string name="feedback_summary_failed">Samenvatting maken is niet gelukt. Probeer het opnieuw.</string>
     <string name="feedback_trim_failed">Inkorten van deze opname is niet gelukt. Het origineel is ongewijzigd.</string>
+    <string name="settings_notifications_blocked">Meldingen staan uit voor ClearVoice, dus de app kan je niet laten weten wanneer een transcriptie klaar is. Zet ze aan in Instellingen.</string>
 </resources>

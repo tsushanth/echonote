@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">此录音已不存在。</string>
     <string name="feedback_summary_failed">无法生成摘要。请重试。</string>
     <string name="feedback_trim_failed">无法剪辑此录音。原录音未更改。</string>
+    <string name="settings_notifications_blocked">ClearVoice 的通知已关闭，因此无法在转录文本准备好时通知你。请在“设置”中开启通知。</string>
 </resources>

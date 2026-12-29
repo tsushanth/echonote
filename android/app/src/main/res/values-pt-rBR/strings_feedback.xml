@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Esta gravação não existe mais.</string>
     <string name="feedback_summary_failed">Não foi possível criar um resumo. Tente novamente.</string>
     <string name="feedback_trim_failed">Não foi possível cortar esta gravação. O original não foi alterado.</string>
+    <string name="settings_notifications_blocked">As notificações do ClearVoice estão desativadas, então ele não pode avisar quando uma transcrição estiver pronta. Ative-as em Configurações.</string>
 </resources>

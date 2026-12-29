@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Această înregistrare nu mai există.</string>
     <string name="feedback_summary_failed">Nu s-a putut crea un rezumat. Încearcă din nou.</string>
     <string name="feedback_trim_failed">Nu s-a putut decupa această înregistrare. Originalul a rămas neschimbat.</string>
+    <string name="settings_notifications_blocked">Notificările sunt dezactivate pentru ClearVoice, așa că nu te poate anunța când o transcriere este gata. Activează-le în Setări.</string>
 </resources>

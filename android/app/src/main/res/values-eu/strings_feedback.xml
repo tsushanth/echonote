@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Grabazio hau ez da existitzen jada.</string>
     <string name="feedback_summary_failed">Ezin izan da laburpena sortu. Saiatu berriro.</string>
     <string name="feedback_trim_failed">Ezin izan da grabazioa moztu. Jatorrizkoa aldatu gabe dago.</string>
+    <string name="settings_notifications_blocked">ClearVoice-en jakinarazpenak desaktibatuta daude, beraz ezin dizu abisatu transkripzioa prest dagoenean. Aktibatu itzazu Ezarpenetan.</string>
 </resources>

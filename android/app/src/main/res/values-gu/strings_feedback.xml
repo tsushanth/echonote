@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">આ રેકોર્ડિંગ હવે અસ્તિત્વમાં નથી.</string>
     <string name="feedback_summary_failed">સારાંશ બનાવી શકાયો નથી. ફરી પ્રયાસ કરો.</string>
     <string name="feedback_trim_failed">આ રેકોર્ડિંગ ટ્રિમ કરી શકાયું નથી. મૂળ રેકોર્ડિંગ યથાવત છે.</string>
+    <string name="settings_notifications_blocked">ClearVoice માટે સૂચનાઓ બંધ છે, તેથી ટ્રાન્સક્રિપ્ટ તૈયાર થાય ત્યારે તે તમને જણાવી શકતું નથી. તેમને સેટિંગ્સમાં ચાલુ કરો.</string>
 </resources>

@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Aquest enregistrament ja no existeix.</string>
     <string name="feedback_summary_failed">No s\'ha pogut crear un resum. Torna-ho a provar.</string>
     <string name="feedback_trim_failed">No s\'ha pogut retallar l\'enregistrament. L\'original no ha canviat.</string>
+    <string name="settings_notifications_blocked">Les notificacions estan desactivades per a ClearVoice, així que no et pot avisar quan una transcripció estigui llesta. Activa-les a Configuració.</string>
 </resources>

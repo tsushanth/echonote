@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">ఈ రికార్డింగ్ ఇకపై లేదు.</string>
     <string name="feedback_summary_failed">సారాంశాన్ని రూపొందించడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి.</string>
     <string name="feedback_trim_failed">ఈ రికార్డింగ్‌ను ట్రిమ్ చేయడం సాధ్యం కాలేదు. అసలు రికార్డింగ్ మారలేదు.</string>
+    <string name="settings_notifications_blocked">ClearVoice కోసం నోటిఫికేషన్‌లు ఆఫ్ చేయబడ్డాయి, కాబట్టి ట్రాన్స్‌క్రిప్ట్ సిద్ధమైనప్పుడు అది మీకు తెలియజేయలేదు. వాటిని సెట్టింగ్‌లలో ఆన్ చేయండి.</string>
 </resources>

@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">ਇਹ ਰਿਕਾਰਡਿੰਗ ਹੁਣ ਮੌਜੂਦ ਨਹੀਂ ਹੈ।</string>
     <string name="feedback_summary_failed">ਸਾਰ ਨਹੀਂ ਬਣਾਇਆ ਜਾ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="feedback_trim_failed">ਇਸ ਰਿਕਾਰਡਿੰਗ ਨੂੰ ਕੱਟਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਮੂਲ ਰਿਕਾਰਡਿੰਗ ਜਿਵੇਂ ਦੀ ਤਿਵੇਂ ਹੈ।</string>
+    <string name="settings_notifications_blocked">ClearVoice ਲਈ ਸੂਚਨਾਵਾਂ ਬੰਦ ਹਨ, ਇਸ ਲਈ ਇਹ ਤੁਹਾਨੂੰ ਇਹ ਨਹੀਂ ਦੱਸ ਸਕਦਾ ਕਿ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਕਦੋਂ ਤਿਆਰ ਹੈ। ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਇਨ੍ਹਾਂ ਨੂੰ ਚਾਲੂ ਕਰੋ।</string>
 </resources>

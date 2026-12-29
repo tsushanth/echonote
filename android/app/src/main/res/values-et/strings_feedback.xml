@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Seda salvestust enam ei ole.</string>
     <string name="feedback_summary_failed">Kokkuvõtte tegemine ebaõnnestus. Proovi uuesti.</string>
     <string name="feedback_trim_failed">Salvestuse kärpimine ebaõnnestus. Originaal on muutmata.</string>
+    <string name="settings_notifications_blocked">ClearVoice\'i teavitused on välja lülitatud, seega ei saa rakendus sulle teada anda, kui transkriptsioon on valmis. Lülita need sisse seadetes.</string>
 </resources>

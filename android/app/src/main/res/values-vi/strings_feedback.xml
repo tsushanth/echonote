@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Bản ghi này không còn tồn tại.</string>
     <string name="feedback_summary_failed">Không thể tạo bản tóm tắt. Hãy thử lại.</string>
     <string name="feedback_trim_failed">Không thể cắt bản ghi này. Bản gốc không thay đổi.</string>
+    <string name="settings_notifications_blocked">Thông báo đã bị tắt đối với ClearVoice nên ứng dụng không thể báo cho bạn khi bản chép lời sẵn sàng. Hãy bật thông báo trong Cài đặt.</string>
 </resources>

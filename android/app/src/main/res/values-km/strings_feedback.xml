@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">ការថតនេះលែងមានទៀតហើយ។</string>
     <string name="feedback_summary_failed">មិនអាចបង្កើតសេចក្តីសង្ខេបបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
     <string name="feedback_trim_failed">មិនអាចកាត់ការថតនេះបានទេ។ ឯកសារដើមមិនបានផ្លាស់ប្តូរទេ។</string>
+    <string name="settings_notifications_blocked">ការជូនដំណឹងត្រូវបានបិទសម្រាប់ ClearVoice ដូច្នេះវាមិនអាចប្រាប់អ្នកនៅពេលប្រតិចារិករួចរាល់បានទេ។ សូមបើកវានៅក្នុងការកំណត់។</string>
 </resources>

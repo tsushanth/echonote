@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Бұл жазба енді жоқ.</string>
     <string name="feedback_summary_failed">Түйіндеме жасау мүмкін болмады. Қайталап көріңіз.</string>
     <string name="feedback_trim_failed">Бұл жазбаны қию мүмкін болмады. Түпнұсқа өзгермеген.</string>
+    <string name="settings_notifications_blocked">ClearVoice үшін хабарландырулар өшірулі, сондықтан транскрипттің дайын болғанын хабарлай алмайды. Оларды Параметрлерде қосыңыз.</string>
 </resources>

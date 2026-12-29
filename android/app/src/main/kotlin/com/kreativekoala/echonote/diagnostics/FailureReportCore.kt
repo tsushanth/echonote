@@ -29,7 +29,11 @@ enum class ReportFlow(val code: String) {
     RECORDING_PAUSE("recording.pause"),
     RECORDING_STOP("recording.stop"),
     BILLING_ENTITLEMENT("billing.entitlement"),
-    SHARE_IMPORT("share.import")
+    SHARE_IMPORT("share.import"),
+    // Taps that now show a message instead of doing nothing (unresponsive-tap audit 2026-12-29)
+    SHARE_EXPORT("share.export"),
+    PLAYBACK_SUMMARY("playback.summary"),
+    PLAYBACK_TRIM("playback.trim")
 }
 
 /** Why a flow failed. An enum so that no free text can be passed as a reason. */

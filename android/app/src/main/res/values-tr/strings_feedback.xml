@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Bu kayıt artık yok.</string>
     <string name="feedback_summary_failed">Özet oluşturulamadı. Tekrar deneyin.</string>
     <string name="feedback_trim_failed">Kayıt kırpılamadı. Orijinal kayıt değişmedi.</string>
+    <string name="settings_notifications_blocked">ClearVoice için bildirimler kapalı, bu yüzden transkript hazır olduğunda size haber veremez. Ayarlar\'dan bildirimleri açın.</string>
 </resources>

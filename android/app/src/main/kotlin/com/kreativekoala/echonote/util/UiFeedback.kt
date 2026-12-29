@@ -8,6 +8,9 @@ import android.os.Looper
 import android.widget.Toast
 import androidx.annotation.StringRes
 import com.kreativekoala.echonote.R
+import com.kreativekoala.echonote.diagnostics.FailureReporter
+import com.kreativekoala.echonote.diagnostics.ReportFlow
+import com.kreativekoala.echonote.diagnostics.ReportReason
 
 /**
  * The one place a tap that could not do its job says so (unresponsive-tap audit 2026-12-29): every tap navigates, changes what is
@@ -24,6 +27,15 @@ object UiFeedback {
     fun show(context: Context, @StringRes res: Int) {
         lastShown = res
         sink(context, res)
+    }
+
+    /** How an unexpected failure reaches the failure reporter; tests swap it. */
+    @Volatile var report: (ReportFlow, Throwable?, ReportReason) -> Unit = { flow, t, reason -> FailureReporter.failure(flow, t, reason) }
+
+    /** [show] for a failure the app did not expect: also reported (flow + reason code only, never content). */
+    fun failure(context: Context, @StringRes res: Int, flow: ReportFlow, reason: ReportReason, t: Throwable? = null) {
+        show(context, res)
+        try { report(flow, t, reason) } catch (_: Throwable) {}
     }
 
     private fun toast(context: Context, @StringRes res: Int) {

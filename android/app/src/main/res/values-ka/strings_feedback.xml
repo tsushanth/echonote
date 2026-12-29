@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">ეს ჩანაწერი აღარ არსებობს.</string>
     <string name="feedback_summary_failed">რეზიუმეს შექმნა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
     <string name="feedback_trim_failed">ჩანაწერის ამოჭრა ვერ მოხერხდა. ორიგინალი უცვლელია.</string>
+    <string name="settings_notifications_blocked">ClearVoice-ის შეტყობინებები გამორთულია, ამიტომ ტრანსკრიპტის მზადყოფნის შესახებ ვერ გაცნობებთ. ჩართეთ ისინი პარამეტრებში.</string>
 </resources>

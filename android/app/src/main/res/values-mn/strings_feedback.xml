@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Энэ бичлэг байхгүй болсон.</string>
     <string name="feedback_summary_failed">Хураангуй үүсгэж чадсангүй. Дахин оролдоно уу.</string>
     <string name="feedback_trim_failed">Энэ бичлэгийг тайрч чадсангүй. Эх хувь нь өөрчлөгдөөгүй.</string>
+    <string name="settings_notifications_blocked">ClearVoice-ийн мэдэгдлийг идэвхгүй болгосон тул бичвэр бэлэн болоход танд мэдэгдэх боломжгүй. Тохиргооноос идэвхжүүлнэ үү.</string>
 </resources>

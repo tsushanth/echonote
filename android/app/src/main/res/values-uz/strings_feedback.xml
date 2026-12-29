@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Bu yozuv endi mavjud emas.</string>
     <string name="feedback_summary_failed">Xulosa yaratib bo‘lmadi. Qayta urinib ko‘ring.</string>
     <string name="feedback_trim_failed">Yozuvni qirqib bo‘lmadi. Asl nusxa o‘zgarmadi.</string>
+    <string name="settings_notifications_blocked">ClearVoice uchun bildirishnomalar o‘chirilgan, shuning uchun u transkript tayyor bo‘lganda sizga xabar bera olmaydi. Ularni Sozlamalarda yoqing.</string>
 </resources>

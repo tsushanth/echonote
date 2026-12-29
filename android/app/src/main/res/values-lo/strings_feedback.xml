@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">ການບັນທຶກນີ້ບໍ່ມີຢູ່ອີກແລ້ວ.</string>
     <string name="feedback_summary_failed">ບໍ່ສາມາດສ້າງບົດສະຫຼຸບໄດ້. ກະລຸນາລອງໃໝ່.</string>
     <string name="feedback_trim_failed">ບໍ່ສາມາດຕັດການບັນທຶກນີ້ໄດ້. ໄຟລ໌ຕົ້ນສະບັບບໍ່ປ່ຽນແປງ.</string>
+    <string name="settings_notifications_blocked">ການແຈ້ງເຕືອນຖືກປິດສຳລັບ ClearVoice, ດັ່ງນັ້ນມັນຈຶ່ງບໍ່ສາມາດບອກທ່ານເມື່ອຖອດຄວາມພ້ອມແລ້ວ. ເປີດມັນໃນການຕັ້ງຄ່າ.</string>
 </resources>

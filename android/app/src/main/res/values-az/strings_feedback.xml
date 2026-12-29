@@ -8,4 +8,5 @@
     <string name="feedback_recording_gone">Bu yazı artıq mövcud deyil.</string>
     <string name="feedback_summary_failed">Xülasə yaratmaq mümkün olmadı. Yenidən cəhd edin.</string>
     <string name="feedback_trim_failed">Bu yazını kəsmək mümkün olmadı. Orijinal dəyişməyib.</string>
+    <string name="settings_notifications_blocked">ClearVoice üçün bildirişlər söndürülüb, ona görə transkript hazır olduqda sizi xəbərdar edə bilmir. Bildirişləri Ayarlarda aktiv edin.</string>
 </resources>
