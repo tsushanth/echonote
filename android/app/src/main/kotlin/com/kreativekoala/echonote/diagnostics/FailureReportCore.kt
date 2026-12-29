@@ -53,7 +53,9 @@ object ReportGate {
 
 /**
  * Privacy contract, enforced here and covered by FailureSanitizerTest: no audio, transcript or search text, recording
- * titles, file names or paths, URIs, location or user identifiers.
+ * titles, file names or paths, URIs, location or user identifiers. The one id is `install_hash` (owner 2026-12-29): RatingKit
+ * SessionTrail's sha256 of a random id made on the phone (not an account, Android ID or ad id), so an "Enjoying ClearVoice?"
+ * No can be joined to the failure that caused it.
  *
  * Exception messages are where such things end up, and free text cannot be recognised reliably by pattern. So a
  * message is never forwarded as written: only the fixed technical messages listed in [SAFE_MESSAGES] and POSIX error
@@ -101,6 +103,7 @@ object FailureSanitizer {
     private val SPACES = Regex("\\s+")
 
     private val NUMBER = Regex("-?\\d{1,10}")
+    private val INSTALL_HASH = Regex("[0-9a-f]{32}")
 
     private val MODELS: Set<String> by lazy {
         (TranscriptionLanguage.entries.map { it.modelDirName } +
@@ -120,6 +123,7 @@ object FailureSanitizer {
         "duration" -> value in DURATIONS
         "thread" -> value == "main" || value == "background"
         "status", "code", "free_mb" -> NUMBER.matches(value)
+        "install_hash" -> INSTALL_HASH.matches(value)
         else -> false
     }
 

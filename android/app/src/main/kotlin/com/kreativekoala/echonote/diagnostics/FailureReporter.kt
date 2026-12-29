@@ -14,7 +14,8 @@ import java.util.concurrent.TimeUnit
  * Sends crashes and handled failures to the developer's failure-report endpoint. No third-party code.
  *
  * What is sent: app version, Android version, device model, free storage in MB, a stable flow name, a short reason
- * code, the exception class and code locations. Never audio, transcripts, search text, recording titles, file names
+ * code, the exception class and code locations, and the random install hash (`install_hash`, see [FailureSanitizer]) that joins a
+ * report to the same install's "Enjoying ClearVoice?" answer. Never audio, transcripts, search text, recording titles, file names
  * or paths, location or user identifiers: everything passes through [FailureSanitizer].
  *
  * It does nothing at all, and installs no crash handler, unless the build has an ingest key, is not a debug build and
@@ -60,7 +61,10 @@ object FailureReporter {
                 },
                 transport = transportFor(key),
                 executor = executor,
-                freeMb = { appContext.filesDir.usableSpace / (1024 * 1024) }
+                freeMb = { appContext.filesDir.usableSpace / (1024 * 1024) },
+                // Joins a report to the "Enjoying ClearVoice?" Yes/No of the same install (owner 2026-12-29); null until
+                // SessionTrail has read its file, so a crash in the first milliseconds goes without it.
+                extraContext = { installHashContext() }
             ).also { it.start() }
         } catch (_: Throwable) {
             // Reporting must never be the reason the app fails to start.
@@ -78,6 +82,9 @@ object FailureReporter {
         try { com.kreativekoala.echonote.lifecycle.LifecycleReporter.onFailure(flow) } catch (_: Throwable) { }
         engine?.failure(flow, t, reason, context)
     }
+
+    internal fun installHashContext(): Map<String, String> =
+        com.kreativekoala.enjoy.SessionTrail.installHash()?.let { mapOf("install_hash" to it) } ?: emptyMap()
 
     /** The installing package, e.g. "com.android.vending"; "none" when there is none or it cannot be read. */
     internal fun installerOf(context: Context): String = try {

@@ -7,6 +7,8 @@ import com.kreativekoala.echonote.BuildConfig
 import com.kreativekoala.echonote.measurement.FunnelGate
 import com.kreativekoala.echonote.measurement.FunnelLabels
 import com.kreativekoala.echonote.measurement.ModelDownloadInfo
+import com.kreativekoala.echonote.feedback.ActionTrail
+import com.kreativekoala.enjoy.SessionTrail
 import java.util.concurrent.CancellationException
 import com.google.firebase.analytics.FirebaseAnalytics
 import com.google.firebase.analytics.ktx.analytics
@@ -53,7 +55,14 @@ class FunnelTracker(
         return p
     }
 
+    /** nanoTime of the latest [recordingStarted] (live words start right after it), for the live_words duration; 0 = none. */
+    @Volatile private var recordingStartedNs = 0L
+    /** The latest recording's live words were shown: its "ok" is recorded once (a later failure is still recorded). */
+    @Volatile private var liveWordsCounted = false
+
     fun recordingStarted() {
+        recordingStartedNs = System.nanoTime()
+        liveWordsCounted = false
         if (once.firstTime("recording_started")) {
             sink.log("first_recording_started", languageParams())
             // Their own first recording, after they had opened the sample transcript (1.15.29+).
@@ -132,6 +141,20 @@ class FunnelTracker(
 
     // --- Activation push 1.15.30 (79): live words while recording, "Pick an audio file" on first run. Closed labels only. ---
 
+    /**
+     * A live-words outcome in [SessionTrail] (feedback/ActionTrail.kt), timed from the start of the recording ([recordingStarted]),
+     * i.e. how long the person waited for words (or for the failure). Memory only. "ok" once per recording.
+     */
+    private fun liveTrail(outcome: String, code: String?) {
+        if (outcome == SessionTrail.OK) {
+            if (liveWordsCounted) return
+            liveWordsCounted = true
+        }
+        val started = recordingStartedNs
+        val ms = if (started == 0L) 0L else (System.nanoTime() - started) / 1_000_000L
+        SessionTrail.record(ActionTrail.LIVE_WORDS, outcome, ms, code)
+    }
+
     /** A live-words session is running. [engine]: `vosk` (Fast model) or `ondevice` (the phone's on-device recognizer). */
     fun liveStarted(engine: String) = sink.log("live_started", mapOf("engine" to oneOf(engine, LIVE_ENGINES)))
 
@@ -140,14 +163,22 @@ class FunnelTracker(
         val e = oneOf(engine, LIVE_ENGINES)
         if (once.firstTime("live_words_shown")) sink.log("first_live_words_shown", mapOf("engine" to e))
         sink.log("live_words_shown", mapOf("engine" to e))
+        liveTrail(SessionTrail.OK, null)
     }
 
     /** Live words stopped during a recording (the recording carries on). */
-    fun liveFailed(engine: String, reason: String) =
-        sink.log("live_failed", mapOf("engine" to oneOf(engine, LIVE_ENGINES), "reason" to oneOf(reason, LIVE_REASONS)))
+    fun liveFailed(engine: String, reason: String) {
+        val r = oneOf(reason, LIVE_REASONS)
+        sink.log("live_failed", mapOf("engine" to oneOf(engine, LIVE_ENGINES), "reason" to r))
+        liveTrail(SessionTrail.FAILED, r)
+    }
 
     /** Live words are on but nothing on this phone can give them for this recording. */
-    fun liveUnavailable(reason: String) = sink.log("live_unavailable", mapOf("reason" to oneOf(reason, LIVE_REASONS)))
+    fun liveUnavailable(reason: String) {
+        val r = oneOf(reason, LIVE_REASONS)
+        sink.log("live_unavailable", mapOf("reason" to r))
+        SessionTrail.record(ActionTrail.LIVE_WORDS, ActionTrail.NOT_AVAILABLE, 0L, r) // decided before any session runs
+    }
 
     /** "Pick an audio file" tapped on the first-run screen. */
     fun pickFileTapped(source: String) = sink.log("pick_file_tapped", mapOf("source" to oneOf(source, PICK_SOURCES)))
@@ -172,12 +203,17 @@ class FunnelTracker(
             base["ui_lang"] = gate.uiLanguage()
         }
         sink.log("model_download_started", base)
+        // Also ends "model_download" in SessionTrail (feedback/ActionTrail.kt) with the same fixed reason code; memory only.
+        val trail = SessionTrail.start(ActionTrail.MODEL_DOWNLOAD)
         try {
-            return block().also { sink.log("model_download_completed", base) }
+            return block().also { sink.log("model_download_completed", base); trail.ok() }
         } catch (e: CancellationException) {
+            trail.cancelled()
             throw e // a cancelled download is not a failure; the partial file is kept
         } catch (e: Throwable) {
-            sink.log("model_download_failed", base + ("reason" to FunnelLabels.downloadFailure(e)))
+            val reason = FunnelLabels.downloadFailure(e)
+            sink.log("model_download_failed", base + ("reason" to reason))
+            trail.failed(reason)
             throw e
         }
     }
@@ -310,11 +346,17 @@ class FunnelTracker(
     fun recycleRestore() = sink.log("recycle_restore")
 
     /** A transcript edit was written. [kind]: `paragraph` or `plain`. The text is never sent. */
-    fun editorSaved(kind: String) = sink.log("editor_saved", mapOf("kind" to oneOf(kind, EDITOR_KINDS)))
+    fun editorSaved(kind: String) {
+        sink.log("editor_saved", mapOf("kind" to oneOf(kind, EDITOR_KINDS)))
+        SessionTrail.record(ActionTrail.TRANSCRIPT_EDIT, SessionTrail.OK, 0L) // a save is instant; memory only
+    }
 
     /** A transcript edit could not be written. [reason]: `rejected` (blank, stale range, transcribing) or `write` (database). */
-    fun editorSaveFailed(kind: String, reason: String) =
-        sink.log("editor_save_fail", mapOf("kind" to oneOf(kind, EDITOR_KINDS), "reason" to oneOf(reason, EDITOR_FAIL_REASONS)))
+    fun editorSaveFailed(kind: String, reason: String) {
+        val r = oneOf(reason, EDITOR_FAIL_REASONS)
+        sink.log("editor_save_fail", mapOf("kind" to oneOf(kind, EDITOR_KINDS), "reason" to r))
+        SessionTrail.record(ActionTrail.TRANSCRIPT_EDIT, SessionTrail.FAILED, 0L, r)
+    }
 
     companion object {
         val FAVORITE_SOURCES = setOf("list", "folder", "favorites")
