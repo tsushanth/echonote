@@ -83,6 +83,7 @@ class TranscriptionRunner @Inject constructor(
     internal var recordSuccess: () -> Unit = {
         RatingKit.recordSuccess(context)
         com.kreativekoala.enjoy.Enjoy.recordSuccess(context, "transcript_ready")
+        com.kreativekoala.update.InAppUpdate.noteCalmMoment() // Play's update dialog: next calm list, never here
     }
 
     /** Post the transcription notifications (off in unit tests, which have no Android framework). */
