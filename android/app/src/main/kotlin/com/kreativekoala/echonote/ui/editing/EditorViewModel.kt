@@ -214,6 +214,7 @@ class EditorViewModel @Inject constructor(
                     if (result.text.isNotBlank()) {
                         RatingKit.recordSuccess(context)
                         com.kreativekoala.enjoy.Enjoy.recordSuccess(context, "transcript_ready")
+                        com.kreativekoala.update.InAppUpdate.noteCalmMoment() // Play's update dialog: next calm list, never here
                     }
                 }
                 is TranscriptionResult.Error -> {

@@ -65,9 +65,16 @@ class EchoNoteApplication : Application(), Configuration.Provider {
             Funnel.rating(it.analyticsName, it.analyticsParams)
             com.kreativekoala.echonote.feedback.RatingCounters.onRating(it)
         }
-        // "Update available / What's new" card (RatingKit-Android :whatsnew): one background feed fetch, silent on failure.
-        com.kreativekoala.whatsnew.WhatsNew.init(this, com.kreativekoala.whatsnew.WhatsNew.Config(notificationSmallIcon = R.drawable.ic_mic_notification))
-        com.kreativekoala.whatsnew.WhatsNew.setEventListener { name, params -> Funnel.rating(name, params) }
+        // In-app updates (RatingKit-Android :update): Play's update dialog at a calm moment (a saved recording or a finished
+        // transcript, then back on the calm recordings list), behind the remote flag kreativekoala.llc/app-flags/<pkg>.json
+        // (missing = off), and the "Update available / What's new" card (:whatsnew, started here): one background feed fetch,
+        // silent on failure. InAppUpdate owns WhatsNew's listener; whatsnew_* and update_prompt_shown, ... (version codes and
+        // surface only) go to analytics like the rating events.
+        com.kreativekoala.update.InAppUpdate.init(this, com.kreativekoala.update.InAppUpdate.Config(
+            whatsNewConfig = com.kreativekoala.whatsnew.WhatsNew.Config(notificationSmallIcon = R.drawable.ic_mic_notification),
+            whatsNewListener = { name, params -> Funnel.rating(name, params) },
+            analytics = { name, params -> Funnel.rating(name, params) },
+        ))
         // "Enjoying ClearVoice?" (RatingKit-Android :enjoy): answers to kreativekoala.llc/api/feedback; never decides whether
         // Play's review card shows. Events (enjoy_*, never the typed text) go to analytics like the rating events.
         com.kreativekoala.enjoy.Enjoy.init(this, com.kreativekoala.enjoy.Enjoy.Config(appName = getString(R.string.app_name)))

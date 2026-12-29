@@ -169,6 +169,7 @@ dependencies {
     // RatingKit
     implementation(project(":ratingkit"))
     implementation(project(":whatsnew"))
+    implementation(project(":update"))
     implementation(project(":enjoy"))
     // UserSignalKit: id-free Enjoy counters (feedback/RatingCounters.kt) to app_lifecycle, same server/key as the lifecycle record
     implementation(project(":usersignal"))
