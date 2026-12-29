@@ -10,6 +10,7 @@ import com.kreativekoala.enjoy.SessionTrail
  *
  * Where each one ends:
  *  - [RECORD]: AudioRecorderService (start / stop failures, fatal write error) and RecordingViewModel (saved, discarded, cancelled).
+ *    Always duration 0: a recording's length is not a wait and would swamp slowest_wait_s_session.
  *  - [MODEL_DOWNLOAD]: FunnelTracker.trackModelDownload, the one wrapper around every model download.
  *  - [LIVE_WORDS]: FunnelTracker live_* events (words shown, failed, not available).
  *  - [IMPORT]: SharedAudioImporter.import (file picker and share sheet).

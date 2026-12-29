@@ -214,7 +214,7 @@ class AudioRecorderService @Inject constructor(
 
             val file = outputFile ?: run {
                 FailureReporter.failure(ReportFlow.RECORDING_STOP, reason = ReportReason.NO_OUTPUT_FILE)
-                SessionTrail.record(ActionTrail.RECORD, SessionTrail.FAILED, ranForMs, "recording.stop:no_output_file")
+                SessionTrail.record(ActionTrail.RECORD, SessionTrail.FAILED, 0L, "recording.stop:no_output_file")
                 return null
             }
             val elapsed = if (_isPaused.value) {
@@ -253,7 +253,7 @@ class AudioRecorderService @Inject constructor(
                 )
             }
             SessionTrail.record(
-                ActionTrail.RECORD, SessionTrail.FAILED, ranForMs,
+                ActionTrail.RECORD, SessionTrail.FAILED, 0L,
                 if (ranForMs >= MIN_REPORTABLE_STOP_MS) "recording.stop:exception" else "recording.stop:too_short"
             )
             cleanup()

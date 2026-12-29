@@ -233,7 +233,7 @@ class RecordingViewModel @Inject constructor(
             journal.complete(result.durationMs, result.fileSize)
             val code = recorderService.failureCode
             pendingTrailDone = code != null
-            if (code != null) SessionTrail.record(ActionTrail.RECORD, SessionTrail.FAILED, result.durationMs, code)
+            if (code != null) SessionTrail.record(ActionTrail.RECORD, SessionTrail.FAILED, 0L, code)
             _showSaveDialog.value = true
         } else {
             journal.interrupted()
@@ -263,7 +263,7 @@ class RecordingViewModel @Inject constructor(
             // for a transcript). Offered on the calm recordings list once the recording sheet has closed.
             com.kreativekoala.enjoy.Enjoy.recordSuccess(context, "recording_saved")
             com.kreativekoala.update.InAppUpdate.noteCalmMoment() // Play's update dialog: next calm list, never while recording
-            if (!pendingTrailDone) SessionTrail.record(ActionTrail.RECORD, SessionTrail.OK, result.durationMs)
+            if (!pendingTrailDone) SessionTrail.record(ActionTrail.RECORD, SessionTrail.OK, 0L)
             _showSaveDialog.value = false
             pendingResult = null
             pendingLocationName = null
@@ -274,7 +274,7 @@ class RecordingViewModel @Inject constructor(
     fun discardRecording() {
         pendingResult?.let { result ->
             java.io.File(result.filePath).delete()
-            if (!pendingTrailDone) SessionTrail.record(ActionTrail.RECORD, SessionTrail.CANCELLED, result.durationMs)
+            if (!pendingTrailDone) SessionTrail.record(ActionTrail.RECORD, SessionTrail.CANCELLED, 0L)
         }
         journal.discard()
         pendingResult = null
@@ -284,7 +284,7 @@ class RecordingViewModel @Inject constructor(
 
     fun cancelRecording() {
         if (recorderService.isRecording.value) {
-            SessionTrail.record(ActionTrail.RECORD, SessionTrail.CANCELLED, recorderService.elapsedTimeMs.value)
+            SessionTrail.record(ActionTrail.RECORD, SessionTrail.CANCELLED, 0L)
         }
         liveTranscriber.stop()
         recorderService.cancelRecording()
