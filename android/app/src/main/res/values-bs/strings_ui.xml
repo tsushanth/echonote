@@ -97,6 +97,6 @@
     <string name="err_transcription_failed">Transkribiranje nije uspjelo: %1$s</string>
     <string name="err_model_load">Učitavanje modela za prepoznavanje govora nije uspjelo. Provjerite internetsku vezu i pokušajte ponovo.</string>
     <string name="err_needs_bigger_phone">%1$s zahtijeva telefon s najmanje 6 GB memorije (%2$s, %3$d MB). Ovaj telefon ga ne može pokrenuti.</string>
-    <string name="err_accurate_download">Preuzimanje preciznog govornog modela nije uspjelo. Provjerite internetsku vezu i pokušajte ponovo. (%1$s)</string>
+    <string name="err_accurate_download">Preuzimanje preciznog govornog modela nije uspjelo. Provjerite internetsku vezu i pokušajte ponovo.</string>
     <string name="err_out_of_memory">Nema dovoljno memorije za precizni model na ovom telefonu. Prebacite Kvalitet transkripcije na Brzo.</string>
 </resources>

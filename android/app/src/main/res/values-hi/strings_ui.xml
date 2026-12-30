@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">ट्रांसक्रिप्शन विफल रहा: %1$s</string>
     <string name="err_model_load">स्पीच रिकग्निशन मॉडल लोड नहीं हो सका। अपना इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।</string>
     <string name="err_needs_bigger_phone">%1$s के लिए कम से कम 6 GB मेमोरी वाला फ़ोन चाहिए (%2$s, %3$d MB)। यह फ़ोन इसे नहीं चला सकता।</string>
-    <string name="err_accurate_download">सटीक स्पीच मॉडल डाउनलोड नहीं हो सका। अपना इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें। (%1$s)</string>
+    <string name="err_accurate_download">सटीक स्पीच मॉडल डाउनलोड नहीं हो सका। अपना इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।</string>
     <string name="err_out_of_memory">इस फ़ोन पर सटीक मॉडल के लिए पर्याप्त मेमोरी नहीं है। ट्रांसक्रिप्शन गुणवत्ता को तेज़ पर सेट करें।</string>
 </resources>

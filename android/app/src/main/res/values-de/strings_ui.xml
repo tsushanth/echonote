@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transkription fehlgeschlagen: %1$s</string>
     <string name="err_model_load">Das Spracherkennungsmodell konnte nicht geladen werden. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.</string>
     <string name="err_needs_bigger_phone">%1$s benötigt ein Telefon mit mindestens 6 GB Arbeitsspeicher (%2$s, %3$d MB). Dieses Telefon kann es nicht ausführen.</string>
-    <string name="err_accurate_download">Das genaue Sprachmodell konnte nicht heruntergeladen werden. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut. (%1$s)</string>
+    <string name="err_accurate_download">Das genaue Sprachmodell konnte nicht heruntergeladen werden. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.</string>
     <string name="err_out_of_memory">Für das genaue Modell ist auf diesem Telefon nicht genug Speicher vorhanden. Stellen Sie die Transkriptionsqualität auf Schnell.</string>
 </resources>

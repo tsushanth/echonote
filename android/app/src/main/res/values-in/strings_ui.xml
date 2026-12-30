@@ -93,6 +93,6 @@
     <string name="err_transcription_failed">Transkripsi gagal: %1$s</string>
     <string name="err_model_load">Gagal memuat model pengenalan ucapan. Periksa koneksi internet Anda dan coba lagi.</string>
     <string name="err_needs_bigger_phone">%1$s memerlukan ponsel dengan memori minimal 6 GB (%2$s, %3$d MB). Ponsel ini tidak dapat menjalankannya.</string>
-    <string name="err_accurate_download">Tidak dapat mengunduh model ucapan yang akurat. Periksa koneksi internet Anda dan coba lagi. (%1$s)</string>
+    <string name="err_accurate_download">Tidak dapat mengunduh model ucapan yang akurat. Periksa koneksi internet Anda dan coba lagi.</string>
     <string name="err_out_of_memory">Memori tidak cukup untuk model akurat di ponsel ini. Ubah Kualitas Transkripsi ke Cepat.</string>
 </resources>

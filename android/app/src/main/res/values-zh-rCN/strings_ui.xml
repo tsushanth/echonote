@@ -93,6 +93,6 @@
     <string name="err_transcription_failed">转写失败：%1$s</string>
     <string name="err_model_load">语音识别模型加载失败。请检查网络连接后重试。</string>
     <string name="err_needs_bigger_phone">%1$s需要内存至少为 6 GB 的手机（%2$s，%3$d MB）。这部手机无法运行。</string>
-    <string name="err_accurate_download">无法下载精确语音模型。请检查网络连接后重试。(%1$s)</string>
+    <string name="err_accurate_download">无法下载精确语音模型。请检查网络连接后重试。</string>
     <string name="err_out_of_memory">这部手机的内存不足以运行精确模型。请将转写质量切换为“快速”。</string>
 </resources>

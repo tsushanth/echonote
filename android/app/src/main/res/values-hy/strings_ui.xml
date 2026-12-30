@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Սղագրությունը ձախողվեց. %1$s</string>
     <string name="err_model_load">Խոսքի ճանաչման մոդելը բեռնել չհաջողվեց։ Ստուգեք ինտերնետ կապը և կրկին փորձեք։</string>
     <string name="err_needs_bigger_phone">%1$s մոդելը պահանջում է առնվազն 6 GB հիշողությամբ հեռախոս (%2$s, %3$d MB)։ Այս հեռախոսը չի կարող այն աշխատեցնել։</string>
-    <string name="err_accurate_download">Չհաջողվեց ներբեռնել ճշգրիտ խոսքի մոդելը։ Ստուգեք ինտերնետ կապը և կրկին փորձեք։ (%1$s)</string>
+    <string name="err_accurate_download">Չհաջողվեց ներբեռնել ճշգրիտ խոսքի մոդելը։ Ստուգեք ինտերնետ կապը և կրկին փորձեք։</string>
     <string name="err_out_of_memory">Այս հեռախոսում ճշգրիտ մոդելի համար բավարար հիշողություն չկա։ Սղագրության որակը փոխեք «Արագ» ռեժիմի։</string>
 </resources>

@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transkripzioak huts egin du: %1$s</string>
     <string name="err_model_load">Ezin izan da hizketa-ezagutzaren eredua kargatu. Egiaztatu internet-konexioa eta saiatu berriro.</string>
     <string name="err_needs_bigger_phone">%1$s erabiltzeko, gutxienez 6 GB memoria duen telefono bat behar da (%2$s, %3$d MB). Telefono honek ezin du exekutatu.</string>
-    <string name="err_accurate_download">Ezin izan da hizketa-eredu zehatza deskargatu. Egiaztatu internet-konexioa eta saiatu berriro. (%1$s)</string>
+    <string name="err_accurate_download">Ezin izan da hizketa-eredu zehatza deskargatu. Egiaztatu internet-konexioa eta saiatu berriro.</string>
     <string name="err_out_of_memory">Ez dago memoria nahikoa eredu zehatzarentzat telefono honetan. Aldatu Transkripzioaren kalitatea Azkarra aukerara.</string>
 </resources>

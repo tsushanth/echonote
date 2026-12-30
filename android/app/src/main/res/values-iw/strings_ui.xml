@@ -99,6 +99,6 @@
     <string name="err_transcription_failed">התמלול נכשל: %1$s</string>
     <string name="err_model_load">טעינת מודל זיהוי הדיבור נכשלה. בדקו את חיבור האינטרנט ונסו שוב.</string>
     <string name="err_needs_bigger_phone">%1$s דורש טלפון עם זיכרון של 6 GB לפחות (%2$s, %3$d MB). הטלפון הזה לא יכול להריץ אותו.</string>
-    <string name="err_accurate_download">לא ניתן להוריד את מודל הדיבור המדויק. בדקו את חיבור האינטרנט ונסו שוב. (%1$s)</string>
+    <string name="err_accurate_download">לא ניתן להוריד את מודל הדיבור המדויק. בדקו את חיבור האינטרנט ונסו שוב.</string>
     <string name="err_out_of_memory">אין מספיק זיכרון למודל המדויק בטלפון הזה. עברו לאיכות תמלול מהירה.</string>
 </resources>

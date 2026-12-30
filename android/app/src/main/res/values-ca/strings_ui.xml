@@ -97,6 +97,6 @@
     <string name="err_transcription_failed">La transcripció ha fallat: %1$s</string>
     <string name="err_model_load">No s\'ha pogut carregar el model de reconeixement de veu. Comproveu la connexió a Internet i torneu-ho a provar.</string>
     <string name="err_needs_bigger_phone">%1$s necessita un telèfon amb almenys 6 GB de memòria (%2$s, %3$d MB). Aquest telèfon no el pot executar.</string>
-    <string name="err_accurate_download">No s\'ha pogut baixar el model de veu precís. Comproveu la connexió a Internet i torneu-ho a provar. (%1$s)</string>
+    <string name="err_accurate_download">No s\'ha pogut baixar el model de veu precís. Comproveu la connexió a Internet i torneu-ho a provar.</string>
     <string name="err_out_of_memory">No hi ha prou memòria per al model precís en aquest telèfon. Canvieu la qualitat de transcripció a Ràpida.</string>
 </resources>

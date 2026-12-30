@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transkriberingen misslyckades: %1$s</string>
     <string name="err_model_load">Det gick inte att läsa in taligenkänningsmodellen. Kontrollera din internetanslutning och försök igen.</string>
     <string name="err_needs_bigger_phone">%1$s kräver en telefon med minst 6 GB minne (%2$s, %3$d MB). Den här telefonen kan inte köra den.</string>
-    <string name="err_accurate_download">Det gick inte att ladda ned den exakta talmodellen. Kontrollera din internetanslutning och försök igen. (%1$s)</string>
+    <string name="err_accurate_download">Det gick inte att ladda ned den exakta talmodellen. Kontrollera din internetanslutning och försök igen.</string>
     <string name="err_out_of_memory">Det finns inte tillräckligt med minne för den exakta modellen på den här telefonen. Byt transkriberingskvalitet till Snabb.</string>
 </resources>

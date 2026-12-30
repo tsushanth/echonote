@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transkripsie het misluk: %1$s</string>
     <string name="err_model_load">Kon nie die spraakherkenningsmodel laai nie. Kontroleer jou internetverbinding en probeer weer.</string>
     <string name="err_needs_bigger_phone">%1$s het \'n foon met ten minste 6 GB geheue nodig (%2$s, %3$d MB). Hierdie foon kan dit nie laat loop nie.</string>
-    <string name="err_accurate_download">Kon nie die akkurate spraakmodel aflaai nie. Kontroleer jou internetverbinding en probeer weer. (%1$s)</string>
+    <string name="err_accurate_download">Kon nie die akkurate spraakmodel aflaai nie. Kontroleer jou internetverbinding en probeer weer.</string>
     <string name="err_out_of_memory">Nie genoeg geheue vir die akkurate model op hierdie foon nie. Skakel Transkripsiekwaliteit na Vinnig.</string>
 </resources>

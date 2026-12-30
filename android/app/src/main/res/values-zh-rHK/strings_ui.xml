@@ -93,6 +93,6 @@
     <string name="err_transcription_failed">轉寫失敗：%1$s</string>
     <string name="err_model_load">語音識別模型加載失敗。請檢查網絡連接後重試。</string>
     <string name="err_needs_bigger_phone">%1$s需要內存至少為 6 GB 的手機（%2$s，%3$d MB）。這部手機無法運行。</string>
-    <string name="err_accurate_download">無法下載精確語音模型。請檢查網絡連接後重試。(%1$s)</string>
+    <string name="err_accurate_download">無法下載精確語音模型。請檢查網絡連接後重試。</string>
     <string name="err_out_of_memory">這部手機的內存不足以運行精確模型。請將轉寫質素切換為“快速”。</string>
 </resources>

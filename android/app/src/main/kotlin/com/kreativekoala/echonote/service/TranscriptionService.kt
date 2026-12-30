@@ -389,7 +389,7 @@ class TranscriptionService @Inject constructor(
             throw e // the user cancelled the download; the partial file is kept and continues next time
         } catch (e: Exception) {
             ModelDownloader.reportFailure(e, fetching, engine)
-            return TranscriptionResult.Error(context.getString(R.string.err_accurate_download, e.message ?: context.getString(R.string.err_unknown)), code = "model_download")
+            return TranscriptionResult.Error(context.getString(R.string.err_accurate_download), code = "model_download")
         }
 
         _statusMessage.value = context.getString(R.string.status_transcribing)

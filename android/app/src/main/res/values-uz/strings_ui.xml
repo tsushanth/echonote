@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Matnga aylantirib bo\'lmadi: %1$s</string>
     <string name="err_model_load">Nutqni aniqlash modelini yuklab bo\'lmadi. Internet aloqasini tekshirib, qayta urinib ko\'ring.</string>
     <string name="err_needs_bigger_phone">%1$s uchun kamida 6 GB xotirali telefon kerak (%2$s, %3$d MB). Bu telefonda uni ishga tushirib bo\'lmaydi.</string>
-    <string name="err_accurate_download">Aniq nutq modelini yuklab bo\'lmadi. Internet aloqasini tekshirib, qayta urinib ko\'ring. (%1$s)</string>
+    <string name="err_accurate_download">Aniq nutq modelini yuklab bo\'lmadi. Internet aloqasini tekshirib, qayta urinib ko\'ring.</string>
     <string name="err_out_of_memory">Bu telefonda aniq model uchun xotira yetarli emas. Transkripsiya sifatini Tez rejimiga o\'tkazing.</string>
 </resources>

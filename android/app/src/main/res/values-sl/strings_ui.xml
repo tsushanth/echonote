@@ -99,6 +99,6 @@
     <string name="err_transcription_failed">Prepis ni uspel: %1$s</string>
     <string name="err_model_load">Nalaganje modela za prepoznavanje govora ni uspelo. Preverite internetno povezavo in poskusite znova.</string>
     <string name="err_needs_bigger_phone">%1$s potrebuje telefon z vsaj 6 GB pomnilnika (%2$s, %3$d MB). Ta telefon ga ne more izvajati.</string>
-    <string name="err_accurate_download">Natančnega govornega modela ni bilo mogoče prenesti. Preverite internetno povezavo in poskusite znova. (%1$s)</string>
+    <string name="err_accurate_download">Natančnega govornega modela ni bilo mogoče prenesti. Preverite internetno povezavo in poskusite znova.</string>
     <string name="err_out_of_memory">V tem telefonu ni dovolj pomnilnika za natančni model. Kakovost prepisovanja preklopite na Hitro.</string>
 </resources>

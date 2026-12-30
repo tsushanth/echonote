@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">ट्रान्सक्रिप्सन असफल भयो: %1$s</string>
     <string name="err_model_load">स्पिच रिकग्निसन मोडेल लोड गर्न सकिएन। आफ्नो इन्टरनेट जडान जाँच गरी फेरि प्रयास गर्नुहोस्।</string>
     <string name="err_needs_bigger_phone">%1$s का लागि कम्तीमा ६ GB मेमोरी भएको फोन चाहिन्छ (%2$s, %3$d MB)। यो फोनले यसलाई चलाउन सक्दैन।</string>
-    <string name="err_accurate_download">सटीक स्पिच मोडेल डाउनलोड गर्न सकिएन। आफ्नो इन्टरनेट जडान जाँच गरी फेरि प्रयास गर्नुहोस्। (%1$s)</string>
+    <string name="err_accurate_download">सटीक स्पिच मोडेल डाउनलोड गर्न सकिएन। आफ्नो इन्टरनेट जडान जाँच गरी फेरि प्रयास गर्नुहोस्।</string>
     <string name="err_out_of_memory">यो फोनमा सटीक मोडेलका लागि पर्याप्त मेमोरी छैन। ट्रान्सक्रिप्सन गुणस्तर द्रुतमा बदल्नुहोस्।</string>
 </resources>

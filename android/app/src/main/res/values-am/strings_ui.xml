@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">ወደ ጽሑፍ መቀየር አልተሳካም፦ %1$s</string>
     <string name="err_model_load">የንግግር ማወቂያ ሞዴልን መጫን አልተሳካም። የበይነመረብ ግንኙነትዎን ይፈትሹ እና እንደገና ይሞክሩ።</string>
     <string name="err_needs_bigger_phone">%1$s ቢያንስ 6 GB ሜሞሪ ያለው ስልክ ያስፈልገዋል (%2$s፣ %3$d MB)። ይህ ስልክ ሊያሄደው አይችልም።</string>
-    <string name="err_accurate_download">ትክክለኛውን የንግግር ሞዴል ማውረድ አልተቻለም። የበይነመረብ ግንኙነትዎን ይፈትሹ እና እንደገና ይሞክሩ። (%1$s)</string>
+    <string name="err_accurate_download">ትክክለኛውን የንግግር ሞዴል ማውረድ አልተቻለም። የበይነመረብ ግንኙነትዎን ይፈትሹ እና እንደገና ይሞክሩ።</string>
     <string name="err_out_of_memory">በዚህ ስልክ ላይ ለትክክለኛው ሞዴል በቂ ሜሞሪ የለም። የመቅዳት ጥራትን ወደ ፈጣን ይቀይሩ።</string>
 </resources>

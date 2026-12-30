@@ -99,6 +99,6 @@
     <string name="err_transcription_failed">Transkrypcja nie powiodła się: %1$s</string>
     <string name="err_model_load">Nie udało się wczytać modelu rozpoznawania mowy. Sprawdź połączenie z internetem i spróbuj ponownie.</string>
     <string name="err_needs_bigger_phone">Język %1$s wymaga telefonu z co najmniej 6 GB pamięci (%2$s, %3$d MB). Ten telefon nie może go uruchomić.</string>
-    <string name="err_accurate_download">Nie udało się pobrać dokładnego modelu mowy. Sprawdź połączenie z internetem i spróbuj ponownie. (%1$s)</string>
+    <string name="err_accurate_download">Nie udało się pobrać dokładnego modelu mowy. Sprawdź połączenie z internetem i spróbuj ponownie.</string>
     <string name="err_out_of_memory">Na tym telefonie brakuje pamięci dla dokładnego modelu. Przełącz jakość transkrypcji na Szybką.</string>
 </resources>

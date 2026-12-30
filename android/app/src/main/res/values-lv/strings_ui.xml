@@ -97,6 +97,6 @@
     <string name="err_transcription_failed">Transkripcija neizdevās: %1$s</string>
     <string name="err_model_load">Neizdevās ielādēt runas atpazīšanas modeli. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</string>
     <string name="err_needs_bigger_phone">%1$s nepieciešams tālrunis ar vismaz 6 GB atmiņas (%2$s, %3$d MB). Šis tālrunis to nevar palaist.</string>
-    <string name="err_accurate_download">Neizdevās lejupielādēt precīzo runas modeli. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz. (%1$s)</string>
+    <string name="err_accurate_download">Neizdevās lejupielādēt precīzo runas modeli. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</string>
     <string name="err_out_of_memory">Šajā tālrunī nepietiek atmiņas precīzajam modelim. Pārslēdziet transkripcijas kvalitāti uz Ātra.</string>
 </resources>
