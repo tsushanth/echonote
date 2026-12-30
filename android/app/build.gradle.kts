@@ -171,6 +171,7 @@ dependencies {
     implementation(project(":whatsnew"))
     implementation(project(":update"))
     implementation(project(":enjoy"))
+    implementation(project(":notices")) // fix notices: "we're fixing a problem you ran into" card (off until the Worker serves notices)
     // UserSignalKit: id-free Enjoy counters (feedback/RatingCounters.kt) to app_lifecycle, same server/key as the lifecycle record
     implementation(project(":usersignal"))
     // Play requires Billing Library >= 8.0.0 for any build that declares com.android.vending.BILLING; no code calls it.

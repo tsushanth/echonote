@@ -93,6 +93,13 @@ class EchoNoteApplication : Application(), Configuration.Provider {
             Funnel.rating(name, params)
             com.kreativekoala.echonote.feedback.RatingCounters.onEnjoy(name, params)
         }
+        // Fix notices (RatingKit-Android :notices): "we're fixing a problem you ran into" / "it's fixed", from the fix harness via the
+        // failure-reporter Worker. Inert until the Worker serves notices. Ids are hashed on the phone: the lifecycle install id.
+        com.kreativekoala.notices.Notices.init(this, com.kreativekoala.notices.Notices.Config(
+            appId = "clearvoice",
+            ids = { listOf(LifecycleReporter.installId.value) },
+            analytics = { name, params -> Funnel.rating(name, params) },
+        ))
         appOpenTracker.incrementOpenCount()
         // Live words ON for fresh installs of 1.15.30+ (writes once; earlier installs keep their setting).
         appScope.launch {

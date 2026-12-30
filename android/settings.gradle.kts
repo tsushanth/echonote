@@ -25,6 +25,8 @@ include(":update")
 project(":update").projectDir = file("/Users/sushanthtiruvaipati/Documents/GitHub/RatingKit-Android/update")
 include(":enjoy")
 project(":enjoy").projectDir = file("/Users/sushanthtiruvaipati/Documents/GitHub/RatingKit-Android/enjoy")
+include(":notices")
+project(":notices").projectDir = file("/Users/sushanthtiruvaipati/Documents/GitHub/RatingKit-Android/notices")
 // UserSignalKit: id-free Enjoy counters (feedback/RatingCounters.kt), same include as the sibling apps
 include(":usersignal")
 project(":usersignal").projectDir = file("/Users/sushanthtiruvaipati/Documents/GitHub/UserSignalKit-Android/usersignal")

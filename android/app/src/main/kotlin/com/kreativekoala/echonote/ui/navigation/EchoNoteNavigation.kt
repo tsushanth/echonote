@@ -322,6 +322,8 @@ fun EchoNoteNavigation(
                     LaunchedEffect(whatsNewReady) {
                         if (whatsNewReady && whatsNewActivity != null) {
                             com.kreativekoala.update.InAppUpdate.onHomeResumed(whatsNewActivity)
+                            // Fix notice card, after the other prompts; never in a session where one of them showed (the kit enforces it).
+                            com.kreativekoala.notices.Notices.maybeShow(whatsNewActivity)
                         }
                     }
                     // Leaving the list, or the recorder / player covering it, cancels this visit's pending card / Play prompt.
