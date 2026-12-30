@@ -1,5 +1,14 @@
 # Deployed to Google Play
 
+## 2026-12-30 08:01 PT Android 1.15.32 (81) on Play production 100%
+
+- Production committed `completed` (100%) through the Android Publisher API, edit 09107296553820812693, sent for review. Previous production: 1.15.31 (80). Google review and storefront availability are separate.
+- Contents (#167, main `3362801`): the RatingKit in-app update module (flexible Play update; remote flag kreativekoala.llc/app-flags/com.kreativekoala.echonote.json does not exist, so the update prompt is OFF until the owner says so) and the What's new card (feed kreativekoala.llc/changelog/com.kreativekoala.echonote.json, not flag-gated), plus #165 (unresponsive-tap fixes) and #166 (notification switch follows the real permission).
+- AAB built from detached main `3362801`, release config; bundle SHA-256 starts `504a6cc83792`. R8 is off in this app's release config (unchanged).
+- S22 (Android 16), release APK from the same build, installed over a sideloaded copy: cold start 267 ms, What's new card "1.15.32" with the 3 changelog bullets, Got it dismissed it, a recording opened and played with transcript highlighting. No crash or ANR.
+- Release note (en-US): fastlane changelogs/81.txt.
+- Rollback: build 1.15.31 from `a1977da` with versionCode 82+ and commit it as completed.
+
 ## 2026-12-29 11:25 PT Android 1.15.31 (80) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 03025733946366643693. Read back: production holds only 1.15.31 (80) completed (replaces 79). Google review and storefront availability are separate.
