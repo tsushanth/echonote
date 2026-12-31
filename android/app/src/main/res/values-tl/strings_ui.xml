@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Nabigo ang transcription: %1$s</string>
     <string name="err_model_load">Hindi na-load ang speech recognition model. Tingnan ang koneksyon mo sa internet at subukan ulit.</string>
     <string name="err_needs_bigger_phone">Kailangan ng %1$s ng telepono na may hindi bababa sa 6 GB ng memory (%2$s, %3$d MB). Hindi ito mapapatakbo ng teleponong ito.</string>
-    <string name="err_accurate_download">Hindi na-download ang tumpak na speech model. Tingnan ang koneksyon mo sa internet at subukan ulit. (%1$s)</string>
+    <string name="err_accurate_download">Hindi na-download ang tumpak na speech model. Tingnan ang koneksyon mo sa internet at subukan ulit.</string>
     <string name="err_out_of_memory">Kulang ang memory para sa tumpak na model sa teleponong ito. Palitan ang Kalidad ng Transcription sa Mabilis.</string>
 </resources>

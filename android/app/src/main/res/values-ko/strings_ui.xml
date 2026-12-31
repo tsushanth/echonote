@@ -93,6 +93,6 @@
     <string name="err_transcription_failed">텍스트 변환에 실패했습니다: %1$s</string>
     <string name="err_model_load">음성 인식 모델을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.</string>
     <string name="err_needs_bigger_phone">%1$s에는 메모리가 6GB 이상인 휴대전화가 필요합니다(%2$s, %3$d MB). 이 휴대전화에서는 실행할 수 없습니다.</string>
-    <string name="err_accurate_download">정확한 음성 모델을 다운로드하지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요. (%1$s)</string>
+    <string name="err_accurate_download">정확한 음성 모델을 다운로드하지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.</string>
     <string name="err_out_of_memory">이 휴대전화의 메모리가 정확 모델에 부족합니다. 전사 품질을 빠름으로 바꾸세요.</string>
 </resources>

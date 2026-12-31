@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Kugeuza kuwa maandishi kumeshindwa: %1$s</string>
     <string name="err_model_load">Imeshindwa kupakia modeli ya utambuzi wa usemi. Angalia muunganisho wako wa intaneti kisha ujaribu tena.</string>
     <string name="err_needs_bigger_phone">%1$s inahitaji simu yenye kumbukumbu ya angalau GB 6 (%2$s, MB %3$d). Simu hii haiwezi kuiendesha.</string>
-    <string name="err_accurate_download">Imeshindwa kupakua modeli sahihi ya usemi. Angalia muunganisho wako wa intaneti kisha ujaribu tena. (%1$s)</string>
+    <string name="err_accurate_download">Imeshindwa kupakua modeli sahihi ya usemi. Angalia muunganisho wako wa intaneti kisha ujaribu tena.</string>
     <string name="err_out_of_memory">Kumbukumbu haitoshi kwa modeli sahihi kwenye simu hii. Badilisha Ubora wa Kugeuza Kuwa Maandishi uwe Haraka.</string>
 </resources>

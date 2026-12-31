@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">رونویسی ناموفق بود: %1$s</string>
     <string name="err_model_load">بارگیری مدل تشخیص گفتار ناموفق بود. اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید.</string>
     <string name="err_needs_bigger_phone">%1$s به گوشی‌ای با حداقل 6 GB حافظه نیاز دارد (%2$s، %3$d MB). این گوشی نمی‌تواند آن را اجرا کند.</string>
-    <string name="err_accurate_download">دانلود مدل گفتار دقیق انجام نشد. اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید. (%1$s)</string>
+    <string name="err_accurate_download">دانلود مدل گفتار دقیق انجام نشد. اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید.</string>
     <string name="err_out_of_memory">حافظه برای مدل دقیق روی این گوشی کافی نیست. کیفیت رونویسی را روی «سریع» بگذارید.</string>
 </resources>

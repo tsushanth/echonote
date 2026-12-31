@@ -97,6 +97,6 @@
     <string name="err_transcription_failed">Falha na transcrição: %1$s</string>
     <string name="err_model_load">Não foi possível carregar o modelo de reconhecimento de fala. Verifique sua conexão com a internet e tente novamente.</string>
     <string name="err_needs_bigger_phone">%1$s precisa de um telefone com pelo menos 6 GB de memória (%2$s, %3$d MB). Este telefone não consegue executá-lo.</string>
-    <string name="err_accurate_download">Não foi possível baixar o modelo de fala preciso. Verifique sua conexão com a internet e tente novamente. (%1$s)</string>
+    <string name="err_accurate_download">Não foi possível baixar o modelo de fala preciso. Verifique sua conexão com a internet e tente novamente.</string>
     <string name="err_out_of_memory">Não há memória suficiente para o modelo preciso neste telefone. Mude a qualidade da transcrição para Rápida.</string>
 </resources>

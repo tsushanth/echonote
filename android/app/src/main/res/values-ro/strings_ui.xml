@@ -97,6 +97,6 @@
     <string name="err_transcription_failed">Transcrierea a eșuat: %1$s</string>
     <string name="err_model_load">Modelul de recunoaștere vocală nu a putut fi încărcat. Verifică conexiunea la internet și încearcă din nou.</string>
     <string name="err_needs_bigger_phone">%1$s necesită un telefon cu cel puțin 6 GB de memorie (%2$s, %3$d MB). Acest telefon nu îl poate rula.</string>
-    <string name="err_accurate_download">Modelul de vorbire precis nu a putut fi descărcat. Verifică conexiunea la internet și încearcă din nou. (%1$s)</string>
+    <string name="err_accurate_download">Modelul de vorbire precis nu a putut fi descărcat. Verifică conexiunea la internet și încearcă din nou.</string>
     <string name="err_out_of_memory">Nu există suficientă memorie pentru modelul precis pe acest telefon. Schimbă calitatea transcrierii la Rapid.</string>
 </resources>

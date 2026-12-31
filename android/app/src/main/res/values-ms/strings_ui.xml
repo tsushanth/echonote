@@ -93,6 +93,6 @@
     <string name="err_transcription_failed">Transkripsi gagal: %1$s</string>
     <string name="err_model_load">Gagal memuatkan model pengecaman pertuturan. Semak sambungan internet anda dan cuba lagi.</string>
     <string name="err_needs_bigger_phone">%1$s memerlukan telefon dengan sekurang-kurangnya 6 GB memori (%2$s, %3$d MB). Telefon ini tidak dapat menjalankannya.</string>
-    <string name="err_accurate_download">Tidak dapat memuat turun model pertuturan yang tepat. Semak sambungan internet anda dan cuba lagi. (%1$s)</string>
+    <string name="err_accurate_download">Tidak dapat memuat turun model pertuturan yang tepat. Semak sambungan internet anda dan cuba lagi.</string>
     <string name="err_out_of_memory">Memori tidak mencukupi untuk model yang tepat pada telefon ini. Tukar Kualiti Transkripsi kepada Pantas.</string>
 </resources>

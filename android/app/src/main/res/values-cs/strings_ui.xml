@@ -99,6 +99,6 @@
     <string name="err_transcription_failed">Přepis se nezdařil: %1$s</string>
     <string name="err_model_load">Model rozpoznávání řeči se nepodařilo načíst. Zkontrolujte připojení k internetu a zkuste to znovu.</string>
     <string name="err_needs_bigger_phone">Jazyk %1$s vyžaduje telefon s alespoň 6 GB paměti (%2$s, %3$d MB). Tento telefon jej nespustí.</string>
-    <string name="err_accurate_download">Přesný model řeči se nepodařilo stáhnout. Zkontrolujte připojení k internetu a zkuste to znovu. (%1$s)</string>
+    <string name="err_accurate_download">Přesný model řeči se nepodařilo stáhnout. Zkontrolujte připojení k internetu a zkuste to znovu.</string>
     <string name="err_out_of_memory">Pro přesný model není v tomto telefonu dost paměti. Přepněte kvalitu přepisu na Rychlý.</string>
 </resources>

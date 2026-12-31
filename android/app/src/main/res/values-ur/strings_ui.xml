@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">ٹرانسکرپشن ناکام ہو گئی: %1$s</string>
     <string name="err_model_load">اسپیچ ریکگنیشن ماڈل لوڈ نہیں ہو سکا۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
     <string name="err_needs_bigger_phone">%1$s کے لیے کم از کم 6 GB میموری والا فون درکار ہے (%2$s، %3$d MB)۔ یہ فون اسے نہیں چلا سکتا۔</string>
-    <string name="err_accurate_download">درست اسپیچ ماڈل ڈاؤن لوڈ نہیں ہو سکا۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔ (%1$s)</string>
+    <string name="err_accurate_download">درست اسپیچ ماڈل ڈاؤن لوڈ نہیں ہو سکا۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
     <string name="err_out_of_memory">اس فون پر درست ماڈل کے لیے کافی میموری نہیں ہے۔ ٹرانسکرپشن کوالٹی کو تیز پر سیٹ کریں۔</string>
 </resources>

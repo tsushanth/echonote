@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Litterointi epäonnistui: %1$s</string>
     <string name="err_model_load">Puheentunnistusmallin lataaminen epäonnistui. Tarkista internetyhteytesi ja yritä uudelleen.</string>
     <string name="err_needs_bigger_phone">Kieli %1$s vaatii puhelimen, jossa on vähintään 6 Gt muistia (%2$s, %3$d Mt). Tämä puhelin ei voi suorittaa sitä.</string>
-    <string name="err_accurate_download">Tarkan puhemallin lataaminen epäonnistui. Tarkista internetyhteytesi ja yritä uudelleen. (%1$s)</string>
+    <string name="err_accurate_download">Tarkan puhemallin lataaminen epäonnistui. Tarkista internetyhteytesi ja yritä uudelleen.</string>
     <string name="err_out_of_memory">Tässä puhelimessa ei ole tarpeeksi muistia tarkalle mallille. Vaihda litteroinnin laaduksi Nopea.</string>
 </resources>

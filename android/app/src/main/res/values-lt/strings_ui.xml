@@ -99,6 +99,6 @@
     <string name="err_transcription_failed">Transkribuoti nepavyko: %1$s</string>
     <string name="err_model_load">Nepavyko įkelti kalbos atpažinimo modelio. Patikrinkite interneto ryšį ir bandykite dar kartą.</string>
     <string name="err_needs_bigger_phone">%1$s reikia telefono su bent 6 GB atminties (%2$s, %3$d MB). Šis telefonas jo paleisti negali.</string>
-    <string name="err_accurate_download">Nepavyko atsisiųsti tikslaus kalbos modelio. Patikrinkite interneto ryšį ir bandykite dar kartą. (%1$s)</string>
+    <string name="err_accurate_download">Nepavyko atsisiųsti tikslaus kalbos modelio. Patikrinkite interneto ryšį ir bandykite dar kartą.</string>
     <string name="err_out_of_memory">Šiame telefone neužtenka atminties tiksliam modeliui. Perjunkite transkripcijos kokybę į Greitą.</string>
 </resources>

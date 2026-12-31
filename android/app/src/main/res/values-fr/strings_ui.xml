@@ -97,6 +97,6 @@
     <string name="err_transcription_failed">Échec de la transcription : %1$s</string>
     <string name="err_model_load">Impossible de charger le modèle de reconnaissance vocale. Vérifiez votre connexion internet et réessayez.</string>
     <string name="err_needs_bigger_phone">%1$s nécessite un téléphone avec au moins 6 Go de mémoire (%2$s, %3$d Mo). Ce téléphone ne peut pas l\'exécuter.</string>
-    <string name="err_accurate_download">Impossible de télécharger le modèle vocal précis. Vérifiez votre connexion internet et réessayez. (%1$s)</string>
+    <string name="err_accurate_download">Impossible de télécharger le modèle vocal précis. Vérifiez votre connexion internet et réessayez.</string>
     <string name="err_out_of_memory">Mémoire insuffisante pour le modèle précis sur ce téléphone. Réglez la qualité de transcription sur Rapide.</string>
 </resources>

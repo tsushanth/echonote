@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transkriptimi dështoi: %1$s</string>
     <string name="err_model_load">Ngarkimi i modelit të njohjes së të folurit dështoi. Kontrollo lidhjen me internetin dhe provo përsëri.</string>
     <string name="err_needs_bigger_phone">%1$s kërkon një telefon me të paktën 6 GB memorie (%2$s, %3$d MB). Ky telefon nuk mund ta ekzekutojë.</string>
-    <string name="err_accurate_download">Modeli i saktë i të folurit nuk u shkarkua. Kontrollo lidhjen me internetin dhe provo përsëri. (%1$s)</string>
+    <string name="err_accurate_download">Modeli i saktë i të folurit nuk u shkarkua. Kontrollo lidhjen me internetin dhe provo përsëri.</string>
     <string name="err_out_of_memory">Nuk ka memorie të mjaftueshme për modelin e saktë në këtë telefon. Ndrysho Cilësinë e transkriptimit në Të shpejtë.</string>
 </resources>

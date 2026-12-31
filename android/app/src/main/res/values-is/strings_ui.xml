@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Uppskrift mistókst: %1$s</string>
     <string name="err_model_load">Ekki tókst að hlaða talgreiningarlíkaninu. Athugaðu nettenginguna og reyndu aftur.</string>
     <string name="err_needs_bigger_phone">%1$s krefst síma með að minnsta kosti 6 GB af minni (%2$s, %3$d MB). Þessi sími getur ekki keyrt það.</string>
-    <string name="err_accurate_download">Ekki tókst að sækja nákvæma talgreiningarlíkanið. Athugaðu nettenginguna og reyndu aftur. (%1$s)</string>
+    <string name="err_accurate_download">Ekki tókst að sækja nákvæma talgreiningarlíkanið. Athugaðu nettenginguna og reyndu aftur.</string>
     <string name="err_out_of_memory">Ekki nóg minni fyrir nákvæma líkanið í þessum síma. Stilltu gæði uppskriftar á Hröð.</string>
 </resources>

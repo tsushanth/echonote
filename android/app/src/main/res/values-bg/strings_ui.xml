@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Преписването не успя: %1$s</string>
     <string name="err_model_load">Моделът за разпознаване на реч не можа да се зареди. Проверете интернет връзката и опитайте отново.</string>
     <string name="err_needs_bigger_phone">%1$s изисква телефон с поне 6 GB памет (%2$s, %3$d MB). Този телефон не може да го изпълнява.</string>
-    <string name="err_accurate_download">Точният модел за реч не можа да се изтегли. Проверете интернет връзката и опитайте отново. (%1$s)</string>
+    <string name="err_accurate_download">Точният модел за реч не можа да се изтегли. Проверете интернет връзката и опитайте отново.</string>
     <string name="err_out_of_memory">Няма достатъчно памет за точния модел на този телефон. Превключете Качество на преписа на Бързо.</string>
 </resources>

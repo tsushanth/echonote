@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Ukuguqulela embhalweni kuhlulekile: %1$s</string>
     <string name="err_model_load">Ukulayisha imodeli yokubona inkulumo kuhlulekile. Hlola uxhumo lwakho lwe-inthanethi bese uyazama futhi.</string>
     <string name="err_needs_bigger_phone">I-%1$s idinga ifoni enenkumbulo okungenani engu-6 GB (%2$s, %3$d MB). Le foni ayikwazi ukuyisebenzisa.</string>
-    <string name="err_accurate_download">Ayikwazanga ukulanda imodeli yenkulumo enembe kakhulu. Hlola uxhumo lwakho lwe-inthanethi bese uyazama futhi. (%1$s)</string>
+    <string name="err_accurate_download">Ayikwazanga ukulanda imodeli yenkulumo enembe kakhulu. Hlola uxhumo lwakho lwe-inthanethi bese uyazama futhi.</string>
     <string name="err_out_of_memory">Inkumbulo ayanele imodeli enembe kakhulu kule foni. Shintshela Ikhwalithi Yokuguqulela embhalweni ku-Fast.</string>
 </resources>

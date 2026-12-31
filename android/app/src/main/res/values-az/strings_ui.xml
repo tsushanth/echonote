@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transkripsiya alınmadı: %1$s</string>
     <string name="err_model_load">Nitqi tanıma modelini yükləmək alınmadı. İnternet bağlantınızı yoxlayıb yenidən cəhd edin.</string>
     <string name="err_needs_bigger_phone">%1$s üçün ən azı 6 GB yaddaşı olan telefon lazımdır (%2$s, %3$d MB). Bu telefon onu işlədə bilməz.</string>
-    <string name="err_accurate_download">Dəqiq nitq modelini endirmək alınmadı. İnternet bağlantınızı yoxlayıb yenidən cəhd edin. (%1$s)</string>
+    <string name="err_accurate_download">Dəqiq nitq modelini endirmək alınmadı. İnternet bağlantınızı yoxlayıb yenidən cəhd edin.</string>
     <string name="err_out_of_memory">Bu telefonda dəqiq model üçün kifayət qədər yaddaş yoxdur. Transkripsiya Keyfiyyətini Sürətli rejimə keçirin.</string>
 </resources>

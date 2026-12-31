@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transcriptie mislukt: %1$s</string>
     <string name="err_model_load">Het spraakherkenningsmodel kon niet worden geladen. Controleer je internetverbinding en probeer het opnieuw.</string>
     <string name="err_needs_bigger_phone">%1$s heeft een telefoon met minstens 6 GB geheugen nodig (%2$s, %3$d MB). Deze telefoon kan het niet uitvoeren.</string>
-    <string name="err_accurate_download">Het nauwkeurige spraakmodel kon niet worden gedownload. Controleer je internetverbinding en probeer het opnieuw. (%1$s)</string>
+    <string name="err_accurate_download">Het nauwkeurige spraakmodel kon niet worden gedownload. Controleer je internetverbinding en probeer het opnieuw.</string>
     <string name="err_out_of_memory">Er is niet genoeg geheugen voor het nauwkeurige model op deze telefoon. Zet de transcriptiekwaliteit op Snel.</string>
 </resources>

@@ -93,6 +93,6 @@
     <string name="err_transcription_failed">文字起こしに失敗しました: %1$s</string>
     <string name="err_model_load">音声認識モデルを読み込めませんでした。インターネット接続を確認して、もう一度お試しください。</string>
     <string name="err_needs_bigger_phone">%1$sには6 GB以上のメモリを搭載した端末が必要です (%2$s、%3$d MB)。この端末では実行できません。</string>
-    <string name="err_accurate_download">高精度の音声モデルをダウンロードできませんでした。インターネット接続を確認して、もう一度お試しください。(%1$s)</string>
+    <string name="err_accurate_download">高精度の音声モデルをダウンロードできませんでした。インターネット接続を確認して、もう一度お試しください。</string>
     <string name="err_out_of_memory">この端末では高精度モデルに必要なメモリが足りません。文字起こしの品質を「高速」に切り替えてください。</string>
 </resources>

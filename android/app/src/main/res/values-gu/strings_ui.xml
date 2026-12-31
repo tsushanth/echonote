@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">ટ્રાન્સક્રિપ્શન નિષ્ફળ: %1$s</string>
     <string name="err_model_load">સ્પીચ રેકગ્નિશન મૉડલ લોડ કરવામાં નિષ્ફળ. તમારું ઇન્ટરનેટ કનેક્શન તપાસો અને ફરી પ્રયાસ કરો.</string>
     <string name="err_needs_bigger_phone">%1$s માટે ઓછામાં ઓછી 6 GB મેમરી ધરાવતો ફોન જોઈએ (%2$s, %3$d MB). આ ફોન તેને ચલાવી શકતો નથી.</string>
-    <string name="err_accurate_download">સચોટ સ્પીચ મૉડલ ડાઉનલોડ કરી શકાયું નથી. તમારું ઇન્ટરનેટ કનેક્શન તપાસો અને ફરી પ્રયાસ કરો. (%1$s)</string>
+    <string name="err_accurate_download">સચોટ સ્પીચ મૉડલ ડાઉનલોડ કરી શકાયું નથી. તમારું ઇન્ટરનેટ કનેક્શન તપાસો અને ફરી પ્રયાસ કરો.</string>
     <string name="err_out_of_memory">આ ફોન પર સચોટ મૉડલ માટે પૂરતી મેમરી નથી. ટ્રાન્સક્રિપ્શન ગુણવત્તા ઝડપી પર સેટ કરો.</string>
 </resources>

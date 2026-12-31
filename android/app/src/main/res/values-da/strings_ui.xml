@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transskriptionen mislykkedes: %1$s</string>
     <string name="err_model_load">Talegenkendelsesmodellen kunne ikke indlæses. Tjek din internetforbindelse, og prøv igen.</string>
     <string name="err_needs_bigger_phone">%1$s kræver en telefon med mindst 6 GB hukommelse (%2$s, %3$d MB). Denne telefon kan ikke køre den.</string>
-    <string name="err_accurate_download">Den nøjagtige talemodel kunne ikke downloades. Tjek din internetforbindelse, og prøv igen. (%1$s)</string>
+    <string name="err_accurate_download">Den nøjagtige talemodel kunne ikke downloades. Tjek din internetforbindelse, og prøv igen.</string>
     <string name="err_out_of_memory">Der er ikke nok hukommelse til den nøjagtige model på denne telefon. Skift Transskriptionskvalitet til Hurtig.</string>
 </resources>

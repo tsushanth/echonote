@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">ট্রান্সক্রিপশন ব্যর্থ হয়েছে: %1$s</string>
     <string name="err_model_load">স্পিচ রিকগনিশন মডেল লোড করা যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
     <string name="err_needs_bigger_phone">%1$s চালাতে অন্তত 6 GB মেমরির ফোন লাগে (%2$s, %3$d MB)। এই ফোনে এটি চালানো যাবে না।</string>
-    <string name="err_accurate_download">নির্ভুল স্পিচ মডেল ডাউনলোড করা যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন। (%1$s)</string>
+    <string name="err_accurate_download">নির্ভুল স্পিচ মডেল ডাউনলোড করা যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
     <string name="err_out_of_memory">এই ফোনে নির্ভুল মডেলের জন্য যথেষ্ট মেমরি নেই। ট্রান্সক্রিপশনের মান দ্রুত-এ বদলান।</string>
 </resources>

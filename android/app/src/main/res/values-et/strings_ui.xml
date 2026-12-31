@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transkribeerimine ebaõnnestus: %1$s</string>
     <string name="err_model_load">Kõnetuvastusmudeli laadimine ebaõnnestus. Kontrolli internetiühendust ja proovi uuesti.</string>
     <string name="err_needs_bigger_phone">%1$s vajab telefoni, mille mälmaht on vähemalt 6 GB (%2$s, %3$d MB). See telefon ei saa seda käitada.</string>
-    <string name="err_accurate_download">Täpse kõnemudeli allalaadimine ebaõnnestus. Kontrolli internetiühendust ja proovi uuesti. (%1$s)</string>
+    <string name="err_accurate_download">Täpse kõnemudeli allalaadimine ebaõnnestus. Kontrolli internetiühendust ja proovi uuesti.</string>
     <string name="err_out_of_memory">Sellel telefonil pole täpse mudeli jaoks piisavalt mälu. Vaheta transkribeerimise kvaliteet olekusse Kiire.</string>
 </resources>

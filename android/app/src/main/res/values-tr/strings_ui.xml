@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Yazıya dökme başarısız: %1$s</string>
     <string name="err_model_load">Konuşma tanıma modeli yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
     <string name="err_needs_bigger_phone">%1$s için en az 6 GB belleğe sahip bir telefon gerekir (%2$s, %3$d MB). Bu telefon çalıştıramaz.</string>
-    <string name="err_accurate_download">Doğru konuşma modeli indirilemedi. İnternet bağlantınızı kontrol edip tekrar deneyin. (%1$s)</string>
+    <string name="err_accurate_download">Doğru konuşma modeli indirilemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
     <string name="err_out_of_memory">Bu telefonda doğru model için yeterli bellek yok. Yazıya Dökme Kalitesi\'ni Hızlı olarak değiştirin.</string>
 </resources>

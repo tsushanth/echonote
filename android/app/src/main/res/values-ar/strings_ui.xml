@@ -103,6 +103,6 @@
     <string name="err_transcription_failed">فشل تحويل الصوت إلى نص: %1$s</string>
     <string name="err_model_load">فشل تحميل نموذج التعرف على الكلام. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.</string>
     <string name="err_needs_bigger_phone">يحتاج %1$s إلى هاتف بذاكرة لا تقل عن 6 غيغابايت (%2$s، %3$d ميغابايت). لا يمكن لهذا الهاتف تشغيله.</string>
-    <string name="err_accurate_download">تعذّر تنزيل نموذج الكلام الدقيق. تحقق من اتصالك بالإنترنت وحاول مرة أخرى. (%1$s)</string>
+    <string name="err_accurate_download">تعذّر تنزيل نموذج الكلام الدقيق. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.</string>
     <string name="err_out_of_memory">لا توجد ذاكرة كافية للنموذج الدقيق على هذا الهاتف. بدّل جودة النسخ إلى سريع.</string>
 </resources>

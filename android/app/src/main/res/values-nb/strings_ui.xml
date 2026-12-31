@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Transkripsjonen mislyktes: %1$s</string>
     <string name="err_model_load">Kunne ikke laste talegjenkjenningsmodellen. Sjekk internettforbindelsen og prøv igjen.</string>
     <string name="err_needs_bigger_phone">%1$s krever en telefon med minst 6 GB minne (%2$s, %3$d MB). Denne telefonen kan ikke kjøre den.</string>
-    <string name="err_accurate_download">Kunne ikke laste ned den nøyaktige talemodellen. Sjekk internettforbindelsen og prøv igjen. (%1$s)</string>
+    <string name="err_accurate_download">Kunne ikke laste ned den nøyaktige talemodellen. Sjekk internettforbindelsen og prøv igjen.</string>
     <string name="err_out_of_memory">Ikke nok minne til den nøyaktige modellen på denne telefonen. Sett Transkripsjonskvalitet til Rask.</string>
 </resources>

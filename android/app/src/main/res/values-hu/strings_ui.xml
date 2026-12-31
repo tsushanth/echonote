@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">Az átírás nem sikerült: %1$s</string>
     <string name="err_model_load">A beszédfelismerő modell betöltése nem sikerült. Ellenőrizd az internetkapcsolatot, és próbáld újra.</string>
     <string name="err_needs_bigger_phone">A(z) %1$s nyelv legalább 6 GB memóriás telefont igényel (%2$s, %3$d MB). Ez a telefon nem tudja futtatni.</string>
-    <string name="err_accurate_download">A pontos beszédmodell letöltése nem sikerült. Ellenőrizd az internetkapcsolatot, és próbáld újra. (%1$s)</string>
+    <string name="err_accurate_download">A pontos beszédmodell letöltése nem sikerült. Ellenőrizd az internetkapcsolatot, és próbáld újra.</string>
     <string name="err_out_of_memory">Nincs elég memória a pontos modellhez ezen a telefonon. Állítsd az átírás minőségét Gyorsra.</string>
 </resources>

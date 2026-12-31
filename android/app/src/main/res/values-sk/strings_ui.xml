@@ -99,6 +99,6 @@
     <string name="err_transcription_failed">Prepis zlyhal: %1$s</string>
     <string name="err_model_load">Model rozpoznávania reči sa nepodarilo načítať. Skontrolujte internetové pripojenie a skúste to znova.</string>
     <string name="err_needs_bigger_phone">%1$s vyžaduje telefón s aspoň 6 GB pamäte (%2$s, %3$d MB). Tento telefón ho nedokáže spustiť.</string>
-    <string name="err_accurate_download">Presný model rozpoznávania reči sa nepodarilo stiahnuť. Skontrolujte internetové pripojenie a skúste to znova. (%1$s)</string>
+    <string name="err_accurate_download">Presný model rozpoznávania reči sa nepodarilo stiahnuť. Skontrolujte internetové pripojenie a skúste to znova.</string>
     <string name="err_out_of_memory">V tomto telefóne nie je dostatok pamäte pre presný model. Prepnite Kvalitu prepisu na Rýchlu.</string>
 </resources>

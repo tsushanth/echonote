@@ -95,6 +95,6 @@
     <string name="err_transcription_failed">ट्रान्सक्रिप्शन अयशस्वी: %1$s</string>
     <string name="err_model_load">स्पीच रेकग्निशन मॉडेल लोड करता आले नाही. तुमचे इंटरनेट कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
     <string name="err_needs_bigger_phone">%1$s साठी किमान 6 GB मेमरी असलेला फोन हवा (%2$s, %3$d MB). हा फोन ते चालवू शकत नाही.</string>
-    <string name="err_accurate_download">अचूक स्पीच मॉडेल डाउनलोड करता आले नाही. तुमचे इंटरनेट कनेक्शन तपासा आणि पुन्हा प्रयत्न करा. (%1$s)</string>
+    <string name="err_accurate_download">अचूक स्पीच मॉडेल डाउनलोड करता आले नाही. तुमचे इंटरनेट कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
     <string name="err_out_of_memory">या फोनवर अचूक मॉडेलसाठी पुरेशी मेमरी नाही. ट्रान्सक्रिप्शन गुणवत्ता जलद वर सेट करा.</string>
 </resources>

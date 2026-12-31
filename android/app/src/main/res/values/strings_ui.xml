@@ -103,6 +103,6 @@
     <string name="err_transcription_failed">Transcription failed: %1$s</string>
     <string name="err_model_load">Failed to load speech recognition model. Check your internet connection and try again.</string>
     <string name="err_needs_bigger_phone">%1$s needs a phone with at least 6 GB of memory (%2$s, %3$d MB). This phone cannot run it.</string>
-    <string name="err_accurate_download">Could not download the accurate speech model. Check your internet connection and try again. (%1$s)</string>
+    <string name="err_accurate_download">Could not download the accurate speech model. Check your internet connection and try again.</string>
     <string name="err_out_of_memory">Not enough memory for the accurate model on this phone. Switch Transcription Quality to Fast.</string>
 </resources>
