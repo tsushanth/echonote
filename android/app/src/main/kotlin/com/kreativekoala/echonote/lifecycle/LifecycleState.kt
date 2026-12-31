@@ -31,6 +31,7 @@ object LifecycleVocabulary {
         ReportFlow.SHARE_EXPORT -> "share_export"
         ReportFlow.PLAYBACK_SUMMARY -> "play_summary"
         ReportFlow.PLAYBACK_TRIM -> "play_trim"
+        ReportFlow.APP_START -> "app_start"
     }
 
     /** A recording an earlier process lost track of was put back (not a flow of the failure reporter). */

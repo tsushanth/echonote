@@ -33,7 +33,9 @@ enum class ReportFlow(val code: String) {
     // Taps that now show a message instead of doing nothing (unresponsive-tap audit 2026-12-29)
     SHARE_EXPORT("share.export"),
     PLAYBACK_SUMMARY("playback.summary"),
-    PLAYBACK_TRIM("playback.trim")
+    PLAYBACK_TRIM("playback.trim"),
+    // Application.onCreate took too long on the main thread (StartupSteps; ANR at launch, fix h-650ec32618)
+    APP_START("app.start")
 }
 
 /** Why a flow failed. An enum so that no free text can be passed as a reason. */
@@ -44,7 +46,9 @@ enum class ReportReason {
     MEDIA_RECORDER_ERROR, NO_OUTPUT_FILE, EMPTY_FILE,
     CONNECT_TIMEOUT, SETUP_FAILED, QUERY_TIMEOUT, QUERY_FAILED,
     // Model download engine (modeldl): one fixed code per way a download or unpacking can end badly
-    NO_SPACE, OFFLINE, DOWNLOAD_TIMEOUT, BAD_RESPONSE, RETRIES_EXHAUSTED, ARCHIVE_UNREADABLE, STORAGE_ERROR;
+    NO_SPACE, OFFLINE, DOWNLOAD_TIMEOUT, BAD_RESPONSE, RETRIES_EXHAUSTED, ARCHIVE_UNREADABLE, STORAGE_ERROR,
+    // App start (StartupSteps)
+    SLOW_START;
 
     val code: String get() = name.lowercase(Locale.ROOT)
 }
@@ -127,6 +131,10 @@ object FailureSanitizer {
         "duration" -> value in DURATIONS
         "thread" -> value == "main" || value == "background"
         "status", "code", "free_mb" -> NUMBER.matches(value)
+        // Slow app start (StartupSteps): a fixed step name, millisecond counts and the "name=ms,..." summary.
+        "step" -> value in StartupSteps.NAMES
+        "step_ms", "total_ms", "pre_ms" -> NUMBER.matches(value)
+        "steps" -> StartupSteps.isSummary(value)
         "install_hash" -> INSTALL_HASH.matches(value)
         else -> false
     }
