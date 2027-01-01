@@ -30,6 +30,8 @@ import com.kreativekoala.echonote.ui.components.AskForRatingWhenSettled
 import com.kreativekoala.echonote.R
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavGraphBuilder
+import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
@@ -88,6 +90,26 @@ sealed class BottomNavItem(val route: String, val labelResId: Int, val icon: Ima
     data object Folders : BottomNavItem("folders", R.string.nav_folders, Icons.Default.Folder)
     data object Favorites : BottomNavItem("favorites", R.string.nav_favorites, Icons.Default.Favorite)
     data object Settings : BottomNavItem("settings", R.string.nav_settings, Icons.Default.Settings)
+}
+
+/**
+ * NavHost whose back gesture is handled here. navigation-compose 2.8.x reads `currentBackStack[size - 2]` during a predictive
+ * back without checking the size, so a back stack that shrinks mid-gesture crashes with IndexOutOfBounds (ScribeAI h-9bdb8a51c1).
+ * The handler is composed after NavHost, so it wins over NavHost's own. On the first tab it is off and the system handles back.
+ */
+@Composable
+internal fun TabsNavHost(
+    navController: NavHostController,
+    startDestination: String,
+    modifier: Modifier = Modifier,
+    builder: NavGraphBuilder.() -> Unit
+) {
+    NavHost(navController = navController, startDestination = startDestination, modifier = modifier, builder = builder)
+    val currentEntry by navController.currentBackStackEntryAsState()
+    BackHandler(enabled = currentEntry != null && navController.previousBackStackEntry != null) {
+        // Checked again: the stack may have shrunk since the last composition, and the first tab must never be popped.
+        if (navController.previousBackStackEntry != null) navController.popBackStack()
+    }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -298,7 +320,7 @@ fun EchoNoteNavigation(
                 }
             }
         ) { innerPadding ->
-            NavHost(
+            TabsNavHost(
                 navController = navController,
                 startDestination = BottomNavItem.Recordings.route,
                 modifier = Modifier.padding(innerPadding)
