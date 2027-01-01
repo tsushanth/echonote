@@ -251,7 +251,9 @@ class TranscriptionService @Inject constructor(
             throw e // the user (or the screen going away) cancelled: control flow, not a failure; nothing is reported or asked
         } catch (e: Exception) {
             FailureReporter.failure(ReportFlow.TRANSCRIPTION_RUN, e, ReportReason.EXCEPTION, mapOf("engine" to engineInUse.name))
-            TranscriptionResult.Error(context.getString(R.string.err_transcription_failed, e.message ?: context.getString(R.string.err_unknown)), code = "exception")
+            // Never e.message: it is developer text ("Unable to resolve host ...", "MediaCodec ... 0x80001001"), English only, and
+            // can carry a path. The failure report above has the details.
+            TranscriptionResult.Error(context.getString(R.string.err_transcription_failed, context.getString(R.string.err_unknown)), code = "exception")
         } finally {
             android.util.Log.i("TranscriptionService", "transcribe finished in ${android.os.SystemClock.elapsedRealtime() - startedAtMs} ms")
             _isTranscribing.value = false
