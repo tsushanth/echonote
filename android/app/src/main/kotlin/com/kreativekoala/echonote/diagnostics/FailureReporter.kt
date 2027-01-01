@@ -28,6 +28,9 @@ object FailureReporter {
 
     @Volatile private var engine: ReporterEngine? = null
 
+    /** [init] has armed the reporter (a report made before this is dropped). */
+    val isArmed: Boolean get() = engine != null
+
     fun init(context: Context, ingestKey: String, versionName: String, debugBuild: Boolean) =
         init(context, ingestKey, versionName, debugBuild, ::isTestEnvironment) { key ->
             ReportTransport { body, timeoutMs -> post(key, body, timeoutMs) }

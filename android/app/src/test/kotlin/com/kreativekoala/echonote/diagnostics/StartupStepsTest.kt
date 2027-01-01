@@ -46,7 +46,10 @@ class StartupStepsTest {
         assertNull("a stale process start time must not make a fast onCreate look slow", s.slowStartContext(60_000))
         now += 1_500; s.mark("tiktok")
         assertFalse("an impossible process start time is left out", s.slowStartContext(10_000_000)!!.containsKey("pre_ms"))
-        assertFalse(s.slowStartContext(null)!!.containsKey("pre_ms"))
+        assertNull("one report per launch", s.slowStartContext(null))
+        val unknown = steps()
+        now += 2_400; unknown.mark("hilt")
+        assertFalse(unknown.slowStartContext(null)!!.containsKey("pre_ms"))
     }
 
     @Test
@@ -72,6 +75,45 @@ class StartupStepsTest {
         assertEquals("hilt=2500,firebase=100", ctx.getString("steps"))
         assertEquals("main", ctx.getString("thread"))
         assertTrue(body.toString().contains("app.start"))
+    }
+
+    @Test
+    fun theWatchdogNamesTheStepTheMainThreadIsStuckIn() {
+        val s = steps()
+        now += 300; s.mark("hilt")
+        now += 10; s.mark("reporter")
+        now += 100; s.mark("firebase")
+        now += 1_000
+        assertNull("not yet slow", s.watchdogContext(null))
+        now += 1_000
+        val ctx = s.watchdogContext(400)!!
+        assertEquals("the step after the last finished one", "funnel", ctx["step"])
+        assertEquals("2000", ctx["step_ms"])
+        assertEquals("2410", ctx["total_ms"])
+        assertEquals("1", ctx["stuck"])
+        assertEquals("400", ctx["pre_ms"])
+        assertEquals("hilt=300,firebase=100", ctx["steps"])
+        assertEquals("sanitizer keeps every key", ctx, FailureSanitizer.context(ctx))
+        // The launch is reported once: not again by the watchdog, nor at the end of onCreate.
+        assertNull(s.watchdogContext(400))
+        now += 500; s.mark("funnel"); s.finish()
+        assertNull(s.slowStartContext(400))
+    }
+
+    @Test
+    fun theWatchdogStaysQuietOnceOnCreateHasReturned() {
+        val s = steps()
+        now += 2_500; s.mark("hilt"); s.finish()
+        now += 1_000
+        assertNull(s.watchdogContext(null))
+        assertEquals("the end-of-onCreate report covers it", "hilt", s.slowStartContext(null)!!["step"])
+    }
+
+    @Test
+    fun aStuckFirstStepIsNamed() {
+        val s = steps()
+        now += 3_000
+        assertEquals("hilt", s.watchdogContext(null)!!["step"])
     }
 
     @Test

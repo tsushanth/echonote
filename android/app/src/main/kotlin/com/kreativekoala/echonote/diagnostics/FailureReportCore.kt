@@ -135,6 +135,7 @@ object FailureSanitizer {
         "step" -> value in StartupSteps.NAMES
         "step_ms", "total_ms", "pre_ms" -> NUMBER.matches(value)
         "steps" -> StartupSteps.isSummary(value)
+        "stuck" -> value == "1"
         "install_hash" -> INSTALL_HASH.matches(value)
         else -> false
     }

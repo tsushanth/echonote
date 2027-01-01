@@ -57,6 +57,7 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         val steps = StartupSteps { SystemClock.elapsedRealtime() }
         // Process start to here: bindApplication and the content providers (Firebase, Meta, WorkManager startup) run first.
         val beforeOnCreateMs = try { SystemClock.elapsedRealtime() - Process.getStartElapsedRealtime() } catch (_: Throwable) { null }
+        startStartupWatchdog(steps, beforeOnCreateMs)
         super.onCreate()
         steps.mark("hilt")
         // Device facts on every UserSignalKit answer and counter (robot filtering, owner 2026-12-25). Evaluated on the sender's thread.
@@ -147,9 +148,38 @@ class EchoNoteApplication : Application(), Configuration.Provider {
             }
         }
         steps.mark("background_jobs")
-        // Sent from a background thread; nothing more runs on the main thread for it.
+        steps.finish()
+        // Sent from a background thread; nothing more runs on the main thread for it. Null when the watchdog already reported.
         steps.slowStartContext(beforeOnCreateMs)?.let { ctx ->
             appScope.launch { FailureReporter.failure(ReportFlow.APP_START, reason = ReportReason.SLOW_START, context = ctx) }
+        }
+    }
+
+    /**
+     * A daemon thread that, once onCreate has run [StartupSteps.SLOW_MS] without returning, reports the step the main thread is
+     * in right now. Android can kill a launch that hits an ANR before onCreate returns, and then the end-of-onCreate report
+     * never goes out (h-650ec32618). Waits for the reporter to be armed; ends when onCreate returns or after a minute.
+     */
+    private fun startStartupWatchdog(steps: StartupSteps, beforeOnCreateMs: Long?) {
+        try {
+            Thread({
+                try {
+                    Thread.sleep(StartupSteps.SLOW_MS)
+                    val giveUp = SystemClock.elapsedRealtime() + 60_000
+                    while (!steps.isFinished && SystemClock.elapsedRealtime() < giveUp) {
+                        if (FailureReporter.isArmed) {
+                            steps.watchdogContext(beforeOnCreateMs)?.let { ctx ->
+                                FailureReporter.failure(ReportFlow.APP_START, reason = ReportReason.SLOW_START, context = ctx)
+                            }
+                            return@Thread
+                        }
+                        Thread.sleep(100)
+                    }
+                } catch (_: Throwable) {
+                    // Diagnostics only; never a reason for the start to fail.
+                }
+            }, "startup-watchdog").apply { isDaemon = true; priority = Thread.MIN_PRIORITY }.start()
+        } catch (_: Throwable) {
         }
     }
 
