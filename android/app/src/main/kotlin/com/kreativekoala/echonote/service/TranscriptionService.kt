@@ -227,11 +227,22 @@ class TranscriptionService @Inject constructor(
             // Decode and transcribe in one streaming pass — no full PCM buffer in memory
             var decodeError: Throwable? = null
             val meter = LevelMeter()
-            val output = decodeAndRecognize(fileUri, model, onError = { decodeError = it }, gain = gain, meter = meter) { partial ->
+            val atRecordedLevel = decodeAndRecognize(fileUri, model, onError = { decodeError = it }, gain = gain, meter = meter) { partial ->
                 _partialTranscript.value = partial
             }
             meter.finish()
             val decodedSamples = meter.samples
+
+            // Quiet speech (a phone in a pocket, a speaker across the room): Vosk hears nothing at the recorded level. The
+            // Accurate engines bring every window up to speech level by themselves; do the same here once before giving up,
+            // instead of reporting an empty result and leaving it to "Try again with boost". Silence (below the gate) is not retried.
+            val retryGain = QuietAudio.gain(meter.loudestP95)
+            val output = if ((atRecordedLevel == null || atRecordedLevel.text.isBlank()) && !boost && decodedSamples > 0 &&
+                meter.loudestDbfs < QuietAudio.QUIET_RECORDING_DBFS && meter.loudestDbfs >= QuietAudio.SILENCE_DBFS && retryGain > 1f
+            ) {
+                android.util.Log.i("TranscriptionService", "no words at recorded level; retrying with gain $retryGain")
+                decodeAndRecognize(fileUri, model, onError = {}, gain = retryGain) { partial -> _partialTranscript.value = partial } ?: atRecordedLevel
+            } else atRecordedLevel
 
             _progress.value = 1f
 
