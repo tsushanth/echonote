@@ -219,7 +219,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-process:2.9.0") // ProcessLifecycleOwner: is the app on screen (transcript-ready notice)
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.9.0")
     implementation("androidx.activity:activity-compose:1.10.1")
-    implementation("androidx.navigation:navigation-compose:2.8.9")
+    implementation("androidx.navigation:navigation-compose:2.9.8") // 2.9.x fixes the NavHost predictive-back IndexOutOfBounds crash (h-9bdb8a51c1)
 
     // Room (database — SwiftData equivalent)
     val roomVersion = "2.6.1"
