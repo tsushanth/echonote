@@ -45,4 +45,7 @@ Filled in by the release agent from the PRs since the last Play release (`git lo
 
 | id | PR | Change | Steps | Pass |
 |---|---|---|---|---|
-| X1 | # | | | |
+| X1 | #180 | Quick record-then-stop no longer crashes (foreground service stop before startForeground) | Record FAB > Stop within 1 s; then Record again at once and Stop after 3 s | no crash, logcat -b crash empty; the second recording saves |
+| X2 | #176 | Mic refused for good shows a dialog with Open Settings; failures use plain text | With RECORD_AUDIO user-fixed denied: Record > dialog > Open Settings | dialog shows, Open Settings opens app info; no raw exception text |
+| X3 | #176 | Transcription offline shows a plain message | network blocked, Player > Transcribe | a clear message, no exception text; works after unblocking |
+| X4 | #139 | Saving a vocals copy after its folder was deleted no longer crashes | Editor > separate vocals, delete the folder meanwhile, save | copy saved without folder (skip if separation is not reachable) |

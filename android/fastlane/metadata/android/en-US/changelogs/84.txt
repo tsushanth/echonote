@@ -1,0 +1,1 @@
+Fixes a crash when you stop a recording right after starting it. Clearer messages when the microphone is turned off, when a link or share has no app to open it, and when transcription fails.
