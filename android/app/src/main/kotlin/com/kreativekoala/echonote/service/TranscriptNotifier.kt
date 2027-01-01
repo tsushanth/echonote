@@ -38,10 +38,8 @@ object TranscriptNotifier {
     private const val CHANNEL_READY = "transcript_ready"
     internal const val ID_PROGRESS = 7101
 
-    /** A run is going on. The service stops itself on start if this is already false (stopService before startForeground crashes). */
-    @Volatile internal var active = false
-    /** The service has called startForeground and may be stopped with stopService. */
-    @Volatile internal var serviceForeground = false
+    /** Whether a run is going on and whether stopService is safe now: never before the service kept its startForeground promise. */
+    internal val ledger = ForegroundStartLedger()
     private const val ID_READY_BASE = 7200
 
     /** True when the app has a visible screen now (then the player shows the result itself and no notice is needed). */
@@ -94,9 +92,10 @@ object TranscriptNotifier {
     /** A run started: keep the process in the foreground with the ongoing notice. Never throws. */
     fun runStarted(c: Context, recordingId: String) {
         try {
-            active = true
+            ledger.begin()
             val i = Intent(c, TranscribingService::class.java).putExtra(TranscribingService.EXTRA_RECORDING_ID, recordingId)
             val started = ForegroundStart.attempt { ContextCompat.startForegroundService(c, i) }
+            if (started) ledger.startRequested()
             if (!started && canPost(c)) {
                 @Suppress("MissingPermission")
                 NotificationManagerCompat.from(c).notify(ID_PROGRESS, progressNotification(c, recordingId))
@@ -107,8 +106,7 @@ object TranscriptNotifier {
 
     /** No run is left: drop the ongoing notice and the service. Never throws. */
     fun allRunsEnded(c: Context) {
-        active = false
-        if (serviceForeground) try { c.stopService(Intent(c, TranscribingService::class.java)) } catch (_: Throwable) { }
+        if (ledger.end()) try { c.stopService(Intent(c, TranscribingService::class.java)) } catch (_: Throwable) { }
         try { NotificationManagerCompat.from(c).cancel(ID_PROGRESS) } catch (_: Throwable) { }
     }
 
@@ -163,24 +161,24 @@ class TranscribingService : Service() {
                 startForeground(TranscriptNotifier.ID_PROGRESS, n)
             }
         }
-        if (ok) TranscriptNotifier.serviceForeground = true
-        if (!ok || !TranscriptNotifier.active) {
+        if (TranscriptNotifier.ledger.onStartHandled(ok)) {
             // Refused, or the run already ended before the service got here.
+            // stopSelf(startId): a start already on its way keeps the service for its own onStartCommand.
             try { stopForeground(STOP_FOREGROUND_REMOVE) } catch (_: Throwable) { }
-            stopSelf()
+            stopSelf(startId)
         }
         return START_NOT_STICKY
     }
 
     override fun onDestroy() {
-        TranscriptNotifier.serviceForeground = false
+        TranscriptNotifier.ledger.onServiceDestroyed()
         super.onDestroy()
     }
 
     override fun onTimeout(startId: Int) {
         // shortService time is up: stop being a foreground service but keep the ongoing notice until the run ends.
         try { stopForeground(STOP_FOREGROUND_DETACH) } catch (_: Throwable) { }
-        stopSelf()
+        stopSelf(startId)
     }
 }
 
