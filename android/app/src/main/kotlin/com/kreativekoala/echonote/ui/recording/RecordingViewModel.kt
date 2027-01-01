@@ -22,7 +22,6 @@ import com.kreativekoala.echonote.service.LiveTranscriber
 import com.kreativekoala.echonote.service.AudioRecorderService
 import com.kreativekoala.echonote.service.LocationService
 import com.kreativekoala.echonote.recovery.RecordingJournal
-import com.kreativekoala.echonote.service.ForegroundStart
 import com.kreativekoala.echonote.service.RecordingForegroundService
 import com.kreativekoala.echonote.feedback.ActionTrail
 import com.kreativekoala.enjoy.SessionTrail
@@ -142,15 +141,7 @@ class RecordingViewModel @Inject constructor(
         Funnel.recordingStarted()
 
         // Start foreground service so recording survives screen lock
-        val serviceIntent = RecordingForegroundService.startIntent(context)
-        // A refusal by the system (app not allowed to start a foreground service) must not crash a recording that is running.
-        ForegroundStart.attempt {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                context.startForegroundService(serviceIntent)
-            } else {
-                context.startService(serviceIntent)
-            }
-        }
+        RecordingForegroundService.start(context)
 
         startLiveTranscript()
 
@@ -226,7 +217,7 @@ class RecordingViewModel @Inject constructor(
         liveTranscriber.stop()
         pendingResult = recorderService.stopRecording()
         // Stop the foreground service
-        context.stopService(RecordingForegroundService.startIntent(context))
+        RecordingForegroundService.stop(context)
         val result = pendingResult
         if (result != null) {
             // Finished and in the list before the name dialog opens; the dialog only renames it.
@@ -289,7 +280,7 @@ class RecordingViewModel @Inject constructor(
         liveTranscriber.stop()
         recorderService.cancelRecording()
         journal.discard()
-        context.stopService(RecordingForegroundService.startIntent(context))
+        RecordingForegroundService.stop(context)
     }
 
     private val _gain = MutableStateFlow(1.0f)

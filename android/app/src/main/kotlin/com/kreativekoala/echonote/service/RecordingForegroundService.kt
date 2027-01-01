@@ -11,6 +11,7 @@ import android.os.Build
 import android.os.IBinder
 import androidx.annotation.RequiresApi
 import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
 import com.kreativekoala.echonote.MainActivity
 import com.kreativekoala.echonote.R
 import com.kreativekoala.echonote.diagnostics.FailureReporter
@@ -29,6 +30,27 @@ class RecordingForegroundService : Service() {
 
         fun stopIntent(context: Context): Intent =
             Intent(context, RecordingForegroundService::class.java).also { it.action = ACTION_STOP }
+
+        /** A recording is going on. The service stops itself on start if this is already false. */
+        @Volatile private var active = false
+        /** The service has called startForeground, so stopService is safe (before that it crashes the app). */
+        @Volatile private var inForeground = false
+
+        /** A refusal by the system (app not allowed to start a foreground service) must not crash a recording that is running. */
+        fun start(context: Context) {
+            active = true
+            ForegroundStart.attempt { ContextCompat.startForegroundService(context, startIntent(context)) }
+        }
+
+        /** A service that has not reached startForeground yet is left to stop itself in [onStartCommand]. */
+        fun stop(context: Context) {
+            active = false
+            if (inForeground) {
+                // Cleared now, not only in onDestroy: a new recording may start before the old service is destroyed.
+                inForeground = false
+                context.stopService(startIntent(context))
+            }
+        }
     }
 
     override fun onCreate() {
@@ -53,6 +75,12 @@ class RecordingForegroundService : Service() {
             stopSelf()
             return START_NOT_STICKY
         }
+        inForeground = true
+        if (!active) {
+            // The recording was stopped before the service got here; the startForeground promise is kept, so stopping is safe now.
+            stopForeground(STOP_FOREGROUND_REMOVE)
+            stopSelf()
+        }
         // Not sticky: the recorder lives in the app process, so a restart after the process was killed has nothing to resume.
         return START_NOT_STICKY
     }
@@ -64,6 +92,7 @@ class RecordingForegroundService : Service() {
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onDestroy() {
+        inForeground = false
         super.onDestroy()
     }
 
