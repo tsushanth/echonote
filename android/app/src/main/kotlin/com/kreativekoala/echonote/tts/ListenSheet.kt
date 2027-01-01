@@ -278,7 +278,8 @@ private fun openFirst(context: Context, vararg intents: Intent) {
             return
         } catch (_: ActivityNotFoundException) { }
     }
-    try { context.startActivity(Intent(Settings.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } catch (_: Exception) { }
+    // Last resort; with no Settings app either, say so instead of a tap that does nothing.
+    com.kreativekoala.echonote.util.UiFeedback.startActivity(context, Intent(Settings.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
 }
 
 @Composable

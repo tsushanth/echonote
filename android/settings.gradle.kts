@@ -33,3 +33,14 @@ project(":usersignal").projectDir = file("/Users/sushanthtiruvaipati/Documents/G
 
 include(":crosspromokit")
 project(":crosspromokit").projectDir = file("/Users/sushanthtiruvaipati/Documents/GitHub/CrossPromoKit-Android/crosspromokit")
+
+// Test-only: screen geometry check (system bars, gesture insets, dark, German, 1.3x font). testImplementation only.
+include(":screengeometry")
+project(":screengeometry").projectDir = file("/Users/sushanthtiruvaipati/Documents/GitHub/RatingKit-Android/screengeometry")
+
+// RatingKit-Android bad-state kit (2026-12-31, release-process item 7): lint rules for taps that can silently do nothing,
+// and test helpers that drive a screen through offline / permission refused / no app / empty vs error / expired session / cancelled.
+include(":lint-checks")
+project(":lint-checks").projectDir = file("/Users/sushanthtiruvaipati/Documents/GitHub/RatingKit-Android/lint-checks")
+include(":badstate-testing")
+project(":badstate-testing").projectDir = file("/Users/sushanthtiruvaipati/Documents/GitHub/RatingKit-Android/badstate-testing")

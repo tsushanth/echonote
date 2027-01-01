@@ -1,5 +1,6 @@
 package com.kreativekoala.echonote.ui.recording
 
+import androidx.compose.ui.semantics.contentDescription
 import android.content.Context
 import android.content.Intent
 import android.media.AudioManager
@@ -78,6 +79,7 @@ fun RecordingScreen(
     val liveEnabled by viewModel.liveEnabled.collectAsState()
     val liveState by viewModel.liveState.collectAsState()
     val context = LocalContext.current
+    val recordLabel = stringResource(R.string.recordings_record)
     // Notification permission is asked when the first recording stops: the transcript notice is what it is for.
     val notifPermissionLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
         androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
@@ -369,6 +371,8 @@ fun RecordingScreen(
                                     .lip(CircleShape, color = EchoTheme.colors.recordWash)
                                     .clip(CircleShape)
                                     .background(EchoTheme.colors.record)
+                                    // The button is a plain red circle: without a label TalkBack reads nothing for it.
+                                    .semantics { contentDescription = recordLabel }
                                     .clickable {
                                         com.kreativekoala.echonote.service.Funnel.recordTapped("recorder")
                                         onRecordTapped()

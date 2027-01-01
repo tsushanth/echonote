@@ -150,6 +150,18 @@ android {
             useLegacyPackaging = true
         }
     }
+
+    lint {
+        // RatingKit-Android :lint-checks: "HTTP 500" / "HTTP $code" text in the UI is an error here, not a warning, and
+        // :app:checkNoRawHttpText (part of `check`) fails the build when lint reports one. UnguardedStartActivity,
+        // ExceptionMessageInUi and SilentCatchInTapHandler stay warnings (listed in lint-results-debug.html).
+        error += "RawHttpTextInUi"
+    }
+
+    testOptions {
+        // Robolectric tests (screen geometry, bad states) need the merged resources.
+        unitTests.isIncludeAndroidResources = true
+    }
 }
 
 // UnusedLibraryActivitiesTest reads the manifest as a file; declare it so a manifest-only edit re-runs the tests.
@@ -163,6 +175,14 @@ ksp {
 }
 
 dependencies {
+    // RatingKit-Android bad-state kit: lint rules (UnguardedStartActivity, RawHttpTextInUi, ExceptionMessageInUi,
+    // SilentCatchInTapHandler) and the BadStateMatrix test helpers.
+    lintChecks(project(":lint-checks"))
+    testImplementation(project(":badstate-testing"))
+    // Screen geometry kit (RatingKit-Android/screengeometry): fails on a tappable or text under a system bar, or clipped text.
+    // Brings Robolectric + compose ui-test-junit4 to the unit tests.
+    testImplementation(project(":screengeometry"))
+
     // CrossPromoKit
     implementation(project(":crosspromokit"))
 
@@ -275,3 +295,19 @@ dependencies {
     implementation("androidx.glance:glance-appwidget:1.1.1")
     implementation("androidx.glance:glance-material3:1.1.1")
 }
+
+// RawHttpTextInUi is enforced on its own (other lint findings stay warnings). Run: ./gradlew :app:checkNoRawHttpText
+val checkNoRawHttpText by tasks.registering {
+    group = "verification"
+    description = "Fails if lint found raw HTTP status text in the UI (RawHttpTextInUi)."
+    dependsOn("lintDebug")
+    val report = layout.buildDirectory.file("reports/lint-results-debug.xml")
+    doLast {
+        val file = report.get().asFile
+        if (!file.exists()) throw GradleException("lint report missing: ${file.path}")
+        val hits = Regex("id=\"RawHttpTextInUi\"").findAll(file.readText()).count()
+        if (hits > 0) throw GradleException("RawHttpTextInUi: $hits place(s) show raw HTTP text to users. See ${file.path}")
+        logger.lifecycle("RawHttpTextInUi: 0 findings")
+    }
+}
+tasks.named("check") { dependsOn(checkNoRawHttpText) }
