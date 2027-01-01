@@ -12,6 +12,7 @@ import com.kreativekoala.echonote.measurement.ModelDownloadInfo
 import com.kreativekoala.echonote.modeldl.DownloadCancelledException
 import com.kreativekoala.echonote.modeldl.DownloadErrorCode
 import com.kreativekoala.echonote.modeldl.ModelDownloadException
+import com.kreativekoala.echonote.service.AsrEngine
 import com.kreativekoala.echonote.service.FunnelSink
 import com.kreativekoala.echonote.service.FunnelTracker
 import com.kreativekoala.echonote.service.OnceStore
@@ -47,6 +48,39 @@ class ActionTrailTest {
         ActionTrail.transcription(SessionTrail.start(ActionTrail.TRANSCRIBE), TranscriptionResult.Success("hello"))
         assertEquals("ok", last()["last_outcome"])
         assertNull(last()["last_error_code"])
+    }
+
+    /**
+     * h-cb4e2a571f: a No came 12 s after a 137.6 s transcription and nothing said how long the recording was or which engine ran,
+     * so a slow run could not be told from a long recording. The Enjoy context now carries both, plus the wait of that run.
+     */
+    @Test fun enjoyContextCarriesTheLastTranscriptionsLengthWaitAndEngine() {
+        ActionTrail.resetForTest()
+        assertTrue(ActionTrail.TRANSCRIBE_KEYS.none { it in ActionTrail.context() })
+
+        ActionTrail.startTranscription(recordingMs = 61_600L).end(TranscriptionResult.Success("hello", engine = AsrEngine.NEMO_FAST_CONFORMER))
+        val ok = ActionTrail.context()
+        assertEquals("transcribe", ok["last_action"]); assertEquals("ok", ok["last_outcome"]) // SessionTrail's keys are kept
+        assertEquals("62", ok[ActionTrail.KEY_AUDIO_S])
+        assertTrue(ok[ActionTrail.KEY_WAIT_S]!!.matches(Regex("\\d+\\.\\d")))
+        assertEquals("nemo_fast_conformer", ok[ActionTrail.KEY_ENGINE])
+
+        // A failed run: no engine produced text, so none is named; the length and wait still ride along.
+        ActionTrail.startTranscription(recordingMs = 5_000L).end(TranscriptionResult.Error("words", code = "no_speech"))
+        val failed = ActionTrail.context()
+        assertEquals("no_speech", failed["last_error_code"])
+        assertEquals("5", failed[ActionTrail.KEY_AUDIO_S])
+        assertNull(failed[ActionTrail.KEY_ENGINE])
+
+        // Unknown length (0): left out rather than sent as 0.
+        ActionTrail.startTranscription(recordingMs = 0L).cancelled()
+        val cancelled = ActionTrail.context()
+        assertEquals("cancelled", cancelled["last_outcome"])
+        assertNull(cancelled[ActionTrail.KEY_AUDIO_S])
+        assertTrue(cancelled.containsKey(ActionTrail.KEY_WAIT_S))
+        // Every key passes the Enjoy kit's key rule, and the total stays under GA4's 25 params.
+        assertTrue(cancelled.keys.all { it.matches(Regex("[a-z][a-z0-9_]{0,39}")) })
+        assertTrue(SessionTrail.KEYS.size + ActionTrail.TRANSCRIBE_KEYS.size < 25)
     }
 
     @Test fun modelDownloadOkFailedAndCancelled() {
