@@ -105,7 +105,7 @@ class EchoNoteApplication : Application(), Configuration.Provider {
         // What the person just did (feedback/ActionTrail.kt): last action, outcome, error code, install hash on enjoy_* events and the
         // Yes/No post (owner 2026-12-29). Ids and codes only; the install file is read on a background thread.
         com.kreativekoala.enjoy.SessionTrail.init(this)
-        com.kreativekoala.enjoy.Enjoy.setContextProvider { com.kreativekoala.enjoy.SessionTrail.snapshot() }
+        com.kreativekoala.enjoy.Enjoy.setContextProvider { com.kreativekoala.echonote.feedback.ActionTrail.context() } // + last transcription length, wait, engine
         steps.mark("session_trail")
         // The ONE Enjoy listener (a second setEventListener call would replace it): analytics plus the id-free daily counters
         // (feedback/RatingCounters.kt, app_lifecycle.prompt_counters).

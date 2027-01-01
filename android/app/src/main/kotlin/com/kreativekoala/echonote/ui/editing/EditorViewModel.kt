@@ -205,14 +205,14 @@ class EditorViewModel @Inject constructor(
         val rec = _recording.value ?: return
         _transcriptionError.value = null
         viewModelScope.launch {
-            val trail = com.kreativekoala.enjoy.SessionTrail.start(com.kreativekoala.echonote.feedback.ActionTrail.TRANSCRIBE)
+            val trail = com.kreativekoala.echonote.feedback.ActionTrail.startTranscription(rec.duration)
             val result = try {
                 transcriptionService.transcribe(rec.fileUri)
             } catch (e: kotlinx.coroutines.CancellationException) {
                 trail.cancelled()
                 throw e
             }
-            com.kreativekoala.echonote.feedback.ActionTrail.transcription(trail, result)
+            trail.end(result)
             when (result) {
                 is TranscriptionResult.Success -> {
                     val updated = rec.copy(transcript = result.text)
