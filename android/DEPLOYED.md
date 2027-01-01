@@ -1,5 +1,14 @@
 # Deployed to Google Play
 
+## 2027-01-01 01:4x PT Android 1.15.33 (82) on Play production 100%
+
+- Production committed `completed` (100%) via play-submit.py --go, edit 01647982013976670566, sent for review. Read back: production 1.15.33 (82) only; previous 1.15.32 (81).
+- Contents (main `4eb0056`, #173): #171 fix-notice card (inert until the Worker serves notices), #172 accurate-model download error without "(HTTP 404)"/exception text. 1.15.34 (83, #175) and #139 are on main after it and are not in this build.
+- AAB built on the Mac mini (session b85c796f mini copy) from `4eb0056`, release config, shared upload key (SHA1 FB:0E:F9...); sha256 starts `f5baded6d16b`.
+- Device: full CHECKS.md on the Pixel 9 (.prtest, session c6e290b2): 14 pass, F5 skip (Chrome is the Pixel's only browser; link catch checked in code), F6 skip (no sign-in). C1 used the real mic (speech file played through the phone speaker), transcript correct. Record ~/Documents/reports/release-checks/com.kreativekoala.echonote/82.json VALID. Feed kreative-koala-legal #447.
+- Findings (no row failed): idle Record button shows a white square (looks like Stop) with no accessibility label; after location is denied twice only a toast with the Settings path (mic has an Open Settings button); opening a recording autoplays it.
+- Rollback: fix forward as 83.
+
 ## 2026-12-30 08:01 PT Android 1.15.32 (81) on Play production 100%
 
 - Production committed `completed` (100%) through the Android Publisher API, edit 09107296553820812693, sent for review. Previous production: 1.15.31 (80). Google review and storefront availability are separate.
