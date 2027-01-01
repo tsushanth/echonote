@@ -33,6 +33,7 @@ class RecordingForegroundServiceTest {
     @After fun tearDown() {
         RecordingForegroundService.stop(app)
         controller?.destroy()
+        RecordingForegroundService.ledger.onServiceDestroyed()
     }
 
     @Test fun aStopBeforeStartForegroundIsLeftToTheService() {
@@ -68,5 +69,15 @@ class RecordingForegroundServiceTest {
         RecordingForegroundService.start(app)
         RecordingForegroundService.stop(app)
         assertNull(shadowOf(app).nextStoppedService)
+    }
+
+    /** Record, stop, record, first start delivered, stop: the second start still owes startForeground. */
+    @Test fun aStopWhileASecondStartIsOnItsWayIsLeftToTheService() {
+        RecordingForegroundService.start(app)
+        RecordingForegroundService.stop(app)
+        RecordingForegroundService.start(app)
+        deliverStart()
+        RecordingForegroundService.stop(app)
+        assertNull("stopService while a start is on its way", shadowOf(app).nextStoppedService)
     }
 }

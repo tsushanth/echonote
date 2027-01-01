@@ -31,25 +31,20 @@ class RecordingForegroundService : Service() {
         fun stopIntent(context: Context): Intent =
             Intent(context, RecordingForegroundService::class.java).also { it.action = ACTION_STOP }
 
-        /** A recording is going on. The service stops itself on start if this is already false. */
-        @Volatile private var active = false
-        /** The service has called startForeground, so stopService is safe (before that it crashes the app). */
-        @Volatile private var inForeground = false
+        /** Whether a recording is going on and whether stopService is safe now (see [ForegroundStartLedger]). */
+        internal val ledger = ForegroundStartLedger()
 
         /** A refusal by the system (app not allowed to start a foreground service) must not crash a recording that is running. */
         fun start(context: Context) {
-            active = true
-            ForegroundStart.attempt { ContextCompat.startForegroundService(context, startIntent(context)) }
+            ledger.begin()
+            if (ForegroundStart.attempt { ContextCompat.startForegroundService(context, startIntent(context)) }) {
+                ledger.startRequested()
+            }
         }
 
-        /** A service that has not reached startForeground yet is left to stop itself in [onStartCommand]. */
+        /** A service that still owes a startForeground call is left to stop itself in [onStartCommand]. */
         fun stop(context: Context) {
-            active = false
-            if (inForeground) {
-                // Cleared now, not only in onDestroy: a new recording may start before the old service is destroyed.
-                inForeground = false
-                context.stopService(startIntent(context))
-            }
+            if (ledger.end()) context.stopService(startIntent(context))
         }
     }
 
@@ -61,25 +56,22 @@ class RecordingForegroundService : Service() {
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         // A null intent is the system restarting a sticky service after it killed the process: the recorder died with the process,
         // so there is nothing to keep in the foreground. Stop instead of showing a notification for a recording that is not running.
+        // Neither start carries a foreground promise (ACTION_STOP comes from the notification's plain PendingIntent.getService).
+        // stopSelf(startId): a promised start already on its way keeps the service for its own onStartCommand.
         if (intent == null || intent.action == ACTION_STOP) {
             stopForeground(STOP_FOREGROUND_REMOVE)
-            stopSelf()
+            stopSelf(startId)
             return START_NOT_STICKY
         }
 
         val allowed = ForegroundStart.attempt(onRefused = { reportRefused(it) }) {
             startForeground(NOTIFICATION_ID, buildNotification())
         }
-        if (!allowed) {
-            // The recorder keeps running without the service; do not crash the app and do not ask to be restarted.
-            stopSelf()
-            return START_NOT_STICKY
-        }
-        inForeground = true
-        if (!active) {
-            // The recording was stopped before the service got here; the startForeground promise is kept, so stopping is safe now.
-            stopForeground(STOP_FOREGROUND_REMOVE)
-            stopSelf()
+        // Refused: the recorder keeps running without the service; do not crash the app and do not ask to be restarted.
+        // Not active: the recording was stopped before the service got here; the promise is kept, so stopping is safe now.
+        if (ledger.onStartHandled(allowed)) {
+            if (allowed) stopForeground(STOP_FOREGROUND_REMOVE)
+            stopSelf(startId)
         }
         // Not sticky: the recorder lives in the app process, so a restart after the process was killed has nothing to resume.
         return START_NOT_STICKY
@@ -92,7 +84,7 @@ class RecordingForegroundService : Service() {
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onDestroy() {
-        inForeground = false
+        ledger.onServiceDestroyed()
         super.onDestroy()
     }
 
