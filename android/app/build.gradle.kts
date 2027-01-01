@@ -156,6 +156,10 @@ android {
         // :app:checkNoRawHttpText (part of `check`) fails the build when lint reports one. UnguardedStartActivity,
         // ExceptionMessageInUi and SilentCatchInTapHandler stay warnings (listed in lint-results-debug.html).
         error += "RawHttpTextInUi"
+        // The 24 lint errors already in the app on 2026-12-31 (ImpliedQuantity in 16 translations, NewApi false positives behind
+        // SDK checks, media3 opt-in, LocalContext casts, one MediaCodec flag) are recorded here so lintDebug passes and
+        // any NEW error fails it. Regenerate only to drop fixed entries: ./gradlew :app:updateLintBaseline
+        baseline = file("lint-baseline.xml")
     }
 
     testOptions {

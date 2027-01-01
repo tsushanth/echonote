@@ -4,17 +4,17 @@ import android.Manifest
 import android.app.Application
 import android.content.Context
 import android.net.Uri
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsNode
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.longClick
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
-import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.performSemanticsAction
 import com.kreativekoala.badstate.testing.BadState
 import com.kreativekoala.badstate.testing.BadStateMatrix
 import com.kreativekoala.badstate.testing.BadStateSubject
@@ -88,8 +88,11 @@ abstract class BadStateScreenTest {
             is Visible.Navigation -> log.navigated(v.destination)
             is Visible.Screen -> log.screen(v.description)
         }
-        val texts = compose.onAllNodes(SemanticsMatcher("has text") { it.config.contains(SemanticsProperties.Text) }, useUnmergedTree = true)
-            .fetchSemanticsNodes().flatMap { n -> n.config.getOrNull(SemanticsProperties.Text).orEmpty().map { Visible.Screen(it.text) } }
+        // Before setContent (a state whose act is the first render) there is no screen yet: nothing is visible.
+        val texts = try {
+            compose.onAllNodes(SemanticsMatcher("has text") { it.config.contains(SemanticsProperties.Text) }, useUnmergedTree = true)
+                .fetchSemanticsNodes().flatMap { n -> n.config.getOrNull(SemanticsProperties.Text).orEmpty().map { Visible.Screen(it.text) } }
+        } catch (_: IllegalStateException) { emptyList() }
         return (log.all() + texts).distinct()
     }
 
@@ -225,7 +228,7 @@ class RecordingsListBadStateTest : BadStateScreenTest() {
         subject(
             arrange = {
                 show(recordings)
-                compose.onNodeWithText(recordings[0].title).performTouchInput { longClick() }
+                compose.onNodeWithText(recordings[0].title).performSemanticsAction(SemanticsActions.OnLongClick)
                 compose.waitForIdle()
                 RobolectricBadStates.noHandlerApps()
             },
