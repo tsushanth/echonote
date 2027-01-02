@@ -17,12 +17,15 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
 
 /*
  * CV85 release check F9: in German the Settings tab wrapped as "Einstellunge" / "n" on the S22 (360 dp wide). Every bottom-tab
  * label must stay on one line, unclipped, in long-word languages and at a large font size.
  */
 @RunWith(RobolectricTestRunner::class)
+// Real text measurement (the default legacy mode measures every character as 1 px, so nothing ever looks too wide).
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [35], application = Application::class, qualifiers = "w360dp-h780dp-xxhdpi")
 class BottomNavLabelTest {
     @get:Rule val compose = createComposeRule()

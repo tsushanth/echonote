@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.sp
 fun OneLineLabel(
     text: String,
     modifier: Modifier = Modifier,
-    minFontSize: TextUnit = 9.sp,
+    minFontSize: TextUnit = 8.sp,
 ) {
     val style = LocalTextStyle.current
     val measurer = rememberTextMeasurer()
@@ -45,11 +45,18 @@ fun OneLineLabel(
 /** The largest style, stepping the font down by 8 %, whose one-line width fits [maxWidth] px; [minFontSize] at the least. */
 internal fun fittedStyle(text: String, style: TextStyle, maxWidth: Int, minFontSize: TextUnit, widthOf: (TextStyle) -> Int): TextStyle {
     if (text.isEmpty() || maxWidth == Constraints.Infinity) return style
-    var size = (if (style.fontSize.isSpecified) style.fontSize else 12.sp).value
-    var current = style.copy(fontSize = size.sp)
+    val start = (if (style.fontSize.isSpecified) style.fontSize else 12.sp).value
+    // Letter spacing is a fixed sp amount (labelMedium: 0.5 sp), so it has to shrink with the font or the text never fits.
+    val spacing = style.letterSpacing
+    fun at(size: Float): TextStyle = style.copy(
+        fontSize = size.sp,
+        letterSpacing = if (spacing.isSp) (spacing.value * size / start).sp else spacing,
+    )
+    var size = start
+    var current = at(size)
     while (widthOf(current) > maxWidth && size > minFontSize.value) {
         size = (size * 0.92f).coerceAtLeast(minFontSize.value)
-        current = style.copy(fontSize = size.sp)
+        current = at(size)
     }
     return current
 }
