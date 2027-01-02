@@ -25,7 +25,8 @@ const val ENJOY_PLACEMENT_TRANSCRIPT = "transcript"
  * Then, at the same calm moment, "Enjoying ClearVoice?" (RatingKit-Android :enjoy) at [enjoyPlacement] when [enjoyReady].
  * The library decides: after any finished action this session (a saved recording or a finished transcript), from the first
  * one, at most once per session, and never in a session where the review flow was requested or the WhatsNew card showed.
- * Feedback only: the answer never decides whether Play's review card shows.
+ * Feedback only: the answer never decides whether Play's review card shows. Never after a real failure in this process
+ * (FailureReporter.failedThisProcess): no rating prompt after an error.
  */
 @Composable
 fun AskForRatingWhenSettled(successes: Int, ready: Boolean = true, enjoyPlacement: String, enjoyReady: Boolean = true) {
@@ -35,7 +36,11 @@ fun AskForRatingWhenSettled(successes: Int, ready: Boolean = true, enjoyPlacemen
         activity.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             delay(RATING_ASK_DELAY_MS)
             RatingKit.askIfPending(activity)
-            if (enjoyReady) Enjoy.maybeShow(activity, enjoyPlacement)
+            if (offerEnjoy(enjoyReady)) Enjoy.maybeShow(activity, enjoyPlacement)
         }
     }
 }
+
+/** "Enjoying ClearVoice?" is offered only when the screen is calm and no real failure happened in this process. */
+internal fun offerEnjoy(enjoyReady: Boolean): Boolean =
+    enjoyReady && !com.kreativekoala.echonote.diagnostics.FailureReporter.failedThisProcess
