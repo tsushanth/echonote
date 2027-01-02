@@ -1,5 +1,6 @@
 package com.kreativekoala.echonote.ui.navigation
 
+import com.kreativekoala.echonote.ui.components.OneLineLabel
 import android.content.Context
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
@@ -282,7 +283,7 @@ fun EchoNoteNavigation(
                     items.forEach { item ->
                         NavigationBarItem(
                             icon = { Icon(item.icon, contentDescription = stringResource(item.labelResId)) },
-                            label = { Text(stringResource(item.labelResId)) },
+                            label = { OneLineLabel(stringResource(item.labelResId)) },
                             selected = currentDestination?.hierarchy?.any { it.route == item.route } == true,
                             onClick = {
                                 navController.navigate(item.route) {

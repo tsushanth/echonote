@@ -28,6 +28,15 @@ object FailureReporter {
 
     @Volatile private var engine: ReporterEngine? = null
 
+    /**
+     * A real failure (not a cancellation or offline) happened in this process. "Enjoying ClearVoice?" is not offered after one:
+     * fleet rule, no rating prompt after an error (CV85 check: "Is something not working?" was followed at once by "Enjoying?").
+     */
+    @Volatile var failedThisProcess: Boolean = false
+        private set
+
+    internal fun resetFailedForTest() { failedThisProcess = false }
+
     /** [init] has armed the reporter (a report made before this is dropped). */
     val isArmed: Boolean get() = engine != null
 
@@ -79,6 +88,7 @@ object FailureReporter {
         // A cancellation or a dropped connection is not a failure: the engine would drop it, so the "it failed" question must not
         // come up for it either. Checked before anything else.
         if (shouldIgnore(t)) return
+        failedThisProcess = true
         // Short code only (the flow id), attached to an "Enjoying ClearVoice?" No if the person sends one within 10 minutes.
         try { com.kreativekoala.enjoy.Enjoy.noteError(flow.code) } catch (_: Throwable) {}
         // Optional usage information (lifecycle/): a no-op unless that feature is on. Only the flow is passed on, never the exception.
