@@ -1,5 +1,6 @@
 package com.kreativekoala.echonote.uicheck
 
+import com.kreativekoala.echonote.ui.components.OneLineLabel
 import android.content.Context
 import android.net.Uri
 import androidx.activity.compose.LocalActivityResultRegistryOwner
@@ -239,7 +240,7 @@ fun TabFrame(selected: BottomNavItem, content: @Composable () -> Unit) {
                 items.forEach { item ->
                     NavigationBarItem(
                         icon = { Icon(item.icon, contentDescription = stringResource(item.labelResId)) },
-                        label = { Text(stringResource(item.labelResId)) },
+                        label = { OneLineLabel(stringResource(item.labelResId)) },
                         selected = item == selected,
                         onClick = {}
                     )
