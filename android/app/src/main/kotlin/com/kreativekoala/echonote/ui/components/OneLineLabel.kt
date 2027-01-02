@@ -37,7 +37,9 @@ fun OneLineLabel(
         softWrap = false,
         textAlign = TextAlign.Center,
         onTextLayout = { layout ->
-            if (layout.hasVisualOverflow && fontSize.value > minFontSize.value) {
+            // hasVisualOverflow stays false for a non-wrapping label that is wider than its slot, so compare widths directly.
+            val tooWide = layout.multiParagraph.intrinsics.maxIntrinsicWidth > layout.size.width + 0.5f
+            if ((tooWide || layout.hasVisualOverflow) && fontSize.value > minFontSize.value) {
                 fontSize = (fontSize.value * 0.92f).coerceAtLeast(minFontSize.value).sp
             } else {
                 fits = true

@@ -10,6 +10,7 @@ import com.kreativekoala.echonote.ui.navigation.BottomNavItem
 import com.kreativekoala.echonote.ui.theme.EchoNoteTheme
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -47,6 +48,8 @@ class BottomNavLabelTest {
             for (layout in layouts) {
                 assertEquals("$locale x$fontScale: \"$label\" wraps", 1, layout.lineCount)
                 assertFalse("$locale x$fontScale: \"$label\" is clipped", layout.hasVisualOverflow)
+                val needed = layout.multiParagraph.intrinsics.maxIntrinsicWidth
+                assertTrue("$locale x$fontScale: \"$label\" needs ${needed}px but has ${layout.size.width}px", needed <= layout.size.width + 0.5f)
             }
         }
     }
