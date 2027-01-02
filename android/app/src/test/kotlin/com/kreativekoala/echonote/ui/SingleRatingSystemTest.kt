@@ -58,6 +58,21 @@ class SingleRatingSystemTest {
     }
 
     @Test
+    fun storeLinksOpenOnlyInThePlayStoreAppThenAnyBrowser() {
+        // A bare market:// link also matches Samsung's Galaxy Store, which showed a Galaxy Store / Play chooser.
+        assertEquals("com.android.vending", StoreLinks.targetPackage(StoreLinks.marketUrl()))
+        assertEquals("com.android.vending", StoreLinks.targetPackage(StoreLinks.marketUrl("com.google.android.tts")))
+        assertEquals(null, StoreLinks.targetPackage(StoreLinks.webUrl()))
+    }
+
+    @Test
+    fun listenSheetGetsTheSpeechEngineThroughStoreLinks() {
+        val sheet = File("src/main/kotlin/com/kreativekoala/echonote/tts/ListenSheet.kt").readText()
+        assertTrue(sheet.contains("StoreLinks.storeIntents(\"com.google.android.tts\")"))
+        assertFalse(sheet.contains("Uri.parse(\"market://"))
+    }
+
+    @Test
     fun feedbackIsAMailtoToSupport() {
         assertEquals("mailto:support@kreativekoala.llc?subject=ClearVoice%20Feedback", StoreLinks.feedbackUrl())
     }
