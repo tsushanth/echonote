@@ -1,7 +1,6 @@
 package com.kreativekoala.echonote.ui.navigation
 
 import com.kreativekoala.echonote.ui.components.OneLineLabel
-import com.kreativekoala.echonote.ui.components.navBarLabelSlot
 import android.content.Context
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
@@ -278,14 +277,13 @@ fun EchoNoteNavigation(
     Box(modifier = Modifier.fillMaxSize()) {
         Scaffold(
             bottomBar = {
-                androidx.compose.foundation.layout.BoxWithConstraints { val barWidth = maxWidth
                 NavigationBar {
                     val navBackStackEntry by navController.currentBackStackEntryAsState()
                     val currentDestination = navBackStackEntry?.destination
                     items.forEach { item ->
                         NavigationBarItem(
                             icon = { Icon(item.icon, contentDescription = stringResource(item.labelResId)) },
-                            label = { OneLineLabel(stringResource(item.labelResId), slotWidth = navBarLabelSlot(barWidth, items.size)) },
+                            label = { OneLineLabel(stringResource(item.labelResId)) },
                             selected = currentDestination?.hierarchy?.any { it.route == item.route } == true,
                             onClick = {
                                 navController.navigate(item.route) {
@@ -298,7 +296,6 @@ fun EchoNoteNavigation(
                             }
                         )
                     }
-                }
                 }
             }
         ) { innerPadding ->
