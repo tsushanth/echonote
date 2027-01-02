@@ -1,6 +1,7 @@
 package com.kreativekoala.echonote.uicheck
 
 import com.kreativekoala.echonote.ui.components.OneLineLabel
+import com.kreativekoala.echonote.ui.components.navBarLabelSlot
 import android.content.Context
 import android.net.Uri
 import androidx.activity.compose.LocalActivityResultRegistryOwner
@@ -236,15 +237,17 @@ fun TabFrame(selected: BottomNavItem, content: @Composable () -> Unit) {
     val items = listOf(BottomNavItem.Recordings, BottomNavItem.Folders, BottomNavItem.Favorites, BottomNavItem.Settings)
     Scaffold(
         bottomBar = {
+            androidx.compose.foundation.layout.BoxWithConstraints { val barWidth = maxWidth
             NavigationBar {
                 items.forEach { item ->
                     NavigationBarItem(
                         icon = { Icon(item.icon, contentDescription = stringResource(item.labelResId)) },
-                        label = { OneLineLabel(stringResource(item.labelResId)) },
+                        label = { OneLineLabel(stringResource(item.labelResId), slotWidth = navBarLabelSlot(barWidth, items.size)) },
                         selected = item == selected,
                         onClick = {}
                     )
                 }
+            }
             }
         }
     ) { inner -> androidx.compose.foundation.layout.Box(Modifier.padding(inner)) { content() } }
