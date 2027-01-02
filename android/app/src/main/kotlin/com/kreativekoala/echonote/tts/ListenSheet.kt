@@ -3,7 +3,6 @@ package com.kreativekoala.echonote.tts
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
-import android.net.Uri
 import android.provider.Settings
 import android.speech.tts.TextToSpeech
 import androidx.compose.foundation.background
@@ -246,7 +245,7 @@ private fun UnavailableActions(reason: TtsUnavailable?, context: Context, retry:
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         when (reason) {
             TtsUnavailable.NoEngine -> OutlinedButton(
-                onClick = { openFirst(context, playStoreIntent("com.google.android.tts")) },
+                onClick = { openFirst(context, *com.kreativekoala.echonote.util.StoreLinks.storeIntents("com.google.android.tts").toTypedArray()) },
                 modifier = Modifier.fillMaxWidth(),
             ) { Text(stringResource(R.string.listen_get_engine)) }
             is TtsUnavailable.MissingVoiceData -> OutlinedButton(
@@ -268,7 +267,6 @@ private fun UnavailableActions(reason: TtsUnavailable?, context: Context, retry:
     }
 }
 
-private fun playStoreIntent(pkg: String) = Intent(Intent.ACTION_VIEW, Uri.parse("market://details?id=$pkg"))
 private fun ttsSettingsIntent() = Intent("com.android.settings.TTS_SETTINGS")
 
 private fun openFirst(context: Context, vararg intents: Intent) {

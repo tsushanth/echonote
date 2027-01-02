@@ -20,7 +20,21 @@ object StoreLinks {
     /** Candidate intents in the order they should be tried. */
     fun rateUrls(pkg: String = PLAY_PACKAGE) = listOf(marketUrl(pkg), webUrl(pkg))
 
-    fun openRateListing(context: Context): Boolean = openFirst(context, rateUrls().map { Intent(Intent.ACTION_VIEW, Uri.parse(it)) })
+    const val PLAY_STORE_APP = "com.android.vending"
+
+    /**
+     * The app a store link must open in, or null for any handler. market:// names the Play Store app: Samsung's Galaxy
+     * Store also claims bare market:// links, so without it Android shows a Galaxy Store / Play chooser. The https page
+     * (the fallback) stays open to any browser. Same pattern as RatingKit-Android and ReadAloud #415.
+     */
+    fun targetPackage(url: String): String? = if (url.startsWith("market://")) PLAY_STORE_APP else null
+
+    /** [pkg]'s Play page: in the Play Store app, then in a browser. */
+    fun storeIntents(pkg: String = PLAY_PACKAGE): List<Intent> = rateUrls(pkg).map { url ->
+        Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply { targetPackage(url)?.let { setPackage(it) } }
+    }
+
+    fun openRateListing(context: Context): Boolean = openFirst(context, storeIntents())
 
     fun openFeedback(context: Context): Boolean =
         openFirst(context, listOf(Intent(Intent.ACTION_SENDTO, Uri.parse(feedbackUrl()))))
